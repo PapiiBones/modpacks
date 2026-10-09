@@ -1,13 +1,17 @@
 # modpacks
-MCMODs
+
+Our own Minecraft modpacks (private).
+
+## Packs
+
+| Pack | MC | Loader | Idea |
+|---|---|---|---|
+| [Bones Adventure](packs/bones-adventure/pack.json) | 1.21.1 | Fabric | Vanilla+ exploration: Terralith, Yung's structures, waystones, smooth FPS |
 
 ## Layout
 
-- `packs/<name>/pack.json` – one manifest per modpack (Minecraft version, loader, mod slugs)
+- `packs/<name>/pack.json` – manifest per pack (version, loader, mods by Modrinth slug, category and reason)
 - `scripts/validate.py` – checks every manifest: `python3 scripts/validate.py`
+- `mods/bonescore` – optional custom Fabric mod (untested skeleton)
 
-Mods are referenced by Modrinth slug.
-
-## Our own mods
-
-- `mods/bonescore` – Fabric 1.21.1 mod (adds the Bone Wand + join message). Build/run with `gradle build` / `gradle runClient` (needs access to maven.fabricmc.net).
+Slugs are unverified until checked against Modrinth.

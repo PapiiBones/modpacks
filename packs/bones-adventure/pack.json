@@ -1,0 +1,28 @@
+{
+  "name": "Bones Adventure",
+  "version": "0.1.0",
+  "tagline": "Vanilla+ exploration: bigger world, better dungeons, smooth FPS.",
+  "description": "Our own pack. Terralith terrain, Yung's structures, waystones for travel, Farmer's Delight for food. Runs smooth on modest hardware.",
+  "minecraft": "1.21.1",
+  "loader": "fabric",
+  "mods": [
+    { "slug": "fabric-api", "side": "both", "category": "core", "why": "Required library" },
+    { "slug": "sodium", "side": "client", "category": "performance", "why": "Rendering rewrite, big FPS gain" },
+    { "slug": "lithium", "side": "both", "category": "performance", "why": "Tick and logic optimizations" },
+    { "slug": "ferrite-core", "side": "both", "category": "performance", "why": "Lower memory use" },
+    { "slug": "dynamic-fps", "side": "client", "category": "performance", "why": "Cuts FPS when the window is unfocused" },
+    { "slug": "iris", "side": "client", "category": "visuals", "why": "Shader support" },
+    { "slug": "terralith", "side": "both", "category": "world", "why": "Overhauled terrain and biomes" },
+    { "slug": "yungs-api", "side": "both", "category": "world", "why": "Library for Yung's structure mods" },
+    { "slug": "yungs-better-dungeons", "side": "both", "category": "world", "why": "Bigger, tougher dungeons" },
+    { "slug": "yungs-better-mineshafts", "side": "both", "category": "world", "why": "Reworked mineshafts" },
+    { "slug": "waystones", "side": "both", "category": "travel", "why": "Fast travel between discovered points" },
+    { "slug": "xaeros-minimap", "side": "client", "category": "travel", "why": "Minimap" },
+    { "slug": "xaeros-world-map", "side": "client", "category": "travel", "why": "Full world map" },
+    { "slug": "farmers-delight-refabricated", "side": "both", "category": "gameplay", "why": "Deeper cooking and farming" },
+    { "slug": "appleskin", "side": "both", "category": "ui", "why": "Hunger and saturation values" },
+    { "slug": "jade", "side": "both", "category": "ui", "why": "Look-at info for blocks and mobs" },
+    { "slug": "travelers-titles", "side": "client", "category": "ui", "why": "Biome and structure title popups" },
+    { "slug": "modmenu", "side": "client", "category": "ui", "why": "Mod list and config access" }
+  ]
+}
