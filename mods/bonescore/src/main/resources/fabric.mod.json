@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "bonescore",
+  "version": "${version}",
+  "name": "Bones Core",
+  "description": "Our own mod: adds the Bone Wand and a welcome message.",
+  "authors": ["PapiiBones"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.papiibones.bonescore.BonesCore"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}
