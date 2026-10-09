@@ -1,0 +1,19 @@
+{
+  "name": "Vanilla+ Performance",
+  "version": "0.1.0",
+  "description": "Fabric performance and quality-of-life pack that keeps the vanilla feel.",
+  "minecraft": "1.21.1",
+  "loader": "fabric",
+  "mods": [
+    { "slug": "fabric-api", "side": "both", "why": "Required library for most Fabric mods" },
+    { "slug": "sodium", "side": "client", "why": "Rendering engine rewrite, big FPS gain" },
+    { "slug": "lithium", "side": "both", "why": "Game logic and tick optimizations" },
+    { "slug": "ferrite-core", "side": "both", "why": "Lower memory use" },
+    { "slug": "entityculling", "side": "client", "why": "Skips rendering hidden entities" },
+    { "slug": "iris", "side": "client", "why": "Shader support on top of Sodium" },
+    { "slug": "modmenu", "side": "client", "why": "In-game mod list and config access" },
+    { "slug": "appleskin", "side": "both", "why": "Shows hunger and saturation values" },
+    { "slug": "xaeros-minimap", "side": "client", "why": "Minimap" },
+    { "slug": "jade", "side": "both", "why": "Look-at block and entity info" }
+  ]
+}
