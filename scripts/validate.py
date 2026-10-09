@@ -5,6 +5,7 @@ import json, pathlib, sys
 REQUIRED = {"name", "version", "minecraft", "loader", "mods"}
 LOADERS = {"fabric", "forge", "neoforge", "quilt"}
 SIDES = {"client", "server", "both"}
+SOURCES = {"modrinth", "curseforge"}
 
 def check(path):
     errs = []
@@ -21,6 +22,8 @@ def check(path):
         elif slug in seen:
             errs.append(f"duplicate mod: {slug}")
         seen.add(slug)
+        if m.get("source", "modrinth") not in SOURCES:
+            errs.append(f"{slug}: bad source")
         if m.get("side") not in SIDES:
             errs.append(f"{slug}: bad side {m.get('side')}")
     return pack, errs

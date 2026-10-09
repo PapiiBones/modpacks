@@ -6,11 +6,11 @@ Our own Minecraft modpacks (private).
 
 | Pack | MC | Loader | Idea |
 |---|---|---|---|
-| [Bones Adventure](packs/bones-adventure/pack.json) | 1.21.1 | Fabric | Vanilla+ exploration: Terralith, Yung's structures, waystones, smooth FPS |
+| [Bones Ascension](packs/bones-ascension/pack.json) | 1.21.1 | NeoForge | FTB-style tech + magic + exploration with a questbook, 58 mods (plan: [docs](docs/bones-ascension-progression.md)) |
 
 ## Layout
 
-- `packs/<name>/pack.json` – manifest per pack (version, loader, mods by Modrinth slug, category and reason)
+- `packs/<name>/pack.json` – manifest per pack (version, loader, mods by slug with source, category and reason)
 - `scripts/validate.py` – checks every manifest: `python3 scripts/validate.py`
 - `mods/bonescore` – optional custom Fabric mod (untested skeleton)
 
