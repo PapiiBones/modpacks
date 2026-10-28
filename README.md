@@ -6,7 +6,7 @@ Our own Minecraft modpacks (private).
 
 | Pack | MC | Loader | Idea |
 |---|---|---|---|
-| [Bones Ascension](packs/bones-ascension/pack.json) | 1.21.1 | NeoForge | FTB-style tech + magic + exploration with a questbook, 58 mods (plan: [docs](docs/bones-ascension-progression.md)) |
+| [Bones Ascension](packs/bones-ascension/pack.json) | 1.21.1 | NeoForge | FTB-style tech + magic + exploration with a questbook, 78 mods (plan: [docs](docs/bones-ascension-progression.md)) |
 
 ## Layout
 
@@ -14,4 +14,4 @@ Our own Minecraft modpacks (private).
 - `scripts/validate.py` – checks every manifest: `python3 scripts/validate.py`
 - `mods/bonescore` – optional custom Fabric mod (untested skeleton)
 
-Slugs are unverified until checked against Modrinth.
+Modrinth slugs verified for NeoForge 1.21.1 on 2026-10-28; Botania and the FTB set are CurseForge-only.
