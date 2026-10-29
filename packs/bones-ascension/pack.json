@@ -56,13 +56,13 @@
       "why": "Core of the tech tree: kinetics, contraptions"
     },
     {
-      "slug": "create-crafts-and-additions",
+      "slug": "createaddition",
       "side": "both",
       "category": "tech",
       "why": "Electricity and wire for Create"
     },
     {
-      "slug": "create-steam-n-rails",
+      "slug": "create-steam-n-rails-1.21.1",
       "side": "both",
       "category": "tech",
       "why": "Steam engines and trains"
@@ -86,13 +86,13 @@
       "why": "Mekanism tools and armour"
     },
     {
-      "slug": "applied-energistics-2",
+      "slug": "ae2",
       "side": "both",
       "category": "tech",
       "why": "Digital storage and autocrafting"
     },
     {
-      "slug": "immersive-engineering",
+      "slug": "immersiveengineering",
       "side": "both",
       "category": "tech",
       "why": "Industrial era machines and multiblocks"
@@ -126,7 +126,8 @@
       "slug": "botania",
       "side": "both",
       "category": "magic",
-      "why": "Flower-powered magic and automation"
+      "why": "Flower-powered magic and automation",
+      "source": "curseforge"
     },
     {
       "slug": "sophisticated-backpacks",
