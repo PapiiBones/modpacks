@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Botania, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -101,8 +101,7 @@
       "slug": "industrial-foregoing",
       "side": "both",
       "category": "tech",
-      "why": "Automation machines and mob farming",
-      "source": "curseforge"
+      "why": "Automation machines and mob farming"
     },
     {
       "slug": "ars-nouveau",
@@ -423,6 +422,66 @@
       "side": "both",
       "category": "performance",
       "why": "Pre-generate the heavy Terralith/Tectonic world"
+    },
+    {
+      "slug": "patchouli",
+      "side": "both",
+      "category": "library",
+      "why": "In-game guidebooks for Ars Nouveau, Botania and Immersive Engineering"
+    },
+    {
+      "slug": "titanium",
+      "side": "both",
+      "category": "library",
+      "why": "Required by Industrial Foregoing"
+    },
+    {
+      "slug": "almostunified",
+      "side": "both",
+      "category": "tech",
+      "why": "Ore unification: one copper/steel/etc. across Create, Mekanism, IE and Powah"
+    },
+    {
+      "slug": "ars-creo",
+      "side": "both",
+      "category": "magic",
+      "why": "Bridge between Ars Nouveau source and Create stress"
+    },
+    {
+      "slug": "yungs-better-jungle-temples",
+      "side": "both",
+      "category": "world",
+      "why": "Reworked jungle temples"
+    },
+    {
+      "slug": "yungs-better-end-island",
+      "side": "both",
+      "category": "world",
+      "why": "Reworked main End island for the Ascension finale"
+    },
+    {
+      "slug": "explorers-compass",
+      "side": "both",
+      "category": "travel",
+      "why": "Locate structures; needed with this many structure mods"
+    },
+    {
+      "slug": "inventory-profiles-next",
+      "side": "client",
+      "category": "ui",
+      "why": "Inventory sorting"
+    },
+    {
+      "slug": "crafting-tweaks",
+      "side": "both",
+      "category": "ui",
+      "why": "Crafting grid helper buttons"
+    },
+    {
+      "slug": "better-advancements",
+      "side": "client",
+      "category": "ui",
+      "why": "Readable advancement screen"
     }
   ]
 }
