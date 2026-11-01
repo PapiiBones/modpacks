@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Botania, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -48,7 +48,7 @@
     {"slug": "ftb-library", "side": "both", "category": "progression", "why": "Required by FTB mods", "source": "curseforge"},
     {"slug": "ftb-essentials", "side": "both", "category": "progression", "why": "Homes, warps, kits", "source": "curseforge"},
     {"slug": "ftb-ranks", "side": "both", "category": "progression", "why": "Ranks and permissions", "source": "curseforge"},
-    {"slug": "jei", "side": "both", "category": "ui", "why": "Recipe and item browser"},
+    {"slug": "emi", "side": "both", "category": "ui", "why": "Recipe viewer with search, recipe tree and favourites; loads JEI plugins"},
     {"slug": "jade", "side": "both", "category": "ui", "why": "Look-at info for blocks and mobs"},
     {"slug": "appleskin", "side": "both", "category": "ui", "why": "Hunger and saturation values"},
     {"slug": "searchables", "side": "both", "category": "ui", "why": "Search bars in config screens"},
@@ -93,6 +93,7 @@
     {"slug": "polymorph", "side": "both", "category": "gameplay", "why": "Resolves recipe conflicts between Create, Mekanism, IE and others"},
     {"slug": "numismatics", "side": "both", "category": "gameplay", "why": "Create coin economy; spend dungeon loot on unlocks"},
     {"slug": "create-ender-transmission", "side": "both", "category": "tech", "why": "Wireless Create logistics links for late-game bases"},
-    {"slug": "paxi", "side": "both", "category": "progression", "why": "Ship datapacks and resource packs with the pack for questbook and recipe gating"}
+    {"slug": "paxi", "side": "both", "category": "progression", "why": "Ship datapacks and resource packs with the pack for questbook and recipe gating"},
+    {"slug": "cc-tweaked", "side": "both", "category": "tech", "why": "Programmable computers and turtles for the Programming chapter"}
   ]
 }
