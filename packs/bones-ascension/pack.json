@@ -1,517 +1,98 @@
 {
   "name": "Bones Ascension",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Botania, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "recommended_ram_gb": 8,
   "mods": [
-    {
-      "slug": "architectury-api",
-      "side": "both",
-      "category": "library",
-      "why": "Cross-loader library for FTB mods"
-    },
-    {
-      "slug": "cloth-config",
-      "side": "both",
-      "category": "library",
-      "why": "Config screens"
-    },
-    {
-      "slug": "curios",
-      "side": "both",
-      "category": "library",
-      "why": "Accessory slots"
-    },
-    {
-      "slug": "geckolib",
-      "side": "both",
-      "category": "library",
-      "why": "Animated models library"
-    },
-    {
-      "slug": "balm",
-      "side": "both",
-      "category": "library",
-      "why": "Library for Waystones and others"
-    },
-    {
-      "slug": "sophisticated-core",
-      "side": "both",
-      "category": "library",
-      "why": "Library for Sophisticated mods"
-    },
-    {
-      "slug": "kotlin-for-forge",
-      "side": "both",
-      "category": "library",
-      "why": "Kotlin runtime"
-    },
-    {
-      "slug": "create",
-      "side": "both",
-      "category": "tech",
-      "why": "Core of the tech tree: kinetics, contraptions"
-    },
-    {
-      "slug": "createaddition",
-      "side": "both",
-      "category": "tech",
-      "why": "Electricity and wire for Create"
-    },
-    {
-      "slug": "mekanism",
-      "side": "both",
-      "category": "tech",
-      "why": "Late-game machines, ore processing, reactors"
-    },
-    {
-      "slug": "mekanism-generators",
-      "side": "both",
-      "category": "tech",
-      "why": "Fission and fusion power"
-    },
-    {
-      "slug": "mekanism-tools",
-      "side": "both",
-      "category": "tech",
-      "why": "Mekanism tools and armour"
-    },
-    {
-      "slug": "ae2",
-      "side": "both",
-      "category": "tech",
-      "why": "Digital storage and autocrafting"
-    },
-    {
-      "slug": "immersiveengineering",
-      "side": "both",
-      "category": "tech",
-      "why": "Industrial era machines and multiblocks"
-    },
-    {
-      "slug": "powah",
-      "side": "both",
-      "category": "tech",
-      "why": "Reactors and energy cells"
-    },
-    {
-      "slug": "industrial-foregoing",
-      "side": "both",
-      "category": "tech",
-      "why": "Automation machines and mob farming"
-    },
-    {
-      "slug": "ars-nouveau",
-      "side": "both",
-      "category": "magic",
-      "why": "Glyph-based spell crafting"
-    },
-    {
-      "slug": "irons-spells-n-spellbooks",
-      "side": "both",
-      "category": "magic",
-      "why": "Spell schools, bosses and spellbooks"
-    },
-    {
-      "slug": "botania",
-      "side": "both",
-      "category": "magic",
-      "why": "Flower-powered magic and automation",
-      "source": "curseforge"
-    },
-    {
-      "slug": "sophisticated-backpacks",
-      "side": "both",
-      "category": "storage",
-      "why": "Upgradeable backpacks"
-    },
-    {
-      "slug": "sophisticated-storage",
-      "side": "both",
-      "category": "storage",
-      "why": "Upgradeable chests and barrels"
-    },
-    {
-      "slug": "terralith",
-      "side": "both",
-      "category": "world",
-      "why": "Overhauled terrain and biomes"
-    },
-    {
-      "slug": "tectonic",
-      "side": "both",
-      "category": "world",
-      "why": "Dramatic terrain shapes"
-    },
-    {
-      "slug": "yungs-api",
-      "side": "both",
-      "category": "world",
-      "why": "Library for Yung's structure mods"
-    },
-    {
-      "slug": "yungs-better-dungeons",
-      "side": "both",
-      "category": "world",
-      "why": "Bigger, tougher dungeons"
-    },
-    {
-      "slug": "yungs-better-mineshafts",
-      "side": "both",
-      "category": "world",
-      "why": "Reworked mineshafts"
-    },
-    {
-      "slug": "yungs-better-strongholds",
-      "side": "both",
-      "category": "world",
-      "why": "Reworked strongholds"
-    },
-    {
-      "slug": "yungs-better-desert-temples",
-      "side": "both",
-      "category": "world",
-      "why": "Reworked desert temples"
-    },
-    {
-      "slug": "yungs-better-witch-huts",
-      "side": "both",
-      "category": "world",
-      "why": "Reworked witch huts"
-    },
-    {
-      "slug": "yungs-better-ocean-monuments",
-      "side": "both",
-      "category": "world",
-      "why": "Reworked ocean monuments"
-    },
-    {
-      "slug": "yungs-better-nether-fortresses",
-      "side": "both",
-      "category": "world",
-      "why": "Reworked nether fortresses"
-    },
-    {
-      "slug": "waystones",
-      "side": "both",
-      "category": "travel",
-      "why": "Fast travel between discovered points"
-    },
-    {
-      "slug": "xaeros-minimap",
-      "side": "client",
-      "category": "travel",
-      "why": "Minimap"
-    },
-    {
-      "slug": "xaeros-world-map",
-      "side": "client",
-      "category": "travel",
-      "why": "Full world map"
-    },
-    {
-      "slug": "farmers-delight",
-      "side": "both",
-      "category": "gameplay",
-      "why": "Deeper cooking and farming"
-    },
-    {
-      "slug": "ftb-quests",
-      "side": "both",
-      "category": "progression",
-      "why": "Questbook driving the whole progression",
-      "source": "curseforge"
-    },
-    {
-      "slug": "ftb-teams",
-      "side": "both",
-      "category": "progression",
-      "why": "Teams and shared progress",
-      "source": "curseforge"
-    },
-    {
-      "slug": "ftb-chunks",
-      "side": "both",
-      "category": "progression",
-      "why": "Chunk claiming and loading",
-      "source": "curseforge"
-    },
-    {
-      "slug": "ftb-library",
-      "side": "both",
-      "category": "progression",
-      "why": "Required by FTB mods",
-      "source": "curseforge"
-    },
-    {
-      "slug": "ftb-essentials",
-      "side": "both",
-      "category": "progression",
-      "why": "Homes, warps, kits",
-      "source": "curseforge"
-    },
-    {
-      "slug": "ftb-ranks",
-      "side": "both",
-      "category": "progression",
-      "why": "Ranks and permissions",
-      "source": "curseforge"
-    },
-    {
-      "slug": "jei",
-      "side": "both",
-      "category": "ui",
-      "why": "Recipe and item browser"
-    },
-    {
-      "slug": "jade",
-      "side": "both",
-      "category": "ui",
-      "why": "Look-at info for blocks and mobs"
-    },
-    {
-      "slug": "appleskin",
-      "side": "both",
-      "category": "ui",
-      "why": "Hunger and saturation values"
-    },
-    {
-      "slug": "searchables",
-      "side": "both",
-      "category": "ui",
-      "why": "Search bars in config screens"
-    },
-    {
-      "slug": "mouse-tweaks",
-      "side": "client",
-      "category": "ui",
-      "why": "Inventory mouse shortcuts"
-    },
-    {
-      "slug": "controlling",
-      "side": "client",
-      "category": "ui",
-      "why": "Searchable keybinds"
-    },
-    {
-      "slug": "travelers-titles",
-      "side": "client",
-      "category": "ui",
-      "why": "Biome and structure title popups"
-    },
-    {
-      "slug": "lithium",
-      "side": "both",
-      "category": "performance",
-      "why": "Tick and logic optimizations"
-    },
-    {
-      "slug": "ferrite-core",
-      "side": "both",
-      "category": "performance",
-      "why": "Lower memory use"
-    },
-    {
-      "slug": "modernfix",
-      "side": "both",
-      "category": "performance",
-      "why": "Faster startup, less RAM"
-    },
-    {
-      "slug": "spark",
-      "side": "both",
-      "category": "performance",
-      "why": "Profiler for lag hunting"
-    },
-    {
-      "slug": "sodium",
-      "side": "client",
-      "category": "performance",
-      "why": "Rendering rewrite"
-    },
-    {
-      "slug": "entityculling",
-      "side": "client",
-      "category": "performance",
-      "why": "Skips hidden entities"
-    },
-    {
-      "slug": "immediatelyfast",
-      "side": "client",
-      "category": "performance",
-      "why": "Faster immediate-mode rendering"
-    },
-    {
-      "slug": "dynamic-fps",
-      "side": "client",
-      "category": "performance",
-      "why": "Cuts FPS when unfocused"
-    },
-    {
-      "slug": "iris",
-      "side": "client",
-      "category": "performance",
-      "why": "Shader support"
-    },
-    {
-      "slug": "playeranimator",
-      "side": "both",
-      "category": "library",
-      "why": "Required by Iron's Spells animations"
-    },
-    {
-      "slug": "caelus",
-      "side": "both",
-      "category": "library",
-      "why": "Elytra attribute library used by Iron's Spells"
-    },
-    {
-      "slug": "moonlight",
-      "side": "both",
-      "category": "library",
-      "why": "Library for Supplementaries"
-    },
-    {
-      "slug": "ftb-xmod-compat",
-      "side": "both",
-      "category": "progression",
-      "why": "Ties FTB Chunks/Teams to other mods",
-      "source": "curseforge"
-    },
-    {
-      "slug": "kubejs",
-      "side": "both",
-      "category": "progression",
-      "why": "Recipe gating per the progression plan"
-    },
-    {
-      "slug": "create-enchantment-industry",
-      "side": "both",
-      "category": "tech",
-      "why": "Create-style enchanting and XP automation"
-    },
-    {
-      "slug": "supplementaries",
-      "side": "both",
-      "category": "gameplay",
-      "why": "Quality-of-life decor and utility blocks"
-    },
-    {
-      "slug": "lootr",
-      "side": "both",
-      "category": "world",
-      "why": "Per-player structure loot so dungeons stay rewarding in multiplayer"
-    },
-    {
-      "slug": "artifacts",
-      "side": "both",
-      "category": "gameplay",
-      "why": "Rare accessory loot in dungeons"
-    },
-    {
-      "slug": "better-combat",
-      "side": "both",
-      "category": "gameplay",
-      "why": "Weapon attack animations and combat feel"
-    },
-    {
-      "slug": "chunky",
-      "side": "both",
-      "category": "performance",
-      "why": "Pre-generate the heavy Terralith/Tectonic world"
-    },
-    {
-      "slug": "patchouli",
-      "side": "both",
-      "category": "library",
-      "why": "In-game guidebooks for Ars Nouveau, Botania and Immersive Engineering"
-    },
-    {
-      "slug": "titanium",
-      "side": "both",
-      "category": "library",
-      "why": "Required by Industrial Foregoing"
-    },
-    {
-      "slug": "almostunified",
-      "side": "both",
-      "category": "tech",
-      "why": "Ore unification: one copper/steel/etc. across Create, Mekanism, IE and Powah"
-    },
-    {
-      "slug": "ars-creo",
-      "side": "both",
-      "category": "magic",
-      "why": "Bridge between Ars Nouveau source and Create stress"
-    },
-    {
-      "slug": "yungs-better-jungle-temples",
-      "side": "both",
-      "category": "world",
-      "why": "Reworked jungle temples"
-    },
-    {
-      "slug": "yungs-better-end-island",
-      "side": "both",
-      "category": "world",
-      "why": "Reworked main End island for the Ascension finale"
-    },
-    {
-      "slug": "explorers-compass",
-      "side": "both",
-      "category": "travel",
-      "why": "Locate structures; needed with this many structure mods"
-    },
-    {
-      "slug": "inventory-profiles-next",
-      "side": "client",
-      "category": "ui",
-      "why": "Inventory sorting"
-    },
-    {
-      "slug": "crafting-tweaks",
-      "side": "both",
-      "category": "ui",
-      "why": "Crafting grid helper buttons"
-    },
-    {
-      "slug": "better-advancements",
-      "side": "client",
-      "category": "ui",
-      "why": "Readable advancement screen"
-    },
-    {
-      "slug": "create-new-age",
-      "side": "both",
-      "category": "tech",
-      "why": "Create-style electricity and generators; bridges Brass Age to Industrial Revolution"
-    },
-    {
-      "slug": "create-ore-excavation",
-      "side": "both",
-      "category": "tech",
-      "why": "Ore veins you excavate with drills; gives Create a mining loop"
-    },
-    {
-      "slug": "create-central-kitchen",
-      "side": "both",
-      "category": "gameplay",
-      "why": "Farmer's Delight x Create automation"
-    },
-    {
-      "slug": "merequester",
-      "side": "both",
-      "category": "tech",
-      "why": "AE2 requester for inter-network autocrafting requests"
-    },
-    {
-      "slug": "applied-energistics-2-wireless-terminals",
-      "side": "both",
-      "category": "tech",
-      "why": "Wireless AE2 terminals, a chapter 6 reward"
-    }
+    {"slug": "architectury-api", "side": "both", "category": "library", "why": "Cross-loader library for FTB mods"},
+    {"slug": "cloth-config", "side": "both", "category": "library", "why": "Config screens"},
+    {"slug": "curios", "side": "both", "category": "library", "why": "Accessory slots"},
+    {"slug": "geckolib", "side": "both", "category": "library", "why": "Animated models library"},
+    {"slug": "balm", "side": "both", "category": "library", "why": "Library for Waystones and others"},
+    {"slug": "sophisticated-core", "side": "both", "category": "library", "why": "Library for Sophisticated mods"},
+    {"slug": "kotlin-for-forge", "side": "both", "category": "library", "why": "Kotlin runtime"},
+    {"slug": "create", "side": "both", "category": "tech", "why": "Core of the tech tree: kinetics, contraptions"},
+    {"slug": "createaddition", "side": "both", "category": "tech", "why": "Electricity and wire for Create"},
+    {"slug": "mekanism", "side": "both", "category": "tech", "why": "Late-game machines, ore processing, reactors"},
+    {"slug": "mekanism-generators", "side": "both", "category": "tech", "why": "Fission and fusion power"},
+    {"slug": "mekanism-tools", "side": "both", "category": "tech", "why": "Mekanism tools and armour"},
+    {"slug": "ae2", "side": "both", "category": "tech", "why": "Digital storage and autocrafting"},
+    {"slug": "immersiveengineering", "side": "both", "category": "tech", "why": "Industrial era machines and multiblocks"},
+    {"slug": "powah", "side": "both", "category": "tech", "why": "Reactors and energy cells"},
+    {"slug": "industrial-foregoing", "side": "both", "category": "tech", "why": "Automation machines and mob farming"},
+    {"slug": "ars-nouveau", "side": "both", "category": "magic", "why": "Glyph-based spell crafting"},
+    {"slug": "irons-spells-n-spellbooks", "side": "both", "category": "magic", "why": "Spell schools, bosses and spellbooks"},
+    {"slug": "botania", "side": "both", "category": "magic", "why": "Flower-powered magic and automation", "source": "curseforge"},
+    {"slug": "sophisticated-backpacks", "side": "both", "category": "storage", "why": "Upgradeable backpacks"},
+    {"slug": "sophisticated-storage", "side": "both", "category": "storage", "why": "Upgradeable chests and barrels"},
+    {"slug": "terralith", "side": "both", "category": "world", "why": "Overhauled terrain and biomes"},
+    {"slug": "tectonic", "side": "both", "category": "world", "why": "Dramatic terrain shapes"},
+    {"slug": "yungs-api", "side": "both", "category": "world", "why": "Library for Yung's structure mods"},
+    {"slug": "yungs-better-dungeons", "side": "both", "category": "world", "why": "Bigger, tougher dungeons"},
+    {"slug": "yungs-better-mineshafts", "side": "both", "category": "world", "why": "Reworked mineshafts"},
+    {"slug": "yungs-better-strongholds", "side": "both", "category": "world", "why": "Reworked strongholds"},
+    {"slug": "yungs-better-desert-temples", "side": "both", "category": "world", "why": "Reworked desert temples"},
+    {"slug": "yungs-better-witch-huts", "side": "both", "category": "world", "why": "Reworked witch huts"},
+    {"slug": "yungs-better-ocean-monuments", "side": "both", "category": "world", "why": "Reworked ocean monuments"},
+    {"slug": "yungs-better-nether-fortresses", "side": "both", "category": "world", "why": "Reworked nether fortresses"},
+    {"slug": "waystones", "side": "both", "category": "travel", "why": "Fast travel between discovered points"},
+    {"slug": "xaeros-minimap", "side": "client", "category": "travel", "why": "Minimap"},
+    {"slug": "xaeros-world-map", "side": "client", "category": "travel", "why": "Full world map"},
+    {"slug": "farmers-delight", "side": "both", "category": "gameplay", "why": "Deeper cooking and farming"},
+    {"slug": "ftb-quests", "side": "both", "category": "progression", "why": "Questbook driving the whole progression", "source": "curseforge"},
+    {"slug": "ftb-teams", "side": "both", "category": "progression", "why": "Teams and shared progress", "source": "curseforge"},
+    {"slug": "ftb-chunks", "side": "both", "category": "progression", "why": "Chunk claiming and loading", "source": "curseforge"},
+    {"slug": "ftb-library", "side": "both", "category": "progression", "why": "Required by FTB mods", "source": "curseforge"},
+    {"slug": "ftb-essentials", "side": "both", "category": "progression", "why": "Homes, warps, kits", "source": "curseforge"},
+    {"slug": "ftb-ranks", "side": "both", "category": "progression", "why": "Ranks and permissions", "source": "curseforge"},
+    {"slug": "jei", "side": "both", "category": "ui", "why": "Recipe and item browser"},
+    {"slug": "jade", "side": "both", "category": "ui", "why": "Look-at info for blocks and mobs"},
+    {"slug": "appleskin", "side": "both", "category": "ui", "why": "Hunger and saturation values"},
+    {"slug": "searchables", "side": "both", "category": "ui", "why": "Search bars in config screens"},
+    {"slug": "mouse-tweaks", "side": "client", "category": "ui", "why": "Inventory mouse shortcuts"},
+    {"slug": "controlling", "side": "client", "category": "ui", "why": "Searchable keybinds"},
+    {"slug": "travelers-titles", "side": "client", "category": "ui", "why": "Biome and structure title popups"},
+    {"slug": "lithium", "side": "both", "category": "performance", "why": "Tick and logic optimizations"},
+    {"slug": "ferrite-core", "side": "both", "category": "performance", "why": "Lower memory use"},
+    {"slug": "modernfix", "side": "both", "category": "performance", "why": "Faster startup, less RAM"},
+    {"slug": "spark", "side": "both", "category": "performance", "why": "Profiler for lag hunting"},
+    {"slug": "sodium", "side": "client", "category": "performance", "why": "Rendering rewrite"},
+    {"slug": "entityculling", "side": "client", "category": "performance", "why": "Skips hidden entities"},
+    {"slug": "immediatelyfast", "side": "client", "category": "performance", "why": "Faster immediate-mode rendering"},
+    {"slug": "dynamic-fps", "side": "client", "category": "performance", "why": "Cuts FPS when unfocused"},
+    {"slug": "iris", "side": "client", "category": "performance", "why": "Shader support"},
+    {"slug": "playeranimator", "side": "both", "category": "library", "why": "Required by Iron's Spells animations"},
+    {"slug": "caelus", "side": "both", "category": "library", "why": "Elytra attribute library used by Iron's Spells"},
+    {"slug": "moonlight", "side": "both", "category": "library", "why": "Library for Supplementaries"},
+    {"slug": "ftb-xmod-compat", "side": "both", "category": "progression", "why": "Ties FTB Chunks/Teams to other mods", "source": "curseforge"},
+    {"slug": "kubejs", "side": "both", "category": "progression", "why": "Recipe gating per the progression plan"},
+    {"slug": "create-enchantment-industry", "side": "both", "category": "tech", "why": "Create-style enchanting and XP automation"},
+    {"slug": "supplementaries", "side": "both", "category": "gameplay", "why": "Quality-of-life decor and utility blocks"},
+    {"slug": "lootr", "side": "both", "category": "world", "why": "Per-player structure loot so dungeons stay rewarding in multiplayer"},
+    {"slug": "artifacts", "side": "both", "category": "gameplay", "why": "Rare accessory loot in dungeons"},
+    {"slug": "better-combat", "side": "both", "category": "gameplay", "why": "Weapon attack animations and combat feel"},
+    {"slug": "chunky", "side": "both", "category": "performance", "why": "Pre-generate the heavy Terralith/Tectonic world"},
+    {"slug": "patchouli", "side": "both", "category": "library", "why": "In-game guidebooks for Ars Nouveau, Botania and Immersive Engineering"},
+    {"slug": "titanium", "side": "both", "category": "library", "why": "Required by Industrial Foregoing"},
+    {"slug": "almostunified", "side": "both", "category": "tech", "why": "Ore unification: one copper/steel/etc. across Create, Mekanism, IE and Powah"},
+    {"slug": "ars-creo", "side": "both", "category": "magic", "why": "Bridge between Ars Nouveau source and Create stress"},
+    {"slug": "yungs-better-jungle-temples", "side": "both", "category": "world", "why": "Reworked jungle temples"},
+    {"slug": "yungs-better-end-island", "side": "both", "category": "world", "why": "Reworked main End island for the Ascension finale"},
+    {"slug": "explorers-compass", "side": "both", "category": "travel", "why": "Locate structures; needed with this many structure mods"},
+    {"slug": "inventory-profiles-next", "side": "client", "category": "ui", "why": "Inventory sorting"},
+    {"slug": "crafting-tweaks", "side": "both", "category": "ui", "why": "Crafting grid helper buttons"},
+    {"slug": "better-advancements", "side": "client", "category": "ui", "why": "Readable advancement screen"},
+    {"slug": "create-new-age", "side": "both", "category": "tech", "why": "Create-style electricity and generators; bridges Brass Age to Industrial Revolution"},
+    {"slug": "create-ore-excavation", "side": "both", "category": "tech", "why": "Ore veins you excavate with drills; gives Create a mining loop"},
+    {"slug": "create-central-kitchen", "side": "both", "category": "gameplay", "why": "Farmer's Delight x Create automation"},
+    {"slug": "merequester", "side": "both", "category": "tech", "why": "AE2 requester for inter-network autocrafting requests"},
+    {"slug": "applied-energistics-2-wireless-terminals", "side": "both", "category": "tech", "why": "Wireless AE2 terminals, a chapter 6 reward"},
+    {"slug": "polymorph", "side": "both", "category": "gameplay", "why": "Resolves recipe conflicts between Create, Mekanism, IE and others"},
+    {"slug": "numismatics", "side": "both", "category": "gameplay", "why": "Create coin economy; spend dungeon loot on unlocks"},
+    {"slug": "create-ender-transmission", "side": "both", "category": "tech", "why": "Wireless Create logistics links for late-game bases"},
+    {"slug": "paxi", "side": "both", "category": "progression", "why": "Ship datapacks and resource packs with the pack for questbook and recipe gating"}
   ]
 }
