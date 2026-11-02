@@ -42,7 +42,7 @@ metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "93999e4893d7c4bb466908f0f9aaaed89f9b03079ab8681cbeaa1251918d83c9"
+hash = "ccba4f9f43283efe25c1e1573388c8480c7b7806c0e820caed99cd53d7d73f4e"
 metafile = true
 
 [[files]]
@@ -81,6 +81,11 @@ hash = "6c6bc3ab234607c945bfc0d9ce0a5db0410566bdd8b693f1b2c95c0df6f8df73"
 metafile = true
 
 [[files]]
+file = "mods/comforts.pw.toml"
+hash = "2c29c470f29a7fde5025c161e1c9e9d78c4aeb77f160f960cfe7e9fe72a0f272"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "ee4caf9a75a418b842e4a181a8e0a6d8c8d21314297fde7de7189e446ffd690b"
 metafile = true
@@ -93,6 +98,11 @@ metafile = true
 [[files]]
 file = "mods/create-central-kitchen.pw.toml"
 hash = "616bbdd04d7842a4f745e9c56c26487fe9fba00a647a9a9886c5e1cea3d22210"
+metafile = true
+
+[[files]]
+file = "mods/create-connected.pw.toml"
+hash = "eebdc814fda5dd2c288c58b11a179d50c05d76976d4590958aa2e1826989b6ce"
 metafile = true
 
 [[files]]
@@ -182,7 +192,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-quests.pw.toml"
-hash = "97326953976fe6bc0da97e8dfd96e325d33d0f4656e896f84ebd5beb4d72a5d5"
+hash = "906ed21d0e29c966babe6be3523abe5bbbbfd1dfbc0bf5809c96f3d041565a24"
 metafile = true
 
 [[files]]
@@ -322,7 +332,7 @@ metafile = true
 
 [[files]]
 file = "mods/occultism.pw.toml"
-hash = "9553fe1e53d1422822167917148754777a4a111f6feb53a6c86e20d23ca7ed96"
+hash = "ac64512be0c3b393cecd85c79fc33ae0f397ef1ec7e84bcbdfe7124fcf80d473"
 metafile = true
 
 [[files]]
