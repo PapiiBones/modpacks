@@ -6,7 +6,7 @@ Our own Minecraft modpacks (private).
 
 | Pack | MC | Loader | Idea |
 |---|---|---|---|
-| [Bones Ascension](packs/bones-ascension/pack.json) | 1.21.1 | NeoForge | FTB-style tech + magic + exploration with a questbook, 78 mods (plan: [docs](docs/bones-ascension-progression.md)) |
+| [Bones Ascension](packs/bones-ascension/pack.json) | 1.21.1 | NeoForge | FTB-style tech + magic + exploration with a questbook, 81 mods (plan: [docs](docs/bones-ascension-progression.md)) |
 
 ## Layout
 

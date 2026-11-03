@@ -25,6 +25,12 @@ Goal: an FTB-style questbook that walks players from a wooden pickaxe to endgame
 - Add shaders / resource packs (e.g. Faithful) if wanted.
 - Add a versions lockfile (script idea below).
 
+## Changelog 0.5.0 (daily review)
+- Verified on Modrinth for NeoForge 1.21.1: `create-new-age` (7 builds), `create-ore-excavation` (9), `create-ender-transmission` (2); all added in the Create block to fill the gap between chapters 2 and 5.
+- Also checked: `emi` (13 builds), `mekanism-additions` (21), `embeddium` (8). Not added: embeddium conflicts with sodium; EMI vs JEI is still an open decision.
+- Note: `ferritecore` returned no Modrinth project; the manifest uses `ferrite-core`, which resolves.
+- Next ideas: wire Create New Age + Ore Excavation into chapter 2/5 quests; pick JEI or EMI; build `scripts/lock.py`; add a CI workflow running validate.py.
+
 ## Changelog 0.4.0 (daily review)
 - Verified every Modrinth slug for NeoForge 1.21.1 via the API: all 70 Modrinth-sourced mods resolve; the other 8 (Botania + 7 FTB) are CurseForge-only.
 - Industrial Foregoing has a Modrinth build (1.21-3.6.39 covers 1.21.1): dropped the CurseForge source.
