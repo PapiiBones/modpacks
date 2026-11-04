@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -609,6 +609,24 @@
       "side": "both",
       "category": "exploration",
       "why": "Sleeping bags and hammocks so long expeditions can skip the night away from base"
+    },
+    {
+      "slug": "ars-additions",
+      "side": "both",
+      "category": "magic",
+      "why": "More Ars Nouveau glyphs and gear for the magic chapter"
+    },
+    {
+      "slug": "create-diesel-generators",
+      "side": "both",
+      "category": "tech",
+      "why": "Diesel and oil-fuelled generators: a fuel-based step in the Power Grid chapter before Mekanism"
+    },
+    {
+      "slug": "sound-physics-remastered",
+      "side": "client",
+      "category": "qol",
+      "why": "Reverb and occlusion in caves and dungeons for atmosphere"
     }
   ]
 }

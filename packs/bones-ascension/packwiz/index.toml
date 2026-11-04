@@ -26,13 +26,18 @@ hash = "778758b031040d1be77678bc7ae8b1ee15bf9e01b652959e5227ba3f807753e3"
 metafile = true
 
 [[files]]
+file = "mods/ars-additions.pw.toml"
+hash = "28aa609288559dbce58c75759576d91663dae8227b2021b9a967b0be90f66e0f"
+metafile = true
+
+[[files]]
 file = "mods/ars-creo.pw.toml"
 hash = "635bf6696cce484255f835033b272b94ea0f1f3e5e1c873996971c1bf5be49f3"
 metafile = true
 
 [[files]]
 file = "mods/ars-nouveau.pw.toml"
-hash = "ad63ccc0fc77a4963180de252539de6c7fc78a7b4d87f83f1fd7df7a407f604d"
+hash = "62222380bc5160b0d50e1810799670a626f95a56449e2fc4bff9aec96770fcf7"
 metafile = true
 
 [[files]]
@@ -67,7 +72,7 @@ metafile = true
 
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
-hash = "0267b612c063e06f59d5adfbf6221200046b1043a126f92ccefa4276e7ca8a90"
+hash = "5fa2417faae0faae38fa35b9d3b97e39d0bb53867eaef1b2fdd808373d260a05"
 metafile = true
 
 [[files]]
@@ -106,6 +111,11 @@ hash = "eebdc814fda5dd2c288c58b11a179d50c05d76976d4590958aa2e1826989b6ce"
 metafile = true
 
 [[files]]
+file = "mods/create-diesel-generators.pw.toml"
+hash = "234521591e95d1f256a5625d02c3d413005eb7db0062a419c96f55aeadea8797"
+metafile = true
+
+[[files]]
 file = "mods/create-dragons-plus.pw.toml"
 hash = "f41b5274d845b226577c91bf1238b10d6f7a1a0d9d133450af0b21afe1208203"
 metafile = true
@@ -137,7 +147,7 @@ metafile = true
 
 [[files]]
 file = "mods/createaddition.pw.toml"
-hash = "f980f20c266b96cbe92e9abf05cac6a69d2f250c4a5e18c2b0a10e7078ce503e"
+hash = "6c7ed2f452ffc424293d5cfb7b199d7459c33a7b82b2d1bbc783982b84342df9"
 metafile = true
 
 [[files]]
@@ -202,7 +212,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-teams.pw.toml"
-hash = "fec5f1cd5cb0fbcd896a6f6ecdb7aa03694950e1313bc1fcb114ab88a6e684dc"
+hash = "0430010eae2a624d0bd7b70962263489a17214c039916b61b9bc33db41093c86"
 metafile = true
 
 [[files]]
@@ -317,7 +327,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "bd2a7f8657d7fff94f320aa04912bb68d45cd0e4c6225f08b3aed998063e8a02"
+hash = "f66258ece7a752c42a8eb505b5923c784f420507f5abbb8202993fe6d8994bb8"
 metafile = true
 
 [[files]]
@@ -382,17 +392,22 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "4e93b2c54de647577f898ddd2799bc6660eeb17c41665dbe9ff7a3791ccbe5ef"
+hash = "75a1a4875a6190efbc6921d903787236d16691d1c5810399947b565ce059e97c"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "eb1b88e16dc1de204cef680c25c1111565be04b9f4d09192c57cb3c920ebb983"
+hash = "1a8e22b17f8ff1fb954a5adcd941fe16d3eb13e65962eaa75d6cb5d413115149"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "c3fc37f333ba4814c97fdf7432ded3a96f411992ba58881ea95a9e40227620f2"
+hash = "bb5d1d882d1271e3c4c4e4ea74c6b30173ac3401581ec0fe5c53dbd813735883"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "50c3fb10869f852412d9cb16ab99912ff9f65631240646cf75742ea01b64f22b"
 metafile = true
 
 [[files]]
