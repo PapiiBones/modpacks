@@ -25,6 +25,9 @@ Goal: an FTB-style questbook that walks players from a wooden pickaxe to endgame
 - Add shaders / resource packs (e.g. Faithful) if wanted.
 - Add a versions lockfile (script idea below).
 
+## Changelog 0.5.0
+- Added `create-new-age`, `create-ore-excavation`, `create-central-kitchen`, `merequester`, `applied-energistics-2-wireless-terminals` (see `docs/ideas-2026-10-31.md`).
+
 ## Changelog 0.4.0 (daily review)
 - Verified every Modrinth slug for NeoForge 1.21.1 via the API: all 70 Modrinth-sourced mods resolve; the other 8 (Botania + 7 FTB) are CurseForge-only.
 - Industrial Foregoing has a Modrinth build (1.21-3.6.39 covers 1.21.1): dropped the CurseForge source.

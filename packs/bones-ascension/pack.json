@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Botania, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -482,6 +482,36 @@
       "side": "client",
       "category": "ui",
       "why": "Readable advancement screen"
+    },
+    {
+      "slug": "create-new-age",
+      "side": "both",
+      "category": "tech",
+      "why": "Create-style electricity and generators; bridges Brass Age to Industrial Revolution"
+    },
+    {
+      "slug": "create-ore-excavation",
+      "side": "both",
+      "category": "tech",
+      "why": "Ore veins you excavate with drills; gives Create a mining loop"
+    },
+    {
+      "slug": "create-central-kitchen",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Farmer's Delight x Create automation"
+    },
+    {
+      "slug": "merequester",
+      "side": "both",
+      "category": "tech",
+      "why": "AE2 requester for inter-network autocrafting requests"
+    },
+    {
+      "slug": "applied-energistics-2-wireless-terminals",
+      "side": "both",
+      "category": "tech",
+      "why": "Wireless AE2 terminals, a chapter 6 reward"
     }
   ]
 }
