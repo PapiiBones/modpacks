@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""Build a packwiz pack from packs/<name>/pack.json so Prism Launcher can sync it.
+
+Usage: python3 scripts/export_packwiz.py [pack-name]   (default: bones-ascension)
+
+For every mod it picks the newest build for the pack's Minecraft version and
+loader, records the exact file and hash (this is the lockfile), and writes
+packs/<name>/packwiz/{pack.toml,index.toml,mods/*.pw.toml}. Prism's pre-launch
+packwiz-installer reads pack.toml and downloads whatever changed.
+
+Sources:
+  modrinth   - api.modrinth.com (slug)
+  curseforge - api.cfwidget.com metadata (needs "cf_id" in pack.json); the jar
+               is hashed from edge.forgecdn.net and packwiz-installer fetches it
+               through the CurseForge API at install time.
+
+It also fails if a Modrinth mod's required dependency is not in the pack.
+"""
+import hashlib, json, pathlib, re, sys, urllib.parse, urllib.request
+
+UA = {"User-Agent": "PapiiBones/modpacks export_packwiz"}
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def get(url, raw=False):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+        data = r.read()
+    return data if raw else json.loads(data)
+
+
+def q(v):
+    return urllib.parse.quote(json.dumps(v))
+
+
+def toml_str(s):
+    return json.dumps(s)  # JSON string escaping is valid TOML basic-string escaping
+
+
+def latest_neoforge(mc):
+    xml = get("https://maven.neoforged.net/releases/net/neoforged/neoforge/maven-metadata.xml", raw=True).decode()
+    prefix = mc.split(".", 1)[1] + "."  # 1.21.1 -> 21.1.
+    vs = [v for v in re.findall(r"<version>([^<]+)</version>", xml) if v.startswith(prefix) and "beta" not in v]
+    return max(vs, key=lambda v: [int(x) for x in v.split(".")])
+
+
+# pack.json "loader_version" pins the loader; without it the newest stable build is used.
+
+
+def pick(versions):
+    rel = [v for v in versions if v["version_type"] == "release"] or versions
+    return max(rel, key=lambda v: v["date_published"])
+
+
+def modrinth(mod, mc, loader):
+    vs = get(f"https://api.modrinth.com/v2/project/{mod['slug']}/version"
+             f"?loaders={q([loader])}&game_versions={q([mc])}")
+    if not vs:
+        raise LookupError(f"no {loader} {mc} build on Modrinth")
+    v = pick(vs)
+    f = next((f for f in v["files"] if f["primary"]), v["files"][0])
+    meta = {
+        "filename": f["filename"],
+        "url": f["url"],
+        "hash-format": "sha512",
+        "hash": f["hashes"]["sha512"],
+        "update": f'[update.modrinth]\nmod-id = {toml_str(v["project_id"])}\nversion = {toml_str(v["id"])}\n',
+        "version": v["version_number"],
+    }
+    deps = [d["project_id"] for d in v["dependencies"] if d["dependency_type"] == "required" and d.get("project_id")]
+    return meta, v["project_id"], deps
+
+
+def curseforge(mod, mc, loader):
+    if "cf_id" not in mod:
+        raise LookupError("curseforge mod needs cf_id in pack.json")
+    d = get(f"https://api.cfwidget.com/{mod['cf_id']}")
+    lname = {"neoforge": "NeoForge", "forge": "Forge", "fabric": "Fabric", "quilt": "Quilt"}[loader]
+    fs = [f for f in d["files"] if mc in f["versions"] and lname in f["versions"]]
+    if not fs:
+        raise LookupError(f"no {lname} {mc} build on CurseForge")
+    rel = [f for f in fs if f["type"] == "release"] or fs
+    f = max(rel, key=lambda f: f["uploaded_at"])
+    fid = f["id"]
+    jar = get(f"https://edge.forgecdn.net/files/{fid // 1000}/{fid % 1000}/{urllib.parse.quote(f['name'])}", raw=True)
+    meta = {
+        "filename": f["name"],
+        "url": None,
+        "hash-format": "sha1",
+        "hash": hashlib.sha1(jar).hexdigest(),
+        "update": f"[update.curseforge]\nfile-id = {fid}\nproject-id = {mod['cf_id']}\n",
+        "version": f["display"],
+        "title": d.get("title"),
+    }
+    return meta, None, []
+
+
+def main():
+    name = sys.argv[1] if len(sys.argv) > 1 else "bones-ascension"
+    pack_dir = ROOT / "packs" / name
+    pack = json.loads((pack_dir / "pack.json").read_text())
+    mc, loader = pack["minecraft"], pack["loader"]
+    out = pack_dir / "packwiz"
+    mods_dir = out / "mods"
+    mods_dir.mkdir(parents=True, exist_ok=True)
+    for old in mods_dir.glob("*.pw.toml"):
+        old.unlink()
+
+    errors, lock, ids, wanted = [], {}, {}, {}
+    for mod in pack["mods"]:
+        slug, src = mod["slug"], mod.get("source", "modrinth")
+        try:
+            meta, pid, deps = (curseforge if src == "curseforge" else modrinth)(mod, mc, loader)
+        except Exception as e:  # report every bad mod, not just the first
+            errors.append(f"{slug}: {e}")
+            continue
+        if pid:
+            ids[pid] = slug
+            wanted[slug] = deps
+        lock[slug] = meta
+        body = f'name = {toml_str(meta.get("title") or slug)}\nfilename = {toml_str(meta["filename"])}\nside = {toml_str(mod["side"])}\n\n[download]\n'
+        if meta["url"]:
+            body += f'url = {toml_str(meta["url"])}\n'
+        else:
+            body += 'mode = "metadata:curseforge"\n'
+        body += f'hash-format = "{meta["hash-format"]}"\nhash = "{meta["hash"]}"\n\n{meta["update"]}'
+        (mods_dir / f"{slug}.pw.toml").write_text(body)
+        print(f"ok   {slug:45} {meta['version']}")
+
+    missing = sorted({(slug, dep) for slug, deps in wanted.items() for dep in deps if dep not in ids})
+    if missing:
+        names = {p["id"]: p["slug"] for p in get(f"https://api.modrinth.com/v2/projects?ids={q(sorted({d for _, d in missing}))}")}
+        for slug, dep in missing:
+            if dep in names:
+                errors.append(f"{slug}: required dependency {names[dep]} is not in pack.json")
+            else:  # the dependency's Modrinth project was deleted; nothing to add
+                print(f"WARN {slug}: required dependency {dep} no longer exists on Modrinth")
+
+    neo = (pack.get("loader_version") or latest_neoforge(mc)) if loader == "neoforge" else None
+    files = sorted(p for p in out.rglob("*") if p.is_file() and p.name not in ("pack.toml", "index.toml"))
+    index = 'hash-format = "sha256"\n'
+    for p in files:
+        rel = p.relative_to(out).as_posix()
+        meta = "\nmetafile = true" if rel.endswith(".pw.toml") else ""
+        index += f'\n[[files]]\nfile = {toml_str(rel)}\nhash = "{hashlib.sha256(p.read_bytes()).hexdigest()}"{meta}\n'
+    (out / "index.toml").write_text(index)
+    versions = f'minecraft = "{mc}"\n' + (f'neoforge = "{neo}"\n' if neo else "")
+    (out / "pack.toml").write_text(
+        f'name = {toml_str(pack["name"])}\nauthor = "PapiiBones"\nversion = {toml_str(pack["version"])}\n'
+        f'pack-format = "packwiz:1.1.0"\n\n[index]\nfile = "index.toml"\nhash-format = "sha256"\n'
+        f'hash = "{hashlib.sha256((out / "index.toml").read_bytes()).hexdigest()}"\n\n[versions]\n{versions}')
+
+    print(f"\n{len(lock)} mods locked, minecraft {mc}" + (f", neoforge {neo}" if neo else ""))
+    for e in errors:
+        print(f"FAIL {e}")
+    sys.exit(1 if errors else 0)
+
+
+if __name__ == "__main__":
+    main()

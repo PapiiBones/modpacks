@@ -1,0 +1,12 @@
+name = "FTB Library (NeoForge)"
+filename = "ftb-library-neoforge-2101.1.39.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "ff852d99ade215fb892369687d0634ecf0bca6ae"
+
+[update.curseforge]
+file-id = 9350706
+project-id = 404465
