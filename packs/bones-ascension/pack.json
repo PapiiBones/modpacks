@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.10.0",
+  "version": "0.11.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -627,6 +627,24 @@
       "side": "client",
       "category": "qol",
       "why": "Reverb and occlusion in caves and dungeons for atmosphere"
+    },
+    {
+      "slug": "create-deco",
+      "side": "both",
+      "category": "tech",
+      "why": "Bulk building blocks and catwalks for Create factories"
+    },
+    {
+      "slug": "create-enchantable-machinery",
+      "side": "both",
+      "category": "tech",
+      "why": "Extends the Create enchanting chain with automated machines"
+    },
+    {
+      "slug": "functional-storage",
+      "side": "both",
+      "category": "storage",
+      "why": "Compact drawers that fit AE2 and Create logistics chapters"
     }
   ]
 }

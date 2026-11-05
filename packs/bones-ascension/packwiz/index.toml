@@ -111,6 +111,11 @@ hash = "eebdc814fda5dd2c288c58b11a179d50c05d76976d4590958aa2e1826989b6ce"
 metafile = true
 
 [[files]]
+file = "mods/create-deco.pw.toml"
+hash = "1a7558c3fffa3fd49792d401c68cd7eb5d5337a85e350084e18db2a0992d0d05"
+metafile = true
+
+[[files]]
 file = "mods/create-diesel-generators.pw.toml"
 hash = "234521591e95d1f256a5625d02c3d413005eb7db0062a419c96f55aeadea8797"
 metafile = true
@@ -118,6 +123,11 @@ metafile = true
 [[files]]
 file = "mods/create-dragons-plus.pw.toml"
 hash = "f41b5274d845b226577c91bf1238b10d6f7a1a0d9d133450af0b21afe1208203"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantable-machinery.pw.toml"
+hash = "b7629a3cbe7ca44aa88ed65c1c1185cdbb75cc87d4fe4ce152200f7ebff0743a"
 metafile = true
 
 [[files]]
@@ -218,6 +228,11 @@ metafile = true
 [[files]]
 file = "mods/ftb-xmod-compat.pw.toml"
 hash = "e9f5c3a544ee8b231a03067aeea2fa9e4c3c428cb436708bc73796cb29724833"
+metafile = true
+
+[[files]]
+file = "mods/functional-storage.pw.toml"
+hash = "8b111841c67ad17cb74ab55f5c7a116a7ffdb85ac14171b6dc71bc89a2f24cdc"
 metafile = true
 
 [[files]]
@@ -327,7 +342,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "f66258ece7a752c42a8eb505b5923c784f420507f5abbb8202993fe6d8994bb8"
+hash = "fa8bd538b32e3fd3d2410911cb3c7acc6821ab44e6ad01d853d1ce8939780998"
 metafile = true
 
 [[files]]
@@ -342,7 +357,7 @@ metafile = true
 
 [[files]]
 file = "mods/occultism.pw.toml"
-hash = "ac64512be0c3b393cecd85c79fc33ae0f397ef1ec7e84bcbdfe7124fcf80d473"
+hash = "c5eea657c6d63d887332f0828f6ced0543d006dfd97ac6eb348c6a10110d71c4"
 metafile = true
 
 [[files]]
@@ -432,7 +447,7 @@ metafile = true
 
 [[files]]
 file = "mods/titanium.pw.toml"
-hash = "b5a0b103618aa0598c690f66bcf5b2fbaf80904685e8fc4c36bcb6893ce82fc0"
+hash = "ce6a4cabcbe896a43d2e69f7bc87b89c360e40d9184294b6fa2857838ff5004b"
 metafile = true
 
 [[files]]
