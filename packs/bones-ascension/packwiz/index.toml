@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/advancedae.pw.toml"
+hash = "c8a0a45a5e843caea40da9027694a68a83b00dfcdc931e2a0f2b44fba85f4135"
+metafile = true
+
+[[files]]
 file = "mods/ae2.pw.toml"
 hash = "35226537b8e137745036cd33a50ce3cfd3a4f1d8ee9c8ef4384241d028e479cf"
 metafile = true
@@ -131,6 +136,11 @@ hash = "2f11ff66c5c57908195c0749437d3b05aa4bc18b37a7492d36a7db916091efc1"
 metafile = true
 
 [[files]]
+file = "mods/create-jetpack.pw.toml"
+hash = "40ff09ef452ecdda7e514456e9461dc3ffebc951a327e578546fbb5ce0b2868a"
+metafile = true
+
+[[files]]
 file = "mods/create-new-age.pw.toml"
 hash = "32567455f20d9767613ae8b8c572c2cb42e65241d238dcad65323f26854a9d79"
 metafile = true
@@ -138,6 +148,11 @@ metafile = true
 [[files]]
 file = "mods/create-ore-excavation.pw.toml"
 hash = "70fd18539e8ad5a4fcbdc9206408f82cccbe6751f17608cd3fc97d7de26a80c9"
+metafile = true
+
+[[files]]
+file = "mods/create-stock-bridge.pw.toml"
+hash = "8c1866d83d5e5e93df9579fc1bf32c7fca46bedf62267f934945fc00265f550b"
 metafile = true
 
 [[files]]
@@ -261,6 +276,11 @@ hash = "535bfbd14670a4b921a6be076ef9f1409444518ce0788b9ce6fa8d1280574dd0"
 metafile = true
 
 [[files]]
+file = "mods/jade-addons-forge.pw.toml"
+hash = "d0005c975d805c16296fee3550ac89aaf2acb3d9b706cf7fea4b4b37edcf75c2"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "ad5a55d3424af839add5678d9ab4f3a63ce1eee6073a3daca22c323240246189"
 metafile = true
@@ -327,7 +347,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "f66258ece7a752c42a8eb505b5923c784f420507f5abbb8202993fe6d8994bb8"
+hash = "df4f2409908c13550def616afc35e9f3993c03a72a33fbe7150d0240d25bcced"
 metafile = true
 
 [[files]]
@@ -342,7 +362,7 @@ metafile = true
 
 [[files]]
 file = "mods/occultism.pw.toml"
-hash = "ac64512be0c3b393cecd85c79fc33ae0f397ef1ec7e84bcbdfe7124fcf80d473"
+hash = "c5eea657c6d63d887332f0828f6ced0543d006dfd97ac6eb348c6a10110d71c4"
 metafile = true
 
 [[files]]
@@ -432,7 +452,7 @@ metafile = true
 
 [[files]]
 file = "mods/titanium.pw.toml"
-hash = "b5a0b103618aa0598c690f66bcf5b2fbaf80904685e8fc4c36bcb6893ce82fc0"
+hash = "ce6a4cabcbe896a43d2e69f7bc87b89c360e40d9184294b6fa2857838ff5004b"
 metafile = true
 
 [[files]]
