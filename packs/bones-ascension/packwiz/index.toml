@@ -96,6 +96,11 @@ hash = "ee4caf9a75a418b842e4a181a8e0a6d8c8d21314297fde7de7189e446ffd690b"
 metafile = true
 
 [[files]]
+file = "mods/copycats.pw.toml"
+hash = "6b4d8b25ff8bfd98d754259a65cbbffc1bd2079a2bd0bfebd8f5d1433d423285"
+metafile = true
+
+[[files]]
 file = "mods/crafting-tweaks.pw.toml"
 hash = "f987f36133acbda3446f7c3d161aef6c445ff6a1def52be83b61a4c60dd018c2"
 metafile = true
@@ -171,6 +176,11 @@ hash = "4ea5ab44380f3641ab997f3c3cdea0f83a26892d85a568824688f9942ae5192b"
 metafile = true
 
 [[files]]
+file = "mods/eternal-starlight.pw.toml"
+hash = "a243bb4209bc66a2a992071638da769d1f378dbd6e5dc304834dace1c006e4c0"
+metafile = true
+
+[[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "78143ab9986aa326465847c2f55a12f53887dc914ed219e28cd8796d4f44c54a"
 metafile = true
@@ -236,6 +246,11 @@ hash = "ada87dbb25e6039c75a7e3f95223852cd5678a683447116b4fbb63d7e77c0127"
 metafile = true
 
 [[files]]
+file = "mods/immersive-aircraft.pw.toml"
+hash = "c3a8f45556ee1c557c6e3a19e3f128739d8733407354bb50c09973f3d058e27c"
+metafile = true
+
+[[files]]
 file = "mods/immersiveengineering.pw.toml"
 hash = "98e6950b418fd2b0714ea21a5a0b64e551f1bba01cddc992811889fd1ced9b89"
 metafile = true
@@ -296,6 +311,11 @@ hash = "e95b9412a29a8b368447384e72775977601793fe514126eb6421eacd79d8d0e9"
 metafile = true
 
 [[files]]
+file = "mods/mekanism-additions.pw.toml"
+hash = "298328fee4c612b3c6c6fbdd5f42d441d1403d2fb933bfd149d2d51b76e4ef25"
+metafile = true
+
+[[files]]
 file = "mods/mekanism-generators.pw.toml"
 hash = "889a492e508c024307f572d1d8087e8e7ceb22765a7e9c46d2d0f8905d01f234"
 metafile = true
@@ -327,12 +347,17 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "f66258ece7a752c42a8eb505b5923c784f420507f5abbb8202993fe6d8994bb8"
+hash = "df4f2409908c13550def616afc35e9f3993c03a72a33fbe7150d0240d25bcced"
 metafile = true
 
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "96ae324bf2e51a152810c66c141adebb186c70bda3c129adef4122ce46fdb0b3"
+metafile = true
+
+[[files]]
+file = "mods/mowzies-mobs.pw.toml"
+hash = "3cc83e43487d3d62a83117ff39897b45cb9e003dd988ba46a9558f1b10b8ef15"
 metafile = true
 
 [[files]]
@@ -342,7 +367,7 @@ metafile = true
 
 [[files]]
 file = "mods/occultism.pw.toml"
-hash = "ac64512be0c3b393cecd85c79fc33ae0f397ef1ec7e84bcbdfe7124fcf80d473"
+hash = "c5eea657c6d63d887332f0828f6ced0543d006dfd97ac6eb348c6a10110d71c4"
 metafile = true
 
 [[files]]
@@ -371,6 +396,11 @@ hash = "d2ef6b39bf0edec868a43c0ccbfead7d4fecfea578f0176e36933b66c25f6733"
 metafile = true
 
 [[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "ed31010cd2b8844322fd36c132b7d322bf4ecd366be924c3e770a81217c775eb"
+metafile = true
+
+[[files]]
 file = "mods/rhino.pw.toml"
 hash = "70c3f294aaaaf0be8659508d1f3e3aec43e4ff0ba7e4c07f724fff9cc7cbcadc"
 metafile = true
@@ -386,6 +416,11 @@ hash = "1b36c679602e0916d77080734553b1c7c539de3d07671b57b30f9db8ca59b4e6"
 metafile = true
 
 [[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "b3517a472097565528032fe6dc575ae90bc7e98638744d60da1055c42feb924f"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "f0ece9051b89e9d2eec40bab4e4b1963cf35b37851866abf88c66a0585fed627"
 metafile = true
@@ -397,7 +432,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "1a8e22b17f8ff1fb954a5adcd941fe16d3eb13e65962eaa75d6cb5d413115149"
+hash = "ebec6a82a10682bc95acdd1fe4ee63c6dd2154a6e45f820913a215264c356bda"
 metafile = true
 
 [[files]]
@@ -432,7 +467,7 @@ metafile = true
 
 [[files]]
 file = "mods/titanium.pw.toml"
-hash = "b5a0b103618aa0598c690f66bcf5b2fbaf80904685e8fc4c36bcb6893ce82fc0"
+hash = "ce6a4cabcbe896a43d2e69f7bc87b89c360e40d9184294b6fa2857838ff5004b"
 metafile = true
 
 [[files]]
