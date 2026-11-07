@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.10.0",
+  "version": "0.12.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -627,6 +627,48 @@
       "side": "client",
       "category": "qol",
       "why": "Reverb and occlusion in caves and dungeons for atmosphere"
+    },
+    {
+      "slug": "copycats",
+      "side": "both",
+      "category": "tech",
+      "why": "Create-style copycat blocks for factory builds and decorative camouflage"
+    },
+    {
+      "slug": "mekanism-additions",
+      "side": "both",
+      "category": "tech",
+      "why": "Mekanism Additions: extra mobs, balloons and obsidian TNT to round out the Mekanism chapter"
+    },
+    {
+      "slug": "mowzies-mobs",
+      "side": "both",
+      "category": "exploration",
+      "why": "Boss fights (Ferrous Wroughtnaut, Frostmaw) as Exploration chapter gates"
+    },
+    {
+      "slug": "eternal-starlight",
+      "side": "both",
+      "category": "exploration",
+      "why": "Large new dimension with biomes and bosses for end-game exploration"
+    },
+    {
+      "slug": "immersive-aircraft",
+      "side": "both",
+      "category": "travel",
+      "why": "Craftable aircraft as a travel reward between the Brass and Mekanism chapters"
+    },
+    {
+      "slug": "sodium-extra",
+      "side": "client",
+      "category": "performance",
+      "why": "Extra video options for Sodium"
+    },
+    {
+      "slug": "reeses-sodium-options",
+      "side": "client",
+      "category": "performance",
+      "why": "Cleaner Sodium video settings screen"
     }
   ]
 }

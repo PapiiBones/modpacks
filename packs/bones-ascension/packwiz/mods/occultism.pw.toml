@@ -1,12 +1,12 @@
 name = "occultism"
-filename = "occultism-1.21.1-neoforge-1.225.0.jar"
+filename = "occultism-1.21.1-neoforge-1.226.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/sbJh4AZw/versions/G2KAfQNU/occultism-1.21.1-neoforge-1.225.0.jar"
+url = "https://cdn.modrinth.com/data/sbJh4AZw/versions/8S4EinPD/occultism-1.21.1-neoforge-1.226.0.jar"
 hash-format = "sha512"
-hash = "2075eb9caeffe204d20b29bf45c6e54d5100e125c41b3b27c5a81015a2521785d6f5f3052b4ea8577e00c4ff567c98d2c3444dea0187b44039b93d7faf17d8c9"
+hash = "d8f41d18e0f7b25fdafedcd5e8620196b67b5013b03d14cdba04d30ea33f89a2d482b71ceff5fa721064f8abbe99656d994da04f34a6c8c42a56898175d7bf49"
 
 [update.modrinth]
 mod-id = "sbJh4AZw"
-version = "G2KAfQNU"
+version = "8S4EinPD"
