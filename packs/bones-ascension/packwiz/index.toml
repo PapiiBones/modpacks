@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/advancedae.pw.toml"
+hash = "c8a0a45a5e843caea40da9027694a68a83b00dfcdc931e2a0f2b44fba85f4135"
+metafile = true
+
+[[files]]
 file = "mods/ae2.pw.toml"
 hash = "35226537b8e137745036cd33a50ce3cfd3a4f1d8ee9c8ef4384241d028e479cf"
 metafile = true
@@ -111,11 +116,6 @@ hash = "eebdc814fda5dd2c288c58b11a179d50c05d76976d4590958aa2e1826989b6ce"
 metafile = true
 
 [[files]]
-file = "mods/create-deco.pw.toml"
-hash = "1a7558c3fffa3fd49792d401c68cd7eb5d5337a85e350084e18db2a0992d0d05"
-metafile = true
-
-[[files]]
 file = "mods/create-diesel-generators.pw.toml"
 hash = "234521591e95d1f256a5625d02c3d413005eb7db0062a419c96f55aeadea8797"
 metafile = true
@@ -123,11 +123,6 @@ metafile = true
 [[files]]
 file = "mods/create-dragons-plus.pw.toml"
 hash = "f41b5274d845b226577c91bf1238b10d6f7a1a0d9d133450af0b21afe1208203"
-metafile = true
-
-[[files]]
-file = "mods/create-enchantable-machinery.pw.toml"
-hash = "b7629a3cbe7ca44aa88ed65c1c1185cdbb75cc87d4fe4ce152200f7ebff0743a"
 metafile = true
 
 [[files]]
@@ -141,6 +136,11 @@ hash = "2f11ff66c5c57908195c0749437d3b05aa4bc18b37a7492d36a7db916091efc1"
 metafile = true
 
 [[files]]
+file = "mods/create-jetpack.pw.toml"
+hash = "40ff09ef452ecdda7e514456e9461dc3ffebc951a327e578546fbb5ce0b2868a"
+metafile = true
+
+[[files]]
 file = "mods/create-new-age.pw.toml"
 hash = "32567455f20d9767613ae8b8c572c2cb42e65241d238dcad65323f26854a9d79"
 metafile = true
@@ -148,6 +148,11 @@ metafile = true
 [[files]]
 file = "mods/create-ore-excavation.pw.toml"
 hash = "70fd18539e8ad5a4fcbdc9206408f82cccbe6751f17608cd3fc97d7de26a80c9"
+metafile = true
+
+[[files]]
+file = "mods/create-stock-bridge.pw.toml"
+hash = "8c1866d83d5e5e93df9579fc1bf32c7fca46bedf62267f934945fc00265f550b"
 metafile = true
 
 [[files]]
@@ -231,11 +236,6 @@ hash = "e9f5c3a544ee8b231a03067aeea2fa9e4c3c428cb436708bc73796cb29724833"
 metafile = true
 
 [[files]]
-file = "mods/functional-storage.pw.toml"
-hash = "8b111841c67ad17cb74ab55f5c7a116a7ffdb85ac14171b6dc71bc89a2f24cdc"
-metafile = true
-
-[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "86c9a7a79f5cce56d58c42756850724712cbe18fe3f9d7eca0f46ff7e7106d51"
 metafile = true
@@ -273,6 +273,11 @@ metafile = true
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
 hash = "535bfbd14670a4b921a6be076ef9f1409444518ce0788b9ce6fa8d1280574dd0"
+metafile = true
+
+[[files]]
+file = "mods/jade-addons-forge.pw.toml"
+hash = "d0005c975d805c16296fee3550ac89aaf2acb3d9b706cf7fea4b4b37edcf75c2"
 metafile = true
 
 [[files]]
@@ -342,7 +347,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "fa8bd538b32e3fd3d2410911cb3c7acc6821ab44e6ad01d853d1ce8939780998"
+hash = "df4f2409908c13550def616afc35e9f3993c03a72a33fbe7150d0240d25bcced"
 metafile = true
 
 [[files]]

@@ -645,6 +645,30 @@
       "side": "both",
       "category": "storage",
       "why": "Compact drawers that fit AE2 and Create logistics chapters"
+    },
+    {
+      "slug": "advancedae",
+      "side": "both",
+      "category": "tech",
+      "why": "Advanced AE2: bigger crafting, advanced pattern providers and quantum structures for the late AE2 chapter"
+    },
+    {
+      "slug": "create-stock-bridge",
+      "side": "both",
+      "category": "tech",
+      "why": "Links Create stock ticker logistics to AE2 storage so the Logistics chapter can merge both networks"
+    },
+    {
+      "slug": "jade-addons-forge",
+      "side": "both",
+      "category": "ui",
+      "why": "Jade plugins that show Create, Mekanism and AE2 machine info on look-at"
+    },
+    {
+      "slug": "create-jetpack",
+      "side": "both",
+      "category": "tech",
+      "why": "Create-powered jetpack and air tank: a Brass Age mobility reward for exploration"
     }
   ]
 }
