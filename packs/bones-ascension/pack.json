@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -717,6 +717,36 @@
       "side": "both",
       "category": "qol",
       "why": "Supplementaries companion with small QoL tweaks, fits Moonlight already in the pack"
+    },
+    {
+      "slug": "create-steam-n-rails-1.21.1",
+      "side": "both",
+      "category": "transport",
+      "why": "Steam 'n' Rails: trains and railways, a Brass Age logistics and travel chapter"
+    },
+    {
+      "slug": "hypertube",
+      "side": "both",
+      "category": "transport",
+      "why": "Create: Hypertubes: fast player transit between bases"
+    },
+    {
+      "slug": "create-confectionery",
+      "side": "both",
+      "category": "food",
+      "why": "Create: Confectionery: sweets production line for the Create x Farmer's Delight kitchen"
+    },
+    {
+      "slug": "structory",
+      "side": "both",
+      "category": "worldgen",
+      "why": "Structory: more varied overworld structures to complement Terralith"
+    },
+    {
+      "slug": "ars-elemancy",
+      "side": "both",
+      "category": "magic",
+      "why": "Ars Elemancy: elemental spec for Ars Nouveau, adds depth to the magic chapter"
     }
   ]
 }

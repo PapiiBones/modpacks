@@ -7,7 +7,7 @@ metafile = true
 
 [[files]]
 file = "mods/ae2.pw.toml"
-hash = "35226537b8e137745036cd33a50ce3cfd3a4f1d8ee9c8ef4384241d028e479cf"
+hash = "43ad00bc88ea5296c3633f2dbf94ce7602fc7dbb2fca0fbcb2581ea955b5c569"
 metafile = true
 
 [[files]]
@@ -41,8 +41,13 @@ hash = "28aa609288559dbce58c75759576d91663dae8227b2021b9a967b0be90f66e0f"
 metafile = true
 
 [[files]]
+file = "mods/ars-elemancy.pw.toml"
+hash = "f811b35efbbd3e435420011062af0f7494fba5cce38b2dba42c5a57a13b4b179"
+metafile = true
+
+[[files]]
 file = "mods/ars-nouveau.pw.toml"
-hash = "62222380bc5160b0d50e1810799670a626f95a56449e2fc4bff9aec96770fcf7"
+hash = "e94995dbbb845afbbd66e47382d5a1f2f93e66d48fa00aa043987896501c4506"
 metafile = true
 
 [[files]]
@@ -116,6 +121,11 @@ hash = "616bbdd04d7842a4f745e9c56c26487fe9fba00a647a9a9886c5e1cea3d22210"
 metafile = true
 
 [[files]]
+file = "mods/create-confectionery.pw.toml"
+hash = "f52d899dfd76cecee02180db3bcb8e19d563ac8e035f43fc5dd0b21eaab082c2"
+metafile = true
+
+[[files]]
 file = "mods/create-connected.pw.toml"
 hash = "eebdc814fda5dd2c288c58b11a179d50c05d76976d4590958aa2e1826989b6ce"
 metafile = true
@@ -168,6 +178,11 @@ metafile = true
 [[files]]
 file = "mods/create-ore-excavation.pw.toml"
 hash = "70fd18539e8ad5a4fcbdc9206408f82cccbe6751f17608cd3fc97d7de26a80c9"
+metafile = true
+
+[[files]]
+file = "mods/create-steam-n-rails-1.21.1.pw.toml"
+hash = "6b2ebe31763f35ff6bc108e686d85b148a0bb50fea3835f2cf7ba5bdc89577cf"
 metafile = true
 
 [[files]]
@@ -273,6 +288,11 @@ metafile = true
 [[files]]
 file = "mods/guideme.pw.toml"
 hash = "2d1b3e1aadf31b20b19d21e761a3893c71da3205115db429724dcae48669194c"
+metafile = true
+
+[[files]]
+file = "mods/hypertube.pw.toml"
+hash = "3df0d7168ebcd6af844899917268f43fbe9ad20be3f321cd3378f15920156ea5"
 metafile = true
 
 [[files]]
@@ -387,7 +407,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "df4f2409908c13550def616afc35e9f3993c03a72a33fbe7150d0240d25bcced"
+hash = "c272895ffe86ceef522c547b6265af12684c57c66775e8ea18d79548ce5ef5c5"
 metafile = true
 
 [[files]]
@@ -467,12 +487,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "75a1a4875a6190efbc6921d903787236d16691d1c5810399947b565ce059e97c"
+hash = "df7c2b4a99986b05a44cf7c3c5a62766223d031c97bb733ccc4636cee4569a53"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "ebec6a82a10682bc95acdd1fe4ee63c6dd2154a6e45f820913a215264c356bda"
+hash = "a17ed612ee2a5eb545992d450a9721d92b0c60da32b0cec78f1c58b06570e6d8"
 metafile = true
 
 [[files]]
@@ -488,6 +508,11 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "79cd57ccfda56544daae2d18125b795c4f84f0d81a818d2f3df2a5fd44623d33"
+metafile = true
+
+[[files]]
+file = "mods/structory.pw.toml"
+hash = "fb6f4e319b31b103b80b9793c5c3cf4248da9d8335d49cb920d15667638c8085"
 metafile = true
 
 [[files]]
