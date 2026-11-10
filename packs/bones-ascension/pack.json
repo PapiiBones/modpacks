@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -747,6 +747,24 @@
       "side": "both",
       "category": "magic",
       "why": "Ars Elemancy: elemental spec for Ars Nouveau, adds depth to the magic chapter"
+    },
+    {
+      "slug": "ends-delight",
+      "side": "both",
+      "category": "content",
+      "why": "Farmer's Delight food line for the End; chapter 8 Ascension flavor"
+    },
+    {
+      "slug": "create-power-loader",
+      "side": "both",
+      "category": "utility",
+      "why": "Chunk loaders for Create trains/factories; pairs with FTB Chunks claims"
+    },
+    {
+      "slug": "create-bitterballen",
+      "side": "both",
+      "category": "content",
+      "why": "Create-driven snack/food factory line; early-game automation target"
     }
   ]
 }

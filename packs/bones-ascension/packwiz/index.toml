@@ -116,6 +116,11 @@ hash = "f987f36133acbda3446f7c3d161aef6c445ff6a1def52be83b61a4c60dd018c2"
 metafile = true
 
 [[files]]
+file = "mods/create-bitterballen.pw.toml"
+hash = "489d843b71fc943d754161780c689240ee0c4fc90d2d7863fea3b3d400b403b5"
+metafile = true
+
+[[files]]
 file = "mods/create-central-kitchen.pw.toml"
 hash = "616bbdd04d7842a4f745e9c56c26487fe9fba00a647a9a9886c5e1cea3d22210"
 metafile = true
@@ -181,6 +186,11 @@ hash = "70fd18539e8ad5a4fcbdc9206408f82cccbe6751f17608cd3fc97d7de26a80c9"
 metafile = true
 
 [[files]]
+file = "mods/create-power-loader.pw.toml"
+hash = "82c7d10e68e5b9ebc5b81f3da69523138c00d8443da5ac8da155151b61441bea"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails-1.21.1.pw.toml"
 hash = "6b2ebe31763f35ff6bc108e686d85b148a0bb50fea3835f2cf7ba5bdc89577cf"
 metafile = true
@@ -213,6 +223,11 @@ metafile = true
 [[files]]
 file = "mods/emi.pw.toml"
 hash = "6ca9157af21b139f1ce02660f877328a4cba442d62239fad9ee06da204ea2ced"
+metafile = true
+
+[[files]]
+file = "mods/ends-delight.pw.toml"
+hash = "b194fb3fa67258d8c1f2d741e8db54cdbf86e2011e4b7615de11a672d7506628"
 metafile = true
 
 [[files]]
