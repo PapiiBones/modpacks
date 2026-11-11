@@ -1,6 +1,6 @@
 name = "create-easy-stock-ticker"
 filename = "create_ez_stock_ticker-1.1.2.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/qYDytzUC/versions/QbAj26pf/create_ez_stock_ticker-1.1.2.jar"

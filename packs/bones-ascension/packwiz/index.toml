@@ -46,6 +46,11 @@ hash = "f811b35efbbd3e435420011062af0f7494fba5cce38b2dba42c5a57a13b4b179"
 metafile = true
 
 [[files]]
+file = "mods/ars-elemental.pw.toml"
+hash = "302576bb9586f42cc65e6d2138025b912b715a7fc77c96524ca3221e30c56753"
+metafile = true
+
+[[files]]
 file = "mods/ars-nouveau.pw.toml"
 hash = "e94995dbbb845afbbd66e47382d5a1f2f93e66d48fa00aa043987896501c4506"
 metafile = true
@@ -53,6 +58,11 @@ metafile = true
 [[files]]
 file = "mods/artifacts.pw.toml"
 hash = "e832a0086c79199d3189096d5ac8bf326781b6639ce7a73afd13095f1cbf4613"
+metafile = true
+
+[[files]]
+file = "mods/atlas-api.pw.toml"
+hash = "a76857a4b0958c74c4bd1c0191d27ef116be4700140e6cf6de891884b2c12f34"
 metafile = true
 
 [[files]]
@@ -152,7 +162,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-easy-stock-ticker.pw.toml"
-hash = "2f9fd9b473d931922fee3bdb690bb1f2abc00d6ce4da92cccca83b2fa87062e5"
+hash = "379615c84ea41847552fbc95c3d7fbca7d197058141258768cb773f47313cb2f"
 metafile = true
 
 [[files]]
@@ -301,6 +311,11 @@ hash = "86c9a7a79f5cce56d58c42756850724712cbe18fe3f9d7eca0f46ff7e7106d51"
 metafile = true
 
 [[files]]
+file = "mods/gravestone-mod.pw.toml"
+hash = "41799ed6caff4daa9e8af871b7005036d5ca1c2c1f193e6d56cca36bb8d4be47"
+metafile = true
+
+[[files]]
 file = "mods/guideme.pw.toml"
 hash = "2d1b3e1aadf31b20b19d21e761a3893c71da3205115db429724dcae48669194c"
 metafile = true
@@ -338,6 +353,16 @@ metafile = true
 [[files]]
 file = "mods/iris.pw.toml"
 hash = "59ed88c9ca6469982ee24df1255e182cc119429b55d847d29e0d6caf4148862e"
+metafile = true
+
+[[files]]
+file = "mods/irons-jewelry.pw.toml"
+hash = "432218f155eb5b6f80ecd89491fe6b78acd623bb26673a0e0cbe3a410e24ebf6"
+metafile = true
+
+[[files]]
+file = "mods/irons-lib.pw.toml"
+hash = "02c879a7234a9963c73640b797ff25e92b4c03c6cb999dac8adb597c9e92330b"
 metafile = true
 
 [[files]]
@@ -442,7 +467,7 @@ metafile = true
 
 [[files]]
 file = "mods/occultism.pw.toml"
-hash = "c5eea657c6d63d887332f0828f6ced0543d006dfd97ac6eb348c6a10110d71c4"
+hash = "fc06a74c81d16b3ebc5a047507b2f2de02cf9fbe00b7c994c7e69eb3387668aa"
 metafile = true
 
 [[files]]
@@ -458,6 +483,11 @@ metafile = true
 [[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "bce5adcb32e099896e7e00b4ed2b11f41bf59ba257644b87aad3024555b41708"
+metafile = true
+
+[[files]]
+file = "mods/pneumaticcraft-repressurized.pw.toml"
+hash = "1e693852ed16e3309bff0375ae0f2da4b7ba7cf2108123e90e9417914d5babd1"
 metafile = true
 
 [[files]]
@@ -507,12 +537,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "a17ed612ee2a5eb545992d450a9721d92b0c60da32b0cec78f1c58b06570e6d8"
+hash = "e283679eb33180d4de070a58dd9b8675bfaa178dcf50cd18039bd86ab2ba4b23"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "bb5d1d882d1271e3c4c4e4ea74c6b30173ac3401581ec0fe5c53dbd813735883"
+hash = "c7c27d1edacd48e1877e8b423ba17703355d73fa50d407102514b585e3f0b2ee"
 metafile = true
 
 [[files]]
@@ -548,6 +578,11 @@ metafile = true
 [[files]]
 file = "mods/titanium.pw.toml"
 hash = "ce6a4cabcbe896a43d2e69f7bc87b89c360e40d9184294b6fa2857838ff5004b"
+metafile = true
+
+[[files]]
+file = "mods/trashslot.pw.toml"
+hash = "e383a7b1adaa5389625a0c049816d1b7f77f5257c6ba1b5435c18e3be9b166de"
 metafile = true
 
 [[files]]
