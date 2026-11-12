@@ -1033,6 +1033,13 @@
       "category": "library",
       "why": "Library for Evolved Mekanism",
       "chapter": "core"
+    },
+    {
+      "slug": "familiarslib",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Alshanex's Familiars (hard dep missing from Modrinth metadata; found by boot test)",
+      "chapter": "core"
     }
   ]
 }
