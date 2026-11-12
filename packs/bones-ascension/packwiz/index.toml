@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/aces-spell-utils.pw.toml"
+hash = "62ac8d1527d4ea8e667e3cb8c652067f93aa4b0203addc350c905690c57310d5"
+metafile = true
+
+[[files]]
 file = "mods/advancedae.pw.toml"
 hash = "c8a0a45a5e843caea40da9027694a68a83b00dfcdc931e2a0f2b44fba85f4135"
 metafile = true
@@ -16,6 +21,11 @@ hash = "c1e9a7dbd8e5fa32b9d371dc5099bbda268b17a15978fade36d3426492d70ac7"
 metafile = true
 
 [[files]]
+file = "mods/alshanexs-familiars.pw.toml"
+hash = "7338a548bc28f6aa9383c9bf0f42540186fd3002de0be108869ca95418a1b9ed"
+metafile = true
+
+[[files]]
 file = "mods/amendments.pw.toml"
 hash = "8c3350df2962b616e93146c3086f007dc95c7b74b34552aa4ee622f2431fc600"
 metafile = true
@@ -28,6 +38,11 @@ metafile = true
 [[files]]
 file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
 hash = "51e854e64b5ce97b3500e33223aa5222d473107262d1341a1e857ba57a997072"
+metafile = true
+
+[[files]]
+file = "mods/applied-mekanistics.pw.toml"
+hash = "82bab6b819fb0174282615e45e4229b17106612a42aed30c547b8b020074e4d5"
 metafile = true
 
 [[files]]
@@ -56,6 +71,11 @@ hash = "e94995dbbb845afbbd66e47382d5a1f2f93e66d48fa00aa043987896501c4506"
 metafile = true
 
 [[files]]
+file = "mods/ars-ocultas.pw.toml"
+hash = "3cc591b7f7be4e49d285f98d4fd618780713c1cbabc35443f31809a73a4ed51f"
+metafile = true
+
+[[files]]
 file = "mods/artifacts.pw.toml"
 hash = "e832a0086c79199d3189096d5ac8bf326781b6639ce7a73afd13095f1cbf4613"
 metafile = true
@@ -63,6 +83,11 @@ metafile = true
 [[files]]
 file = "mods/atlas-api.pw.toml"
 hash = "a76857a4b0958c74c4bd1c0191d27ef116be4700140e6cf6de891884b2c12f34"
+metafile = true
+
+[[files]]
+file = "mods/azurelib.pw.toml"
+hash = "f1442a444a2bdbe2cf49d312179658ee63d396080979b7742b1b54240ff1905b"
 metafile = true
 
 [[files]]
@@ -226,6 +251,11 @@ hash = "245828318edbce45f5872eb5a685fec6d5d0bf87fb5c5577c4f92487aef7ff11"
 metafile = true
 
 [[files]]
+file = "mods/discerning-the-eldritch.pw.toml"
+hash = "a8b8f32c4935ad90981705c6f7a49c6c152060195737248151ad62f15b83142e"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "77a0b326da5884c8184c6279bac6fce8740e3d52f2566130b1e51c72bb1e135d"
 metafile = true
@@ -242,12 +272,17 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "4ea5ab44380f3641ab997f3c3cdea0f83a26892d85a568824688f9942ae5192b"
+hash = "1681b2cb63dec16be6dfebea118003f6d54db3798633fc36287b9c108fa33bac"
 metafile = true
 
 [[files]]
 file = "mods/eternal-starlight.pw.toml"
 hash = "a243bb4209bc66a2a992071638da769d1f378dbd6e5dc304834dace1c006e4c0"
+metafile = true
+
+[[files]]
+file = "mods/evolved-mekanism.pw.toml"
+hash = "398fc18ba41faaecb102ff697ab46772b1c6c7e4af9dbd35257dad734d27cbde"
 metafile = true
 
 [[files]]
@@ -323,6 +358,11 @@ metafile = true
 [[files]]
 file = "mods/hypertube.pw.toml"
 hash = "3df0d7168ebcd6af844899917268f43fbe9ad20be3f321cd3378f15920156ea5"
+metafile = true
+
+[[files]]
+file = "mods/iglee-library.pw.toml"
+hash = "d3107e8f9536711d1e9ecf76b7835a4bad4a938b978624dbf603d52105caf297"
 metafile = true
 
 [[files]]
@@ -516,6 +556,11 @@ hash = "b24ab113615ece8a010cd7c21d729507d3ccf90f325c63b4f0fc0508a69ad68d"
 metafile = true
 
 [[files]]
+file = "mods/simple-backups.pw.toml"
+hash = "517e6a95108e93afe8ceb3778ac851f9eff72a550c468a8df6b9f187179ce493"
+metafile = true
+
+[[files]]
 file = "mods/smartbrainlib.pw.toml"
 hash = "1b36c679602e0916d77080734553b1c7c539de3d07671b57b30f9db8ca59b4e6"
 metafile = true
@@ -528,6 +573,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "f0ece9051b89e9d2eec40bab4e4b1963cf35b37851866abf88c66a0585fed627"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks-create-integration.pw.toml"
+hash = "1ed2d2d75c79be2f69a72f429c80adddecd3dd791abf4a661aa4ab8557b4a8c2"
 metafile = true
 
 [[files]]

@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.16.0",
+  "version": "0.17.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -963,6 +963,76 @@
       "category": "gameplay",
       "why": "Create-driven snack/food factory line; early-game automation target",
       "chapter": "brass-age"
+    },
+    {
+      "slug": "ars-ocultas",
+      "side": "both",
+      "category": "magic",
+      "why": "Ars Nouveau x Occultism bridge: spirit-powered glyphs and shared rituals tie the two magic trees together (chapter 4)",
+      "chapter": "arcane-studies"
+    },
+    {
+      "slug": "discerning-the-eldritch",
+      "side": "both",
+      "category": "magic",
+      "why": "Iron's Spells addon expanding the Eldritch school; late spell-research goal for chapter 4",
+      "chapter": "arcane-studies"
+    },
+    {
+      "slug": "alshanexs-familiars",
+      "side": "both",
+      "category": "magic",
+      "why": "Iron's Spells familiars found in the world; tameable spell companions while exploring (chapter 3)",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "evolved-mekanism",
+      "side": "both",
+      "category": "tech",
+      "why": "Higher Mekanism tiers (overclocked to creative) and new machines; gives chapter 7 depth past ultimate",
+      "chapter": "mekanism"
+    },
+    {
+      "slug": "applied-mekanistics",
+      "side": "both",
+      "category": "storage",
+      "why": "Store and autocraft Mekanism chemicals in AE2; links chapters 6 and 7",
+      "chapter": "digital-storage"
+    },
+    {
+      "slug": "sophisticated-backpacks-create-integration",
+      "side": "both",
+      "category": "storage",
+      "why": "Backpacks work on Create contraptions and trains (chapter 2)",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "simple-backups",
+      "side": "server",
+      "category": "performance",
+      "why": "Scheduled world backups for the dedicated server",
+      "chapter": "core"
+    },
+    {
+      "slug": "aces-spell-utils",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Discerning the Eldritch",
+      "chapter": "core"
+    },
+    {
+      "slug": "azurelib",
+      "side": "both",
+      "category": "library",
+      "why": "Animation library for Discerning the Eldritch",
+      "chapter": "core"
+    },
+    {
+      "slug": "iglee-library",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Evolved Mekanism",
+      "chapter": "core"
     }
   ]
 }
