@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.17.0",
+  "version": "0.18.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1040,6 +1040,55 @@
       "category": "library",
       "why": "Library for Alshanex's Familiars (hard dep missing from Modrinth metadata; found by boot test)",
       "chapter": "core"
+    },
+    {
+      "slug": "placebo",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Hostile Neural Networks",
+      "chapter": "core"
+    },
+    {
+      "slug": "cerbons-api",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Bosses of Mass Destruction",
+      "chapter": "core"
+    },
+    {
+      "slug": "hostile-neural-networks",
+      "side": "both",
+      "category": "tech",
+      "why": "Simulate mob kills with data models and AE-era power: the late-game answer to mob drops (ender pearls, blaze rods, wither skulls) without a mob farm",
+      "chapter": "digital-storage"
+    },
+    {
+      "slug": "bosses-of-mass-destruction-forge",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Four structure-bound bosses (Night Lich, Obsidilith, Gauntlet, Void Blossom). Gives the Ascension chapter real fights; lighter than Cataclysm",
+      "chapter": "ascension"
+    },
+    {
+      "slug": "when-dungeons-arise",
+      "side": "both",
+      "category": "world",
+      "why": "Huge multi-floor dungeons and fortresses; long-form exploration targets for Explorer's Compass",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "sophisticated-storage-in-motion",
+      "side": "both",
+      "category": "storage",
+      "why": "Sophisticated chests and barrels keep their upgrades on Create contraptions and trains",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "torchmaster",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Mega Torch stops hostile spawns around a base; Dread Lamp boosts spawns for mob farms",
+      "chapter": "getting-started"
     }
   ]
 }

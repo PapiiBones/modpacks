@@ -111,6 +111,11 @@ hash = "d6b8809bbe8e0b61c6d0eb7159245b3ff152c9f1a5bb898da8231beba32d7adb"
 metafile = true
 
 [[files]]
+file = "mods/bosses-of-mass-destruction-forge.pw.toml"
+hash = "2c5dc6a34a9ff5ea45fbc2861a5eeb6c1937df6e305693ad12aeb019becc60fc"
+metafile = true
+
+[[files]]
 file = "mods/caelus.pw.toml"
 hash = "9001761662144c834868afc6b1d113789457f512bee824a28263b2aaf966243c"
 metafile = true
@@ -118,6 +123,11 @@ metafile = true
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "5fa2417faae0faae38fa35b9d3b97e39d0bb53867eaef1b2fdd808373d260a05"
+metafile = true
+
+[[files]]
+file = "mods/cerbons-api.pw.toml"
+hash = "0008cd2125e28a2af8f382b43eb5e45e3c00adcaaeb8105f7deec2dca1e4414c"
 metafile = true
 
 [[files]]
@@ -272,7 +282,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "1681b2cb63dec16be6dfebea118003f6d54db3798633fc36287b9c108fa33bac"
+hash = "20343fd17c1946880f44a97d17fb75793de0726c368e0a004eb7b04ef9c4dea8"
 metafile = true
 
 [[files]]
@@ -358,6 +368,11 @@ metafile = true
 [[files]]
 file = "mods/guideme.pw.toml"
 hash = "2d1b3e1aadf31b20b19d21e761a3893c71da3205115db429724dcae48669194c"
+metafile = true
+
+[[files]]
+file = "mods/hostile-neural-networks.pw.toml"
+hash = "1651ba74a04920a13f557007e611125243a65e3b023ebef0505fdaa66ede738e"
 metafile = true
 
 [[files]]
@@ -526,6 +541,11 @@ hash = "b71a77533bb83c45274f06645fc281e4a5cd208d167f1c69ef6e77fcc4ebb707"
 metafile = true
 
 [[files]]
+file = "mods/placebo.pw.toml"
+hash = "0d71ab4a2316bf602f72f736e1d85063889e78382750eeea622323ce056eb59b"
+metafile = true
+
+[[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "bce5adcb32e099896e7e00b4ed2b11f41bf59ba257644b87aad3024555b41708"
 metafile = true
@@ -592,12 +612,17 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "e283679eb33180d4de070a58dd9b8675bfaa178dcf50cd18039bd86ab2ba4b23"
+hash = "0859e4b90a57a911f6728a419277a1fcc00f15399153e9c881df5e68ff01e68e"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage-in-motion.pw.toml"
+hash = "50eb65f071e8652a12f632351525948cf1748b425234b23e9eaa4eeb290c1011"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "c7c27d1edacd48e1877e8b423ba17703355d73fa50d407102514b585e3f0b2ee"
+hash = "66391185eaae328212c69812b5d35d45090d5ce8e38b9bb80043b9cc06dc1c19"
 metafile = true
 
 [[files]]
@@ -636,6 +661,11 @@ hash = "ce6a4cabcbe896a43d2e69f7bc87b89c360e40d9184294b6fa2857838ff5004b"
 metafile = true
 
 [[files]]
+file = "mods/torchmaster.pw.toml"
+hash = "7fd56d6856a10f83f211a0b346658c5648ad482e34b323d768ba90882bc86c36"
+metafile = true
+
+[[files]]
 file = "mods/trashslot.pw.toml"
 hash = "e383a7b1adaa5389625a0c049816d1b7f77f5257c6ba1b5435c18e3be9b166de"
 metafile = true
@@ -648,6 +678,11 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "2dbdf68bcf758f503b7e6f71d839b372c2d383775bcd8885d71f8254f5f2f91d"
+metafile = true
+
+[[files]]
+file = "mods/when-dungeons-arise.pw.toml"
+hash = "4a97e135f9a14985996cf4b68741b1c1b81ba2a527285d6cc2a8f56ff0254688"
 metafile = true
 
 [[files]]
