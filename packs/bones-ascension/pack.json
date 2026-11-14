@@ -1,222 +1,317 @@
 {
   "name": "Bones Ascension",
-  "version": "0.10.0",
+  "version": "0.19.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
   "recommended_ram_gb": 8,
+  "chapters": [
+    "core",
+    "getting-started",
+    "brass-age",
+    "dungeon-delving",
+    "arcane-studies",
+    "industrial-revolution",
+    "digital-storage",
+    "mekanism",
+    "ascension"
+  ],
+  "categories": [
+    "gameplay",
+    "library",
+    "magic",
+    "performance",
+    "progression",
+    "storage",
+    "tech",
+    "travel",
+    "ui",
+    "world"
+  ],
   "mods": [
     {
       "slug": "architectury-api",
       "side": "both",
       "category": "library",
-      "why": "Cross-loader library for FTB mods"
+      "why": "Cross-loader library for FTB mods",
+      "chapter": "core"
     },
     {
       "slug": "cloth-config",
       "side": "both",
       "category": "library",
-      "why": "Config screens"
+      "why": "Config screens",
+      "chapter": "core"
     },
     {
       "slug": "curios",
       "side": "both",
       "category": "library",
-      "why": "Accessory slots"
+      "why": "Accessory slots",
+      "chapter": "core"
     },
     {
       "slug": "geckolib",
       "side": "both",
       "category": "library",
-      "why": "Animated models library"
+      "why": "Animated models library",
+      "chapter": "core"
     },
     {
       "slug": "balm",
       "side": "both",
       "category": "library",
-      "why": "Library for Waystones and others"
+      "why": "Library for Waystones and others",
+      "chapter": "core"
     },
     {
       "slug": "sophisticated-core",
       "side": "both",
       "category": "library",
-      "why": "Library for Sophisticated mods"
+      "why": "Library for Sophisticated mods",
+      "chapter": "core"
     },
     {
       "slug": "kotlin-for-forge",
       "side": "both",
       "category": "library",
-      "why": "Kotlin runtime"
+      "why": "Kotlin runtime",
+      "chapter": "core"
     },
     {
       "slug": "create",
       "side": "both",
       "category": "tech",
-      "why": "Core of the tech tree: kinetics, contraptions"
+      "why": "Core of the tech tree: kinetics, contraptions",
+      "chapter": "brass-age"
     },
     {
       "slug": "createaddition",
       "side": "both",
       "category": "tech",
-      "why": "Electricity and wire for Create"
+      "why": "Electricity and wire for Create",
+      "chapter": "industrial-revolution"
     },
     {
       "slug": "mekanism",
       "side": "both",
       "category": "tech",
-      "why": "Late-game machines, ore processing, reactors"
+      "why": "Late-game machines, ore processing, reactors",
+      "chapter": "mekanism"
     },
     {
       "slug": "mekanism-generators",
       "side": "both",
       "category": "tech",
-      "why": "Fission and fusion power"
+      "why": "Fission and fusion power",
+      "chapter": "mekanism"
     },
     {
       "slug": "mekanism-tools",
       "side": "both",
       "category": "tech",
-      "why": "Mekanism tools and armour"
+      "why": "Mekanism tools and armour",
+      "chapter": "mekanism"
     },
     {
       "slug": "ae2",
       "side": "both",
       "category": "tech",
-      "why": "Digital storage and autocrafting"
+      "why": "Digital storage and autocrafting",
+      "chapter": "digital-storage"
     },
     {
       "slug": "immersiveengineering",
       "side": "both",
       "category": "tech",
-      "why": "Industrial era machines and multiblocks"
+      "why": "Industrial era machines and multiblocks",
+      "chapter": "industrial-revolution"
+    },
+    {
+      "slug": "pneumaticcraft-repressurized",
+      "side": "both",
+      "category": "tech",
+      "why": "Pressure tech, drones and programmable logistics: bridges Industrial Revolution and Digital Storage, plus oil for diesel generators",
+      "chapter": "industrial-revolution"
     },
     {
       "slug": "powah",
       "side": "both",
       "category": "tech",
-      "why": "Reactors and energy cells"
+      "why": "Reactors and energy cells",
+      "chapter": "industrial-revolution"
     },
     {
       "slug": "industrial-foregoing",
       "side": "both",
       "category": "tech",
-      "why": "Automation machines and mob farming"
+      "why": "Automation machines and mob farming",
+      "chapter": "industrial-revolution"
     },
     {
       "slug": "ars-nouveau",
       "side": "both",
       "category": "magic",
-      "why": "Glyph-based spell crafting"
+      "why": "Glyph-based spell crafting",
+      "chapter": "arcane-studies"
+    },
+    {
+      "slug": "ars-elemental",
+      "side": "both",
+      "category": "magic",
+      "why": "Elemental schools, focuses and Siren familiar for Ars Nouveau (chapter 4); required by Ars Elemancy",
+      "source": "curseforge",
+      "cf_id": 561470,
+      "chapter": "arcane-studies"
     },
     {
       "slug": "irons-spells-n-spellbooks",
       "side": "both",
       "category": "magic",
-      "why": "Spell schools, bosses and spellbooks"
+      "why": "Spell schools, bosses and spellbooks",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "irons-lib",
+      "side": "both",
+      "category": "library",
+      "why": "Required by Iron's Spells 3.16+ (found by the first server boot test; Modrinth metadata does not list it)",
+      "chapter": "core"
+    },
+    {
+      "slug": "irons-jewelry",
+      "side": "both",
+      "category": "magic",
+      "why": "Craftable rings and amulets with spell/stat bonuses; jewelcrafting gives Dungeon Delving gems a use (uses Curios + Iron's Lib, already in pack)",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "atlas-api",
+      "side": "both",
+      "category": "library",
+      "why": "Required by Iron's Jewelry (found by boot test; Modrinth metadata does not list it)",
+      "chapter": "core"
     },
     {
       "slug": "occultism",
       "side": "both",
       "category": "magic",
-      "why": "Ritual and spirit magic with automation via summoned familiars; replaces Botania, which has no 1.21.1 release"
+      "why": "Ritual and spirit magic with automation via summoned familiars; replaces Botania, which has no 1.21.1 release",
+      "chapter": "arcane-studies"
     },
     {
       "slug": "sophisticated-backpacks",
       "side": "both",
       "category": "storage",
-      "why": "Upgradeable backpacks"
+      "why": "Upgradeable backpacks",
+      "chapter": "getting-started"
     },
     {
       "slug": "sophisticated-storage",
       "side": "both",
       "category": "storage",
-      "why": "Upgradeable chests and barrels"
+      "why": "Upgradeable chests and barrels",
+      "chapter": "getting-started"
     },
     {
       "slug": "terralith",
       "side": "both",
       "category": "world",
-      "why": "Overhauled terrain and biomes"
+      "why": "Overhauled terrain and biomes",
+      "chapter": "getting-started"
     },
     {
       "slug": "tectonic",
       "side": "both",
       "category": "world",
-      "why": "Dramatic terrain shapes"
+      "why": "Dramatic terrain shapes",
+      "chapter": "getting-started"
     },
     {
       "slug": "yungs-api",
       "side": "both",
       "category": "world",
-      "why": "Library for Yung's structure mods"
+      "why": "Library for Yung's structure mods",
+      "chapter": "core"
     },
     {
       "slug": "yungs-better-dungeons",
       "side": "both",
       "category": "world",
-      "why": "Bigger, tougher dungeons"
+      "why": "Bigger, tougher dungeons",
+      "chapter": "dungeon-delving"
     },
     {
       "slug": "yungs-better-mineshafts",
       "side": "both",
       "category": "world",
-      "why": "Reworked mineshafts"
+      "why": "Reworked mineshafts",
+      "chapter": "dungeon-delving"
     },
     {
       "slug": "yungs-better-strongholds",
       "side": "both",
       "category": "world",
-      "why": "Reworked strongholds"
+      "why": "Reworked strongholds",
+      "chapter": "dungeon-delving"
     },
     {
       "slug": "yungs-better-desert-temples",
       "side": "both",
       "category": "world",
-      "why": "Reworked desert temples"
+      "why": "Reworked desert temples",
+      "chapter": "dungeon-delving"
     },
     {
       "slug": "yungs-better-witch-huts",
       "side": "both",
       "category": "world",
-      "why": "Reworked witch huts"
+      "why": "Reworked witch huts",
+      "chapter": "dungeon-delving"
     },
     {
       "slug": "yungs-better-ocean-monuments",
       "side": "both",
       "category": "world",
-      "why": "Reworked ocean monuments"
+      "why": "Reworked ocean monuments",
+      "chapter": "dungeon-delving"
     },
     {
       "slug": "yungs-better-nether-fortresses",
       "side": "both",
       "category": "world",
-      "why": "Reworked nether fortresses"
+      "why": "Reworked nether fortresses",
+      "chapter": "dungeon-delving"
     },
     {
       "slug": "waystones",
       "side": "both",
       "category": "travel",
-      "why": "Fast travel between discovered points"
+      "why": "Fast travel between discovered points",
+      "chapter": "getting-started"
     },
     {
       "slug": "xaeros-minimap",
       "side": "client",
       "category": "travel",
-      "why": "Minimap"
+      "why": "Minimap",
+      "chapter": "getting-started"
     },
     {
       "slug": "xaeros-world-map",
       "side": "client",
       "category": "travel",
-      "why": "Full world map"
+      "why": "Full world map",
+      "chapter": "getting-started"
     },
     {
       "slug": "farmers-delight",
       "side": "both",
       "category": "gameplay",
-      "why": "Deeper cooking and farming"
+      "why": "Deeper cooking and farming",
+      "chapter": "getting-started"
     },
     {
       "slug": "ftb-quests",
@@ -224,7 +319,8 @@
       "category": "progression",
       "why": "Questbook driving the whole progression",
       "source": "curseforge",
-      "cf_id": 289412
+      "cf_id": 289412,
+      "chapter": "getting-started"
     },
     {
       "slug": "ftb-teams",
@@ -232,7 +328,8 @@
       "category": "progression",
       "why": "Teams and shared progress",
       "source": "curseforge",
-      "cf_id": 404468
+      "cf_id": 404468,
+      "chapter": "getting-started"
     },
     {
       "slug": "ftb-chunks",
@@ -240,7 +337,8 @@
       "category": "progression",
       "why": "Chunk claiming and loading",
       "source": "curseforge",
-      "cf_id": 314906
+      "cf_id": 314906,
+      "chapter": "getting-started"
     },
     {
       "slug": "ftb-library",
@@ -248,7 +346,8 @@
       "category": "progression",
       "why": "Required by FTB mods",
       "source": "curseforge",
-      "cf_id": 404465
+      "cf_id": 404465,
+      "chapter": "core"
     },
     {
       "slug": "ftb-essentials",
@@ -256,7 +355,8 @@
       "category": "progression",
       "why": "Homes, warps, kits",
       "source": "curseforge",
-      "cf_id": 410811
+      "cf_id": 410811,
+      "chapter": "getting-started"
     },
     {
       "slug": "ftb-ranks",
@@ -264,121 +364,141 @@
       "category": "progression",
       "why": "Ranks and permissions",
       "source": "curseforge",
-      "cf_id": 314905
+      "cf_id": 314905,
+      "chapter": "getting-started"
     },
     {
       "slug": "emi",
       "side": "both",
       "category": "ui",
-      "why": "Recipe viewer with search, recipe tree and favourites; loads JEI plugins"
+      "why": "Recipe viewer with search, recipe tree and favourites; loads JEI plugins",
+      "chapter": "core"
     },
     {
       "slug": "jade",
       "side": "both",
       "category": "ui",
-      "why": "Look-at info for blocks and mobs"
+      "why": "Look-at info for blocks and mobs",
+      "chapter": "core"
     },
     {
       "slug": "appleskin",
       "side": "both",
       "category": "ui",
-      "why": "Hunger and saturation values"
+      "why": "Hunger and saturation values",
+      "chapter": "core"
     },
     {
       "slug": "searchables",
       "side": "both",
       "category": "ui",
-      "why": "Search bars in config screens"
+      "why": "Search bars in config screens",
+      "chapter": "core"
     },
     {
       "slug": "mouse-tweaks",
       "side": "client",
       "category": "ui",
-      "why": "Inventory mouse shortcuts"
+      "why": "Inventory mouse shortcuts",
+      "chapter": "core"
     },
     {
       "slug": "controlling",
       "side": "client",
       "category": "ui",
-      "why": "Searchable keybinds"
+      "why": "Searchable keybinds",
+      "chapter": "core"
     },
     {
       "slug": "travelers-titles",
       "side": "client",
       "category": "ui",
-      "why": "Biome and structure title popups"
+      "why": "Biome and structure title popups",
+      "chapter": "core"
     },
     {
       "slug": "lithium",
       "side": "both",
       "category": "performance",
-      "why": "Tick and logic optimizations"
+      "why": "Tick and logic optimizations",
+      "chapter": "core"
     },
     {
       "slug": "ferrite-core",
       "side": "both",
       "category": "performance",
-      "why": "Lower memory use"
+      "why": "Lower memory use",
+      "chapter": "core"
     },
     {
       "slug": "modernfix",
       "side": "both",
       "category": "performance",
-      "why": "Faster startup, less RAM"
+      "why": "Faster startup, less RAM",
+      "chapter": "core"
     },
     {
       "slug": "spark",
       "side": "both",
       "category": "performance",
-      "why": "Profiler for lag hunting"
+      "why": "Profiler for lag hunting",
+      "chapter": "core"
     },
     {
       "slug": "sodium",
       "side": "client",
       "category": "performance",
-      "why": "Rendering rewrite"
+      "why": "Rendering rewrite",
+      "chapter": "core"
     },
     {
       "slug": "entityculling",
       "side": "client",
       "category": "performance",
-      "why": "Skips hidden entities"
+      "why": "Skips hidden entities",
+      "chapter": "core"
     },
     {
       "slug": "immediatelyfast",
       "side": "client",
       "category": "performance",
-      "why": "Faster immediate-mode rendering"
+      "why": "Faster immediate-mode rendering",
+      "chapter": "core"
     },
     {
       "slug": "dynamic-fps",
       "side": "client",
       "category": "performance",
-      "why": "Cuts FPS when unfocused"
+      "why": "Cuts FPS when unfocused",
+      "chapter": "core"
     },
     {
       "slug": "iris",
       "side": "client",
       "category": "performance",
-      "why": "Shader support"
+      "why": "Shader support",
+      "chapter": "core"
     },
     {
       "slug": "playeranimator",
       "side": "both",
       "category": "library",
-      "why": "Required by Iron's Spells animations"
+      "why": "Required by Iron's Spells animations",
+      "chapter": "core"
     },
     {
       "slug": "caelus",
       "side": "both",
       "category": "library",
-      "why": "Elytra attribute library used by Iron's Spells"
+      "why": "Elytra attribute library used by Iron's Spells",
+      "chapter": "core"
     },
     {
       "slug": "moonlight",
       "side": "both",
       "category": "library",
-      "why": "Library for Supplementaries"
+      "why": "Library for Supplementaries",
+      "chapter": "core"
     },
     {
       "slug": "ftb-xmod-compat",
@@ -386,247 +506,647 @@
       "category": "progression",
       "why": "Ties FTB Chunks/Teams to other mods",
       "source": "curseforge",
-      "cf_id": 889915
+      "cf_id": 889915,
+      "chapter": "getting-started"
     },
     {
       "slug": "kubejs",
       "side": "both",
       "category": "progression",
-      "why": "Recipe gating per the progression plan"
+      "why": "Recipe gating per the progression plan",
+      "chapter": "core"
     },
     {
       "slug": "create-enchantment-industry",
       "side": "both",
       "category": "tech",
-      "why": "Create-style enchanting and XP automation"
+      "why": "Create-style enchanting and XP automation",
+      "chapter": "brass-age"
     },
     {
       "slug": "supplementaries",
       "side": "both",
       "category": "gameplay",
-      "why": "Quality-of-life decor and utility blocks"
+      "why": "Quality-of-life decor and utility blocks",
+      "chapter": "getting-started"
     },
     {
       "slug": "lootr",
       "side": "both",
       "category": "world",
-      "why": "Per-player structure loot so dungeons stay rewarding in multiplayer"
+      "why": "Per-player structure loot so dungeons stay rewarding in multiplayer",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "gravestone-mod",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Keeps your items in a grave on death, so deep dungeon and boss runs don't end the save",
+      "chapter": "getting-started"
     },
     {
       "slug": "artifacts",
       "side": "both",
       "category": "gameplay",
-      "why": "Rare accessory loot in dungeons"
+      "why": "Rare accessory loot in dungeons",
+      "chapter": "dungeon-delving"
     },
     {
       "slug": "better-combat",
       "side": "both",
       "category": "gameplay",
-      "why": "Weapon attack animations and combat feel"
+      "why": "Weapon attack animations and combat feel",
+      "chapter": "getting-started"
     },
     {
       "slug": "chunky",
       "side": "both",
       "category": "performance",
-      "why": "Pre-generate the heavy Terralith/Tectonic world"
+      "why": "Pre-generate the heavy Terralith/Tectonic world",
+      "chapter": "core"
     },
     {
       "slug": "patchouli",
       "side": "both",
       "category": "library",
-      "why": "In-game guidebooks for Ars Nouveau and Immersive Engineering"
+      "why": "In-game guidebooks for Ars Nouveau and Immersive Engineering",
+      "chapter": "core"
     },
     {
       "slug": "titanium",
       "side": "both",
       "category": "library",
-      "why": "Required by Industrial Foregoing"
+      "why": "Required by Industrial Foregoing",
+      "chapter": "core"
     },
     {
       "slug": "almostunified",
       "side": "both",
       "category": "tech",
-      "why": "Ore unification: one copper/steel/etc. across Create, Mekanism, IE and Powah"
-    },
-    {
-      "slug": "ars-creo",
-      "side": "both",
-      "category": "magic",
-      "why": "Bridge between Ars Nouveau source and Create stress"
+      "why": "Ore unification: one copper/steel/etc. across Create, Mekanism, IE and Powah",
+      "chapter": "core"
     },
     {
       "slug": "yungs-better-jungle-temples",
       "side": "both",
       "category": "world",
-      "why": "Reworked jungle temples"
+      "why": "Reworked jungle temples",
+      "chapter": "dungeon-delving"
     },
     {
       "slug": "yungs-better-end-island",
       "side": "both",
       "category": "world",
-      "why": "Reworked main End island for the Ascension finale"
+      "why": "Reworked main End island for the Ascension finale",
+      "chapter": "ascension"
     },
     {
       "slug": "explorers-compass",
       "side": "both",
       "category": "travel",
-      "why": "Locate structures; needed with this many structure mods"
+      "why": "Locate structures; needed with this many structure mods",
+      "chapter": "getting-started"
     },
     {
       "slug": "inventory-profiles-next",
       "side": "client",
       "category": "ui",
-      "why": "Inventory sorting"
+      "why": "Inventory sorting",
+      "chapter": "core"
     },
     {
       "slug": "crafting-tweaks",
       "side": "both",
       "category": "ui",
-      "why": "Crafting grid helper buttons"
+      "why": "Crafting grid helper buttons",
+      "chapter": "core"
+    },
+    {
+      "slug": "trashslot",
+      "side": "both",
+      "category": "ui",
+      "why": "Inventory trash slot; cuts junk from mob farms and ore excavation",
+      "chapter": "core"
     },
     {
       "slug": "better-advancements",
       "side": "client",
       "category": "ui",
-      "why": "Readable advancement screen"
+      "why": "Readable advancement screen",
+      "chapter": "core"
     },
     {
       "slug": "create-new-age",
       "side": "both",
       "category": "tech",
-      "why": "Create-style electricity and generators; bridges Brass Age to Industrial Revolution"
+      "why": "Create-style electricity and generators; bridges Brass Age to Industrial Revolution",
+      "chapter": "industrial-revolution"
     },
     {
       "slug": "create-ore-excavation",
       "side": "both",
       "category": "tech",
-      "why": "Ore veins you excavate with drills; gives Create a mining loop"
+      "why": "Ore veins you excavate with drills; gives Create a mining loop",
+      "chapter": "brass-age"
     },
     {
       "slug": "create-central-kitchen",
       "side": "both",
       "category": "gameplay",
-      "why": "Farmer's Delight x Create automation"
+      "why": "Farmer's Delight x Create automation",
+      "chapter": "brass-age"
     },
     {
       "slug": "merequester",
       "side": "both",
       "category": "tech",
-      "why": "AE2 requester for inter-network autocrafting requests"
+      "why": "AE2 requester for inter-network autocrafting requests",
+      "chapter": "digital-storage"
     },
     {
       "slug": "applied-energistics-2-wireless-terminals",
       "side": "both",
       "category": "tech",
-      "why": "Wireless AE2 terminals, a chapter 6 reward"
+      "why": "Wireless AE2 terminals, a chapter 6 reward",
+      "chapter": "digital-storage"
     },
     {
       "slug": "polymorph",
       "side": "both",
       "category": "gameplay",
-      "why": "Resolves recipe conflicts between Create, Mekanism, IE and others"
+      "why": "Resolves recipe conflicts between Create, Mekanism, IE and others",
+      "chapter": "core"
     },
     {
       "slug": "numismatics",
       "side": "both",
       "category": "gameplay",
-      "why": "Create coin economy; spend dungeon loot on unlocks"
+      "why": "Create coin economy; spend dungeon loot on unlocks",
+      "chapter": "brass-age"
     },
     {
       "slug": "create-ender-transmission",
       "side": "both",
       "category": "tech",
-      "why": "Wireless Create logistics links for late-game bases"
+      "why": "Wireless Create logistics links for late-game bases",
+      "chapter": "brass-age"
     },
     {
       "slug": "paxi",
       "side": "both",
       "category": "progression",
-      "why": "Ship datapacks and resource packs with the pack for questbook and recipe gating"
+      "why": "Ship datapacks and resource packs with the pack for questbook and recipe gating",
+      "chapter": "core"
     },
     {
       "slug": "cc-tweaked",
       "side": "both",
       "category": "tech",
-      "why": "Programmable computers and turtles for the Programming chapter"
+      "why": "Programmable computers and turtles for the Programming chapter",
+      "chapter": "industrial-revolution"
     },
     {
       "slug": "guideme",
       "side": "both",
       "category": "library",
-      "why": "In-game guides; required by AE2 and Powah"
+      "why": "In-game guides; required by AE2 and Powah",
+      "chapter": "core"
     },
     {
       "slug": "create-dragons-plus",
       "side": "both",
       "category": "library",
-      "why": "Required by Create: Enchantment Industry and Central Kitchen"
+      "why": "Required by Create: Enchantment Industry and Central Kitchen",
+      "chapter": "core"
     },
     {
       "slug": "libipn",
       "side": "client",
       "category": "library",
-      "why": "Required by Inventory Profiles Next"
+      "why": "Required by Inventory Profiles Next",
+      "chapter": "core"
     },
     {
       "slug": "better-advanced-tooltips",
       "side": "both",
       "category": "library",
-      "why": "Required by KubeJS"
+      "why": "Required by KubeJS",
+      "chapter": "core"
     },
     {
       "slug": "rhino",
       "side": "both",
       "category": "library",
-      "why": "JavaScript engine required by KubeJS"
+      "why": "JavaScript engine required by KubeJS",
+      "chapter": "core"
     },
     {
       "slug": "modonomicon",
       "side": "both",
       "category": "library",
-      "why": "Guidebook library required by Occultism"
+      "why": "Guidebook library required by Occultism",
+      "chapter": "core"
     },
     {
       "slug": "smartbrainlib",
       "side": "both",
       "category": "library",
-      "why": "Mob AI library required by Occultism"
+      "why": "Mob AI library required by Occultism",
+      "chapter": "core"
     },
     {
       "slug": "lithostitched",
       "side": "both",
       "category": "library",
-      "why": "Worldgen library required by Terralith and Tectonic"
+      "why": "Worldgen library required by Terralith and Tectonic",
+      "chapter": "core"
     },
     {
       "slug": "create-connected",
       "side": "both",
-      "category": "create",
-      "why": "Connected Create: brass/andesite casing connectivity, extra gearboxes and sequenced gearshift chains for compact factories"
+      "category": "tech",
+      "why": "Connected Create: brass/andesite casing connectivity, extra gearboxes and sequenced gearshift chains for compact factories",
+      "chapter": "brass-age"
     },
     {
       "slug": "comforts",
       "side": "both",
-      "category": "exploration",
-      "why": "Sleeping bags and hammocks so long expeditions can skip the night away from base"
+      "category": "world",
+      "why": "Sleeping bags and hammocks so long expeditions can skip the night away from base",
+      "chapter": "getting-started"
     },
     {
       "slug": "ars-additions",
       "side": "both",
       "category": "magic",
-      "why": "More Ars Nouveau glyphs and gear for the magic chapter"
+      "why": "More Ars Nouveau glyphs and gear for the magic chapter",
+      "chapter": "arcane-studies"
     },
     {
       "slug": "create-diesel-generators",
       "side": "both",
       "category": "tech",
-      "why": "Diesel and oil-fuelled generators: a fuel-based step in the Power Grid chapter before Mekanism"
+      "why": "Diesel and oil-fuelled generators: a fuel-based step in the Power Grid chapter before Mekanism",
+      "chapter": "industrial-revolution"
     },
     {
       "slug": "sound-physics-remastered",
       "side": "client",
-      "category": "qol",
-      "why": "Reverb and occlusion in caves and dungeons for atmosphere"
+      "category": "ui",
+      "why": "Reverb and occlusion in caves and dungeons for atmosphere",
+      "chapter": "core"
+    },
+    {
+      "slug": "create-deco",
+      "side": "both",
+      "category": "tech",
+      "why": "Bulk building blocks and catwalks for Create factories",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "create-enchantable-machinery",
+      "side": "both",
+      "category": "tech",
+      "why": "Extends the Create enchanting chain with automated machines",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "functional-storage",
+      "side": "both",
+      "category": "storage",
+      "why": "Compact drawers that fit AE2 and Create logistics chapters",
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "advancedae",
+      "side": "both",
+      "category": "tech",
+      "why": "Advanced AE2: bigger crafting, advanced pattern providers and quantum structures for the late AE2 chapter",
+      "chapter": "digital-storage"
+    },
+    {
+      "slug": "create-stock-bridge",
+      "side": "both",
+      "category": "tech",
+      "why": "Links Create stock ticker logistics to AE2 storage so the Logistics chapter can merge both networks",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "jade-addons-forge",
+      "side": "both",
+      "category": "ui",
+      "why": "Jade plugins that show Create, Mekanism and AE2 machine info on look-at",
+      "chapter": "core"
+    },
+    {
+      "slug": "create-jetpack",
+      "side": "both",
+      "category": "tech",
+      "why": "Create-powered jetpack and air tank: a Brass Age mobility reward for exploration",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "copycats",
+      "side": "both",
+      "category": "tech",
+      "why": "Create-style copycat blocks for factory builds and decorative camouflage",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "mekanism-additions",
+      "side": "both",
+      "category": "tech",
+      "why": "Mekanism Additions: extra mobs, balloons and obsidian TNT to round out the Mekanism chapter",
+      "chapter": "mekanism"
+    },
+    {
+      "slug": "mowzies-mobs",
+      "side": "both",
+      "category": "world",
+      "why": "Boss fights (Ferrous Wroughtnaut, Frostmaw) as Exploration chapter gates",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "eternal-starlight",
+      "side": "both",
+      "category": "world",
+      "why": "Large new dimension with biomes and bosses for end-game exploration",
+      "chapter": "ascension"
+    },
+    {
+      "slug": "immersive-aircraft",
+      "side": "both",
+      "category": "travel",
+      "why": "Craftable aircraft as a travel reward between the Brass and Mekanism chapters",
+      "chapter": "industrial-revolution"
+    },
+    {
+      "slug": "sodium-extra",
+      "side": "client",
+      "category": "performance",
+      "why": "Extra video options for Sodium",
+      "chapter": "core"
+    },
+    {
+      "slug": "reeses-sodium-options",
+      "side": "client",
+      "category": "performance",
+      "why": "Cleaner Sodium video settings screen",
+      "chapter": "core"
+    },
+    {
+      "slug": "create-easy-stock-ticker",
+      "side": "client",
+      "category": "tech",
+      "why": "Easy stock ticker setup for the Logistics chapter (client-only per Modrinth; crashed the dedicated server as side=both)",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "amendments",
+      "side": "both",
+      "category": "ui",
+      "why": "Supplementaries companion with small QoL tweaks, fits Moonlight already in the pack",
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "create-steam-n-rails-1.21.1",
+      "side": "both",
+      "category": "travel",
+      "why": "Steam 'n' Rails: trains and railways, a Brass Age logistics and travel chapter",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "hypertube",
+      "side": "both",
+      "category": "travel",
+      "why": "Create: Hypertubes: fast player transit between bases",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "create-confectionery",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Create: Confectionery: sweets production line for the Create x Farmer's Delight kitchen",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "structory",
+      "side": "both",
+      "category": "world",
+      "why": "Structory: more varied overworld structures to complement Terralith",
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "ars-elemancy",
+      "side": "both",
+      "category": "magic",
+      "why": "Ars Elemancy: elemental spec for Ars Nouveau, adds depth to the magic chapter",
+      "chapter": "arcane-studies"
+    },
+    {
+      "slug": "ends-delight",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Farmer's Delight food line for the End; chapter 8 Ascension flavor",
+      "chapter": "ascension"
+    },
+    {
+      "slug": "create-power-loader",
+      "side": "both",
+      "category": "tech",
+      "why": "Chunk loaders for Create trains/factories; pairs with FTB Chunks claims",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "create-bitterballen",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Create-driven snack/food factory line; early-game automation target",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "ars-ocultas",
+      "side": "both",
+      "category": "magic",
+      "why": "Ars Nouveau x Occultism bridge: spirit-powered glyphs and shared rituals tie the two magic trees together (chapter 4)",
+      "chapter": "arcane-studies"
+    },
+    {
+      "slug": "discerning-the-eldritch",
+      "side": "both",
+      "category": "magic",
+      "why": "Iron's Spells addon expanding the Eldritch school; late spell-research goal for chapter 4",
+      "chapter": "arcane-studies"
+    },
+    {
+      "slug": "alshanexs-familiars",
+      "side": "both",
+      "category": "magic",
+      "why": "Iron's Spells familiars found in the world; tameable spell companions while exploring (chapter 3)",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "evolved-mekanism",
+      "side": "both",
+      "category": "tech",
+      "why": "Higher Mekanism tiers (overclocked to creative) and new machines; gives chapter 7 depth past ultimate",
+      "chapter": "mekanism"
+    },
+    {
+      "slug": "applied-mekanistics",
+      "side": "both",
+      "category": "storage",
+      "why": "Store and autocraft Mekanism chemicals in AE2; links chapters 6 and 7",
+      "chapter": "digital-storage"
+    },
+    {
+      "slug": "sophisticated-backpacks-create-integration",
+      "side": "both",
+      "category": "storage",
+      "why": "Backpacks work on Create contraptions and trains (chapter 2)",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "simple-backups",
+      "side": "server",
+      "category": "performance",
+      "why": "Scheduled world backups for the dedicated server",
+      "chapter": "core"
+    },
+    {
+      "slug": "aces-spell-utils",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Discerning the Eldritch",
+      "chapter": "core"
+    },
+    {
+      "slug": "azurelib",
+      "side": "both",
+      "category": "library",
+      "why": "Animation library for Discerning the Eldritch",
+      "chapter": "core"
+    },
+    {
+      "slug": "iglee-library",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Evolved Mekanism",
+      "chapter": "core"
+    },
+    {
+      "slug": "familiarslib",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Alshanex's Familiars (hard dep missing from Modrinth metadata; found by boot test)",
+      "chapter": "core"
+    },
+    {
+      "slug": "placebo",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Hostile Neural Networks",
+      "chapter": "core"
+    },
+    {
+      "slug": "cerbons-api",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Bosses of Mass Destruction",
+      "chapter": "core"
+    },
+    {
+      "slug": "hostile-neural-networks",
+      "side": "both",
+      "category": "tech",
+      "why": "Simulate mob kills with data models and AE-era power: the late-game answer to mob drops (ender pearls, blaze rods, wither skulls) without a mob farm",
+      "chapter": "digital-storage"
+    },
+    {
+      "slug": "bosses-of-mass-destruction-forge",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Four structure-bound bosses (Night Lich, Obsidilith, Gauntlet, Void Blossom). Gives the Ascension chapter real fights; lighter than Cataclysm",
+      "chapter": "ascension"
+    },
+    {
+      "slug": "when-dungeons-arise",
+      "side": "both",
+      "category": "world",
+      "why": "Huge multi-floor dungeons and fortresses; long-form exploration targets for Explorer's Compass",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "sophisticated-storage-in-motion",
+      "side": "both",
+      "category": "storage",
+      "why": "Sophisticated chests and barrels keep their upgrades on Create contraptions and trains",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "torchmaster",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Mega Torch stops hostile spawns around a base; Dread Lamp boosts spawns for mob farms",
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "ftb-ultimine",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Hold a key to mine, chop or dig a whole vein at once; the standard FTB-pack QoL",
+      "source": "curseforge",
+      "cf_id": 386134,
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "cucumber",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Mystical Agriculture",
+      "chapter": "core"
+    },
+    {
+      "slug": "mystical-agriculture",
+      "side": "both",
+      "category": "progression",
+      "why": "Essence crops grow ores and mob drops; tiered seeds give a renewable-resource track alongside the machines",
+      "chapter": "industrial-revolution"
+    },
+    {
+      "slug": "productivebees",
+      "side": "both",
+      "category": "tech",
+      "why": "Breed resource bees and centrifuge their combs; a second, playful renewable-resource branch",
+      "chapter": "industrial-revolution"
+    },
+    {
+      "slug": "pipez",
+      "side": "both",
+      "category": "tech",
+      "why": "Cheap item, fluid and energy pipes with filters for the first machine lines",
+      "chapter": "industrial-revolution"
+    },
+    {
+      "slug": "deeperdarker",
+      "side": "both",
+      "category": "world",
+      "why": "Ancient City portal to the Otherside dimension with the Warden-tier gear and a new boss-adjacent zone for the endgame",
+      "chapter": "ascension"
+    },
+    {
+      "slug": "yungs-bridges",
+      "side": "both",
+      "category": "world",
+      "why": "Natural bridges across rivers make overland travel smoother",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "yungs-extras",
+      "side": "both",
+      "category": "world",
+      "why": "Small Yung's structures (wells, swamp trees, ruins) to break up exploration",
+      "chapter": "dungeon-delving"
     }
   ]
 }

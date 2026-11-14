@@ -70,7 +70,18 @@ def modrinth(mod, mc, loader):
     return meta, v["project_id"], deps
 
 
-def curseforge(mod, mc, loader):
+def read_lock(path):
+    """Previous CurseForge lock from an existing .pw.toml, or None."""
+    if not path.exists():
+        return None
+    t = path.read_text()
+    m = {k: re.search(rf'^{k} = "?([^"\n]+)"?$', t, re.M) for k in ("filename", "hash", "file-id", "project-id")}
+    if not all(m.values()):
+        return None
+    return {k: v.group(1) for k, v in m.items()}
+
+
+def curseforge(mod, mc, loader, prev=None):
     if "cf_id" not in mod:
         raise LookupError("curseforge mod needs cf_id in pack.json")
     d = get(f"https://api.cfwidget.com/{mod['cf_id']}")
@@ -81,6 +92,20 @@ def curseforge(mod, mc, loader):
     rel = [f for f in fs if f["type"] == "release"] or fs
     f = max(rel, key=lambda f: f["uploaded_at"])
     fid = f["id"]
+    # cfwidget serves its file list from several caches that can lag behind each
+    # other, so "newest" flips between runs. CurseForge file ids only grow: keep
+    # a committed lock that is newer than what this run sees (never downgrade).
+    if prev and prev["project-id"] == str(mod["cf_id"]) and int(prev["file-id"]) > fid:
+        pfid = int(prev["file-id"])
+        return {
+            "filename": prev["filename"],
+            "url": None,
+            "hash-format": "sha1",
+            "hash": prev["hash"],
+            "update": f"[update.curseforge]\nfile-id = {pfid}\nproject-id = {mod['cf_id']}\n",
+            "version": prev["filename"] + " (kept: newer than cfwidget's list)",
+            "title": d.get("title"),
+        }, None, []
     jar = get(f"https://edge.forgecdn.net/files/{fid // 1000}/{fid % 1000}/{urllib.parse.quote(f['name'])}", raw=True)
     meta = {
         "filename": f["name"],
@@ -102,6 +127,7 @@ def main():
     out = pack_dir / "packwiz"
     mods_dir = out / "mods"
     mods_dir.mkdir(parents=True, exist_ok=True)
+    prev_locks = {p.name[: -len(".pw.toml")]: read_lock(p) for p in mods_dir.glob("*.pw.toml")}
     for old in mods_dir.glob("*.pw.toml"):
         old.unlink()
 
@@ -109,7 +135,10 @@ def main():
     for mod in pack["mods"]:
         slug, src = mod["slug"], mod.get("source", "modrinth")
         try:
-            meta, pid, deps = (curseforge if src == "curseforge" else modrinth)(mod, mc, loader)
+            if src == "curseforge":
+                meta, pid, deps = curseforge(mod, mc, loader, prev_locks.get(slug))
+            else:
+                meta, pid, deps = modrinth(mod, mc, loader)
         except Exception as e:  # report every bad mod, not just the first
             errors.append(f"{slug}: {e}")
             continue
