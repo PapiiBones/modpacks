@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "778758b031040d1be77678bc7ae8b1ee15bf9e01b652959e5227ba3f807753e3"
+hash = "c5c7adfe29fb664055f493dfdd0949c37b5d385a7a39d8fdf26cc9904dba06ce"
 metafile = true
 
 [[files]]
@@ -256,8 +256,18 @@ hash = "6c7ed2f452ffc424293d5cfb7b199d7459c33a7b82b2d1bbc783982b84342df9"
 metafile = true
 
 [[files]]
+file = "mods/cucumber.pw.toml"
+hash = "1c32a7654a95c00486a57fb790ca4c4f68fb1d4a878f96e1c4172658ea8586b5"
+metafile = true
+
+[[files]]
 file = "mods/curios.pw.toml"
 hash = "245828318edbce45f5872eb5a685fec6d5d0bf87fb5c5577c4f92487aef7ff11"
+metafile = true
+
+[[files]]
+file = "mods/deeperdarker.pw.toml"
+hash = "6733b259c642de4eec1a71b214b28e065d84962eadd05da46d88a2871684d27a"
 metafile = true
 
 [[files]]
@@ -343,6 +353,11 @@ metafile = true
 [[files]]
 file = "mods/ftb-teams.pw.toml"
 hash = "0430010eae2a624d0bd7b70962263489a17214c039916b61b9bc33db41093c86"
+metafile = true
+
+[[files]]
+file = "mods/ftb-ultimine.pw.toml"
+hash = "82ad2f33b4e6ce9efd703dd42af6a83c4ff75f6ffdb9f0e56a913143eae5f858"
 metafile = true
 
 [[files]]
@@ -521,6 +536,11 @@ hash = "3cc83e43487d3d62a83117ff39897b45cb9e003dd988ba46a9558f1b10b8ef15"
 metafile = true
 
 [[files]]
+file = "mods/mystical-agriculture.pw.toml"
+hash = "e373cf4c603b3745bbbd06138a82f3057dc268c98ed046c90929517df9cd980b"
+metafile = true
+
+[[files]]
 file = "mods/numismatics.pw.toml"
 hash = "8d1bba0e2a8db702746612b20e72d0fac9fcf35c587d669f39bb9145e11ccb91"
 metafile = true
@@ -538,6 +558,11 @@ metafile = true
 [[files]]
 file = "mods/paxi.pw.toml"
 hash = "b71a77533bb83c45274f06645fc281e4a5cd208d167f1c69ef6e77fcc4ebb707"
+metafile = true
+
+[[files]]
+file = "mods/pipez.pw.toml"
+hash = "fa4e3f9ceb7d047dfd9b54da372b854f7a49953be03608e5df55d0e1844b7fd9"
 metafile = true
 
 [[files]]
@@ -563,6 +588,11 @@ metafile = true
 [[files]]
 file = "mods/powah.pw.toml"
 hash = "d2ef6b39bf0edec868a43c0ccbfead7d4fecfea578f0176e36933b66c25f6733"
+metafile = true
+
+[[files]]
+file = "mods/productivebees.pw.toml"
+hash = "5ec5d6c602096db17e4321493b6095c59ddbda9a4d0a703aa270f4d56d7db1ff"
 metafile = true
 
 [[files]]
@@ -642,7 +672,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "cb3466ac8de1a4b180896e4fc19dbd906df2db5f122bdafcb9e9556946f3c117"
+hash = "8501831ae5fe5bb3cb985e61a981ca26549357c5044bbc9be7b943f81b07e8e4"
 metafile = true
 
 [[files]]
@@ -743,4 +773,14 @@ metafile = true
 [[files]]
 file = "mods/yungs-better-witch-huts.pw.toml"
 hash = "cfe9a63c270a1a10563e7100a6aa60b8e347b9ba17ff607683eb499bd0b73c1e"
+metafile = true
+
+[[files]]
+file = "mods/yungs-bridges.pw.toml"
+hash = "2df140cd3fc02fa6908ec74ef6ddf29eebab1d9e2fcb0c98756145f2323e30c2"
+metafile = true
+
+[[files]]
+file = "mods/yungs-extras.pw.toml"
+hash = "79be468f7d6eb8de15c375dcc72109a790333ab82cfb8c8f94f2db679300a986"
 metafile = true

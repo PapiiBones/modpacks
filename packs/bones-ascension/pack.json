@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.18.0",
+  "version": "0.19.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1089,6 +1089,64 @@
       "category": "gameplay",
       "why": "Mega Torch stops hostile spawns around a base; Dread Lamp boosts spawns for mob farms",
       "chapter": "getting-started"
+    },
+    {
+      "slug": "ftb-ultimine",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Hold a key to mine, chop or dig a whole vein at once; the standard FTB-pack QoL",
+      "source": "curseforge",
+      "cf_id": 386134,
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "cucumber",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Mystical Agriculture",
+      "chapter": "core"
+    },
+    {
+      "slug": "mystical-agriculture",
+      "side": "both",
+      "category": "progression",
+      "why": "Essence crops grow ores and mob drops; tiered seeds give a renewable-resource track alongside the machines",
+      "chapter": "industrial-revolution"
+    },
+    {
+      "slug": "productivebees",
+      "side": "both",
+      "category": "tech",
+      "why": "Breed resource bees and centrifuge their combs; a second, playful renewable-resource branch",
+      "chapter": "industrial-revolution"
+    },
+    {
+      "slug": "pipez",
+      "side": "both",
+      "category": "tech",
+      "why": "Cheap item, fluid and energy pipes with filters for the first machine lines",
+      "chapter": "industrial-revolution"
+    },
+    {
+      "slug": "deeperdarker",
+      "side": "both",
+      "category": "world",
+      "why": "Ancient City portal to the Otherside dimension with the Warden-tier gear and a new boss-adjacent zone for the endgame",
+      "chapter": "ascension"
+    },
+    {
+      "slug": "yungs-bridges",
+      "side": "both",
+      "category": "world",
+      "why": "Natural bridges across rivers make overland travel smoother",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "yungs-extras",
+      "side": "both",
+      "category": "world",
+      "why": "Small Yung's structures (wells, swamp trees, ruins) to break up exploration",
+      "chapter": "dungeon-delving"
     }
   ]
 }
