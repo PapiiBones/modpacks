@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.19.0",
+  "version": "0.20.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1147,6 +1147,34 @@
       "category": "world",
       "why": "Small Yung's structures (wells, swamp trees, ruins) to break up exploration",
       "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "lionfish-api",
+      "side": "both",
+      "category": "library",
+      "why": "Animation library required by L_Ender's Cataclysm",
+      "chapter": "core"
+    },
+    {
+      "slug": "l_enders-cataclysm",
+      "side": "both",
+      "category": "world",
+      "why": "Hard dungeons and boss fights (Ignis, the Harbinger, the Leviathan): the boss gauntlet for the Ascension finale",
+      "chapter": "ascension"
+    },
+    {
+      "slug": "mekanism-weapons",
+      "side": "both",
+      "category": "tech",
+      "why": "Modular Meka-weapons (Meka-Bow, Meka-Tana) to match the MekaSuit; late Mekanism reward tier",
+      "chapter": "mekanism"
+    },
+    {
+      "slug": "emi-ores",
+      "side": "both",
+      "category": "ui",
+      "why": "Shows ore heights and biomes in EMI; Terralith and Tectonic move ores around",
+      "chapter": "getting-started"
     }
   ]
 }

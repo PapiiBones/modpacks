@@ -12,7 +12,7 @@ Exit code 0 = server reached "Done"; 1 = crash, timeout or download error.
 The last log lines, any crash report, and mod-loading errors are printed.
 Needs Java 21 on PATH.
 """
-import argparse, hashlib, json, pathlib, re, subprocess, sys, time, tomllib, urllib.parse, urllib.request
+import argparse, hashlib, json, pathlib, re, subprocess, sys, time, tomllib, urllib.parse, urllib.request, zipfile
 
 UA = {"User-Agent": "PapiiBones/modpacks boot_test"}
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -35,6 +35,30 @@ def mod_url(entry):
         return dl["url"]
     fid = entry["update"]["curseforge"]["file-id"]
     return f"https://edge.forgecdn.net/files/{fid // 1000}/{fid % 1000}/{urllib.parse.quote(entry['filename'])}"
+
+
+def missing_quest_items(pack_dir, mods):
+    """Modded item ids used in quests/*.json that no server-side jar defines (lang key or item model)."""
+    ids = set()
+    for f in (pack_dir / "quests").glob("*.json"):
+        ids |= set(re.findall(r'"(?:item|icon)": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', f.read_text()))
+    ids = {i for i in ids if not i.startswith("minecraft:")}
+    if not ids:
+        return []
+    known = set()
+    for jar in mods.glob("*.jar"):
+        with zipfile.ZipFile(jar) as z:
+            for n in z.namelist():
+                if m := re.fullmatch(r"assets/([^/]+)/models/item/([^/]+)\.json", n):
+                    known.add(f"{m[1]}:{m[2]}")
+                elif re.fullmatch(r"assets/[^/]+/lang/en_us\.json", n):
+                    try:
+                        for k in json.loads(z.read(n)):
+                            if m := re.fullmatch(r"(?:item|block)\.([^.]+)\.([^.]+)", k):
+                                known.add(f"{m[1]}:{m[2]}")
+                    except ValueError:
+                        pass
+    return sorted(ids - known)
 
 
 def main():
@@ -85,6 +109,23 @@ def main():
         print("DOWNLOAD FAIL\n  " + "\n  ".join(errors))
         return 1
     print(f"{len(want)} server-side mods in {mods}")
+    if bad := missing_quest_items(pack_dir, mods):
+        print("QUEST ITEM FAIL (not defined by any server-side mod):\n  " + "\n  ".join(bad))
+        return 1
+
+    # 2b. overrides (config/, questbook): copy every non-mod index entry, as packwiz-installer would
+    pw = pack_dir / "packwiz"
+    idx = tomllib.loads((pw / "index.toml").read_text())
+    n_over = 0
+    for entry in idx["files"]:
+        if entry.get("metafile"):
+            continue
+        dest = work / entry["file"]
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes((pw / entry["file"]).read_bytes())
+        n_over += 1
+    if n_over:
+        print(f"{n_over} override files copied (config, quests)")
 
     # 3. run
     (work / "eula.txt").write_text("eula=true\n")
@@ -100,8 +141,13 @@ def main():
                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
     tail, done, notable = [], False, []
     pat = re.compile(r"(ERROR|FATAL|Exception|Missing or unsupported mandatory dependencies|Mod loading error)")
+    quest_lines = []
     for line in proc.stdout:
         tail = (tail + [line.rstrip()])[-60:]
+        if "Loaded" in line and "chapter groups" in line:
+            quest_lines.append(line.rstrip())
+        elif re.search(r"failed to (load|read)|Unknown item|can't read lang", line, re.I) and len(quest_lines) < 40:
+            quest_lines.append(line.rstrip())
         if pat.search(line) and len(notable) < 80:
             notable.append(line.rstrip())
         if re.search(r"Done \(\d", line):
@@ -116,6 +162,8 @@ def main():
 
     if done:
         print(f"BOOT OK  {a.pack} {pack['version']}: dedicated server reached Done in {secs:.0f}s")
+        for l in quest_lines:
+            print(f"  quests: {l}")
         if notable:
             print(f"  ({len(notable)} ERROR/Exception lines logged; see {work}/logs/latest.log)")
         return 0

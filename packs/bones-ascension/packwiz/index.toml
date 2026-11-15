@@ -1,6 +1,30 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/brass_age.snbt"
+hash = "c6c7ce81412c0ff75ba8efee984a8a2ee0b54ca64a56f0d327f01fad905a8693"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/getting_started.snbt"
+hash = "13da4f4734a638f145a2a75766d9d94c8cb880d9e0f64734257535537122f474"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "e3b41d5c1a7be8cb35dd11842e59f22720ef0df5930ec9559c04baef3c6b2974"
+
+[[files]]
+file = "config/ftbultimine-server.snbt"
+hash = "654f2e6ced26c731414407dfe1e664162f444b764761d943b8a4b5857404707b"
+
+[[files]]
 file = "mods/aces-spell-utils.pw.toml"
 hash = "62ac8d1527d4ea8e667e3cb8c652067f93aa4b0203addc350c905690c57310d5"
 metafile = true
@@ -281,6 +305,11 @@ hash = "77a0b326da5884c8184c6279bac6fce8740e3d52f2566130b1e51c72bb1e135d"
 metafile = true
 
 [[files]]
+file = "mods/emi-ores.pw.toml"
+hash = "efd6d102f37e494ccadc1ff8109b5d8ce6653275d9c9a91c495a0c7505387611"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "6ca9157af21b139f1ce02660f877328a4cba442d62239fad9ee06da204ea2ced"
 metafile = true
@@ -466,8 +495,18 @@ hash = "f13390490ca61c377151e5ae3f0af46a0c55b1df55016727afa4be20714fe659"
 metafile = true
 
 [[files]]
+file = "mods/l_enders-cataclysm.pw.toml"
+hash = "1682eb0dc5eb84943ef28340f9cb7e1d7c9b7b9d680e55be295f4c03b64c04ca"
+metafile = true
+
+[[files]]
 file = "mods/libipn.pw.toml"
 hash = "e9761f89a50bd190a56ed1e7de93ef3fd2c1d2817b74130d564e32fa39f33c57"
+metafile = true
+
+[[files]]
+file = "mods/lionfish-api.pw.toml"
+hash = "2446e1a5a09ade842bc3be8dd16102af78f17a511a34e05410c15f5c548b89b7"
 metafile = true
 
 [[files]]
@@ -498,6 +537,11 @@ metafile = true
 [[files]]
 file = "mods/mekanism-tools.pw.toml"
 hash = "eb7a3f0da2240527cb23652a4e9e68c93bb6413aa4a10566f71f0b059dbb3107"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-weapons.pw.toml"
+hash = "5fa58255b3ea3f17068d28ed9731608dea6ff580dc659e7635a2e0e1c5cefbcb"
 metafile = true
 
 [[files]]
@@ -642,7 +686,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "0859e4b90a57a911f6728a419277a1fcc00f15399153e9c881df5e68ff01e68e"
+hash = "f93837de01784528121977a3ab3d84be8203de60ff24cb2667cc92160a4c12a1"
 metafile = true
 
 [[files]]
@@ -687,7 +731,7 @@ metafile = true
 
 [[files]]
 file = "mods/titanium.pw.toml"
-hash = "ce6a4cabcbe896a43d2e69f7bc87b89c360e40d9184294b6fa2857838ff5004b"
+hash = "0fd3c9aef0bcdb9e12dcd967fa00992dc125488a5ee93d2de0b577ea7f522617"
 metafile = true
 
 [[files]]
@@ -707,7 +751,7 @@ metafile = true
 
 [[files]]
 file = "mods/waystones.pw.toml"
-hash = "2dbdf68bcf758f503b7e6f71d839b372c2d383775bcd8885d71f8254f5f2f91d"
+hash = "df7143f3a68f087f67404d29897996b257cc9321cc5747a989b8fda3a94fee7d"
 metafile = true
 
 [[files]]

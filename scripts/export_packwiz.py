@@ -15,8 +15,15 @@ Sources:
                through the CurseForge API at install time.
 
 It also fails if a Modrinth mod's required dependency is not in the pack.
+
+Overrides: it first runs build_quests.py (quests/*.json -> overrides/config/
+ftbquests/), then mirrors packs/<name>/overrides/ into packwiz/ so configs and
+the questbook ship as ordinary index entries. packwiz-installer writes them
+into the instance folder (.minecraft) on every launch.
 """
-import hashlib, json, pathlib, re, sys, urllib.parse, urllib.request
+import hashlib, json, pathlib, re, shutil, sys, urllib.parse, urllib.request
+
+import build_quests
 
 UA = {"User-Agent": "PapiiBones/modpacks export_packwiz"}
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -127,11 +134,27 @@ def main():
     out = pack_dir / "packwiz"
     mods_dir = out / "mods"
     mods_dir.mkdir(parents=True, exist_ok=True)
+    # overrides: rebuild quests, then mirror overrides/ (everything but mods/ and the toml roots)
+    quest_errors = build_quests.build(name)
+    for p in out.iterdir():
+        if p.is_dir() and p.name != "mods":
+            shutil.rmtree(p)
+    overrides = pack_dir / "overrides"
+    if overrides.is_dir():
+        for p in sorted(overrides.rglob("*")):
+            if p.is_file():
+                dest = out / p.relative_to(overrides)
+                if dest.relative_to(out).parts[0] == "mods" or dest.parent == out:
+                    quest_errors.append(f"override {p.relative_to(pack_dir)}: only subfolders other than mods/ are allowed")
+                    continue
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_bytes(p.read_bytes())
+
     prev_locks = {p.name[: -len(".pw.toml")]: read_lock(p) for p in mods_dir.glob("*.pw.toml")}
     for old in mods_dir.glob("*.pw.toml"):
         old.unlink()
 
-    errors, lock, ids, wanted = [], {}, {}, {}
+    errors, lock, ids, wanted = list(quest_errors), {}, {}, {}
     for mod in pack["mods"]:
         slug, src = mod["slug"], mod.get("source", "modrinth")
         try:
@@ -169,7 +192,7 @@ def main():
     index = 'hash-format = "sha256"\n'
     for p in files:
         rel = p.relative_to(out).as_posix()
-        meta = "\nmetafile = true" if rel.endswith(".pw.toml") else ""
+        meta = "\nmetafile = true" if rel.startswith("mods/") and rel.endswith(".pw.toml") else ""
         index += f'\n[[files]]\nfile = {toml_str(rel)}\nhash = "{hashlib.sha256(p.read_bytes()).hexdigest()}"{meta}\n'
     (out / "index.toml").write_text(index)
     versions = f'minecraft = "{mc}"\n' + (f'neoforge = "{neo}"\n' if neo else "")
