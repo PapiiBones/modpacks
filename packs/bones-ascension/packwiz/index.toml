@@ -1,12 +1,20 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/almostunified/unification/materials.json"
+hash = "2124e2dfabfabee5e615bc6eb8a22a03cf141dc57171d443b5fe6a209214268f"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
 hash = "c6c7ce81412c0ff75ba8efee984a8a2ee0b54ca64a56f0d327f01fad905a8693"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
+hash = "9d740fda44ad1395c6a7ba5f6c5ac620cf8c4fbf8238f6d6688e0e29b7e3b35c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -18,7 +26,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "e3b41d5c1a7be8cb35dd11842e59f22720ef0df5930ec9559c04baef3c6b2974"
+hash = "4c5b5ca25079cc53cbbaa1b50139dfcfc14894e17f2b2e33964e93c74e4cace2"
 
 [[files]]
 file = "config/ftbultimine-server.snbt"
@@ -67,6 +75,11 @@ metafile = true
 [[files]]
 file = "mods/applied-mekanistics.pw.toml"
 hash = "82bab6b819fb0174282615e45e4229b17106612a42aed30c547b8b020074e4d5"
+metafile = true
+
+[[files]]
+file = "mods/aquaculture.pw.toml"
+hash = "2a2e0a317444b83e48f2560ea31b7ae1c63d7f14a5c3f992c9267431d2621b72"
 metafile = true
 
 [[files]]
@@ -270,6 +283,11 @@ hash = "8c1866d83d5e5e93df9579fc1bf32c7fca46bedf62267f934945fc00265f550b"
 metafile = true
 
 [[files]]
+file = "mods/create-structures-arise.pw.toml"
+hash = "b01a3fadc1b16b4bcbbdf82e3fb3580c6f149bb54bea56ad16633528b1329212"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "5c5e90f42ef6d890c8e391a7f2be105e144263046bda7ab0b016de642e8a18ec"
 metafile = true
@@ -366,7 +384,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-library.pw.toml"
-hash = "3a61277bc6ab4412384c68124126f5331545927662179aca934090070d99fcd6"
+hash = "20149a469198acec6018f2795fc4230f462460d3a42ca74ff92f4a7b7b2dda2d"
 metafile = true
 
 [[files]]
@@ -486,7 +504,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "ab46779b1685d18588687557039c5bd39666e1548bb25114252cc08ed6b755f2"
+hash = "afd0a37d32c00587a2eca1399e1092a16add647e3166edfd3ffe93e5e88e8562"
 metafile = true
 
 [[files]]
@@ -561,7 +579,7 @@ metafile = true
 
 [[files]]
 file = "mods/modonomicon.pw.toml"
-hash = "7db6cea958aaa1858a011d3f9ba52474c2fc89e88ce6242c2f6c62673e26399b"
+hash = "c7469b2fe42984020ec18d402c2eb5bb8cb5856f6d56c686a37ac1b6c4ba53fd"
 metafile = true
 
 [[files]]
@@ -582,6 +600,11 @@ metafile = true
 [[files]]
 file = "mods/mystical-agriculture.pw.toml"
 hash = "e373cf4c603b3745bbbd06138a82f3057dc268c98ed046c90929517df9cd980b"
+metafile = true
+
+[[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "97f043c9f83f99709aade614cd02c71b23ffefb4dec032ee303e4d7df8f5d7e5"
 metafile = true
 
 [[files]]

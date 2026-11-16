@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.20.0",
+  "version": "0.21.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1175,6 +1175,27 @@
       "category": "ui",
       "why": "Shows ore heights and biomes in EMI; Terralith and Tectonic move ores around",
       "chapter": "getting-started"
+    },
+    {
+      "slug": "natures-compass",
+      "side": "both",
+      "category": "travel",
+      "why": "Finds any biome; Terralith adds ~100, and the Dungeon Delving 'Biome Hunter' quest asks for it",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "aquaculture",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Biome-specific fish, fishing rods and fillets that feed Farmer's Delight cooking; a calm early-game side path",
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "create-structures-arise",
+      "side": "both",
+      "category": "world",
+      "why": "28 Create-themed ruins and outposts with kinetic parts in the loot, giving Brass Age something to explore for",
+      "chapter": "brass-age"
     }
   ]
 }

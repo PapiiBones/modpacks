@@ -1,0 +1,532 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dungeon_delving"
+	group: ""
+	icon: {
+		count: 1
+		id: "minecraft:iron_sword"
+	}
+	id: "64EDFDA5915A6970"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3315B74B38DAD001"]
+			icon: {
+				count: 1
+				id: "minecraft:iron_sword"
+			}
+			id: "6ECC58FCBA436763"
+			rewards: [
+				{
+					count: 32
+					id: "12DFEB772C8D7FB5"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "60C13040B5F67C28"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "332A2E862B65B8D9"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			icon: {
+				count: 1
+				id: "lootr:lootr_chest"
+			}
+			id: "13B3DFAC31233332"
+			rewards: [
+				{
+					id: "7383FFB243A28B33"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "lootr:1chest"
+					criterion: ""
+					id: "0D42BB340A4D51C3"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13B3DFAC31233332"]
+			icon: {
+				count: 1
+				id: "lootr:lootr_barrel"
+			}
+			id: "01D649A8DA6DDA9B"
+			rewards: [
+				{
+					id: "05F055A26EB5DD71"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					advancement: "lootr:10loot"
+					criterion: ""
+					id: "3AF662A66AF8CA87"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			icon: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			id: "70D13782EDD9C88D"
+			rewards: [
+				{
+					count: 32
+					id: "76644F01005D247F"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:skeleton"
+					id: "1B9FBA731D82990E"
+					type: "kill"
+					value: 10L
+				}
+				{
+					entity: "minecraft:zombie"
+					id: "66ED465C96AE37F6"
+					type: "kill"
+					value: 10L
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["70D13782EDD9C88D"]
+			icon: {
+				count: 1
+				id: "artifacts:mimic_spawn_egg"
+			}
+			id: "57E14A66D8E2256D"
+			rewards: [
+				{
+					id: "57DBF37FD8585B32"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "artifacts:chest_slayer"
+					criterion: ""
+					id: "56863DD0CC16A293"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			icon: {
+				count: 1
+				id: "naturescompass:naturescompass"
+			}
+			id: "2B60B38DB100D7C7"
+			rewards: [
+				{
+					id: "2D82130CD1E5C0A7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7F8DD1AB43E95F81"
+					item: {
+						count: 1
+						id: "naturescompass:naturescompass"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2B60B38DB100D7C7"]
+			icon: {
+				count: 1
+				id: "minecraft:trial_key"
+			}
+			id: "3971CFB51F90011A"
+			rewards: [
+				{
+					count: 2
+					id: "0F0AEB23EE46C8F5"
+					item: {
+						count: 1
+						id: "minecraft:trial_key"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:breeze"
+					id: "2B25DA3A59340BA8"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 1L
+					id: "07A176B61A05983A"
+					item: {
+						count: 1
+						id: "minecraft:trial_key"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["01D649A8DA6DDA9B"]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:inscription_table"
+			}
+			id: "232E4C603A20F70B"
+			rewards: [
+				{
+					count: 8
+					id: "1917F425100DDDFF"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "2F23F79A3D1517C3"
+					item: {
+						count: 1
+						id: "irons_spellbooks:inscription_table"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["232E4C603A20F70B"]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:iron_spell_book"
+			}
+			id: "145A7A7F1BACFB04"
+			rewards: [
+				{
+					id: "186435539BE21393"
+					item: {
+						count: 1
+						id: "irons_spellbooks:mana_ring"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "irons_spellbooks:irons_spellbooks/spell_book_iron"
+					criterion: ""
+					id: "651AC24D2ECD2E81"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["145A7A7F1BACFB04"]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:scroll_forge"
+			}
+			id: "5ABAEAB9AEA1E77E"
+			rewards: [
+				{
+					count: 16
+					id: "340B8B355F569E75"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4B5F27F60B1E3A89"
+					item: {
+						count: 1
+						id: "irons_spellbooks:scroll_forge"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["145A7A7F1BACFB04"]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:bone_key"
+			}
+			id: "41741BA9051794A4"
+			rewards: [
+				{
+					id: "688CD697904663F7"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "irons_spellbooks:irons_spellbooks/enter_catacombs"
+					criterion: ""
+					id: "72062348D5B345F1"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["01D649A8DA6DDA9B", "3971CFB51F90011A"]
+			icon: {
+				count: 1
+				id: "mowziesmobs:wrought_helmet"
+			}
+			id: "69D37BDB1E0C5297"
+			rewards: [
+				{
+					count: 4
+					id: "1C9F878A7534D299"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "218422EE04EF1A4B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "mowziesmobs:ferrous_wroughtnaut"
+					id: "1DF3DED0561B8BC5"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["69D37BDB1E0C5297"]
+			icon: {
+				count: 1
+				id: "mowziesmobs:ice_crystal"
+			}
+			id: "18ED9160A4EB19B8"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7FF5DA69932BF94D"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "7BBE888437DCF6B4"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "mowziesmobs:frostmaw"
+					id: "78173D1A436F9D13"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["69D37BDB1E0C5297"]
+			icon: {
+				count: 1
+				id: "mowziesmobs:sol_visage"
+			}
+			id: "7B9B7DC16DB594B3"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5569E289EE4F6286"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "76D40630E5BB7B81"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "mowziesmobs:umvuthi"
+					id: "133950C468DF4A7A"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["41741BA9051794A4"]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:bone_key"
+			}
+			id: "2DFAD8DF3FD04540"
+			rewards: [
+				{
+					count: 6
+					id: "3F2F14FE2F59E713"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "257DA41C054142E1"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "irons_spellbooks:dead_king"
+					id: "6B143590CA7BE21E"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["69D37BDB1E0C5297", "2DFAD8DF3FD04540"]
+			icon: {
+				count: 1
+				id: "bosses_of_mass_destruction:soul_star"
+			}
+			id: "6BB1D3A9F2EAC612"
+			rewards: [
+				{
+					count: 2
+					id: "4F9777384F118040"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+				{
+					id: "62ED73E96DA29A72"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					entity: "bosses_of_mass_destruction:lich"
+					id: "39D80F6C4E129CF8"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+}

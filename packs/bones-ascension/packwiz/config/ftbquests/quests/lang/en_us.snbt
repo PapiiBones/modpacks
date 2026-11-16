@@ -3,20 +3,39 @@
 	chapter.36DEB80074584C1D.title: "Getting Started"
 	chapter.5CB87A0EB47738F6.chapter_subtitle: ["Kinetics, contraptions and your first factory."]
 	chapter.5CB87A0EB47738F6.title: "Brass Age"
+	chapter.64EDFDA5915A6970.chapter_subtitle: ["Rebuilt structures, loot that is yours alone, and the first real bosses."]
+	chapter.64EDFDA5915A6970.title: "Dungeon Delving"
 	file.0000000000000001.title: "Bones Ascension"
+	quest.01D649A8DA6DDA9B.quest_desc: ["Open 10 Lootr containers. Barrels, minecarts and pots count too."]
+	quest.01D649A8DA6DDA9B.title: "Seasoned Looter"
 	quest.0A8392A80E03741E.quest_desc: ["The Explorer's Compass points to any structure. With Terralith, YUNG's and When Dungeons Arise there are a lot to find."]
 	quest.0A8392A80E03741E.title: "Treasure Hunter"
+	quest.13B3DFAC31233332.quest_desc: ["Open a Lootr chest in any structure."]
+	quest.13B3DFAC31233332.title: "Finders Keepers"
+	quest.145A7A7F1BACFB04.title: "First Spellbook"
+	quest.18ED9160A4EB19B8.quest_desc: ["A sleeping ice beast in snowy biomes. It drops the Ice Crystal."]
+	quest.18ED9160A4EB19B8.title: "Frostmaw"
+	quest.232E4C603A20F70B.quest_desc: ["Iron's Spells 'n Spellbooks: scrolls from dungeon loot can be inscribed into a spell book here.", "Arcane Essence comes from disenchanting and from wizard loot."]
+	quest.232E4C603A20F70B.title: "Scribe's Desk"
 	quest.27A651FF14278718.quest_desc: ["Hold the &eUltimine&r key (default &e`&r) while chopping to fell a whole tree.", "It costs hunger per block, so keep food on you."]
 	quest.27A651FF14278718.title: "Punch a Tree"
 	quest.284A7C54333D8A84.quest_desc: ["Farmer's Delight knives harvest straw from grass and cut food into slices."]
 	quest.284A7C54333D8A84.title: "Flint Knife"
+	quest.2B60B38DB100D7C7.quest_desc: ["Terralith adds nearly 100 biomes. Nature's Compass finds any of them; pair it with the Explorer's Compass for structures."]
+	quest.2B60B38DB100D7C7.title: "Biome Hunter"
+	quest.2DFAD8DF3FD04540.quest_desc: ["The Dead King rules the Catacombs. Bring healing and fire resistance."]
+	quest.2DFAD8DF3FD04540.title: "Long Live the King"
 	quest.3315B74B38DAD001.quest_desc: ["Iron is the start of everything: Create, backpacks, and your first real tools."]
 	quest.3315B74B38DAD001.title: "Iron Will"
 	quest.3846695E749D80C9.quest_desc: ["Numismatics adds coins, a bank and vendors. Sell your factory output to other players."]
 	quest.3846695E749D80C9.title: "Coin of the Realm"
 	quest.3962AD38DD307681.title: "Stone Age"
+	quest.3971CFB51F90011A.quest_desc: ["Trial Chambers sit deep underground. Beat the spawners to earn trial keys, and take down a Breeze."]
+	quest.3971CFB51F90011A.title: "Trial by Breeze"
 	quest.3BF500A946B5288F.quest_desc: ["Brass funnels and tunnels split and filter belts. A smart chute is a filtered hopper."]
 	quest.3BF500A946B5288F.title: "Brass Logistics"
+	quest.41741BA9051794A4.quest_desc: ["Find Iron's Catacombs, home of the Dead King."]
+	quest.41741BA9051794A4.title: "The Catacombs"
 	quest.42939F244DDE64FD.quest_desc: ["Copper + zinc, mixed with heat. Brass gates logistics, trains and the next chapters."]
 	quest.42939F244DDE64FD.title: "The Brass Age"
 	quest.4375047C0D6297DD.quest_desc: ["The mechanical press makes plates, the base of most Create Additions and New Age parts."]
@@ -31,8 +50,12 @@
 	quest.4EFEA816F2CE6D73.title: "Full Steam"
 	quest.53E9E536F4B419E4.quest_desc: ["A jetpack that runs on compressed air, like a Create backtank. Fill it by placing it next to rotation, then fly."]
 	quest.53E9E536F4B419E4.title: "Rocket Man"
+	quest.57E14A66D8E2256D.quest_desc: ["Some chests are &cMimics&r. Kill one for a guaranteed Artifact."]
+	quest.57E14A66D8E2256D.title: "That Chest Has Teeth"
 	quest.590B44088A9F0B10.quest_desc: ["Crushing wheels turn one raw ore into crushed ore plus bonus nuggets. Wash it with an encased fan over water."]
 	quest.590B44088A9F0B10.title: "Ore Doubling"
+	quest.5ABAEAB9AEA1E77E.quest_desc: ["Ink, paper and a focus make a scroll of your choice. Higher inks give higher spell levels."]
+	quest.5ABAEAB9AEA1E77E.title: "Forge Your Own Scrolls"
 	quest.60520DD9C1F7AE75.quest_desc: ["Fortresses here are rebuilt by YUNG's Better Nether Fortresses. Bring blaze rods home: Create needs them for the Blaze Burner."]
 	quest.60520DD9C1F7AE75.title: "Into the Nether"
 	quest.607B4A0B945A215D.quest_desc: ["A sequenced assembly: press, deploy cogs, deploy nuggets, deploy again. Build a small line on a belt."]
@@ -42,14 +65,22 @@
 	quest.652C6B54FD9400EC.title: "Death Insurance"
 	quest.66F97C7BE479262D.quest_desc: ["Mixer + basin + heat makes alloys. Next stop: brass."]
 	quest.66F97C7BE479262D.title: "Mix It Up"
+	quest.69D37BDB1E0C5297.quest_desc: ["A giant armoured knight sleeps in an underground arena. Hit it from behind after it swings its axe."]
+	quest.69D37BDB1E0C5297.title: "The Ferrous Wroughtnaut"
 	quest.6AE4722E6BF2D844.quest_desc: ["A Torchmaster Mega Torch stops hostile spawns in a large radius. Your base will thank you."]
 	quest.6AE4722E6BF2D844.title: "Lights Out for Mobs"
 	quest.6B2C7BC16554E10C.quest_desc: ["Packagers wrap items in parcels, stock links share a network and the stock ticker orders from it. Create's own storage network, years before AE2."]
 	quest.6B2C7BC16554E10C.title: "The Factory Floor"
+	quest.6BB1D3A9F2EAC612.quest_desc: ["The chapter boss. The Night Lich haunts a tower in snowy biomes; its Soul Stars lead to the other Bosses of Mass Destruction.", "", "Beat it and you are ready for the Arcane Studies and the deeper bosses of the Ascension."]
+	quest.6BB1D3A9F2EAC612.title: "The Night Lich"
 	quest.6EB23A777A9C78DE.quest_desc: ["Track, station, controls and a casing to glue it all to. Steam 'n' Rails adds more track types and conductors."]
 	quest.6EB23A777A9C78DE.title: "All Aboard"
+	quest.6ECC58FCBA436763.quest_desc: ["Every dungeon, mineshaft, temple and fortress is rebuilt by YUNG's, Structory and When Dungeons Arise.", "", "Chests are &eLootr&r chests: every player gets their own loot, so nobody on the team has to race for it."]
+	quest.6ECC58FCBA436763.title: "Into the Dark"
 	quest.70B479C284654B7C.quest_desc: ["Press &eM&r for Xaero's World Map and &eY&r to add waypoints.", "Open FTB Chunks from the map to claim your base so mobs and other players can't grief it."]
 	quest.70B479C284654B7C.title: "Know Your Land"
+	quest.70D13782EDD9C88D.quest_desc: ["YUNG's Better Dungeons have skeleton, zombie and spider variants with their own spawners."]
+	quest.70D13782EDD9C88D.title: "Clear the Halls"
 	quest.7340B4676347B9E4.quest_desc: ["Activate waystones in villages to teleport between them. Craft your own for home."]
 	quest.7340B4676347B9E4.title: "Waypoints"
 	quest.7416EE2CDA6B6189.quest_desc: ["Sophisticated Storage barrels and chests upgrade in place. Functional Storage drawers hold one item type in bulk."]
@@ -60,6 +91,8 @@
 	quest.7558886BF4182863.title: "Free Power"
 	quest.79028A715CCA311C.title: "Gears and Shafts"
 	quest.79276F09ED03CFF1.title: "Grind It Down"
+	quest.7B9B7DC16DB594B3.quest_desc: ["The masked chief of the Umvuthana village in savannas."]
+	quest.7B9B7DC16DB594B3.title: "Umvuthi, the Sunbird"
 	quest.7C8C580E830B908C.quest_desc: ["Tech, magic and exploration, one chapter at a time.", "", "Press &eE&r in a recipe screen or hover an item and press &eR&r/&eU&r to see its recipes and uses in EMI.", "Quests unlock left to right. Claim rewards as you go."]
 	quest.7C8C580E830B908C.title: "Welcome to Bones Ascension"
 	quest.7CB0AB62B05403BE.quest_desc: ["Place it on a campfire or stove. Meals give long-lasting buffs; check AppleSkin's bar to see how much they restore."]
@@ -67,6 +100,7 @@
 	quest.7FC6813F5D196354.quest_desc: ["Catch a blaze in an empty blaze burner. Feed it coal for heat, or blaze cakes for super-heating."]
 	quest.7FC6813F5D196354.title: "Captive Blaze"
 	task.03265A706FD7A8C3.title: "Got it"
+	task.332A2E862B65B8D9.title: "Ready"
 	task.593F6B44F4409130.title: "Read me"
 	task.76664EE13F66A3FB.title: "Opened the world map and claimed a chunk"
 }
