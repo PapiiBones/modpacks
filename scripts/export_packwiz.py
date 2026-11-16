@@ -15,8 +15,15 @@ Sources:
                through the CurseForge API at install time.
 
 It also fails if a Modrinth mod's required dependency is not in the pack.
+
+Overrides: it first runs build_quests.py (quests/*.json -> overrides/config/
+ftbquests/), then mirrors packs/<name>/overrides/ into packwiz/ so configs and
+the questbook ship as ordinary index entries. packwiz-installer writes them
+into the instance folder (.minecraft) on every launch.
 """
-import hashlib, json, pathlib, re, sys, urllib.parse, urllib.request
+import hashlib, json, pathlib, re, shutil, sys, urllib.parse, urllib.request
+
+import build_quests
 
 UA = {"User-Agent": "PapiiBones/modpacks export_packwiz"}
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -70,7 +77,18 @@ def modrinth(mod, mc, loader):
     return meta, v["project_id"], deps
 
 
-def curseforge(mod, mc, loader):
+def read_lock(path):
+    """Previous CurseForge lock from an existing .pw.toml, or None."""
+    if not path.exists():
+        return None
+    t = path.read_text()
+    m = {k: re.search(rf'^{k} = "?([^"\n]+)"?$', t, re.M) for k in ("filename", "hash", "file-id", "project-id")}
+    if not all(m.values()):
+        return None
+    return {k: v.group(1) for k, v in m.items()}
+
+
+def curseforge(mod, mc, loader, prev=None):
     if "cf_id" not in mod:
         raise LookupError("curseforge mod needs cf_id in pack.json")
     d = get(f"https://api.cfwidget.com/{mod['cf_id']}")
@@ -81,6 +99,20 @@ def curseforge(mod, mc, loader):
     rel = [f for f in fs if f["type"] == "release"] or fs
     f = max(rel, key=lambda f: f["uploaded_at"])
     fid = f["id"]
+    # cfwidget serves its file list from several caches that can lag behind each
+    # other, so "newest" flips between runs. CurseForge file ids only grow: keep
+    # a committed lock that is newer than what this run sees (never downgrade).
+    if prev and prev["project-id"] == str(mod["cf_id"]) and int(prev["file-id"]) > fid:
+        pfid = int(prev["file-id"])
+        return {
+            "filename": prev["filename"],
+            "url": None,
+            "hash-format": "sha1",
+            "hash": prev["hash"],
+            "update": f"[update.curseforge]\nfile-id = {pfid}\nproject-id = {mod['cf_id']}\n",
+            "version": prev["filename"] + " (kept: newer than cfwidget's list)",
+            "title": d.get("title"),
+        }, None, []
     jar = get(f"https://edge.forgecdn.net/files/{fid // 1000}/{fid % 1000}/{urllib.parse.quote(f['name'])}", raw=True)
     meta = {
         "filename": f["name"],
@@ -102,14 +134,34 @@ def main():
     out = pack_dir / "packwiz"
     mods_dir = out / "mods"
     mods_dir.mkdir(parents=True, exist_ok=True)
+    # overrides: rebuild quests, then mirror overrides/ (everything but mods/ and the toml roots)
+    quest_errors = build_quests.build(name)
+    for p in out.iterdir():
+        if p.is_dir() and p.name != "mods":
+            shutil.rmtree(p)
+    overrides = pack_dir / "overrides"
+    if overrides.is_dir():
+        for p in sorted(overrides.rglob("*")):
+            if p.is_file():
+                dest = out / p.relative_to(overrides)
+                if dest.relative_to(out).parts[0] == "mods" or dest.parent == out:
+                    quest_errors.append(f"override {p.relative_to(pack_dir)}: only subfolders other than mods/ are allowed")
+                    continue
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_bytes(p.read_bytes())
+
+    prev_locks = {p.name[: -len(".pw.toml")]: read_lock(p) for p in mods_dir.glob("*.pw.toml")}
     for old in mods_dir.glob("*.pw.toml"):
         old.unlink()
 
-    errors, lock, ids, wanted = [], {}, {}, {}
+    errors, lock, ids, wanted = list(quest_errors), {}, {}, {}
     for mod in pack["mods"]:
         slug, src = mod["slug"], mod.get("source", "modrinth")
         try:
-            meta, pid, deps = (curseforge if src == "curseforge" else modrinth)(mod, mc, loader)
+            if src == "curseforge":
+                meta, pid, deps = curseforge(mod, mc, loader, prev_locks.get(slug))
+            else:
+                meta, pid, deps = modrinth(mod, mc, loader)
         except Exception as e:  # report every bad mod, not just the first
             errors.append(f"{slug}: {e}")
             continue
@@ -140,7 +192,7 @@ def main():
     index = 'hash-format = "sha256"\n'
     for p in files:
         rel = p.relative_to(out).as_posix()
-        meta = "\nmetafile = true" if rel.endswith(".pw.toml") else ""
+        meta = "\nmetafile = true" if rel.startswith("mods/") and rel.endswith(".pw.toml") else ""
         index += f'\n[[files]]\nfile = {toml_str(rel)}\nhash = "{hashlib.sha256(p.read_bytes()).hexdigest()}"{meta}\n'
     (out / "index.toml").write_text(index)
     versions = f'minecraft = "{mc}"\n' + (f'neoforge = "{neo}"\n' if neo else "")
