@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.21.0",
+  "version": "0.22.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -940,8 +940,10 @@
       "slug": "ars-elemancy",
       "side": "both",
       "category": "magic",
-      "why": "Ars Elemancy: elemental spec for Ars Nouveau, adds depth to the magic chapter",
-      "chapter": "arcane-studies"
+      "why": "Ars Elemancy: elemental spec for Ars Nouveau, adds depth to the magic chapter (CurseForge: Modrinth stops at 1.17, Ars 'n Spells needs 1.18.3+)",
+      "chapter": "arcane-studies",
+      "source": "curseforge",
+      "cf_id": 1153666
     },
     {
       "slug": "ends-delight",
@@ -1196,6 +1198,41 @@
       "category": "world",
       "why": "28 Create-themed ruins and outposts with kinetic parts in the loot, giving Brass Age something to explore for",
       "chapter": "brass-age"
+    },
+    {
+      "slug": "arsdelight",
+      "side": "both",
+      "category": "magic",
+      "why": "Ars x Farmer's Delight: 49 foods from Source berries and Ars ingredients, some with spell effects; ties the kitchen to the magic chapter",
+      "chapter": "arcane-studies"
+    },
+    {
+      "slug": "ars-n-spells",
+      "side": "both",
+      "category": "magic",
+      "why": "Ars Nouveau x Iron's Spells bridge: shared mana and spell power so the two spell systems in Arcane Studies feed each other instead of competing",
+      "chapter": "arcane-studies"
+    },
+    {
+      "slug": "ars-controle",
+      "side": "both",
+      "category": "magic",
+      "why": "Ars Nouveau addon: remote spell turrets, warp scrolls for item logistics and controlled rituals; a late Arcane Studies goal",
+      "chapter": "arcane-studies"
+    },
+    {
+      "slug": "ars-unification",
+      "side": "both",
+      "category": "magic",
+      "why": "Lets Ars crush/imbue recipes use other mods' ores, so Ars ore doubling works with Create, IE and Mekanism metals",
+      "chapter": "arcane-studies"
+    },
+    {
+      "slug": "ars-polymorphia",
+      "side": "both",
+      "category": "magic",
+      "why": "Polymorph support in Ars storage lecterns; fixes recipe conflicts when crafting from the Ars item network",
+      "chapter": "arcane-studies"
     }
   ]
 }

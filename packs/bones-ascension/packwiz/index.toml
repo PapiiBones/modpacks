@@ -9,6 +9,10 @@ file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/arcane_studies.snbt"
+hash = "bf30198c6fd9071fcbc34e07d3b11e6c3bfc218c0182f26f060f85eca5eaac01"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
 hash = "c6c7ce81412c0ff75ba8efee984a8a2ee0b54ca64a56f0d327f01fad905a8693"
 
@@ -26,7 +30,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4c5b5ca25079cc53cbbaa1b50139dfcfc14894e17f2b2e33964e93c74e4cace2"
+hash = "a955dd98dfbcdb442e753e1dbe25bd336a13b7f8350429d051edbd6b0e3cace2"
 
 [[files]]
 file = "config/ftbultimine-server.snbt"
@@ -93,13 +97,23 @@ hash = "28aa609288559dbce58c75759576d91663dae8227b2021b9a967b0be90f66e0f"
 metafile = true
 
 [[files]]
+file = "mods/ars-controle.pw.toml"
+hash = "9a060fa86a9cd8398b206f0b6674035d1d43bad73a91026c0a597b117e88c7cb"
+metafile = true
+
+[[files]]
 file = "mods/ars-elemancy.pw.toml"
-hash = "f811b35efbbd3e435420011062af0f7494fba5cce38b2dba42c5a57a13b4b179"
+hash = "40d7d39ec6d7f580a837d0328aa5c312801f0f7a918ab5f0b1be2bdc38b0c500"
 metafile = true
 
 [[files]]
 file = "mods/ars-elemental.pw.toml"
 hash = "302576bb9586f42cc65e6d2138025b912b715a7fc77c96524ca3221e30c56753"
+metafile = true
+
+[[files]]
+file = "mods/ars-n-spells.pw.toml"
+hash = "aa3302dcfd446e589bf07d49c0b3424ee2e651175ddb41f70526b4138577275d"
 metafile = true
 
 [[files]]
@@ -110,6 +124,21 @@ metafile = true
 [[files]]
 file = "mods/ars-ocultas.pw.toml"
 hash = "3cc591b7f7be4e49d285f98d4fd618780713c1cbabc35443f31809a73a4ed51f"
+metafile = true
+
+[[files]]
+file = "mods/ars-polymorphia.pw.toml"
+hash = "a7b35abc83e5429dad8794ae862e4092de459feac1594e561d535dad61678b4b"
+metafile = true
+
+[[files]]
+file = "mods/ars-unification.pw.toml"
+hash = "4243f3a499f214859cab20493aa29d4521ed2077f78bb0a94ec1beab86aa53ed"
+metafile = true
+
+[[files]]
+file = "mods/arsdelight.pw.toml"
+hash = "59948e37b3ddf16932a0652243ce51dcabb0d948a6043921d4d1653b6b0dcc59"
 metafile = true
 
 [[files]]
@@ -389,7 +418,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-quests.pw.toml"
-hash = "906ed21d0e29c966babe6be3523abe5bbbbfd1dfbc0bf5809c96f3d041565a24"
+hash = "4bb70012ce038912268dc2196d668c06007ea35f6629642efa5c8c3445a2ee26"
 metafile = true
 
 [[files]]
@@ -709,7 +738,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "f93837de01784528121977a3ab3d84be8203de60ff24cb2667cc92160a4c12a1"
+hash = "98e64aa9219ab76e83a151473091dd9b0248c6d71c5d92a04e1f1b10e2becc25"
 metafile = true
 
 [[files]]
@@ -719,7 +748,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "66391185eaae328212c69812b5d35d45090d5ce8e38b9bb80043b9cc06dc1c19"
+hash = "1bce2275fcae5f5b544bdd917c688e81ef987d765359b7f6ebe5608da13bea9c"
 metafile = true
 
 [[files]]

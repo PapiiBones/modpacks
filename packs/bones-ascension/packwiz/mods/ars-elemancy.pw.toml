@@ -1,12 +1,12 @@
-name = "ars-elemancy"
-filename = "ars_elemancy-1.21.1-1.17.jar"
+name = "Ars Elemancy"
+filename = "ars_elemancy-1.21.1-1.18.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/mR4yp7HM/versions/LMOUcsOQ/ars_elemancy-1.21.1-1.17.jar"
-hash-format = "sha512"
-hash = "c271007a8c40e67b184f6f4fd8801e5d9cc070346a30d674f6c3cdefc48a9d8e5d3f9a4d3fc20e66fbce4e11d2e1072d13ec36c99d0db2fe71e35e661d493db8"
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "f7e01437c86fc74e2abb2ad93554dc20c30b214b"
 
-[update.modrinth]
-mod-id = "mR4yp7HM"
-version = "LMOUcsOQ"
+[update.curseforge]
+file-id = 8349780
+project-id = 1153666

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Boot the pack as a headless NeoForge dedicated server and report the result.
 
-Usage: python3 scripts/boot_test.py [pack-name] [--dir WORKDIR] [--timeout SECONDS]
+Usage: python3 scripts/boot_test.py [pack-name] [--dir WORKDIR] [--timeout SECONDS] [--boots N]
 
 Reads the committed packs/<name>/packwiz/ files (so it tests exactly what
 Prism ships), installs the pinned NeoForge server, downloads every mod whose
@@ -9,10 +9,11 @@ side is "server" or "both" (hash-checked), accepts the EULA, starts the server
 with a small pre-generated world and waits for "Done (". It then sends "stop".
 
 Exit code 0 = server reached "Done"; 1 = crash, timeout or download error.
-The last log lines, any crash report, and mod-loading errors are printed.
+With --boots N the server is started N times (fresh world each time) to catch
+intermittent crashes. The last log lines, any crash report, and mod-loading errors are printed.
 Needs Java 21 on PATH.
 """
-import argparse, hashlib, json, pathlib, re, subprocess, sys, time, tomllib, urllib.parse, urllib.request, zipfile
+import argparse, hashlib, json, pathlib, re, shutil, subprocess, sys, time, tomllib, urllib.parse, urllib.request, zipfile
 
 UA = {"User-Agent": "PapiiBones/modpacks boot_test"}
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -37,28 +38,40 @@ def mod_url(entry):
     return f"https://edge.forgecdn.net/files/{fid // 1000}/{fid % 1000}/{urllib.parse.quote(entry['filename'])}"
 
 
-def missing_quest_items(pack_dir, mods):
-    """Modded item ids used in quests/*.json that no server-side jar defines (lang key or item model)."""
-    ids = set()
+def missing_quest_ids(pack_dir, mods):
+    """Modded item, entity and advancement ids used in quests/*.json that no server-side jar defines.
+
+    Items: an item model or an item./block. lang key. Entities: an entity. lang key.
+    Advancements: a data/<ns>/advancement(s)/<path>.json file. minecraft: ids are skipped.
+    Returns a list of "kind id" strings.
+    """
+    used = {"item": set(), "entity": set(), "advancement": set()}
     for f in (pack_dir / "quests").glob("*.json"):
-        ids |= set(re.findall(r'"(?:item|icon)": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', f.read_text()))
-    ids = {i for i in ids if not i.startswith("minecraft:")}
-    if not ids:
+        t = f.read_text()
+        used["item"] |= set(re.findall(r'"(?:item|icon)": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', t))
+        used["entity"] |= set(re.findall(r'"kill": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', t))
+        used["advancement"] |= set(re.findall(r'"advancement": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', t))
+    used = {k: {i for i in v if not i.startswith("minecraft:")} for k, v in used.items()}
+    if not any(used.values()):
         return []
-    known = set()
+    known = {"item": set(), "entity": set(), "advancement": set()}
     for jar in mods.glob("*.jar"):
         with zipfile.ZipFile(jar) as z:
             for n in z.namelist():
                 if m := re.fullmatch(r"assets/([^/]+)/models/item/([^/]+)\.json", n):
-                    known.add(f"{m[1]}:{m[2]}")
+                    known["item"].add(f"{m[1]}:{m[2]}")
+                elif m := re.fullmatch(r"data/([^/]+)/advancements?/(.+)\.json", n):
+                    known["advancement"].add(f"{m[1]}:{m[2]}")
                 elif re.fullmatch(r"assets/[^/]+/lang/en_us\.json", n):
                     try:
                         for k in json.loads(z.read(n)):
                             if m := re.fullmatch(r"(?:item|block)\.([^.]+)\.([^.]+)", k):
-                                known.add(f"{m[1]}:{m[2]}")
+                                known["item"].add(f"{m[1]}:{m[2]}")
+                            elif m := re.fullmatch(r"entity\.([^.]+)\.([^.]+)", k):
+                                known["entity"].add(f"{m[1]}:{m[2]}")
                     except ValueError:
                         pass
-    return sorted(ids - known)
+    return sorted(f"{k} {i}" for k, v in used.items() for i in v - known[k])
 
 
 def main():
@@ -66,6 +79,7 @@ def main():
     ap.add_argument("pack", nargs="?", default="bones-ascension")
     ap.add_argument("--dir", default=None)
     ap.add_argument("--timeout", type=int, default=900)
+    ap.add_argument("--boots", type=int, default=1, help="boot N times with a fresh world each time")
     a = ap.parse_args()
 
     pack_dir = ROOT / "packs" / a.pack
@@ -80,7 +94,7 @@ def main():
         inst = work / "installer.jar"
         inst.write_bytes(fetch(f"https://maven.neoforged.net/releases/net/neoforged/neoforge/{nf}/neoforge-{nf}-installer.jar"))
         subprocess.run(["java", "-jar", str(inst), "--install-server", str(work)], check=True,
-                       stdout=subprocess.DEVNULL)
+                       stdout=subprocess.DEVNULL, cwd=work)  # cwd: keeps installer.jar.log out of the repo
 
     # 2. mods (server + both), hash-checked; stale jars removed
     want, errors = set(), []
@@ -109,8 +123,8 @@ def main():
         print("DOWNLOAD FAIL\n  " + "\n  ".join(errors))
         return 1
     print(f"{len(want)} server-side mods in {mods}")
-    if bad := missing_quest_items(pack_dir, mods):
-        print("QUEST ITEM FAIL (not defined by any server-side mod):\n  " + "\n  ".join(bad))
+    if bad := missing_quest_ids(pack_dir, mods):
+        print("QUEST ID FAIL (item/entity/advancement not defined by any server-side mod):\n  " + "\n  ".join(bad))
         return 1
 
     # 2b. overrides (config/, questbook): copy every non-mod index entry, as packwiz-installer would
@@ -133,10 +147,20 @@ def main():
     if not props.exists():
         props.write_text("online-mode=false\nspawn-protection=0\nmax-players=1\nview-distance=4\nsimulation-distance=4\n")
     (work / "user_jvm_args.txt").write_text(f"-Xms2G\n-Xmx{max(4, pack.get('recommended_ram_gb', 6) - 2)}G\n")
+    for n in range(1, a.boots + 1):
+        if a.boots > 1:
+            print(f"--- boot {n}/{a.boots} ---")
+            shutil.rmtree(work / "world", ignore_errors=True)
+        if rc := boot_once(work, a, pack):
+            return rc
+    return 0
+
+
+def boot_once(work, a, pack):
     for crash in (work / "crash-reports").glob("*.txt") if (work / "crash-reports").exists() else []:
         crash.unlink()
 
-    start = time.time()
+    start, secs = time.time(), 0
     proc = subprocess.Popen(["bash", "run.sh", "nogui"], cwd=work, stdin=subprocess.PIPE,
                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
     tail, done, notable = [], False, []
