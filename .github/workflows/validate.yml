@@ -11,3 +11,23 @@ jobs:
       - run: python3 scripts/export_packwiz.py
       - name: packwiz output is committed and current
         run: git diff --exit-code packs/
+  boot:
+    # Headless NeoForge dedicated-server boot of the committed packwiz mods.
+    # Catches missing hard deps that Modrinth metadata omits and client-only mods marked "both".
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: "21"}
+      - run: python3 scripts/boot_test.py bones-ascension --timeout 1200 --boots 2
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: server-logs
+          path: |
+            build/bones-ascension-server/logs/
+            build/bones-ascension-server/crash-reports/

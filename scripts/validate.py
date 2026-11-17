@@ -26,6 +26,12 @@ def check(path):
             errs.append(f"{slug}: bad source")
         if m.get("side") not in SIDES:
             errs.append(f"{slug}: bad side {m.get('side')}")
+        if "chapters" in pack and m.get("chapter") not in pack["chapters"]:
+            errs.append(f"{slug}: chapter {m.get('chapter')!r} not in pack chapters")
+        if "categories" in pack and m.get("category") not in pack["categories"]:
+            errs.append(f"{slug}: category {m.get('category')!r} not in pack categories")
+        if not m.get("why"):
+            errs.append(f"{slug}: missing why")
     return pack, errs
 
 bad = 0
