@@ -27,7 +27,7 @@ ftbquests/), then mirrors packs/<name>/overrides/ into packwiz/ so configs and
 the questbook ship as ordinary index entries. packwiz-installer writes them
 into the instance folder (.minecraft) on every launch.
 """
-import hashlib, json, pathlib, re, shutil, sys, urllib.parse, urllib.request
+import hashlib, json, pathlib, re, shutil, sys, urllib.error, urllib.parse, urllib.request
 
 import build_quests
 
@@ -35,10 +35,21 @@ UA = {"User-Agent": "PapiiBones/modpacks export_packwiz"}
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
-def get(url, raw=False):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-        data = r.read()
-    return data if raw else json.loads(data)
+def get(url, raw=False, tries=4):
+    """GET with retries: CI runners see connection resets and short reads from forgecdn/cfwidget."""
+    import http.client, time
+    for n in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                data = r.read()
+            return data if raw else json.loads(data)
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or n == tries - 1:
+                raise
+        except (urllib.error.URLError, http.client.IncompleteRead, ConnectionError, TimeoutError):
+            if n == tries - 1:
+                raise
+        time.sleep(2 ** n)
 
 
 def q(v):
@@ -120,12 +131,15 @@ def curseforge(mod, mc, loader, prev=None):
             "version": prev["filename"] + " (kept: newer than cfwidget's list)",
             "title": d.get("title"),
         }, None, []
-    jar = get(f"https://edge.forgecdn.net/files/{fid // 1000}/{fid % 1000}/{urllib.parse.quote(f['name'])}", raw=True)
+    if prev and prev["project-id"] == str(mod["cf_id"]) and int(prev["file-id"]) == fid:
+        h = prev["hash"]  # same file as the committed lock: no need to download it again
+    else:
+        h = hashlib.sha1(get(f"https://edge.forgecdn.net/files/{fid // 1000}/{fid % 1000}/{urllib.parse.quote(f['name'])}", raw=True)).hexdigest()
     meta = {
         "filename": f["name"],
         "url": None,
         "hash-format": "sha1",
-        "hash": hashlib.sha1(jar).hexdigest(),
+        "hash": h,
         "update": f"[update.curseforge]\nfile-id = {fid}\nproject-id = {mod['cf_id']}\n",
         "version": f["display"],
         "title": d.get("title"),
