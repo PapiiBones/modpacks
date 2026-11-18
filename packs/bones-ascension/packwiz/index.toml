@@ -10,7 +10,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arcane_studies.snbt"
-hash = "bf30198c6fd9071fcbc34e07d3b11e6c3bfc218c0182f26f060f85eca5eaac01"
+hash = "84ad1cea04ddc00a5aa47ab34518d8b41fb920a5276dd4a7d6a3361e81db3846"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
@@ -25,16 +25,24 @@ file = "config/ftbquests/quests/chapters/getting_started.snbt"
 hash = "13da4f4734a638f145a2a75766d9d94c8cb880d9e0f64734257535537122f474"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
+hash = "1b4c2d4605915095115b4f26c5e20035bfa1cd2d3e75621a181d23ba223edc09"
+
+[[files]]
 file = "config/ftbquests/quests/data.snbt"
 hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a955dd98dfbcdb442e753e1dbe25bd336a13b7f8350429d051edbd6b0e3cace2"
+hash = "228b0876710e701b4fe727e35cfc6e22963d1240b08693dadbb5527ad4bd37cb"
 
 [[files]]
 file = "config/ftbultimine-server.snbt"
 hash = "654f2e6ced26c731414407dfe1e664162f444b764761d943b8a4b5857404707b"
+
+[[files]]
+file = "kubejs/server_scripts/gates.js"
+hash = "ee69dad0f6ca80a01bd808b4ab97073d09e828df32c230c236f58dbdfb3c17a4"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -48,7 +56,7 @@ metafile = true
 
 [[files]]
 file = "mods/ae2.pw.toml"
-hash = "43ad00bc88ea5296c3633f2dbf94ce7602fc7dbb2fca0fbcb2581ea955b5c569"
+hash = "1354e0c290cd901c85cdefa479ca63c873d42422e69757f88d6c0c85e74e5ca3"
 metafile = true
 
 [[files]]
@@ -378,12 +386,17 @@ metafile = true
 
 [[files]]
 file = "mods/evolved-mekanism.pw.toml"
-hash = "398fc18ba41faaecb102ff697ab46772b1c6c7e4af9dbd35257dad734d27cbde"
+hash = "51e5792fad585e49e0954a654a9100fdfd1ef39c469f9df6653c82de2cce68ea"
 metafile = true
 
 [[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "78143ab9986aa326465847c2f55a12f53887dc914ed219e28cd8796d4f44c54a"
+metafile = true
+
+[[files]]
+file = "mods/extended-ae.pw.toml"
+hash = "ee1b234e389d4decb5a1ae568c55b047bb85d9882e81dce902cf6159f9143fed"
 metafile = true
 
 [[files]]
@@ -452,6 +465,11 @@ hash = "86c9a7a79f5cce56d58c42756850724712cbe18fe3f9d7eca0f46ff7e7106d51"
 metafile = true
 
 [[files]]
+file = "mods/glodium.pw.toml"
+hash = "bc1aa3825c0cd4caede9e004735b8807cd685fd56e2461095f46640610991596"
+metafile = true
+
+[[files]]
 file = "mods/gravestone-mod.pw.toml"
 hash = "41799ed6caff4daa9e8af871b7005036d5ca1c2c1f193e6d56cca36bb8d4be47"
 metafile = true
@@ -489,6 +507,11 @@ metafile = true
 [[files]]
 file = "mods/immersiveengineering.pw.toml"
 hash = "98e6950b418fd2b0714ea21a5a0b64e551f1bba01cddc992811889fd1ced9b89"
+metafile = true
+
+[[files]]
+file = "mods/immersivepetroleum.pw.toml"
+hash = "6369a274f827959e5aa62aa0b1d8bde9a211a4d9791862e25e96b0f1fbfb15dd"
 metafile = true
 
 [[files]]
@@ -567,8 +590,18 @@ hash = "4103be346b06632209f10ac2b284f3bbeb0d3433b7473c334fa8757303d61ff7"
 metafile = true
 
 [[files]]
+file = "mods/lodestonelib.pw.toml"
+hash = "1789c638c6c41b5fb91f5bfcd4e85c9ff93867b36afc9a354e8268ba9ea9dcff"
+metafile = true
+
+[[files]]
 file = "mods/lootr.pw.toml"
 hash = "e95b9412a29a8b368447384e72775977601793fe514126eb6421eacd79d8d0e9"
+metafile = true
+
+[[files]]
+file = "mods/malum.pw.toml"
+hash = "115557b78bc2a93f5919e6c0998cd2eb1a8786b9a7a509759f01463728829d71"
 metafile = true
 
 [[files]]
@@ -739,6 +772,11 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
 hash = "98e64aa9219ab76e83a151473091dd9b0248c6d71c5d92a04e1f1b10e2becc25"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage-create-integration.pw.toml"
+hash = "bd77bce16d3d13124e07264d9043ee1476e6394f7ea4c1df5528555449ab577b"
 metafile = true
 
 [[files]]

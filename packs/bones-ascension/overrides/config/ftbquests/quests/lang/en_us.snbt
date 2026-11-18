@@ -1,4 +1,6 @@
 {
+	chapter.15683034BF485D52.chapter_subtitle: ["Coke, steel, wires and oil. Power the grid that unlocks Mekanism."]
+	chapter.15683034BF485D52.title: "Industrial Revolution"
 	chapter.2D4F47188292042E.chapter_subtitle: ["Source, spirits and spellbooks: three schools of magic that feed each other."]
 	chapter.2D4F47188292042E.title: "Arcane Studies"
 	chapter.36DEB80074584C1D.chapter_subtitle: ["Survive the first nights, eat well, and find your way."]
@@ -8,14 +10,23 @@
 	chapter.64EDFDA5915A6970.chapter_subtitle: ["Rebuilt structures, loot that is yours alone, and the first real bosses."]
 	chapter.64EDFDA5915A6970.title: "Dungeon Delving"
 	file.0000000000000001.title: "Bones Ascension"
+	quest.013B8B7FEB8E4016.quest_desc: ["Soak planks in creosote to make treated wood for posts, windmills and scaffolding."]
+	quest.013B8B7FEB8E4016.title: "Creosote"
 	quest.01D649A8DA6DDA9B.quest_desc: ["Open 10 Lootr containers. Barrels, minecarts and pots count too."]
 	quest.01D649A8DA6DDA9B.title: "Seasoned Looter"
+	quest.04065116B8523840.quest_desc: ["Immersive Petroleum hides oil reservoirs underground. Use a Seismic Survey Tool to find one before you build."]
+	quest.04065116B8523840.title: "Black Gold"
+	quest.063D215D8050D9F9.quest_desc: ["Create Diesel Generators burns any #c:diesel fuel, Immersive Petroleum's included, for heavy rotation. Pipe it into Create or an alternator."]
+	quest.063D215D8050D9F9.title: "Diesel Power"
 	quest.064F22D95384DEA4.quest_desc: ["Put a summoned familiar into a Familiar Ring and wear it as a Curio."]
 	quest.064F22D95384DEA4.title: "Occult Familiar"
+	quest.078F8C0BAB30FA2A.quest_desc: ["Powah's Energizing Orb uses FE to craft energized steel and crystals for its generator tiers."]
+	quest.078F8C0BAB30FA2A.title: "Energizing Orb"
 	quest.0A8392A80E03741E.quest_desc: ["The Explorer's Compass points to any structure. With Terralith, YUNG's and When Dungeons Arise there are a lot to find."]
 	quest.0A8392A80E03741E.title: "Treasure Hunter"
 	quest.0DB614DA11ED1D81.quest_desc: ["Bind a Djinni into a Dimensional Storage Actuator: a magic alternative to AE2 for your first big storage."]
 	quest.0DB614DA11ED1D81.title: "Dimensional Storage"
+	quest.10F3C9DE6C944A67.title: "Huge Diesel Engine"
 	quest.1165B279E8392DFF.quest_desc: ["Ars 'n Spells: the Spell Loom transcribes Ars spells into scrolls Iron's books can carry, and back."]
 	quest.1165B279E8392DFF.title: "The Spell Loom"
 	quest.13B3DFAC31233332.quest_desc: ["Open a Lootr chest in any structure."]
@@ -33,12 +44,18 @@
 	quest.199BDEF8D81625A6.title: "Imbuement"
 	quest.232E4C603A20F70B.quest_desc: ["Iron's Spells 'n Spellbooks: scrolls from dungeon loot can be inscribed into a spell book here.", "Arcane Essence comes from disenchanting and from wizard loot."]
 	quest.232E4C603A20F70B.title: "Scribe's Desk"
+	quest.24BCE5257D532DEE.quest_desc: ["27 coke bricks make a 3x3x3 coke oven. It turns coal into coal coke and pays out creosote oil."]
+	quest.24BCE5257D532DEE.title: "Coke Oven"
+	quest.263675F44BCCC4BB.quest_desc: ["Steel opens the rest of this chapter: engineering blocks, wire, oil rigs and, at the end, Mekanism."]
+	quest.263675F44BCCC4BB.title: "Age of Steel"
 	quest.27A651FF14278718.quest_desc: ["Hold the &eUltimine&r key (default &e`&r) while chopping to fell a whole tree.", "It costs hunger per block, so keep food on you."]
 	quest.27A651FF14278718.title: "Punch a Tree"
 	quest.284A7C54333D8A84.quest_desc: ["Farmer's Delight knives harvest straw from grass and cut food into slices."]
 	quest.284A7C54333D8A84.title: "Flint Knife"
 	quest.2B60B38DB100D7C7.quest_desc: ["Terralith adds nearly 100 biomes. Nature's Compass finds any of them; pair it with the Explorer's Compass for structures."]
 	quest.2B60B38DB100D7C7.title: "Biome Hunter"
+	quest.2CB49D7A55E9B7B9.quest_desc: ["A pumpjack over a reservoir pumps crude oil. The Engineer's Manual has the layout."]
+	quest.2CB49D7A55E9B7B9.title: "Strike Oil"
 	quest.2DFAD8DF3FD04540.quest_desc: ["The Dead King rules the Catacombs. Bring healing and fire resistance."]
 	quest.2DFAD8DF3FD04540.title: "Long Live the King"
 	quest.2F924AB1960B693D.quest_desc: ["Arcane Core on the floor, Apparatus on top, Arcane Pedestals around it. Most Ars gear is made here."]
@@ -47,6 +64,8 @@
 	quest.3315B74B38DAD001.title: "Iron Will"
 	quest.35E26FD350C30461.quest_desc: ["Three schools of magic live in this pack:", "", "&dArs Nouveau&r (top row): build your own spells from glyphs, powered by Source.", "&5Occultism&r (bottom row): bind spirits to do your work.", "&9Iron's Spells&r (right): the spellbooks and inks you met in Dungeon Delving.", "", "Ars 'n Spells links Ars and Iron's so mana and spell power carry across."]
 	quest.35E26FD350C30461.title: "The Arcane Path"
+	quest.35EA389E7B30DDD2.quest_desc: ["The distillation tower splits crude into diesel, gasoline and lubricant. Bitumen and paraffin are by-products."]
+	quest.35EA389E7B30DDD2.title: "Refined"
 	quest.35F291C8F7A8D6EA.quest_desc: ["The last spellbook upgrade: every glyph tier and the biggest mana pool."]
 	quest.35F291C8F7A8D6EA.title: "Archmage"
 	quest.3846695E749D80C9.quest_desc: ["Numismatics adds coins, a bank and vendors. Sell your factory output to other players."]
@@ -58,18 +77,26 @@
 	quest.3ADDB2ACF145F215.title: "Two Schools, One Mind"
 	quest.3BF500A946B5288F.quest_desc: ["Brass funnels and tunnels split and filter belts. A smart chute is a filtered hopper."]
 	quest.3BF500A946B5288F.title: "Brass Logistics"
+	quest.3E6374510CE1F83D.quest_desc: ["Another 27 bricks, blast bricks this time. Iron plus coal coke becomes steel."]
+	quest.3E6374510CE1F83D.title: "Blast Furnace"
 	quest.41741BA9051794A4.quest_desc: ["Find Iron's Catacombs, home of the Dead King."]
 	quest.41741BA9051794A4.title: "The Catacombs"
 	quest.42939F244DDE64FD.quest_desc: ["Copper + zinc, mixed with heat. Brass gates logistics, trains and the next chapters."]
 	quest.42939F244DDE64FD.title: "The Brass Age"
 	quest.4375047C0D6297DD.quest_desc: ["The mechanical press makes plates, the base of most Create Additions and New Age parts."]
 	quest.4375047C0D6297DD.title: "Under Pressure"
+	quest.45C5EC22BADF7CA0.quest_desc: ["The Spirit Altar infuses items with the spirits you collect. Runewood is your first spirit wood."]
+	quest.45C5EC22BADF7CA0.title: "Spirit Infusion"
 	quest.4697383B6AA0F56F.quest_desc: ["Bind a familiar with a Familiar Script. It buffs your spells while summoned."]
 	quest.4697383B6AA0F56F.title: "Ars Familiar"
 	quest.4898ADC8AE7CBDB9.quest_desc: ["Iron nuggets (or zinc) plus andesite. This is the backbone of every Create machine.", "Press &eW&r while hovering a Create item for its Ponder scene."]
 	quest.4898ADC8AE7CBDB9.title: "Andesite Alloy"
 	quest.4A87416997A20687.quest_desc: ["Sophisticated Backpacks take upgrades: pickup, magnet, feeding, crafting. Upgrade the backpack itself with gold, diamond and netherite later."]
 	quest.4A87416997A20687.title: "Pack Mule"
+	quest.4A96EEF953E52531.quest_desc: ["A windmill or watermill turns a kinetic dynamo. That is free FE for your LV grid."]
+	quest.4A96EEF953E52531.title: "Wind and Water"
+	quest.4D0C1E8B929DCCD9.quest_desc: ["A thermoelectric generator between lava and ice. Hands-off power once it is set up."]
+	quest.4D0C1E8B929DCCD9.title: "Hot and Cold"
 	quest.4E9E439ACFA86238.quest_desc: ["A Comforts sleeping bag skips the night without moving your spawn point."]
 	quest.4E9E439ACFA86238.title: "Camping Out"
 	quest.4EFEA816F2CE6D73.quest_desc: ["Fluid tanks + blaze burners + steam engines: the strongest Create power. Diesel generators come later."]
@@ -78,10 +105,18 @@
 	quest.53B609683AE8FDE7.title: "Spiritfire"
 	quest.53E9E536F4B419E4.quest_desc: ["A jetpack that runs on compressed air, like a Create backtank. Fill it by placing it next to rotation, then fly."]
 	quest.53E9E536F4B419E4.title: "Rocket Man"
+	quest.542ED1B2A56A8C8E.quest_desc: ["Soul-stained steel and hallowed gold make Malum's best gear: a dark path next to Occultism."]
+	quest.542ED1B2A56A8C8E.title: "Soul-Stained Steel"
+	quest.54BB5CE86C0FF5CC.quest_desc: ["Malum: a crude scythe tears spirits out of the mobs you kill. Read the Encyclopedia Arcana to start."]
+	quest.54BB5CE86C0FF5CC.title: "Soul Hunting"
 	quest.57E14A66D8E2256D.quest_desc: ["Some chests are &cMimics&r. Kill one for a guaranteed Artifact."]
 	quest.57E14A66D8E2256D.title: "That Chest Has Teeth"
+	quest.5824A4E58E354D51.quest_desc: ["Hammer steel ingots into plates by hand, or let a Metal Press or Create press do it in bulk. Mekanism's Metallurgic Infuser needs them."]
+	quest.5824A4E58E354D51.title: "Pressed Steel"
 	quest.590B44088A9F0B10.quest_desc: ["Crushing wheels turn one raw ore into crushed ore plus bonus nuggets. Wash it with an encased fan over water."]
 	quest.590B44088A9F0B10.title: "Ore Doubling"
+	quest.590FF0E72CEC7802.quest_desc: ["Light and heavy engineering blocks make up the crusher, metal press, arc furnace and excavator."]
+	quest.590FF0E72CEC7802.title: "Engineering Blocks"
 	quest.5A30D49502985CD5.quest_desc: ["Starbuncles carry items between chests for you. Bind them with a Dominion Wand."]
 	quest.5A30D49502985CD5.title: "Little Helpers"
 	quest.5ABAEAB9AEA1E77E.quest_desc: ["Ink, paper and a focus make a scroll of your choice. Higher inks give higher spell levels."]
@@ -92,6 +127,8 @@
 	quest.60520DD9C1F7AE75.title: "Into the Nether"
 	quest.607B4A0B945A215D.quest_desc: ["A sequenced assembly: press, deploy cogs, deploy nuggets, deploy again. Build a small line on a belt."]
 	quest.607B4A0B945A215D.title: "Precision Engineering"
+	quest.608BA71763E02CA1.quest_desc: ["Create: New Age generates power with magnets, generator coils and carbon brushes. It scales better than an alternator."]
+	quest.608BA71763E02CA1.title: "Magnets and Coils"
 	quest.6096F7A9FA78B441.title: "Shiny!"
 	quest.652C6B54FD9400EC.quest_desc: ["When you die, a gravestone keeps your items. Find it with the death waypoint on your minimap."]
 	quest.652C6B54FD9400EC.title: "Death Insurance"
@@ -101,12 +138,16 @@
 	quest.665EC9196C375F94.title: "Warp Logistics"
 	quest.66F97C7BE479262D.quest_desc: ["Mixer + basin + heat makes alloys. Next stop: brass."]
 	quest.66F97C7BE479262D.title: "Mix It Up"
+	quest.6878CB3388365818.quest_desc: ["In this pack the Metallurgic Infuser takes steel plates instead of iron ingots, so Mekanism starts after the steel age.", "Infusing makes more steel, and steel casings unlock every other Mekanism machine."]
+	quest.6878CB3388365818.title: "Gate to Mekanism"
 	quest.69071F3CCD3370DB.quest_desc: ["White Chalk draws the ritual pentacle; the Golden Ritual Bowl is its centre. Check the Dictionary of Spirits for each pattern."]
 	quest.69071F3CCD3370DB.title: "Chalk and Bowls"
 	quest.69D37BDB1E0C5297.quest_desc: ["A giant armoured knight sleeps in an underground arena. Hit it from behind after it swings its axe."]
 	quest.69D37BDB1E0C5297.title: "The Ferrous Wroughtnaut"
 	quest.6AE4722E6BF2D844.quest_desc: ["A Torchmaster Mega Torch stops hostile spawns in a large radius. Your base will thank you."]
 	quest.6AE4722E6BF2D844.title: "Lights Out for Mobs"
+	quest.6AE5DD1D9997F6B4.quest_desc: ["Immersive Engineering builds big multiblocks. Lay out the blocks, then hit the centre with the Engineer's Hammer.", "The Engineer's Manual shows every structure, layer by layer."]
+	quest.6AE5DD1D9997F6B4.title: "Immersive Engineering"
 	quest.6B2C7BC16554E10C.quest_desc: ["Packagers wrap items in parcels, stock links share a network and the stock ticker orders from it. Create's own storage network, years before AE2."]
 	quest.6B2C7BC16554E10C.title: "The Factory Floor"
 	quest.6BB1D3A9F2EAC612.quest_desc: ["The chapter boss. The Night Lich haunts a tower in snowy biomes; its Soul Stars lead to the other Bosses of Mass Destruction.", "", "Beat it and you are ready for the Arcane Studies and the deeper bosses of the Ascension."]
@@ -129,10 +170,14 @@
 	quest.71141BFD7698F41E.title: "Bind a Foliot"
 	quest.7340B4676347B9E4.quest_desc: ["Activate waystones in villages to teleport between them. Craft your own for home."]
 	quest.7340B4676347B9E4.title: "Waypoints"
+	quest.73659E6F89753352.quest_desc: ["Create Crafts & Additions links Create to FE: alternators make power from rotation, electric motors make rotation from power."]
+	quest.73659E6F89753352.title: "Rotation to FE"
 	quest.7416EE2CDA6B6189.quest_desc: ["Sophisticated Storage barrels and chests upgrade in place. Functional Storage drawers hold one item type in bulk."]
 	quest.7416EE2CDA6B6189.title: "Somewhere to Put It"
 	quest.7470789CEC3E682D.quest_desc: ["Create Enchantment Industry drains XP into a fluid and pours it into enchantments. Use a deployer to kill mobs into a drain for automatic XP."]
 	quest.7470789CEC3E682D.title: "Liquid Experience"
+	quest.74DA6172315E24C0.quest_desc: ["Copper wire coils, LV connectors and a capacitor: your first power network. Mind the transfer limits."]
+	quest.74DA6172315E24C0.title: "Live Wire"
 	quest.7558886BF4182863.quest_desc: ["Water wheels give steady rotation. Watch the stress units with the goggles."]
 	quest.7558886BF4182863.title: "Free Power"
 	quest.79028A715CCA311C.title: "Gears and Shafts"
@@ -145,6 +190,7 @@
 	quest.7C8C580E830B908C.title: "Welcome to Bones Ascension"
 	quest.7CB0AB62B05403BE.quest_desc: ["Place it on a campfire or stove. Meals give long-lasting buffs; check AppleSkin's bar to see how much they restore."]
 	quest.7CB0AB62B05403BE.title: "Home Cooking"
+	quest.7CF912AAF74EDD8B.title: "Burn It All"
 	quest.7FC6813F5D196354.quest_desc: ["Catch a blaze in an empty blaze burner. Feed it coal for heat, or blaze cakes for super-heating."]
 	quest.7FC6813F5D196354.title: "Captive Blaze"
 	task.03265A706FD7A8C3.title: "Got it"

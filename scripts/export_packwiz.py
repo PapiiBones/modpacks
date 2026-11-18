@@ -16,6 +16,12 @@ Sources:
 
 It also fails if a Modrinth mod's required dependency is not in the pack.
 
+--drift (opt-in, slow): for every Modrinth mod, look up the CurseForge project
+with the same slug and warn when CurseForge has a build for this Minecraft
+version and loader that is more than DRIFT_DAYS newer. Modrinth and CurseForge
+copies can drift by months (ars-elemancy 1.17 vs 1.18.3 broke a boot); the fix
+is to switch that mod to "source": "curseforge" with its cf_id.
+
 Overrides: it first runs build_quests.py (quests/*.json -> overrides/config/
 ftbquests/), then mirrors packs/<name>/overrides/ into packwiz/ so configs and
 the questbook ship as ordinary index entries. packwiz-installer writes them
@@ -72,6 +78,7 @@ def modrinth(mod, mc, loader):
         "hash": f["hashes"]["sha512"],
         "update": f'[update.modrinth]\nmod-id = {toml_str(v["project_id"])}\nversion = {toml_str(v["id"])}\n',
         "version": v["version_number"],
+        "date": v["date_published"][:10],
     }
     deps = [d["project_id"] for d in v["dependencies"] if d["dependency_type"] == "required" and d.get("project_id")]
     return meta, v["project_id"], deps
@@ -126,8 +133,32 @@ def curseforge(mod, mc, loader, prev=None):
     return meta, None, []
 
 
+DRIFT_DAYS = 30
+
+
+def drift(mod, meta, mc, loader):
+    """Warning text if CurseForge has a much newer build than the Modrinth lock, else None."""
+    import datetime
+    try:
+        d = get(f"https://api.cfwidget.com/minecraft/mc-mods/{mod['slug']}")
+    except Exception:
+        return None  # no CurseForge project under that slug
+    lname = {"neoforge": "NeoForge", "forge": "Forge", "fabric": "Fabric", "quilt": "Quilt"}[loader]
+    fs = [f for f in d.get("files", []) if mc in f["versions"] and lname in f["versions"] and f["type"] == "release"]
+    if not fs:
+        return None
+    f = max(fs, key=lambda f: f["uploaded_at"])
+    cf, mr = datetime.date.fromisoformat(f["uploaded_at"][:10]), datetime.date.fromisoformat(meta["date"])
+    if (cf - mr).days > DRIFT_DAYS:
+        return (f"{mod['slug']}: CurseForge has {f['display']} ({cf}), Modrinth lock is {meta['version']} ({mr}); "
+                f"consider \"source\": \"curseforge\", \"cf_id\": {d.get('id')}")
+    return None
+
+
 def main():
-    name = sys.argv[1] if len(sys.argv) > 1 else "bones-ascension"
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    check_drift = "--drift" in sys.argv
+    name = args[0] if args else "bones-ascension"
     pack_dir = ROOT / "packs" / name
     pack = json.loads((pack_dir / "pack.json").read_text())
     mc, loader = pack["minecraft"], pack["loader"]
@@ -200,6 +231,12 @@ def main():
         f'name = {toml_str(pack["name"])}\nauthor = "PapiiBones"\nversion = {toml_str(pack["version"])}\n'
         f'pack-format = "packwiz:1.1.0"\n\n[index]\nfile = "index.toml"\nhash-format = "sha256"\n'
         f'hash = "{hashlib.sha256((out / "index.toml").read_bytes()).hexdigest()}"\n\n[versions]\n{versions}')
+
+    if check_drift:
+        for mod in pack["mods"]:
+            if mod.get("source", "modrinth") == "modrinth" and mod["slug"] in lock:
+                if w := drift(mod, lock[mod["slug"]], mc, loader):
+                    print(f"DRIFT {w}")
 
     print(f"\n{len(lock)} mods locked, minecraft {mc}" + (f", neoforge {neo}" if neo else ""))
     for e in errors:

@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.22.0",
+  "version": "0.23.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1233,6 +1233,48 @@
       "category": "magic",
       "why": "Polymorph support in Ars storage lecterns; fixes recipe conflicts when crafting from the Ars item network",
       "chapter": "arcane-studies"
+    },
+    {
+      "slug": "immersivepetroleum",
+      "side": "both",
+      "category": "tech",
+      "why": "IE pumpjacks and distillation towers turn crude oil into diesel; feeds Create Diesel Generators and gives the Industrial Revolution chapter its oil step",
+      "chapter": "industrial-revolution"
+    },
+    {
+      "slug": "glodium",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Extended AE",
+      "chapter": "core"
+    },
+    {
+      "slug": "extended-ae",
+      "side": "both",
+      "category": "tech",
+      "why": "Extended pattern providers, assembler matrix and wireless connectors; the late-game step of the Digital Storage chapter",
+      "chapter": "digital-storage"
+    },
+    {
+      "slug": "lodestonelib",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Malum (rendering, particles)",
+      "chapter": "core"
+    },
+    {
+      "slug": "malum",
+      "side": "both",
+      "category": "magic",
+      "why": "Soul magic: spirit hunting, the spirit altar and the Soulwood; a dark side path next to Occultism in Arcane Studies",
+      "chapter": "arcane-studies"
+    },
+    {
+      "slug": "sophisticated-storage-create-integration",
+      "side": "both",
+      "category": "tech",
+      "why": "Sophisticated chests and barrels work on Create contraptions and with Create's logistics",
+      "chapter": "brass-age"
     }
   ]
 }

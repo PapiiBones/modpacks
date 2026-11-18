@@ -83,6 +83,16 @@
      "icon": "ars_nouveau:archmage_spell_book",
      "desc": ["Cast a spell across both systems. You have mastered every school in Bones Ascension."],
      "tasks": [{"advancement": "ars_n_spells:first_cross_cast"}],
-     "rewards": [{"item": "minecraft:nether_star"}, {"levels": 30}]}
+     "rewards": [{"item": "minecraft:nether_star"}, {"levels": 30}]},
+
+    {"key": "soul-hunt", "title": "Soul Hunting", "optional": true, "x": 2, "y": 6, "deps": ["spiritfire"],
+     "desc": ["Malum: a crude scythe tears spirits out of the mobs you kill. Read the Encyclopedia Arcana to start."],
+     "tasks": [{"item": "malum:crude_scythe"}, {"item": "malum:encyclopedia_arcana"}], "rewards": [{"xp": 100}]},
+    {"key": "spirit-altar", "title": "Spirit Infusion", "optional": true, "x": 4, "y": 6, "deps": ["soul-hunt"],
+     "desc": ["The Spirit Altar infuses items with the spirits you collect. Runewood is your first spirit wood."],
+     "tasks": [{"item": "malum:spirit_altar"}, {"item": "malum:arcane_spirit", "count": 16}], "rewards": [{"item": "malum:spirit_jar", "count": 2}]},
+    {"key": "soul-steel", "title": "Soul-Stained Steel", "optional": true, "x": 6, "y": 6, "deps": ["spirit-altar"],
+     "desc": ["Soul-stained steel and hallowed gold make Malum's best gear: a dark path next to Occultism."],
+     "tasks": [{"item": "malum:soul_stained_steel_ingot", "count": 8}, {"item": "malum:hallowed_gold_ingot", "count": 4}], "rewards": [{"levels": 10}]}
   ]
 }

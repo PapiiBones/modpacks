@@ -653,5 +653,111 @@
 			x: 16.0d
 			y: 1.0d
 		}
+		{
+			dependencies: ["53B609683AE8FDE7"]
+			id: "54BB5CE86C0FF5CC"
+			optional: true
+			rewards: [
+				{
+					id: "604268A79B7AE4DC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "2E5FA388512385DA"
+					item: {
+						count: 1
+						id: "malum:crude_scythe"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "2FAD587F99E6C946"
+					item: {
+						count: 1
+						id: "malum:encyclopedia_arcana"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["54BB5CE86C0FF5CC"]
+			id: "45C5EC22BADF7CA0"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "40227D6C55212463"
+					item: {
+						count: 1
+						id: "malum:spirit_jar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "138E7E254C12897D"
+					item: {
+						count: 1
+						id: "malum:spirit_altar"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7AEFAC95DB59ABB4"
+					item: {
+						count: 1
+						id: "malum:arcane_spirit"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["45C5EC22BADF7CA0"]
+			id: "542ED1B2A56A8C8E"
+			optional: true
+			rewards: [
+				{
+					id: "567739EE7C42F98A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "34D37BF138131E7B"
+					item: {
+						count: 1
+						id: "malum:soul_stained_steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "117CE08A7B5339CB"
+					item: {
+						count: 1
+						id: "malum:hallowed_gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
 	]
 }
