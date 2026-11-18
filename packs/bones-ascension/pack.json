@@ -148,7 +148,9 @@
       "side": "both",
       "category": "tech",
       "why": "Automation machines and mob farming",
-      "chapter": "industrial-revolution"
+      "chapter": "industrial-revolution",
+      "source": "curseforge",
+      "cf_id": 266515
     },
     {
       "slug": "ars-nouveau",
@@ -815,7 +817,9 @@
       "side": "both",
       "category": "storage",
       "why": "Compact drawers that fit AE2 and Create logistics chapters",
-      "chapter": "getting-started"
+      "chapter": "getting-started",
+      "source": "curseforge",
+      "cf_id": 556861
     },
     {
       "slug": "advancedae",
@@ -1120,7 +1124,9 @@
       "side": "both",
       "category": "tech",
       "why": "Breed resource bees and centrifuge their combs; a second, playful renewable-resource branch",
-      "chapter": "industrial-revolution"
+      "chapter": "industrial-revolution",
+      "source": "curseforge",
+      "cf_id": 377897
     },
     {
       "slug": "pipez",
@@ -1169,7 +1175,9 @@
       "side": "both",
       "category": "tech",
       "why": "Modular Meka-weapons (Meka-Bow, Meka-Tana) to match the MekaSuit; late Mekanism reward tier",
-      "chapter": "mekanism"
+      "chapter": "mekanism",
+      "source": "curseforge",
+      "cf_id": 929829
     },
     {
       "slug": "emi-ores",
@@ -1197,7 +1205,9 @@
       "side": "both",
       "category": "world",
       "why": "28 Create-themed ruins and outposts with kinetic parts in the loot, giving Brass Age something to explore for",
-      "chapter": "brass-age"
+      "chapter": "brass-age",
+      "source": "curseforge",
+      "cf_id": 1010066
     },
     {
       "slug": "arsdelight",
@@ -1211,7 +1221,9 @@
       "side": "both",
       "category": "magic",
       "why": "Ars Nouveau x Iron's Spells bridge: shared mana and spell power so the two spell systems in Arcane Studies feed each other instead of competing",
-      "chapter": "arcane-studies"
+      "chapter": "arcane-studies",
+      "source": "curseforge",
+      "cf_id": 1447914
     },
     {
       "slug": "ars-controle",

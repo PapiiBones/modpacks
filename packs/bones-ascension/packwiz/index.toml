@@ -121,7 +121,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-n-spells.pw.toml"
-hash = "aa3302dcfd446e589bf07d49c0b3424ee2e651175ddb41f70526b4138577275d"
+hash = "81ac4d2f64a810969d53199e529680d09fd7642c7f24cafef565eb292ed23dec"
 metafile = true
 
 [[files]]
@@ -321,7 +321,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-structures-arise.pw.toml"
-hash = "b01a3fadc1b16b4bcbbdf82e3fb3580c6f149bb54bea56ad16633528b1329212"
+hash = "e6f7983ccf4d20d1bc5c136f9aa6c37dbaf13f1948713de8b98b8dea7db04c80"
 metafile = true
 
 [[files]]
@@ -456,7 +456,7 @@ metafile = true
 
 [[files]]
 file = "mods/functional-storage.pw.toml"
-hash = "8b111841c67ad17cb74ab55f5c7a116a7ffdb85ac14171b6dc71bc89a2f24cdc"
+hash = "e5d6f1bddb2b1aa970c6fde36acb1a0ea23164105b0559288f1e40a17429e978"
 metafile = true
 
 [[files]]
@@ -516,7 +516,7 @@ metafile = true
 
 [[files]]
 file = "mods/industrial-foregoing.pw.toml"
-hash = "11f5bc354068ea7eaf6d210238939cc31dd97e1a84981e05c263b74553d5a849"
+hash = "d1e1b150453dddd22e88ae09318c70b8aae49ec29752d622e7e590dd4235ddfc"
 metafile = true
 
 [[files]]
@@ -621,7 +621,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism-weapons.pw.toml"
-hash = "5fa58255b3ea3f17068d28ed9731608dea6ff580dc659e7635a2e0e1c5cefbcb"
+hash = "f6044a35fb42f852dc1d28169c63f9a6e9836531e5f3214b914ce5109558e165"
 metafile = true
 
 [[files]]
@@ -721,7 +721,7 @@ metafile = true
 
 [[files]]
 file = "mods/productivebees.pw.toml"
-hash = "5ec5d6c602096db17e4321493b6095c59ddbda9a4d0a703aa270f4d56d7db1ff"
+hash = "43f878f938210d8f0a3206d7f8cbaec99f1439178e8823835a2328c950287dfb"
 metafile = true
 
 [[files]]

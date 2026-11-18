@@ -190,13 +190,31 @@ def boot_once(work, a, pack):
             print(f"  quests: {l}")
         if notable:
             print(f"  ({len(notable)} ERROR/Exception lines logged; see {work}/logs/latest.log)")
-        return 0
+        return kubejs_check(work)
     print(f"BOOT FAIL  {a.pack} {pack['version']} (exit {proc.returncode})")
     print("--- notable lines ---\n" + "\n".join(notable[:40]))
     print("--- last lines ---\n" + "\n".join(tail))
     for crash in sorted((work / "crash-reports").glob("*.txt")) if (work / "crash-reports").exists() else []:
         print(f"--- {crash.name} ---\n" + "\n".join(crash.read_text().splitlines()[:60]))
     return 1
+
+
+def kubejs_check(work):
+    """Fail if our KubeJS server scripts errored or any recipe they add failed to build."""
+    log = work / "logs" / "kubejs" / "server.log"
+    if not log.exists():
+        return 0
+    bad = 0
+    for line in log.read_text(errors="replace").splitlines():
+        m = re.search(r"Loaded \d+/\d+ KubeJS server scripts .* with (\d+) errors", line)
+        r = re.search(r"Added \d+ recipes, removed \d+ recipes.* with (\d+) failed recipes", line)
+        if m or r:
+            print(f"  kubejs: {line.split('] ', 2)[-1]}")
+            bad += int((m or r).group(1))
+    if bad:
+        print(f"KUBEJS FAIL: {bad} script errors or failed recipes; see {log}")
+        return 1
+    return 0
 
 
 if __name__ == "__main__":
