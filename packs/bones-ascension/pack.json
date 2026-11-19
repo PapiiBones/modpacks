@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.23.0",
+  "version": "0.24.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -166,7 +166,9 @@
       "why": "Elemental schools, focuses and Siren familiar for Ars Nouveau (chapter 4); required by Ars Elemancy",
       "source": "curseforge",
       "cf_id": 561470,
-      "chapter": "arcane-studies"
+      "chapter": "arcane-studies",
+      "pin": 9057244,
+      "pin_reason": "0.7.11.2 (2026-11-19) bundles Sauce Library 0.0.72, which loads a client class on dedicated servers and crashes the boot. Unpin when a fixed build ships."
     },
     {
       "slug": "irons-spells-n-spellbooks",
@@ -1287,6 +1289,29 @@
       "category": "tech",
       "why": "Sophisticated chests and barrels work on Create contraptions and with Create's logistics",
       "chapter": "brass-age"
+    },
+    {
+      "slug": "the-twilight-forest",
+      "side": "both",
+      "category": "world",
+      "why": "The classic progression dimension: Naga, Lich, Hydra and Ur-Ghast in order, each fight unlocking the next biome. A second dungeon ladder after the overworld structures",
+      "chapter": "dungeon-delving",
+      "source": "curseforge",
+      "cf_id": 227639
+    },
+    {
+      "slug": "clumps",
+      "side": "both",
+      "category": "performance",
+      "why": "Merges XP orbs into one entity; mob farms, Hostile Neural Networks and Mystical Agriculture spam orbs",
+      "chapter": "core"
+    },
+    {
+      "slug": "fastworkbench",
+      "side": "both",
+      "category": "performance",
+      "why": "Caches the last crafting table recipe; shift-crafting stacks no longer lags (uses Placebo, already in the pack)",
+      "chapter": "core"
     }
   ]
 }

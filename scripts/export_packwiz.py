@@ -16,6 +16,10 @@ Sources:
 
 It also fails if a Modrinth mod's required dependency is not in the pack.
 
+Pinning: "pin" in a pack.json mod entry locks it to one build instead of the
+newest (Modrinth: version_number; CurseForge: file id). Use it when an update
+breaks the boot test, and say why in "pin_reason".
+
 --drift (opt-in, slow): for every Modrinth mod, look up the CurseForge project
 with the same slug and warn when CurseForge has a build for this Minecraft
 version and loader that is more than DRIFT_DAYS newer. Modrinth and CurseForge
@@ -80,6 +84,10 @@ def modrinth(mod, mc, loader):
              f"?loaders={q([loader])}&game_versions={q([mc])}")
     if not vs:
         raise LookupError(f"no {loader} {mc} build on Modrinth")
+    if pin := mod.get("pin"):
+        vs = [v for v in vs if v["version_number"] == str(pin)]
+        if not vs:
+            raise LookupError(f"pinned version {pin} not found on Modrinth")
     v = pick(vs)
     f = next((f for f in v["files"] if f["primary"]), v["files"][0])
     meta = {
@@ -114,6 +122,11 @@ def curseforge(mod, mc, loader, prev=None):
     fs = [f for f in d["files"] if mc in f["versions"] and lname in f["versions"]]
     if not fs:
         raise LookupError(f"no {lname} {mc} build on CurseForge")
+    if pin := mod.get("pin"):
+        fs = [f for f in fs if f["id"] == int(pin)]
+        if not fs:
+            raise LookupError(f"pinned file id {pin} not found on CurseForge")
+        prev = prev if prev and int(prev["file-id"]) == int(pin) else None
     rel = [f for f in fs if f["type"] == "release"] or fs
     f = max(rel, key=lambda f: f["uploaded_at"])
     fid = f["id"]
