@@ -7,14 +7,14 @@ Goal: an FTB-style questbook that walks players from a wooden pickaxe to endgame
 | 1. Getting Started | Survive, cook, map | Farmer's Delight, Xaero's, Waystones | Backpack, first waystone |
 | 2. Brass Age | Kinetics, first automation | Create, Enchantment Industry | Brass, XP automation |
 | 3. Dungeon Delving | Structures and bosses | Yung's, Iron's Spells, Terralith | Spellbooks, rare loot |
-| 4. Arcane Studies | Spell crafting | Ars Nouveau, Botania | Glyphs, mana automation |
+| 4. Arcane Studies | Spell crafting | Ars Nouveau, Occultism | Glyphs, rituals, spirit automation |
 | 5. Industrial Revolution | Power and processing | Immersive Engineering, Create Additions, Powah | Electricity, ore multiplication |
 | 6. Digital Storage | Item network | Applied Energistics 2, Sophisticated Storage | Autocrafting |
 | 7. Mekanism | Late-game machines | Mekanism + Generators | Fission, fusion, upgraded tools |
 | 8. Ascension | Endgame capstone | Everything | Final boss quest and rewards |
 
 ## Design rules
-- Every chapter ends in a reward that unlocks the next, and quests point at recipes in JEI.
+- Every chapter ends in a reward that unlocks the next, and quests point at recipes in EMI.
 - Teams (FTB Teams) share quest progress; chunk claims via FTB Chunks.
 - Datapack/KubeJS recipe gating is a later step (e.g. require Create brass before AE2 certus).
 
@@ -25,11 +25,8 @@ Goal: an FTB-style questbook that walks players from a wooden pickaxe to endgame
 - Add shaders / resource packs (e.g. Faithful) if wanted.
 - Add a versions lockfile (script idea below).
 
-## Changelog 0.5.0 (daily review)
-- Verified on Modrinth for NeoForge 1.21.1: `create-new-age` (7 builds), `create-ore-excavation` (9), `create-ender-transmission` (2); all added in the Create block to fill the gap between chapters 2 and 5.
-- Also checked: `emi` (13 builds), `mekanism-additions` (21), `embeddium` (8). Not added: embeddium conflicts with sodium; EMI vs JEI is still an open decision.
-- Note: `ferritecore` returned no Modrinth project; the manifest uses `ferrite-core`, which resolves.
-- Next ideas: wire Create New Age + Ore Excavation into chapter 2/5 quests; pick JEI or EMI; build `scripts/lock.py`; add a CI workflow running validate.py.
+## Changelog 0.5.0
+- Added `create-new-age`, `create-ore-excavation`, `create-central-kitchen`, `merequester`, `applied-energistics-2-wireless-terminals` (see `docs/ideas-2026-10-31.md`).
 
 ## Changelog 0.4.0 (daily review)
 - Verified every Modrinth slug for NeoForge 1.21.1 via the API: all 70 Modrinth-sourced mods resolve; the other 8 (Botania + 7 FTB) are CurseForge-only.

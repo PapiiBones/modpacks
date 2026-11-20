@@ -1,10 +1,11 @@
 {
   "name": "Bones Ascension",
-  "version": "0.5.0",
+  "version": "0.10.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
-  "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Botania, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
+  "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
   "loader": "neoforge",
+  "loader_version": "21.1.265",
   "recommended_ram_gb": 8,
   "mods": [
     {
@@ -116,11 +117,10 @@
       "why": "Spell schools, bosses and spellbooks"
     },
     {
-      "slug": "botania",
+      "slug": "occultism",
       "side": "both",
       "category": "magic",
-      "why": "Flower-powered magic and automation",
-      "source": "curseforge"
+      "why": "Ritual and spirit magic with automation via summoned familiars; replaces Botania, which has no 1.21.1 release"
     },
     {
       "slug": "sophisticated-backpacks",
@@ -223,48 +223,54 @@
       "side": "both",
       "category": "progression",
       "why": "Questbook driving the whole progression",
-      "source": "curseforge"
+      "source": "curseforge",
+      "cf_id": 289412
     },
     {
       "slug": "ftb-teams",
       "side": "both",
       "category": "progression",
       "why": "Teams and shared progress",
-      "source": "curseforge"
+      "source": "curseforge",
+      "cf_id": 404468
     },
     {
       "slug": "ftb-chunks",
       "side": "both",
       "category": "progression",
       "why": "Chunk claiming and loading",
-      "source": "curseforge"
+      "source": "curseforge",
+      "cf_id": 314906
     },
     {
       "slug": "ftb-library",
       "side": "both",
       "category": "progression",
       "why": "Required by FTB mods",
-      "source": "curseforge"
+      "source": "curseforge",
+      "cf_id": 404465
     },
     {
       "slug": "ftb-essentials",
       "side": "both",
       "category": "progression",
       "why": "Homes, warps, kits",
-      "source": "curseforge"
+      "source": "curseforge",
+      "cf_id": 410811
     },
     {
       "slug": "ftb-ranks",
       "side": "both",
       "category": "progression",
       "why": "Ranks and permissions",
-      "source": "curseforge"
+      "source": "curseforge",
+      "cf_id": 314905
     },
     {
-      "slug": "jei",
+      "slug": "emi",
       "side": "both",
       "category": "ui",
-      "why": "Recipe and item browser"
+      "why": "Recipe viewer with search, recipe tree and favourites; loads JEI plugins"
     },
     {
       "slug": "jade",
@@ -379,7 +385,8 @@
       "side": "both",
       "category": "progression",
       "why": "Ties FTB Chunks/Teams to other mods",
-      "source": "curseforge"
+      "source": "curseforge",
+      "cf_id": 889915
     },
     {
       "slug": "kubejs",
@@ -392,24 +399,6 @@
       "side": "both",
       "category": "tech",
       "why": "Create-style enchanting and XP automation"
-    },
-    {
-      "slug": "create-new-age",
-      "side": "both",
-      "category": "tech",
-      "why": "Bridges Brass Age and Industrial Revolution with generators and electrical grids"
-    },
-    {
-      "slug": "create-ore-excavation",
-      "side": "both",
-      "category": "tech",
-      "why": "Ore veins to excavate: gives Create a mining loop"
-    },
-    {
-      "slug": "create-ender-transmission",
-      "side": "both",
-      "category": "tech",
-      "why": "Wireless item/fluid logistics for Create factories"
     },
     {
       "slug": "supplementaries",
@@ -445,7 +434,7 @@
       "slug": "patchouli",
       "side": "both",
       "category": "library",
-      "why": "In-game guidebooks for Ars Nouveau, Botania and Immersive Engineering"
+      "why": "In-game guidebooks for Ars Nouveau and Immersive Engineering"
     },
     {
       "slug": "titanium",
@@ -500,6 +489,144 @@
       "side": "client",
       "category": "ui",
       "why": "Readable advancement screen"
+    },
+    {
+      "slug": "create-new-age",
+      "side": "both",
+      "category": "tech",
+      "why": "Create-style electricity and generators; bridges Brass Age to Industrial Revolution"
+    },
+    {
+      "slug": "create-ore-excavation",
+      "side": "both",
+      "category": "tech",
+      "why": "Ore veins you excavate with drills; gives Create a mining loop"
+    },
+    {
+      "slug": "create-central-kitchen",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Farmer's Delight x Create automation"
+    },
+    {
+      "slug": "merequester",
+      "side": "both",
+      "category": "tech",
+      "why": "AE2 requester for inter-network autocrafting requests"
+    },
+    {
+      "slug": "applied-energistics-2-wireless-terminals",
+      "side": "both",
+      "category": "tech",
+      "why": "Wireless AE2 terminals, a chapter 6 reward"
+    },
+    {
+      "slug": "polymorph",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Resolves recipe conflicts between Create, Mekanism, IE and others"
+    },
+    {
+      "slug": "numismatics",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Create coin economy; spend dungeon loot on unlocks"
+    },
+    {
+      "slug": "create-ender-transmission",
+      "side": "both",
+      "category": "tech",
+      "why": "Wireless Create logistics links for late-game bases"
+    },
+    {
+      "slug": "paxi",
+      "side": "both",
+      "category": "progression",
+      "why": "Ship datapacks and resource packs with the pack for questbook and recipe gating"
+    },
+    {
+      "slug": "cc-tweaked",
+      "side": "both",
+      "category": "tech",
+      "why": "Programmable computers and turtles for the Programming chapter"
+    },
+    {
+      "slug": "guideme",
+      "side": "both",
+      "category": "library",
+      "why": "In-game guides; required by AE2 and Powah"
+    },
+    {
+      "slug": "create-dragons-plus",
+      "side": "both",
+      "category": "library",
+      "why": "Required by Create: Enchantment Industry and Central Kitchen"
+    },
+    {
+      "slug": "libipn",
+      "side": "client",
+      "category": "library",
+      "why": "Required by Inventory Profiles Next"
+    },
+    {
+      "slug": "better-advanced-tooltips",
+      "side": "both",
+      "category": "library",
+      "why": "Required by KubeJS"
+    },
+    {
+      "slug": "rhino",
+      "side": "both",
+      "category": "library",
+      "why": "JavaScript engine required by KubeJS"
+    },
+    {
+      "slug": "modonomicon",
+      "side": "both",
+      "category": "library",
+      "why": "Guidebook library required by Occultism"
+    },
+    {
+      "slug": "smartbrainlib",
+      "side": "both",
+      "category": "library",
+      "why": "Mob AI library required by Occultism"
+    },
+    {
+      "slug": "lithostitched",
+      "side": "both",
+      "category": "library",
+      "why": "Worldgen library required by Terralith and Tectonic"
+    },
+    {
+      "slug": "create-connected",
+      "side": "both",
+      "category": "create",
+      "why": "Connected Create: brass/andesite casing connectivity, extra gearboxes and sequenced gearshift chains for compact factories"
+    },
+    {
+      "slug": "comforts",
+      "side": "both",
+      "category": "exploration",
+      "why": "Sleeping bags and hammocks so long expeditions can skip the night away from base"
+    },
+    {
+      "slug": "ars-additions",
+      "side": "both",
+      "category": "magic",
+      "why": "More Ars Nouveau glyphs and gear for the magic chapter"
+    },
+    {
+      "slug": "create-diesel-generators",
+      "side": "both",
+      "category": "tech",
+      "why": "Diesel and oil-fuelled generators: a fuel-based step in the Power Grid chapter before Mekanism"
+    },
+    {
+      "slug": "sound-physics-remastered",
+      "side": "client",
+      "category": "qol",
+      "why": "Reverb and occlusion in caves and dungeons for atmosphere"
     }
   ]
 }
