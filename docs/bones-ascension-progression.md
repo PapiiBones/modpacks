@@ -19,8 +19,8 @@ Goal: an FTB-style questbook that walks players from a wooden pickaxe to endgame
 - Datapack/KubeJS recipe gating is a later step (e.g. require Create brass before AE2 certus).
 
 ## TODO
-- Write the actual quest files (needs FTB Quests running to author in-game).
-- Add default configs (`config/`), options, and key bindings.
+- Quest files: chapters 1-3 done (0.20.0-0.21.0, `packs/bones-ascension/quests/`). Next: Arcane Studies, then Industrial Revolution.
+- Default configs: `overrides/config/` exists (FTB Ultimine done). Still to do: Almost Unified priorities, Create/Mekanism power balance, key bindings.
 - Verify FTB set + Botania on CurseForge for 1.21.1 (not on Modrinth); everything else is verified, see below.
 - Add shaders / resource packs (e.g. Faithful) if wanted.
 - Add a versions lockfile (script idea below).
