@@ -69,6 +69,10 @@
      "rewards": [{"item": "mekanism:module_base", "count": 4}]},
     {"key": "appmek", "title": "Chemicals in AE2", "x": 10, "y": 0, "deps": ["crystal"], "optional": true,
      "desc": ["Applied Mekanistics stores gases, slurries and infuse types in your ME network, so the ore line can autocraft."],
-     "tasks": [{"item": "appmek:chemical_storage_cell_1k"}], "rewards": [{"xp": 100}]}
+     "tasks": [{"item": "appmek:chemical_storage_cell_1k"}], "rewards": [{"xp": 100}]},
+    {"key": "gadget", "title": "Laser Mining", "x": 2, "y": -4, "deps": ["tools"], "optional": true,
+     "desc": ["The Mining Gadget is a powered laser that mines a 3x3 or bigger area. It charges in any Mekanism energy cube.", "Install size, range, silk touch and void-junk upgrades at the Modification Table."],
+     "tasks": [{"item": "mininggadgets:mininggadget"}, {"item": "mininggadgets:modificationtable"}],
+     "rewards": [{"item": "mininggadgets:upgrade_size_1"}]}
   ]
 }

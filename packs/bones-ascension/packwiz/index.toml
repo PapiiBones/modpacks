@@ -17,12 +17,16 @@ file = "config/ftbquests/quests/chapters/brass_age.snbt"
 hash = "c6c7ce81412c0ff75ba8efee984a8a2ee0b54ca64a56f0d327f01fad905a8693"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/digital_storage.snbt"
+hash = "0113b8b432f6ed09d700a8f98d991cbf7412631ff9b4e08e71e9fc806dabd53a"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "9d740fda44ad1395c6a7ba5f6c5ac620cf8c4fbf8238f6d6688e0e29b7e3b35c"
+hash = "ec710e166a0f2fe00353348869980cb741cbb6ec4fc0d19ca5d07501e002da06"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "13da4f4734a638f145a2a75766d9d94c8cb880d9e0f64734257535537122f474"
+hash = "56d6cd86b0dc84d9c32fd377e597d75e7ed4901ac45df578333f0e41c3b054c0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
@@ -30,7 +34,7 @@ hash = "1b4c2d4605915095115b4f26c5e20035bfa1cd2d3e75621a181d23ba223edc09"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "e216810bb89d6892c8678ff495e30c71969276064a7a43846fdac2ae3a1f83b4"
+hash = "784175dc811a2333e28f448f80c64fe559ed79b5b26b80521c2ce5dfff1d8117"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -38,7 +42,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "61fdb92193d9303c0c6fbcb6b18fcad6e64bb25b65a028bb81995ac1ef538fef"
+hash = "a9cabb5cce3ac8e0bc52070f81b0cb801efe4e197234478b2944f20542dcdb3a"
 
 [[files]]
 file = "config/ftbultimine-server.snbt"
@@ -200,7 +204,7 @@ metafile = true
 
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
-hash = "5fa2417faae0faae38fa35b9d3b97e39d0bb53867eaef1b2fdd808373d260a05"
+hash = "cb6cb7b3f30a6e31d238d745ad99d15dfce1e0ff8f178b556d94fc389220b636"
 metafile = true
 
 [[files]]
@@ -231,6 +235,11 @@ metafile = true
 [[files]]
 file = "mods/controlling.pw.toml"
 hash = "ee4caf9a75a418b842e4a181a8e0a6d8c8d21314297fde7de7189e446ffd690b"
+metafile = true
+
+[[files]]
+file = "mods/cooking-for-blockheads.pw.toml"
+hash = "f1a0a516a22c7aab31777ce2b8cd6d7f26496a74ba659003b732a11a5276c2c5"
 metafile = true
 
 [[files]]
@@ -360,7 +369,7 @@ metafile = true
 
 [[files]]
 file = "mods/discerning-the-eldritch.pw.toml"
-hash = "a8b8f32c4935ad90981705c6f7a49c6c152060195737248151ad62f15b83142e"
+hash = "3e6034fb08acefbe5471b79c99afc8304ac016606094f5f0b954836c359423e6"
 metafile = true
 
 [[files]]
@@ -495,12 +504,12 @@ metafile = true
 
 [[files]]
 file = "mods/hostile-neural-networks.pw.toml"
-hash = "1651ba74a04920a13f557007e611125243a65e3b023ebef0505fdaa66ede738e"
+hash = "a52e8c848e17793736cb644f6d056b7d62332ee23b744a6db18d346712871f3c"
 metafile = true
 
 [[files]]
 file = "mods/hypertube.pw.toml"
-hash = "3df0d7168ebcd6af844899917268f43fbe9ad20be3f321cd3378f15920156ea5"
+hash = "3b2d2f53562a8625d7ed470c970340380df4aad99631c3e5268864c160a1d992"
 metafile = true
 
 [[files]]
@@ -645,7 +654,12 @@ metafile = true
 
 [[files]]
 file = "mods/merequester.pw.toml"
-hash = "c8086d552424a567c1793dc8ca74169d91828ba7037b4a5a17baa687463b3051"
+hash = "46230020a7cc6c813e903aef1d99ce5c70c336d62d94e8edabdbc43c7549c787"
+metafile = true
+
+[[files]]
+file = "mods/mining-gadgets.pw.toml"
+hash = "47aa4cfbb76b7b16df89294aef68153cda1f4f9fc7f41e2816d2865215c88b81"
 metafile = true
 
 [[files]]
@@ -681,6 +695,11 @@ metafile = true
 [[files]]
 file = "mods/natures-compass.pw.toml"
 hash = "97f043c9f83f99709aade614cd02c71b23ffefb4dec032ee303e4d7df8f5d7e5"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "8ff4393134974697c169f4f92b56d6c6af80e547195cdb57498c045f9e33c288"
 metafile = true
 
 [[files]]

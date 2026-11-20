@@ -447,5 +447,52 @@
 			x: 0.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["7CB0AB62B05403BE"]
+			id: "159E216DB493BEAE"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "0140F961DF3CDA87"
+					item: {
+						count: 1
+						id: "cookingforblockheads:counter"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "176574D19DB0E391"
+					item: {
+						count: 1
+						id: "cookingforblockheads:cooking_table"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "6D27766C88A2762D"
+					item: {
+						count: 1
+						id: "cookingforblockheads:fridge"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "640B298160A2E912"
+					item: {
+						count: 1
+						id: "cookingforblockheads:sink"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
 	]
 }

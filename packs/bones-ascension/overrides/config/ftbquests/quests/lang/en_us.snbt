@@ -7,6 +7,8 @@
 	chapter.36DEB80074584C1D.title: "Getting Started"
 	chapter.50C3B19AE6E5D28F.chapter_subtitle: ["Ore multiplication, factories, a digital miner, then fission and antimatter."]
 	chapter.50C3B19AE6E5D28F.title: "Mekanism"
+	chapter.532B1D2627B2E401.chapter_subtitle: ["Meteorites, processors, an ME network, then autocrafting and a quantum computer."]
+	chapter.532B1D2627B2E401.title: "Digital Storage"
 	chapter.5CB87A0EB47738F6.chapter_subtitle: ["Kinetics, contraptions and your first factory."]
 	chapter.5CB87A0EB47738F6.title: "Brass Age"
 	chapter.64EDFDA5915A6970.chapter_subtitle: ["Rebuilt structures, loot that is yours alone, and the first real bosses."]
@@ -26,10 +28,14 @@
 	quest.078F8C0BAB30FA2A.title: "Energizing Orb"
 	quest.0A8392A80E03741E.quest_desc: ["The Explorer's Compass points to any structure. With Terralith, YUNG's and When Dungeons Arise there are a lot to find."]
 	quest.0A8392A80E03741E.title: "Treasure Hunter"
+	quest.0B92EBA6DDB589CF.quest_desc: ["Under the swamp lies a maze. Its heart holds the Minoshroom and its axe.", "Its meef stroganoff cures the swamp's hunger curse."]
+	quest.0B92EBA6DDB589CF.title: "The Labyrinth"
 	quest.0DB614DA11ED1D81.quest_desc: ["Bind a Djinni into a Dimensional Storage Actuator: a magic alternative to AE2 for your first big storage."]
 	quest.0DB614DA11ED1D81.title: "Dimensional Storage"
 	quest.0EE1B815670A6A41.quest_desc: ["Dissolve ore with sulfuric acid, wash the slurry in a Chemical Washer and crystallize it: five ingots per ore, the top of the line.", "Optional, but your ore will thank you."]
 	quest.0EE1B815670A6A41.title: "5x: Crystallizer"
+	quest.108D153EE5D7E167.quest_desc: ["Advanced AE's Reaction Chamber mixes items and fluids with power. It makes quantum alloy and the quantum processor."]
+	quest.108D153EE5D7E167.title: "Reaction Chamber"
 	quest.10F3C9DE6C944A67.title: "Huge Diesel Engine"
 	quest.1165B279E8392DFF.quest_desc: ["Ars 'n Spells: the Spell Loom transcribes Ars spells into scrolls Iron's books can carry, and back."]
 	quest.1165B279E8392DFF.title: "The Spell Loom"
@@ -37,9 +43,13 @@
 	quest.13B3DFAC31233332.title: "Finders Keepers"
 	quest.13E00C2EEA5C623F.quest_desc: ["Applied Mekanistics stores gases, slurries and infuse types in your ME network, so the ore line can autocraft."]
 	quest.13E00C2EEA5C623F.title: "Chemicals in AE2"
+	quest.14512FA042260696.quest_desc: ["A Wireless Access Point plus the Universal Terminal gives you the network anywhere in range.", "The universal terminal combines crafting, pattern and requester terminals in one item."]
+	quest.14512FA042260696.title: "Go Wireless"
 	quest.145A7A7F1BACFB04.title: "First Spellbook"
 	quest.14CCE3B29D5417F8.quest_desc: ["A powered mining tool with vein mining and a hoe, shears and axe built in. The jetpack runs on hydrogen from the separator."]
 	quest.14CCE3B29D5417F8.title: "Atomic Disassembler"
+	quest.159E216DB493BEAE.quest_desc: ["Cooking for Blockheads turns a room into one big recipe book. Place a Cooking Table next to counters, a fridge, a sink and an oven.", "The table shows every Farmer's Delight meal you can make from what the kitchen holds, and crafts it in one click."]
+	quest.159E216DB493BEAE.title: "A Proper Kitchen"
 	quest.1683383CCC6C9835.quest_desc: ["Upgrade your book on the Apparatus. More glyph slots, more mana."]
 	quest.1683383CCC6C9835.title: "Mage's Spell Book"
 	quest.16C72941D25D815E.quest_desc: ["Summon the &cWilden Chimera&r with a Wilden Tribute ritual and defeat it. It drops what the Archmage book needs."]
@@ -50,6 +60,8 @@
 	quest.19025F24EA904D6B.title: "Spell Turrets"
 	quest.199BDEF8D81625A6.quest_desc: ["Place an Imbuement Chamber and turn amethyst into &dSource Gems&r."]
 	quest.199BDEF8D81625A6.title: "Imbuement"
+	quest.1D33CE1E16324C2C.quest_desc: ["Flawless budding quartz grows certus forever. Growth accelerators speed it up a lot."]
+	quest.1D33CE1E16324C2C.title: "Certus Farm"
 	quest.224C93D92F146C5F.quest_desc: ["A multiblock turbine turns steam into a lot of power. Pair it with the fission reactor's heated coolant or a boiler."]
 	quest.224C93D92F146C5F.title: "Industrial Turbine"
 	quest.232E4C603A20F70B.quest_desc: ["Iron's Spells 'n Spellbooks: scrolls from dungeon loot can be inscribed into a spell book here.", "Arcane Essence comes from disenchanting and from wizard loot."]
@@ -60,22 +72,34 @@
 	quest.24BCE5257D532DEE.title: "Coke Oven"
 	quest.24C1F21362F23B69.quest_desc: ["A filtered quarry: pick the ores, set the radius, pipe the output away.", "In this pack its recipe also needs an AE2 Logic Processor, so build an Inscriber first."]
 	quest.24C1F21362F23B69.title: "Digital Miner"
+	quest.24EC16AA3257C277.quest_desc: ["The Mining Gadget is a powered laser that mines a 3x3 or bigger area. It charges in any Mekanism energy cube.", "Install size, range, silk touch and void-junk upgrades at the Modification Table."]
+	quest.24EC16AA3257C277.title: "Laser Mining"
 	quest.263675F44BCCC4BB.quest_desc: ["Steel opens the rest of this chapter: engineering blocks, wire, oil rigs and, at the end, Mekanism."]
 	quest.263675F44BCCC4BB.title: "Age of Steel"
 	quest.27A651FF14278718.quest_desc: ["Hold the &eUltimine&r key (default &e`&r) while chopping to fell a whole tree.", "It costs hunger per block, so keep food on you."]
 	quest.27A651FF14278718.title: "Punch a Tree"
+	quest.28207C8944CEBD67.quest_desc: ["The Hydra lifts the Dark Forest's blindness. Its Goblin Stronghold hides six ghostly knights.", "Beat them to open the Dark Tower. Their knightmetal makes tough armour."]
+	quest.28207C8944CEBD67.title: "The Knight Phantoms"
 	quest.284A7C54333D8A84.quest_desc: ["Farmer's Delight knives harvest straw from grass and cut food into slices."]
 	quest.284A7C54333D8A84.title: "Flint Knife"
+	quest.293D0238E359C98F.quest_desc: ["With the Ur-Ghast and the Alpha Yeti down, climb the Aurora Palace on the Glacier."]
+	quest.293D0238E359C98F.title: "The Snow Queen"
 	quest.29B19A525BFAABD7.quest_desc: ["Heat, wind, solar and gas-burning generators. Burning ethylene or hydrogen in a gas generator powers the early factory line."]
 	quest.29B19A525BFAABD7.title: "Mekanism Generators"
 	quest.2B60B38DB100D7C7.quest_desc: ["Terralith adds nearly 100 biomes. Nature's Compass finds any of them; pair it with the Explorer's Compass for structures."]
 	quest.2B60B38DB100D7C7.title: "Biome Hunter"
+	quest.2BD9B64699FB6275.quest_desc: ["Climb the Lich Tower and break the Twilight Lich's shields. It drops a scepter and unlocks the swamp and snowy forest.", "Not the same Lich as the one from Bosses of Mass Destruction."]
+	quest.2BD9B64699FB6275.title: "The Twilight Lich"
+	quest.2C8184DB859D9815.quest_desc: ["The ME Requester keeps a set amount of any item crafted. Set it to 64 steel plates and forget about plates."]
+	quest.2C8184DB859D9815.title: "Keep It Stocked"
 	quest.2CB49D7A55E9B7B9.quest_desc: ["A pumpjack over a reservoir pumps crude oil. The Engineer's Manual has the layout."]
 	quest.2CB49D7A55E9B7B9.title: "Strike Oil"
 	quest.2DFAD8DF3FD04540.quest_desc: ["The Dead King rules the Catacombs. Bring healing and fire resistance."]
 	quest.2DFAD8DF3FD04540.title: "Long Live the King"
 	quest.2F924AB1960B693D.quest_desc: ["Arcane Core on the floor, Apparatus on top, Arcane Pedestals around it. Most Ars gear is made here."]
 	quest.2F924AB1960B693D.title: "Enchanting Apparatus"
+	quest.3166A48D6D1B68B5.quest_desc: ["Hostile Neural Networks trains data models on the mobs you kill, then simulates them for loot.", "Put a blank data model in a Deep Learner, then run it in a Simulation Chamber and a Loot Fabricator."]
+	quest.3166A48D6D1B68B5.title: "Simulated Mobs"
 	quest.3265BFBA5A298FBA.quest_desc: ["The Supercritical Phase Shifter turns polonium into antimatter. It needs a huge power draw, so this is where the reactor pays off.", "Antimatter pellets craft the MekaSuit's best modules and feed the Ascension finale."]
 	quest.3265BFBA5A298FBA.title: "Antimatter"
 	quest.3315B74B38DAD001.quest_desc: ["Iron is the start of everything: Create, backpacks, and your first real tools."]
@@ -91,14 +115,24 @@
 	quest.3962AD38DD307681.title: "Stone Age"
 	quest.3971CFB51F90011A.quest_desc: ["Trial Chambers sit deep underground. Beat the spawners to earn trial keys, and take down a Breeze."]
 	quest.3971CFB51F90011A.title: "Trial by Breeze"
+	quest.39728E59A3304D90.quest_desc: ["The controller powers the network and gives it 32 channels per face. Feed it FE through an Energy Acceptor.", "Smart cables show how many channels each line carries."]
+	quest.39728E59A3304D90.title: "ME Controller"
+	quest.3A3C22F07D6549DA.quest_desc: ["One screen for every item on the network, with a crafting grid that pulls from storage."]
+	quest.3A3C22F07D6549DA.title: "Crafting Terminal"
 	quest.3ADDB2ACF145F215.quest_desc: ["Cast a spell across both systems. You have mastered every school in Bones Ascension."]
 	quest.3ADDB2ACF145F215.title: "Two Schools, One Mind"
 	quest.3BF500A946B5288F.quest_desc: ["Brass funnels and tunnels split and filter belts. A smart chute is a filtered hopper."]
 	quest.3BF500A946B5288F.title: "Brass Logistics"
+	quest.3DC65C6F6BBD660B.quest_desc: ["At the top of the Dark Tower, carminite reactors guard a giant ghast. Find the tower keys on the way up.", "Its trophy finishes the main Twilight ladder in this book."]
+	quest.3DC65C6F6BBD660B.title: "The Ur-Ghast"
 	quest.3E6374510CE1F83D.quest_desc: ["Another 27 bricks, blast bricks this time. Iron plus coal coke becomes steel."]
 	quest.3E6374510CE1F83D.title: "Blast Furnace"
+	quest.3FF02F2842C6C224.quest_desc: ["The quantum computer is a crafting CPU multiblock with huge storage and multi-threading.", "It is the chapter capstone: one machine that crafts any pattern on the network, many at a time."]
+	quest.3FF02F2842C6C224.title: "Quantum Computer"
 	quest.41741BA9051794A4.quest_desc: ["Find Iron's Catacombs, home of the Dead King."]
 	quest.41741BA9051794A4.title: "The Catacombs"
+	quest.422F6E480871A26F.quest_desc: ["Print a circuit and a silicon plate, then press them together with redstone.", "Logic (gold), calculation (certus) and engineering (diamond) processors build everything else.", "Mekanism's Digital Miner also needs a logic processor."]
+	quest.422F6E480871A26F.title: "Three Processors"
 	quest.42939F244DDE64FD.quest_desc: ["Copper + zinc, mixed with heat. Brass gates logistics, trains and the next chapters."]
 	quest.42939F244DDE64FD.title: "The Brass Age"
 	quest.4375047C0D6297DD.quest_desc: ["The mechanical press makes plates, the base of most Create Additions and New Age parts."]
@@ -115,6 +149,10 @@
 	quest.4898ADC8AE7CBDB9.title: "Andesite Alloy"
 	quest.4A44A18A5718E571.quest_desc: ["The Enrichment Chamber turns one ore into two dusts. It is also how you make enriched redstone, carbon and diamond for alloys."]
 	quest.4A44A18A5718E571.title: "2x: Enrichment"
+	quest.4A67C413161EF76D.quest_desc: ["Extended pattern providers hold 36 patterns. The Assembler Matrix is a multiblock that replaces a wall of molecular assemblers."]
+	quest.4A67C413161EF76D.title: "Extended AE"
+	quest.4A6EC07F3B3D9F83.quest_desc: ["Build a crafting CPU (crafting units plus storage), encode patterns, and put them in a pattern provider next to a molecular assembler.", "Pattern providers can also push into machines: Create mixers, Mekanism factories, the IE blast furnace."]
+	quest.4A6EC07F3B3D9F83.title: "Autocrafting"
 	quest.4A87416997A20687.quest_desc: ["Sophisticated Backpacks take upgrades: pickup, magnet, feeding, crafting. Upgrade the backpack itself with gold, diamond and netherite later."]
 	quest.4A87416997A20687.title: "Pack Mule"
 	quest.4A96EEF953E52531.quest_desc: ["A windmill or watermill turns a kinetic dynamo. That is free FE for your LV grid."]
@@ -127,16 +165,22 @@
 	quest.4E9E439ACFA86238.title: "Camping Out"
 	quest.4EFEA816F2CE6D73.quest_desc: ["Fluid tanks + blaze burners + steam engines: the strongest Create power. Diesel generators come later."]
 	quest.4EFEA816F2CE6D73.title: "Full Steam"
+	quest.52EACE2202F14534.quest_desc: ["Applied Energistics starts with a meteorite. Craft a Meteorite Compass from certus quartz and follow it.", "Every meteorite holds one of the four inscriber presses in its core. Look for the mysterious cube."]
+	quest.52EACE2202F14534.title: "Fallen Star"
 	quest.53B609683AE8FDE7.quest_desc: ["Burn Demon's Dream (datura) to light Spiritfire, then throw a diamond into it for a Spirit Attuned Gem."]
 	quest.53B609683AE8FDE7.title: "Spiritfire"
 	quest.53E9E536F4B419E4.quest_desc: ["A jetpack that runs on compressed air, like a Create backtank. Fill it by placing it next to rotation, then fly."]
 	quest.53E9E536F4B419E4.title: "Rocket Man"
 	quest.542ED1B2A56A8C8E.quest_desc: ["Soul-stained steel and hallowed gold make Malum's best gear: a dark path next to Occultism."]
 	quest.542ED1B2A56A8C8E.title: "Soul-Stained Steel"
+	quest.545A197B10E8E0BC.quest_desc: ["The Lich also opens the Snowy Forest. The Alpha Yeti waits in its cave; its fur makes arctic armour."]
+	quest.545A197B10E8E0BC.title: "The Alpha Yeti"
 	quest.54BB5CE86C0FF5CC.quest_desc: ["Malum: a crude scythe tears spirits out of the mobs you kill. Read the Encyclopedia Arcana to start."]
 	quest.54BB5CE86C0FF5CC.title: "Soul Hunting"
 	quest.5777ACBD2309984C.quest_desc: ["The Purification Chamber burns oxygen to make three clumps per ore. Clumps go Crusher, then Enrichment Chamber.", "Get oxygen from an Electrolytic Separator fed with water."]
 	quest.5777ACBD2309984C.title: "3x: Purification"
+	quest.57A380A079C3EBCE.quest_desc: ["A Charger turns certus into charged certus. Drop charged certus, redstone and nether quartz in water to make fluix.", "Crank the charger by hand, or feed it FE from your Industrial Revolution grid."]
+	quest.57A380A079C3EBCE.title: "Charged and Fluix"
 	quest.57E14A66D8E2256D.quest_desc: ["Some chests are &cMimics&r. Kill one for a guaranteed Artifact."]
 	quest.57E14A66D8E2256D.title: "That Chest Has Teeth"
 	quest.5824A4E58E354D51.quest_desc: ["Hammer steel ingots into plates by hand, or let a Metal Press or Create press do it in bulk. Mekanism's Metallurgic Infuser needs them."]
@@ -172,8 +216,12 @@
 	quest.665EC9196C375F94.title: "Warp Logistics"
 	quest.66F97C7BE479262D.quest_desc: ["Mixer + basin + heat makes alloys. Next stop: brass."]
 	quest.66F97C7BE479262D.title: "Mix It Up"
+	quest.682DBC3C8931A6C4.quest_desc: ["An ME Drive holds 10 storage cells. Start with 4k cells, then upgrade.", "Each cell holds up to 63 item types."]
+	quest.682DBC3C8931A6C4.title: "Drives and Cells"
 	quest.6878CB3388365818.quest_desc: ["In this pack the Metallurgic Infuser takes steel plates instead of iron ingots, so Mekanism starts after the steel age.", "Infusing makes more steel, and steel casings unlock every other Mekanism machine."]
 	quest.6878CB3388365818.title: "Gate to Mekanism"
+	quest.68B8825895AAB96B.quest_desc: ["Build a 2x2 pool of water ringed with flowers and grass, then throw a diamond in. Lightning opens the portal.", "The Twilight Forest is a ladder: each boss unlocks the next biome. The magic map shows where the bosses live."]
+	quest.68B8825895AAB96B.title: "Into the Twilight"
 	quest.68FD4FB3ED767561.quest_desc: ["Every Mekanism machine starts as a steel casing: steel ingots, osmium and glass.", "Infuse redstone into iron for Infused Alloy, and into osmium for basic control circuits."]
 	quest.68FD4FB3ED767561.title: "Steel Casing"
 	quest.69071F3CCD3370DB.quest_desc: ["White Chalk draws the ritual pentacle; the Golden Ritual Bowl is its centre. Check the Dictionary of Spirits for each pattern."]
@@ -196,6 +244,10 @@
 	quest.6EB23A777A9C78DE.title: "All Aboard"
 	quest.6ECC58FCBA436763.quest_desc: ["Every dungeon, mineshaft, temple and fortress is rebuilt by YUNG's, Structory and When Dungeons Arise.", "", "Chests are &eLootr&r chests: every player gets their own loot, so nobody on the team has to race for it."]
 	quest.6ECC58FCBA436763.title: "Into the Dark"
+	quest.6FE2E3DFB1C1A276.quest_desc: ["In this pack the Inscriber is built from five steel plates instead of iron ingots, so digital storage starts after the IE steel age.", "Put a press in the top slot to copy it, or use it to print circuits."]
+	quest.6FE2E3DFB1C1A276.title: "The Inscriber"
+	quest.7044F67CE1B1E1E1.quest_desc: ["A huge serpent in a stone courtyard. Its scales make the first Twilight armour.", "Killing it lifts the curse on the Lich's tower."]
+	quest.7044F67CE1B1E1E1.title: "The Naga"
 	quest.70586AD5F1F45C5E.quest_desc: ["A Source Jar stores Source. Sourcelinks fill it: the Agronomic one feeds on growing crops next to it."]
 	quest.70586AD5F1F45C5E.title: "Making Source"
 	quest.70B479C284654B7C.quest_desc: ["Press &eM&r for Xaero's World Map and &eY&r to add waypoints.", "Open FTB Chunks from the map to claim your base so mobs and other players can't grief it."]
@@ -218,6 +270,8 @@
 	quest.7558886BF4182863.title: "Free Power"
 	quest.79028A715CCA311C.title: "Gears and Shafts"
 	quest.79276F09ED03CFF1.title: "Grind It Down"
+	quest.7A9D89E41A72F83D.quest_desc: ["64k cells hold a whole base. Add fluid cells so tanks of lava, diesel and sulfuric acid live on the network too."]
+	quest.7A9D89E41A72F83D.title: "64k Storage"
 	quest.7B3F462B7FF93407.quest_desc: ["Universal cables carry FE from your Industrial Revolution grid into Mekanism. An energy cube buffers it."]
 	quest.7B3F462B7FF93407.title: "Universal Cables"
 	quest.7B9B7DC16DB594B3.quest_desc: ["The masked chief of the Umvuthana village in savannas."]
@@ -229,6 +283,8 @@
 	quest.7CB0AB62B05403BE.quest_desc: ["Place it on a campfire or stove. Meals give long-lasting buffs; check AppleSkin's bar to see how much they restore."]
 	quest.7CB0AB62B05403BE.title: "Home Cooking"
 	quest.7CF912AAF74EDD8B.title: "Burn It All"
+	quest.7F1F249AAA4D899E.quest_desc: ["Three fire-breathing heads in the Fire Swamp. Bring fire resistance.", "Its blood makes fiery ingots, some of the best gear in the pack."]
+	quest.7F1F249AAA4D899E.title: "The Hydra"
 	quest.7FC6813F5D196354.quest_desc: ["Catch a blaze in an empty blaze burner. Feed it coal for heat, or blaze cakes for super-heating."]
 	quest.7FC6813F5D196354.title: "Captive Blaze"
 	task.03265A706FD7A8C3.title: "Got it"

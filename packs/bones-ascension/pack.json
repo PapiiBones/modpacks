@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.24.0",
+  "version": "0.25.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1311,6 +1311,29 @@
       "side": "both",
       "category": "performance",
       "why": "Caches the last crafting table recipe; shift-crafting stacks no longer lags (uses Placebo, already in the pack)",
+      "chapter": "core"
+    },
+    {
+      "slug": "mining-gadgets",
+      "side": "both",
+      "category": "tech",
+      "why": "Powered laser mining tool with range, speed and void-junk upgrades. A Mekanism-tier reward for players who outgrow the Atomic Disassembler and FTB Ultimine",
+      "chapter": "mekanism",
+      "source": "curseforge",
+      "cf_id": 351748
+    },
+    {
+      "slug": "cooking-for-blockheads",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Kitchen multiblock: a cooking table that crafts any Farmer's Delight or Central Kitchen meal straight from connected fridges, counters and sinks. Uses Balm, already in the pack",
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "not-enough-animations",
+      "side": "client",
+      "category": "ui",
+      "why": "Third-person animations for eating, map holding, ladders and bows; makes co-op players look alive",
       "chapter": "core"
     }
   ]

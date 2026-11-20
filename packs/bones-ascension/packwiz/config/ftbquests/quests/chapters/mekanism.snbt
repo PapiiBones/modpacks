@@ -661,5 +661,42 @@
 			x: 10.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["14CCE3B29D5417F8"]
+			id: "24EC16AA3257C277"
+			optional: true
+			rewards: [
+				{
+					id: "733A46B81001CC3D"
+					item: {
+						count: 1
+						id: "mininggadgets:upgrade_size_1"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "09D3361CDBBED3B4"
+					item: {
+						count: 1
+						id: "mininggadgets:mininggadget"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "0C004C0977792AEE"
+					item: {
+						count: 1
+						id: "mininggadgets:modificationtable"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -4.0d
+		}
 	]
 }

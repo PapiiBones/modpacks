@@ -528,5 +528,225 @@
 			x: 12.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			id: "68B8825895AAB96B"
+			rewards: [
+				{
+					id: "117311E0AB1F2B2B"
+					item: {
+						count: 1
+						id: "twilightforest:magic_map"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "twilightforest:root"
+					criterion: ""
+					id: "3D775CCD06D3FF3B"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["68B8825895AAB96B"]
+			id: "7044F67CE1B1E1E1"
+			rewards: [
+				{
+					id: "5DF001FD5DA64134"
+					item: {
+						count: 1
+						id: "twilightforest:charm_of_life_2"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "twilightforest:progress_naga"
+					criterion: ""
+					id: "31CB6A9C62D2E01D"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7044F67CE1B1E1E1"]
+			id: "2BD9B64699FB6275"
+			rewards: [
+				{
+					id: "7EC44BBBCCEB50ED"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					advancement: "twilightforest:progress_lich"
+					criterion: ""
+					id: "4579E5C2486A8544"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2BD9B64699FB6275"]
+			id: "0B92EBA6DDB589CF"
+			rewards: [
+				{
+					count: 4
+					id: "68BE78858F63A039"
+					item: {
+						count: 1
+						id: "twilightforest:meef_stroganoff"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "twilightforest:progress_labyrinth"
+					criterion: ""
+					id: "6C848D5F683FB80A"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0B92EBA6DDB589CF"]
+			id: "7F1F249AAA4D899E"
+			rewards: [
+				{
+					count: 2
+					id: "07D6568E0EF7AD58"
+					item: {
+						count: 1
+						id: "twilightforest:fiery_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "twilightforest:progress_hydra"
+					criterion: ""
+					id: "28BC1FB8CE082BA5"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7F1F249AAA4D899E"]
+			id: "28207C8944CEBD67"
+			rewards: [
+				{
+					count: 4
+					id: "0E825250932E176E"
+					item: {
+						count: 1
+						id: "twilightforest:knightmetal_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "twilightforest:progress_knights"
+					criterion: ""
+					id: "36E6B7FEBAD8BAA4"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["28207C8944CEBD67"]
+			id: "3DC65C6F6BBD660B"
+			rewards: [
+				{
+					id: "1044234B6F6F436A"
+					item: {
+						count: 1
+						id: "twilightforest:uncrafting_table"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "twilightforest:progress_ur_ghast"
+					criterion: ""
+					id: "0695E542C2D9E6C6"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2BD9B64699FB6275"]
+			id: "545A197B10E8E0BC"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "0D4950D3522A1BBE"
+					item: {
+						count: 1
+						id: "twilightforest:ice_bomb"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "twilightforest:progress_yeti"
+					criterion: ""
+					id: "67B98D4360F5B942"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3DC65C6F6BBD660B", "545A197B10E8E0BC"]
+			id: "293D0238E359C98F"
+			optional: true
+			rewards: [
+				{
+					id: "0C65723A7339241C"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "twilightforest:progress_glacier"
+					criterion: ""
+					id: "69B9FE9B8EEFB349"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 6.0d
+		}
 	]
 }

@@ -26,12 +26,16 @@ version and loader that is more than DRIFT_DAYS newer. Modrinth and CurseForge
 copies can drift by months (ars-elemancy 1.17 vs 1.18.3 broke a boot); the fix
 is to switch that mod to "source": "curseforge" with its cf_id.
 
+--diff: after locking, print every mod whose jar differs from the lock
+committed at git HEAD (BUMP old -> new, NEW, GONE). Use it to list the
+upstream updates a run picked up in the day's notes.
+
 Overrides: it first runs build_quests.py (quests/*.json -> overrides/config/
 ftbquests/), then mirrors packs/<name>/overrides/ into packwiz/ so configs and
 the questbook ship as ordinary index entries. packwiz-installer writes them
 into the instance folder (.minecraft) on every launch.
 """
-import hashlib, json, pathlib, re, shutil, sys, urllib.error, urllib.parse, urllib.request
+import hashlib, json, pathlib, re, shutil, subprocess, sys, urllib.error, urllib.parse, urllib.request
 
 import build_quests
 
@@ -112,6 +116,23 @@ def read_lock(path):
     if not all(m.values()):
         return None
     return {k: v.group(1) for k, v in m.items()}
+
+
+def committed_filenames(mods_dir):
+    """{slug: jar filename} for the .pw.toml files committed at git HEAD ({} outside git)."""
+    rel = mods_dir.relative_to(ROOT).as_posix()
+    try:
+        names = subprocess.run(["git", "-C", str(ROOT), "ls-tree", "--name-only", "HEAD", rel + "/"],
+                               capture_output=True, text=True, check=True).stdout.split()
+    except (OSError, subprocess.CalledProcessError):
+        return {}
+    out = {}
+    for n in names:
+        if n.endswith(".pw.toml"):
+            t = subprocess.run(["git", "-C", str(ROOT), "show", f"HEAD:{n}"], capture_output=True, text=True).stdout
+            if m := re.search(r'^filename = "([^"]+)"', t, re.M):
+                out[n.rsplit("/", 1)[1][: -len(".pw.toml")]] = m.group(1)
+    return out
 
 
 def curseforge(mod, mc, loader, prev=None):
@@ -264,6 +285,17 @@ def main():
             if mod.get("source", "modrinth") == "modrinth" and mod["slug"] in lock:
                 if w := drift(mod, lock[mod["slug"]], mc, loader):
                     print(f"DRIFT {w}")
+
+    if "--diff" in sys.argv:
+        old = committed_filenames(mods_dir)
+        for slug in sorted(set(old) | set(lock)):
+            new = lock.get(slug, {}).get("filename")
+            if slug not in lock:
+                print(f"GONE {slug:45} {old[slug]}")
+            elif slug not in old:
+                print(f"NEW  {slug:45} {new}")
+            elif old[slug] != new:
+                print(f"BUMP {slug:45} {old[slug]} -> {new}")
 
     print(f"\n{len(lock)} mods locked, minecraft {mc}" + (f", neoforge {neo}" if neo else ""))
     for e in errors:
