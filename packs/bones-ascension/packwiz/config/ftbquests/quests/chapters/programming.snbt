@@ -1,0 +1,462 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "programming"
+	group: ""
+	icon: {
+		count: 1
+		id: "computercraft:computer_advanced"
+	}
+	id: "2B2620F9B7154D9F"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["607B4A0B945A215D"]
+			id: "62D4E22862F0F6AD"
+			rewards: [
+				{
+					count: 16
+					id: "383E92CA2BC81A2A"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "3BE5D98F0DDF1190"
+					item: {
+						count: 1
+						id: "computercraft:computer_normal"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["62D4E22862F0F6AD"]
+			id: "597B70A55127D388"
+			rewards: [
+				{
+					count: 16
+					id: "14CA859252EA9996"
+					item: {
+						count: 1
+						id: "minecraft:glass_pane"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "57394775061879E4"
+					item: {
+						count: 1
+						id: "computercraft:monitor_normal"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["62D4E22862F0F6AD"]
+			id: "5D28063DCC577A9A"
+			rewards: [
+				{
+					count: 2
+					id: "5573BECE00918CDA"
+					item: {
+						count: 1
+						id: "computercraft:disk"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7F39E5C1B6E947E6"
+					item: {
+						count: 1
+						id: "computercraft:disk_drive"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0664A083B87DF13D"
+					item: {
+						count: 1
+						id: "computercraft:disk"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D28063DCC577A9A"]
+			id: "5E58BA919E75A7B8"
+			rewards: [
+				{
+					count: 4
+					id: "658D191E5C08F8E1"
+					item: {
+						count: 1
+						id: "minecraft:coal_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1795F34D61E8E378"
+					item: {
+						count: 1
+						id: "computercraft:turtle_normal"
+					}
+					type: "item"
+				}
+				{
+					id: "223EA996037232C1"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["597B70A55127D388"]
+			id: "14B6F415E8116C02"
+			optional: true
+			rewards: [
+				{
+					id: "1D3C90BDB01E67D0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "26310BCD324F64DC"
+					item: {
+						count: 1
+						id: "computercraft:speaker"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5E58BA919E75A7B8"]
+			id: "6B6A0D3EAE3E71C3"
+			rewards: [
+				{
+					count: 2
+					id: "151DAFBF52F2296C"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "4BF2FF73319A9AE6"
+					item: {
+						count: 1
+						id: "computercraft:wireless_modem_normal"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5E58BA919E75A7B8"]
+			id: "1D5D5F762EC6DCD8"
+			rewards: [
+				{
+					count: 2
+					id: "1C1DEDD73506C8B8"
+					item: {
+						count: 1
+						id: "minecraft:gold_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3106786C274B6CB6"
+					item: {
+						count: 1
+						id: "computercraft:computer_advanced"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "5A643AB3BE19F619"
+					item: {
+						count: 1
+						id: "computercraft:turtle_advanced"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["597B70A55127D388"]
+			id: "65A5DA2DB7F0DF5F"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "099E0A5DFA8F9C0D"
+					item: {
+						count: 1
+						id: "minecraft:ink_sac"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4E7A6A5ACF2E14A9"
+					item: {
+						count: 1
+						id: "computercraft:printer"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "6D98D8AD83662654"
+					item: {
+						count: 1
+						id: "computercraft:printed_book"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1D5D5F762EC6DCD8", "6B6A0D3EAE3E71C3"]
+			id: "30AE231E1A2AF172"
+			rewards: [
+				{
+					id: "3751502401463658"
+					item: {
+						count: 1
+						id: "computercraft:wireless_modem_normal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "0A8C7939BF578B69"
+					item: {
+						count: 1
+						id: "computercraft:pocket_computer_advanced"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1D5D5F762EC6DCD8"]
+			id: "28D7C7851442DB2C"
+			rewards: [
+				{
+					count: 32
+					id: "169C6519BDB3AA12"
+					item: {
+						count: 1
+						id: "computercraft:cable"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4CD5F399C16E6ED2"
+					item: {
+						count: 1
+						id: "computercraft:wired_modem_full"
+					}
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "550EB72B734F0504"
+					item: {
+						count: 1
+						id: "computercraft:cable"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["28D7C7851442DB2C"]
+			id: "5A76F2BBA50771DA"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "21CAC12DDB655699"
+					item: {
+						count: 1
+						id: "minecraft:redstone_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5DD0FAB39C36436F"
+					item: {
+						count: 1
+						id: "computercraft:redstone_relay"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1D5D5F762EC6DCD8", "3BF500A946B5288F"]
+			id: "6A59B2A744804909"
+			rewards: [
+				{
+					count: 4
+					id: "1FD22A147CE3A89B"
+					item: {
+						count: 1
+						id: "create:nixie_tube"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7B8F70984CE56E49"
+					item: {
+						count: 1
+						id: "create:display_link"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0D640467BDF886AD"
+					item: {
+						count: 1
+						id: "create:display_board"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["28D7C7851442DB2C"]
+			id: "14C24B0CA0F2D8AA"
+			rewards: [
+				{
+					count: 2
+					id: "2F11D6E0DEA9C479"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:iron_barrel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "10D994051F8E4BD5"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14C24B0CA0F2D8AA", "6A59B2A744804909", "30AE231E1A2AF172"]
+			id: "034B70CA9DA1FDE1"
+			rewards: [
+				{
+					id: "2384BB2ABCF4CA90"
+					item: {
+						count: 1
+						id: "computercraft:pocket_computer_advanced"
+					}
+					type: "item"
+				}
+				{
+					id: "38F5981E5534AE42"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 12L
+					id: "6E7477639BF2636F"
+					item: {
+						count: 1
+						id: "computercraft:monitor_advanced"
+					}
+					type: "item"
+				}
+				{
+					id: "535243E1EF1F6174"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+}
