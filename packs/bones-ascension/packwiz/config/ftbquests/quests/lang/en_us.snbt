@@ -1,6 +1,8 @@
 {
 	chapter.15683034BF485D52.chapter_subtitle: ["Coke, steel, wires and oil. Power the grid that unlocks Mekanism."]
 	chapter.15683034BF485D52.title: "Industrial Revolution"
+	chapter.2B2620F9B7154D9F.chapter_subtitle: ["Computers, turtles and monitors. Teach the base to run itself in Lua."]
+	chapter.2B2620F9B7154D9F.title: "Programming"
 	chapter.2D4F47188292042E.chapter_subtitle: ["Source, spirits and spellbooks: three schools of magic that feed each other."]
 	chapter.2D4F47188292042E.title: "Arcane Studies"
 	chapter.36DEB80074584C1D.chapter_subtitle: ["Survive the first nights, eat well, and find your way."]
@@ -18,6 +20,8 @@
 	quest.013B8B7FEB8E4016.title: "Creosote"
 	quest.01D649A8DA6DDA9B.quest_desc: ["Open 10 Lootr containers. Barrels, minecarts and pots count too."]
 	quest.01D649A8DA6DDA9B.title: "Seasoned Looter"
+	quest.034B70CA9DA1FDE1.quest_desc: ["The chapter capstone: a wall of advanced monitors showing your base at a glance.", "Put a wired modem on an AE2 ME Interface or a Mekanism energy cube and display item counts, power and machine status. Tick it when the wall is live."]
+	quest.034B70CA9DA1FDE1.title: "Base Dashboard"
 	quest.04065116B8523840.quest_desc: ["Immersive Petroleum hides oil reservoirs underground. Use a Seismic Survey Tool to find one before you build."]
 	quest.04065116B8523840.title: "Black Gold"
 	quest.063D215D8050D9F9.quest_desc: ["Create Diesel Generators burns any #c:diesel fuel, Immersive Petroleum's included, for heavy rotation. Pipe it into Create or an alternator."]
@@ -46,6 +50,10 @@
 	quest.14512FA042260696.quest_desc: ["A Wireless Access Point plus the Universal Terminal gives you the network anywhere in range.", "The universal terminal combines crafting, pattern and requester terminals in one item."]
 	quest.14512FA042260696.title: "Go Wireless"
 	quest.145A7A7F1BACFB04.title: "First Spellbook"
+	quest.14B6F415E8116C02.quest_desc: ["A speaker plays notes and sounds from Lua. Make a doorbell, a factory alarm or a jukebox."]
+	quest.14B6F415E8116C02.title: "Beep Boop"
+	quest.14C24B0CA0F2D8AA.quest_desc: ["Write a program that reads a chest on the wired network and sorts its items into other chests.", "This is the same idea as an AE2 network, done by hand in Lua. Tick this when your sorter works."]
+	quest.14C24B0CA0F2D8AA.title: "Smart Sorting"
 	quest.14CCE3B29D5417F8.quest_desc: ["A powered mining tool with vein mining and a hoe, shears and axe built in. The jetpack runs on hydrogen from the separator."]
 	quest.14CCE3B29D5417F8.title: "Atomic Disassembler"
 	quest.159E216DB493BEAE.quest_desc: ["Cooking for Blockheads turns a room into one big recipe book. Place a Cooking Table next to counters, a fridge, a sink and an oven.", "The table shows every Farmer's Delight meal you can make from what the kitchen holds, and crafts it in one click."]
@@ -62,6 +70,8 @@
 	quest.199BDEF8D81625A6.title: "Imbuement"
 	quest.1D33CE1E16324C2C.quest_desc: ["Flawless budding quartz grows certus forever. Growth accelerators speed it up a lot."]
 	quest.1D33CE1E16324C2C.title: "Certus Farm"
+	quest.1D5D5F762EC6DCD8.quest_desc: ["Advanced computers, turtles and monitors are made of gold. They show colour and take mouse clicks, so you can build touchscreen menus."]
+	quest.1D5D5F762EC6DCD8.title: "Golden Hardware"
 	quest.224C93D92F146C5F.quest_desc: ["A multiblock turbine turns steam into a lot of power. Pair it with the fission reactor's heated coolant or a boiler."]
 	quest.224C93D92F146C5F.title: "Industrial Turbine"
 	quest.232E4C603A20F70B.quest_desc: ["Iron's Spells 'n Spellbooks: scrolls from dungeon loot can be inscribed into a spell book here.", "Arcane Essence comes from disenchanting and from wizard loot."]
@@ -82,6 +92,8 @@
 	quest.28207C8944CEBD67.title: "The Knight Phantoms"
 	quest.284A7C54333D8A84.quest_desc: ["Farmer's Delight knives harvest straw from grass and cut food into slices."]
 	quest.284A7C54333D8A84.title: "Flint Knife"
+	quest.28D7C7851442DB2C.quest_desc: ["Wired modems on machines and chests turn them into peripherals. Connect them with networking cable.", "`peripheral.getNames()` lists everything on the network. Inventories can be read and moved with `list` and `pushItems`."]
+	quest.28D7C7851442DB2C.title: "Wired Network"
 	quest.293D0238E359C98F.quest_desc: ["With the Ur-Ghast and the Alpha Yeti down, climb the Aurora Palace on the Glacier."]
 	quest.293D0238E359C98F.title: "The Snow Queen"
 	quest.29B19A525BFAABD7.quest_desc: ["Heat, wind, solar and gas-burning generators. Burning ethylene or hydrogen in a gas generator powers the early factory line."]
@@ -98,6 +110,8 @@
 	quest.2DFAD8DF3FD04540.title: "Long Live the King"
 	quest.2F924AB1960B693D.quest_desc: ["Arcane Core on the floor, Apparatus on top, Arcane Pedestals around it. Most Ars gear is made here."]
 	quest.2F924AB1960B693D.title: "Enchanting Apparatus"
+	quest.30AE231E1A2AF172.quest_desc: ["A pocket computer is a computer in your hand. Add a wireless modem and you can control the base from anywhere in range."]
+	quest.30AE231E1A2AF172.title: "Pocket Computer"
 	quest.3166A48D6D1B68B5.quest_desc: ["Hostile Neural Networks trains data models on the mobs you kill, then simulates them for loot.", "Put a blank data model in a Deep Learner, then run it in a Simulation Chamber and a Loot Fabricator."]
 	quest.3166A48D6D1B68B5.title: "Simulated Mobs"
 	quest.3265BFBA5A298FBA.quest_desc: ["The Supercritical Phase Shifter turns polonium into antimatter. It needs a huge power draw, so this is where the reactor pays off.", "Antimatter pellets craft the MekaSuit's best modules and feed the Ascension finale."]
@@ -189,12 +203,20 @@
 	quest.590B44088A9F0B10.title: "Ore Doubling"
 	quest.590FF0E72CEC7802.quest_desc: ["Light and heavy engineering blocks make up the crusher, metal press, arc furnace and excavator."]
 	quest.590FF0E72CEC7802.title: "Engineering Blocks"
+	quest.597B70A55127D388.quest_desc: ["Monitors placed next to each other merge into one big screen.", "Run `monitor right hello` to show a program on a monitor beside the computer."]
+	quest.597B70A55127D388.title: "Bigger Screens"
 	quest.5A30D49502985CD5.quest_desc: ["Starbuncles carry items between chests for you. Bind them with a Dominion Wand."]
 	quest.5A30D49502985CD5.title: "Little Helpers"
+	quest.5A76F2BBA50771DA.quest_desc: ["A redstone relay gives a computer redstone input and output on all six sides, far away from the computer itself.", "Use it to switch Create clutches, Mekanism machines or a farm on a schedule."]
+	quest.5A76F2BBA50771DA.title: "Redstone Relay"
 	quest.5ABAEAB9AEA1E77E.quest_desc: ["Ink, paper and a focus make a scroll of your choice. Higher inks give higher spell levels."]
 	quest.5ABAEAB9AEA1E77E.title: "Forge Your Own Scrolls"
 	quest.5BA85FD9B98F5D48.quest_desc: ["Brew inks up to Legendary in the Alchemist Cauldron to inscribe the strongest scrolls."]
 	quest.5BA85FD9B98F5D48.title: "Legendary Ink"
+	quest.5D28063DCC577A9A.quest_desc: ["A disk drive and floppy disks carry programs between computers.", "A program saved as `startup.lua` runs every time the computer boots."]
+	quest.5D28063DCC577A9A.title: "Save to Floppy"
+	quest.5E58BA919E75A7B8.quest_desc: ["A turtle is a computer that moves. Craft one with a diamond pickaxe to make a mining turtle.", "Fuel it with coal (`refuel`), then run `excavate 8` and watch it dig an 8 by 8 shaft for you."]
+	quest.5E58BA919E75A7B8.title: "Turtle Power"
 	quest.60520DD9C1F7AE75.quest_desc: ["Fortresses here are rebuilt by YUNG's Better Nether Fortresses. Bring blaze rods home: Create needs them for the Blaze Burner."]
 	quest.60520DD9C1F7AE75.title: "Into the Nether"
 	quest.607B4A0B945A215D.quest_desc: ["A sequenced assembly: press, deploy cogs, deploy nuggets, deploy again. Build a small line on a belt."]
@@ -204,12 +226,16 @@
 	quest.6096F7A9FA78B441.title: "Shiny!"
 	quest.62C72A91021E0139.quest_desc: ["Nuclear waste becomes polonium and plutonium in a Solar Neutron Activator and an Isotopic Centrifuge. Polonium feeds the SPS."]
 	quest.62C72A91021E0139.title: "Spent Fuel"
+	quest.62D4E22862F0F6AD.quest_desc: ["CC: Tweaked adds computers you program in Lua. Craft one, right-click it and type `help`.", "Try `edit hello` to write your first program, then run it by typing `hello`."]
+	quest.62D4E22862F0F6AD.title: "Hello, World"
 	quest.62FE7087FB73F39C.quest_desc: ["Powered armour with module slots: jetpack, gravitational modulation, radiation shielding and more.", "Modules install in the Modification Station."]
 	quest.62FE7087FB73F39C.title: "MekaSuit"
 	quest.652C6B54FD9400EC.quest_desc: ["When you die, a gravestone keeps your items. Find it with the death waypoint on your minimap."]
 	quest.652C6B54FD9400EC.title: "Death Insurance"
 	quest.65803F63821132BC.quest_desc: ["Summon an &cunbound Afrit&r in the Nether and defeat it. Its essence powers the strongest rituals."]
 	quest.65803F63821132BC.title: "Unbound Afrit"
+	quest.65A5DA2DB7F0DF5F.quest_desc: ["A printer turns Lua output into paper. Bind printed pages into a book to make a base manual."]
+	quest.65A5DA2DB7F0DF5F.title: "Press Release"
 	quest.65DBE5CF68F8DC56.quest_desc: ["Yellowcake from uranium, then fissile fuel, then a fission reactor. Watch the temperature and keep the coolant flowing.", "Turn on the damage limiter before you leave it running."]
 	quest.65DBE5CF68F8DC56.title: "Fission"
 	quest.665EC9196C375F94.quest_desc: ["Ars Controle adds the Warp Scroll Holder and the Remote, for teleport networks and remote turrets."]
@@ -228,12 +254,16 @@
 	quest.69071F3CCD3370DB.title: "Chalk and Bowls"
 	quest.69D37BDB1E0C5297.quest_desc: ["A giant armoured knight sleeps in an underground arena. Hit it from behind after it swings its axe."]
 	quest.69D37BDB1E0C5297.title: "The Ferrous Wroughtnaut"
+	quest.6A59B2A744804909.quest_desc: ["Create's Display Link can show a computer's output on Display Boards and Nixie Tubes.", "Computers can also read Create stress gauges and stock links. Build a status board for your factory."]
+	quest.6A59B2A744804909.title: "Create Displays"
 	quest.6AE4722E6BF2D844.quest_desc: ["A Torchmaster Mega Torch stops hostile spawns in a large radius. Your base will thank you."]
 	quest.6AE4722E6BF2D844.title: "Lights Out for Mobs"
 	quest.6AE5DD1D9997F6B4.quest_desc: ["Immersive Engineering builds big multiblocks. Lay out the blocks, then hit the centre with the Engineer's Hammer.", "The Engineer's Manual shows every structure, layer by layer."]
 	quest.6AE5DD1D9997F6B4.title: "Immersive Engineering"
 	quest.6B2C7BC16554E10C.quest_desc: ["Packagers wrap items in parcels, stock links share a network and the stock ticker orders from it. Create's own storage network, years before AE2."]
 	quest.6B2C7BC16554E10C.title: "The Factory Floor"
+	quest.6B6A0D3EAE3E71C3.quest_desc: ["Wireless modems let computers and turtles talk over rednet.", "Use `rednet.open` and `rednet.send` to order a turtle around from your desk."]
+	quest.6B6A0D3EAE3E71C3.title: "Rednet"
 	quest.6BB1D3A9F2EAC612.quest_desc: ["The chapter boss. The Night Lich haunts a tower in snowy biomes; its Soul Stars lead to the other Bosses of Mass Destruction.", "", "Beat it and you are ready for the Arcane Studies and the deeper bosses of the Ascension."]
 	quest.6BB1D3A9F2EAC612.title: "The Night Lich"
 	quest.6E39ADBDDE7DD094.quest_desc: ["Ars Delight cooks Source Berries and Ars fruit in the Farmer's Delight cooking pot. Some dishes restore mana."]
@@ -288,8 +318,11 @@
 	quest.7FC6813F5D196354.quest_desc: ["Catch a blaze in an empty blaze burner. Feed it coal for heat, or blaze cakes for super-heating."]
 	quest.7FC6813F5D196354.title: "Captive Blaze"
 	task.03265A706FD7A8C3.title: "Got it"
+	task.10D994051F8E4BD5.title: "My Lua sorter moved items between chests"
+	task.223EA996037232C1.title: "A turtle ran excavate"
 	task.332A2E862B65B8D9.title: "Ready"
 	task.36804DEE255085B6.title: "Begin"
+	task.535243E1EF1F6174.title: "My dashboard shows live base data"
 	task.593F6B44F4409130.title: "Read me"
 	task.76664EE13F66A3FB.title: "Opened the world map and claimed a chunk"
 }

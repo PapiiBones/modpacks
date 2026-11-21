@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.25.0",
+  "version": "0.26.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -16,6 +16,7 @@
     "industrial-revolution",
     "digital-storage",
     "mekanism",
+    "programming",
     "ascension"
   ],
   "categories": [
@@ -706,8 +707,8 @@
       "slug": "cc-tweaked",
       "side": "both",
       "category": "tech",
-      "why": "Programmable computers and turtles for the Programming chapter",
-      "chapter": "industrial-revolution"
+      "why": "Programmable computers, turtles and monitors: the core of the Programming chapter",
+      "chapter": "programming"
     },
     {
       "slug": "guideme",
@@ -1334,6 +1335,48 @@
       "side": "client",
       "category": "ui",
       "why": "Third-person animations for eating, map holding, ladders and bows; makes co-op players look alive",
+      "chapter": "core"
+    },
+    {
+      "slug": "framedblocks",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Framed blocks that copy any texture: slopes, panels and doors for builds that match the base. Starts the Homestead decor pass",
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "rechiseled",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Chisel variants with connected textures for stone, wood and metal blocks; base decor without extra crafting chains",
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "macaws-roofs",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Proper roof blocks for every wood and stone type, so early houses look built, not boxed",
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "supermartijn642s-core-lib",
+      "side": "both",
+      "category": "library",
+      "why": "Required by Rechiseled",
+      "chapter": "core"
+    },
+    {
+      "slug": "supermartijn642s-config-lib",
+      "side": "both",
+      "category": "library",
+      "why": "Required by Rechiseled",
+      "chapter": "core"
+    },
+    {
+      "slug": "fusion-connected-textures",
+      "side": "both",
+      "category": "library",
+      "why": "Connected-texture engine required by Rechiseled",
       "chapter": "core"
     }
   ]
