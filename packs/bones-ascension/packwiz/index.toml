@@ -10,7 +10,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arcane_studies.snbt"
-hash = "84ad1cea04ddc00a5aa47ab34518d8b41fb920a5276dd4a7d6a3361e81db3846"
+hash = "4804afb87cef2a11f415d05426cb56d7e36674114470f47b1a6156e2dbce8014"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
@@ -22,11 +22,15 @@ hash = "0113b8b432f6ed09d700a8f98d991cbf7412631ff9b4e08e71e9fc806dabd53a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "ec710e166a0f2fe00353348869980cb741cbb6ec4fc0d19ca5d07501e002da06"
+hash = "c1ace8f42bc046efde596f3476e533b2d47d36ad7080b0e876e0b52252d26ba1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "56d6cd86b0dc84d9c32fd377e597d75e7ed4901ac45df578333f0e41c3b054c0"
+hash = "13da4f4734a638f145a2a75766d9d94c8cb880d9e0f64734257535537122f474"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/homestead.snbt"
+hash = "652e9cc0b3682dc6e1ddd91b8f07180a1e65083c94e5f9f69d442ff09159ba03"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
@@ -46,7 +50,11 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "442c548538f227da4d7a1ac1bb63f8aeccdde1f4196e86e5ebd66779471f97ee"
+hash = "361d40778bc981059c8be75f5028a30f44bfca44e8eec242bbd681470a2f46db"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
+hash = "a8469da232288707f2c9e190fb494ac625f603c34a4096585faf5646df5b42dd"
 
 [[files]]
 file = "config/ftbultimine-server.snbt"
@@ -83,7 +91,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "8c3350df2962b616e93146c3086f007dc95c7b74b34552aa4ee622f2431fc600"
+hash = "740ad8f14e0219b772e0d84c32a7a9072958427b95f5d74b4d471ebafad490a5"
 metafile = true
 
 [[files]]
@@ -283,7 +291,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-diesel-generators.pw.toml"
-hash = "234521591e95d1f256a5625d02c3d413005eb7db0062a419c96f55aeadea8797"
+hash = "b01b9f145fb2207c30741b4e210ec2f9be92aaa14e384d134f221d5b700a32d9"
 metafile = true
 
 [[files]]
@@ -398,7 +406,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "20343fd17c1946880f44a97d17fb75793de0726c368e0a004eb7b04ef9c4dea8"
+hash = "1c6811ef6113f85e18b28c86300f63f5dc8256e4e6ec678de9b336ab21fc40d2"
 metafile = true
 
 [[files]]
@@ -498,7 +506,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "86c9a7a79f5cce56d58c42756850724712cbe18fe3f9d7eca0f46ff7e7106d51"
+hash = "4c9314c8b654ddef2679d6f94299a1da3e5f1cbfb38512199a74b751ebf8cf4d"
 metafile = true
 
 [[files]]
@@ -514,6 +522,11 @@ metafile = true
 [[files]]
 file = "mods/guideme.pw.toml"
 hash = "2d1b3e1aadf31b20b19d21e761a3893c71da3205115db429724dcae48669194c"
+metafile = true
+
+[[files]]
+file = "mods/handcrafted.pw.toml"
+hash = "1ec5670a51ad81c5625c991b54292920ceb68f4900cec6130db01f96bb004063"
 metafile = true
 
 [[files]]
@@ -637,8 +650,18 @@ hash = "e95b9412a29a8b368447384e72775977601793fe514126eb6421eacd79d8d0e9"
 metafile = true
 
 [[files]]
+file = "mods/macaws-bridges.pw.toml"
+hash = "cd75dd47b598547443028c0aab3dc6066ccb706e11bcb245dc78ea4e944f16bd"
+metafile = true
+
+[[files]]
 file = "mods/macaws-roofs.pw.toml"
 hash = "2e68dbe0f7d0c5eaf82bf2c9425144b06cf4761a414d7da4626b68dd2bb35036"
+metafile = true
+
+[[files]]
+file = "mods/macaws-windows.pw.toml"
+hash = "e3bfaa7054b59564f5c51e78940acada5d5b687836e7c18dc60541c9839cef19"
 metafile = true
 
 [[files]]
@@ -783,7 +806,12 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "ed31010cd2b8844322fd36c132b7d322bf4ecd366be924c3e770a81217c775eb"
+hash = "573d1db102a9b5105652523b3ef7f04dc44b3298d451b599adec6b55246ea0c4"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "659eba6dd976a314184a6e5be5710bbbb6c8d818d3bc51de6a1e31298754b103"
 metafile = true
 
 [[files]]

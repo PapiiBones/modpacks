@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.26.0",
+  "version": "0.27.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -10,6 +10,7 @@
   "chapters": [
     "core",
     "getting-started",
+    "homestead",
     "brass-age",
     "dungeon-delving",
     "arcane-studies",
@@ -1328,7 +1329,7 @@
       "side": "both",
       "category": "gameplay",
       "why": "Kitchen multiblock: a cooking table that crafts any Farmer's Delight or Central Kitchen meal straight from connected fridges, counters and sinks. Uses Balm, already in the pack",
-      "chapter": "getting-started"
+      "chapter": "homestead"
     },
     {
       "slug": "not-enough-animations",
@@ -1342,21 +1343,21 @@
       "side": "both",
       "category": "gameplay",
       "why": "Framed blocks that copy any texture: slopes, panels and doors for builds that match the base. Starts the Homestead decor pass",
-      "chapter": "getting-started"
+      "chapter": "homestead"
     },
     {
       "slug": "rechiseled",
       "side": "both",
       "category": "gameplay",
       "why": "Chisel variants with connected textures for stone, wood and metal blocks; base decor without extra crafting chains",
-      "chapter": "getting-started"
+      "chapter": "homestead"
     },
     {
       "slug": "macaws-roofs",
       "side": "both",
       "category": "gameplay",
       "why": "Proper roof blocks for every wood and stone type, so early houses look built, not boxed",
-      "chapter": "getting-started"
+      "chapter": "homestead"
     },
     {
       "slug": "supermartijn642s-core-lib",
@@ -1377,6 +1378,34 @@
       "side": "both",
       "category": "library",
       "why": "Connected-texture engine required by Rechiseled",
+      "chapter": "core"
+    },
+    {
+      "slug": "macaws-windows",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Windows, shutters and blinds in every wood and stone; finishes the Homestead walls that Macaw's Roofs started",
+      "chapter": "homestead"
+    },
+    {
+      "slug": "macaws-bridges",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Rope, log and stone bridges with railings for crossing rivers and ravines near base; Homestead decor, no power gain",
+      "chapter": "homestead"
+    },
+    {
+      "slug": "handcrafted",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Furniture: tables, chairs, couches, shelves and counters to furnish the Homestead base; pairs with the Cooking for Blockheads kitchen",
+      "chapter": "homestead"
+    },
+    {
+      "slug": "resourceful-lib",
+      "side": "both",
+      "category": "library",
+      "why": "Required by Handcrafted",
       "chapter": "core"
     }
   ]

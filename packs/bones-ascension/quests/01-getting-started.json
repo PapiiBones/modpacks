@@ -52,10 +52,6 @@
      "tasks": [{"item": "torchmaster:megatorch"}], "rewards": [{"xp": 200}]},
     {"key": "gravestone", "title": "Death Insurance", "x": 0, "y": 2, "deps": ["welcome"], "optional": true,
      "desc": ["When you die, a gravestone keeps your items. Find it with the death waypoint on your minimap."],
-     "tasks": [{"checkmark": "Got it"}], "rewards": [{"xp": 20}]},
-    {"key": "kitchen", "title": "A Proper Kitchen", "x": 4, "y": 4, "deps": ["cooking-pot"], "optional": true,
-     "desc": ["Cooking for Blockheads turns a room into one big recipe book. Place a Cooking Table next to counters, a fridge, a sink and an oven.", "The table shows every Farmer's Delight meal you can make from what the kitchen holds, and crafts it in one click."],
-     "tasks": [{"item": "cookingforblockheads:cooking_table"}, {"item": "cookingforblockheads:fridge"}, {"item": "cookingforblockheads:sink"}],
-     "rewards": [{"item": "cookingforblockheads:counter", "count": 4}]}
+     "tasks": [{"checkmark": "Got it"}], "rewards": [{"xp": 20}]}
   ]
 }

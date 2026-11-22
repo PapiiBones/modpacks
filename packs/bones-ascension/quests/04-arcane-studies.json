@@ -40,7 +40,7 @@
      "tasks": [{"advancement": "ars_nouveau:warp_scroll"}, {"item": "ars_controle:scroll_holder"}], "rewards": [{"xp": 200}]},
     {"key": "chimera", "title": "The Wilden Chimera", "shape": "gear", "size": 1.25, "x": 12, "y": -2, "deps": ["mage-book"],
      "desc": ["Summon the &cWilden Chimera&r with a Wilden Tribute ritual and defeat it. It drops what the Archmage book needs."],
-     "tasks": [{"kill": "ars_nouveau:wilden_boss", "count": 1}], "rewards": [{"item": "minecraft:diamond", "count": 4}]},
+     "tasks": [{"kill": "ars_nouveau:wilden_boss", "count": 1}], "rewards": [{"item": "minecraft:diamond", "count": 4}, {"table": "boss-bounty"}]},
     {"key": "archmage", "title": "Archmage", "shape": "hexagon", "size": 1.25, "x": 14, "y": -2, "deps": ["chimera"],
      "desc": ["The last spellbook upgrade: every glyph tier and the biggest mana pool."],
      "tasks": [{"item": "ars_nouveau:archmage_spell_book"}], "rewards": [{"levels": 20}]},

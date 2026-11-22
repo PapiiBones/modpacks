@@ -313,6 +313,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "35D9E1D85644F6A1"
+					table_id: 457991171985367070L
+					type: "random"
+				}
 			]
 			shape: "gear"
 			size: 1.25d

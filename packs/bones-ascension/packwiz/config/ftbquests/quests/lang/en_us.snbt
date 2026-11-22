@@ -1,6 +1,8 @@
 {
 	chapter.15683034BF485D52.chapter_subtitle: ["Coke, steel, wires and oil. Power the grid that unlocks Mekanism."]
 	chapter.15683034BF485D52.title: "Industrial Revolution"
+	chapter.22F9F4B5E449DF95.chapter_subtitle: ["An optional side chapter: build a base worth coming home to."]
+	chapter.22F9F4B5E449DF95.title: "Homestead"
 	chapter.2B2620F9B7154D9F.chapter_subtitle: ["Computers, turtles and monitors. Teach the base to run itself in Lua."]
 	chapter.2B2620F9B7154D9F.title: "Programming"
 	chapter.2D4F47188292042E.chapter_subtitle: ["Source, spirits and spellbooks: three schools of magic that feed each other."]
@@ -30,6 +32,8 @@
 	quest.064F22D95384DEA4.title: "Occult Familiar"
 	quest.078F8C0BAB30FA2A.quest_desc: ["Powah's Energizing Orb uses FE to craft energized steel and crystals for its generator tiers."]
 	quest.078F8C0BAB30FA2A.title: "Energizing Orb"
+	quest.0A05561E1E85D668.quest_desc: ["Macaw's Bridges: rope, log, rail and stone bridges with railings. Lay them in a line and the railings join up."]
+	quest.0A05561E1E85D668.title: "Over the River"
 	quest.0A8392A80E03741E.quest_desc: ["The Explorer's Compass points to any structure. With Terralith, YUNG's and When Dungeons Arise there are a lot to find."]
 	quest.0A8392A80E03741E.title: "Treasure Hunter"
 	quest.0B92EBA6DDB589CF.quest_desc: ["Under the swamp lies a maze. Its heart holds the Minoshroom and its axe.", "Its meef stroganoff cures the swamp's hunger curse."]
@@ -56,8 +60,8 @@
 	quest.14C24B0CA0F2D8AA.title: "Smart Sorting"
 	quest.14CCE3B29D5417F8.quest_desc: ["A powered mining tool with vein mining and a hoe, shears and axe built in. The jetpack runs on hydrogen from the separator."]
 	quest.14CCE3B29D5417F8.title: "Atomic Disassembler"
-	quest.159E216DB493BEAE.quest_desc: ["Cooking for Blockheads turns a room into one big recipe book. Place a Cooking Table next to counters, a fridge, a sink and an oven.", "The table shows every Farmer's Delight meal you can make from what the kitchen holds, and crafts it in one click."]
-	quest.159E216DB493BEAE.title: "A Proper Kitchen"
+	quest.156334EA5BD1489A.quest_desc: ["The knight of the Burning Arena (Flame Eye). Its blue-flame phase breaks shields, so dodge instead of blocking."]
+	quest.156334EA5BD1489A.title: "Ignis"
 	quest.1683383CCC6C9835.quest_desc: ["Upgrade your book on the Apparatus. More glyph slots, more mana."]
 	quest.1683383CCC6C9835.title: "Mage's Spell Book"
 	quest.16C72941D25D815E.quest_desc: ["Summon the &cWilden Chimera&r with a Wilden Tribute ritual and defeat it. It drops what the Archmage book needs."]
@@ -72,6 +76,8 @@
 	quest.1D33CE1E16324C2C.title: "Certus Farm"
 	quest.1D5D5F762EC6DCD8.quest_desc: ["Advanced computers, turtles and monitors are made of gold. They show colour and take mouse clicks, so you can build touchscreen menus."]
 	quest.1D5D5F762EC6DCD8.title: "Golden Hardware"
+	quest.2186B9E58C4C8EB5.quest_desc: ["The storm queen of the Sea Sanctuary (Storm Eye). Lightning follows her; don't fight in full metal on open water."]
+	quest.2186B9E58C4C8EB5.title: "Scylla"
 	quest.224C93D92F146C5F.quest_desc: ["A multiblock turbine turns steam into a lot of power. Pair it with the fission reactor's heated coolant or a boiler."]
 	quest.224C93D92F146C5F.title: "Industrial Turbine"
 	quest.232E4C603A20F70B.quest_desc: ["Iron's Spells 'n Spellbooks: scrolls from dungeon loot can be inscribed into a spell book here.", "Arcane Essence comes from disenchanting and from wizard loot."]
@@ -86,6 +92,8 @@
 	quest.24EC16AA3257C277.title: "Laser Mining"
 	quest.263675F44BCCC4BB.quest_desc: ["Steel opens the rest of this chapter: engineering blocks, wire, oil rigs and, at the end, Mekanism."]
 	quest.263675F44BCCC4BB.title: "Age of Steel"
+	quest.2645E5B4C43D5D66.quest_desc: ["FramedBlocks copy the look of any block you right-click into them: slopes, panels, doors and more.", "Use them where a roof or wall needs an odd angle."]
+	quest.2645E5B4C43D5D66.title: "Shape Anything"
 	quest.27A651FF14278718.quest_desc: ["Hold the &eUltimine&r key (default &e`&r) while chopping to fell a whole tree.", "It costs hunger per block, so keep food on you."]
 	quest.27A651FF14278718.title: "Punch a Tree"
 	quest.28207C8944CEBD67.quest_desc: ["The Hydra lifts the Dark Forest's blindness. Its Goblin Stronghold hides six ghostly knights.", "Beat them to open the Dark Tower. Their knightmetal makes tough armour."]
@@ -98,18 +106,26 @@
 	quest.293D0238E359C98F.title: "The Snow Queen"
 	quest.29B19A525BFAABD7.quest_desc: ["Heat, wind, solar and gas-burning generators. Burning ethylene or hydrogen in a gas generator powers the early factory line."]
 	quest.29B19A525BFAABD7.title: "Mekanism Generators"
+	quest.2A623993B284E687.quest_desc: ["A Comforts hammock skips the day instead of the night. Hang one on the porch."]
+	quest.2A623993B284E687.title: "Porch Life"
 	quest.2B60B38DB100D7C7.quest_desc: ["Terralith adds nearly 100 biomes. Nature's Compass finds any of them; pair it with the Explorer's Compass for structures."]
 	quest.2B60B38DB100D7C7.title: "Biome Hunter"
 	quest.2BD9B64699FB6275.quest_desc: ["Climb the Lich Tower and break the Twilight Lich's shields. It drops a scepter and unlocks the swamp and snowy forest.", "Not the same Lich as the one from Bosses of Mass Destruction."]
 	quest.2BD9B64699FB6275.title: "The Twilight Lich"
+	quest.2BDC475F1DCB4D63.quest_desc: ["L_Ender's Cataclysm bosses each guard their own structure. Craft the matching &eEye&r and throw it to find the way.", "The Monstrosity lives in the Nether's Soul Black Smithy (Monstrous Eye). Fire Resistance is a must."]
+	quest.2BDC475F1DCB4D63.title: "The Netherite Monstrosity"
 	quest.2C8184DB859D9815.quest_desc: ["The ME Requester keeps a set amount of any item crafted. Set it to 64 steel plates and forget about plates."]
 	quest.2C8184DB859D9815.title: "Keep It Stocked"
 	quest.2CB49D7A55E9B7B9.quest_desc: ["A pumpjack over a reservoir pumps crude oil. The Engineer's Manual has the layout."]
 	quest.2CB49D7A55E9B7B9.title: "Strike Oil"
 	quest.2DFAD8DF3FD04540.quest_desc: ["The Dead King rules the Catacombs. Bring healing and fire resistance."]
 	quest.2DFAD8DF3FD04540.title: "Long Live the King"
+	quest.2F906CAAD04BB56C.quest_desc: ["An obsidian monolith waits on an End island. It walls you in and teleports you, so pack ender pearls and slow falling."]
+	quest.2F906CAAD04BB56C.title: "The Obsidilith"
 	quest.2F924AB1960B693D.quest_desc: ["Arcane Core on the floor, Apparatus on top, Arcane Pedestals around it. Most Ars gear is made here."]
 	quest.2F924AB1960B693D.title: "Enchanting Apparatus"
+	quest.3029E594B2C3E54F.quest_desc: ["A proper bedroom: a fancy bed and a nightstand. Your respawn point never looked this good."]
+	quest.3029E594B2C3E54F.title: "Sweet Dreams"
 	quest.30AE231E1A2AF172.quest_desc: ["A pocket computer is a computer in your hand. Add a wireless modem and you can control the base from anywhere in range."]
 	quest.30AE231E1A2AF172.title: "Pocket Computer"
 	quest.3166A48D6D1B68B5.quest_desc: ["Hostile Neural Networks trains data models on the mobs you kill, then simulates them for loot.", "Put a blank data model in a Deep Learner, then run it in a Simulation Chamber and a Loot Fabricator."]
@@ -126,6 +142,8 @@
 	quest.35F291C8F7A8D6EA.title: "Archmage"
 	quest.3846695E749D80C9.quest_desc: ["Numismatics adds coins, a bank and vendors. Sell your factory output to other players."]
 	quest.3846695E749D80C9.title: "Coin of the Realm"
+	quest.38BB1A1950F8BC78.quest_desc: ["A pharaoh's guardian under a desert Cursed Pyramid (Desert Eye). Sandstorms blind you; fight near a wall."]
+	quest.38BB1A1950F8BC78.title: "The Ancient Remnant"
 	quest.3962AD38DD307681.title: "Stone Age"
 	quest.3971CFB51F90011A.quest_desc: ["Trial Chambers sit deep underground. Beat the spawners to earn trial keys, and take down a Breeze."]
 	quest.3971CFB51F90011A.title: "Trial by Breeze"
@@ -137,6 +155,8 @@
 	quest.3ADDB2ACF145F215.title: "Two Schools, One Mind"
 	quest.3BF500A946B5288F.quest_desc: ["Brass funnels and tunnels split and filter belts. A smart chute is a filtered hopper."]
 	quest.3BF500A946B5288F.title: "Brass Logistics"
+	quest.3C3E5C2B80EF2DCA.quest_desc: ["A side chapter for builders. Nothing here is needed to progress, and every reward is a building block, not power.", "", "Most decor in this chapter comes in every wood and stone type. The quests ask for oak to keep things simple; craft the oak version once, then build in whatever you like."]
+	quest.3C3E5C2B80EF2DCA.title: "Put Down Roots"
 	quest.3DC65C6F6BBD660B.quest_desc: ["At the top of the Dark Tower, carminite reactors guard a giant ghast. Find the tower keys on the way up.", "Its trophy finishes the main Twilight ladder in this book."]
 	quest.3DC65C6F6BBD660B.title: "The Ur-Ghast"
 	quest.3E6374510CE1F83D.quest_desc: ["Another 27 bricks, blast bricks this time. Iron plus coal coke becomes steel."]
@@ -149,6 +169,8 @@
 	quest.422F6E480871A26F.title: "Three Processors"
 	quest.42939F244DDE64FD.quest_desc: ["Copper + zinc, mixed with heat. Brass gates logistics, trains and the next chapters."]
 	quest.42939F244DDE64FD.title: "The Brass Age"
+	quest.42A64AA691D7D5A5.quest_desc: ["A cursed warlord in the Frosted Prison (Cursed Eye). Bring Fire Resistance and a strong shield."]
+	quest.42A64AA691D7D5A5.title: "Maledictus"
 	quest.4375047C0D6297DD.quest_desc: ["The mechanical press makes plates, the base of most Create Additions and New Age parts."]
 	quest.4375047C0D6297DD.title: "Under Pressure"
 	quest.44EDA0B3D23C2B21.quest_desc: ["A teleporter frame and a portable teleporter link any two bases, across dimensions."]
@@ -157,6 +179,8 @@
 	quest.44F0C69044B9D4AA.title: "Logistical Transporters"
 	quest.45C5EC22BADF7CA0.quest_desc: ["The Spirit Altar infuses items with the spirits you collect. Runewood is your first spirit wood."]
 	quest.45C5EC22BADF7CA0.title: "Spirit Infusion"
+	quest.45D2A7AC438F9D17.quest_desc: ["Cooking for Blockheads turns a room into one big recipe book. Place a Cooking Table next to counters, a fridge, a sink and an oven.", "The table shows every Farmer's Delight meal you can make from what the kitchen holds, and crafts it in one click."]
+	quest.45D2A7AC438F9D17.title: "A Proper Kitchen"
 	quest.4697383B6AA0F56F.quest_desc: ["Bind a familiar with a Familiar Script. It buffs your spells while summoned."]
 	quest.4697383B6AA0F56F.title: "Ars Familiar"
 	quest.4898ADC8AE7CBDB9.quest_desc: ["Iron nuggets (or zinc) plus andesite. This is the backbone of every Create machine.", "Press &eW&r while hovering a Create item for its Ponder scene."]
@@ -185,6 +209,8 @@
 	quest.53B609683AE8FDE7.title: "Spiritfire"
 	quest.53E9E536F4B419E4.quest_desc: ["A jetpack that runs on compressed air, like a Create backtank. Fill it by placing it next to rotation, then fly."]
 	quest.53E9E536F4B419E4.title: "Rocket Man"
+	quest.541FAB88D80B87B4.quest_desc: ["Macaw's Roofs adds pitched, steep, attic and top roof pieces for every wood and stone. Place them like stairs; they connect on their own."]
+	quest.541FAB88D80B87B4.title: "A Roof Over Your Head"
 	quest.542ED1B2A56A8C8E.quest_desc: ["Soul-stained steel and hallowed gold make Malum's best gear: a dark path next to Occultism."]
 	quest.542ED1B2A56A8C8E.title: "Soul-Stained Steel"
 	quest.545A197B10E8E0BC.quest_desc: ["The Lich also opens the Snowy Forest. The Alpha Yeti waits in its cave; its fur makes arctic armour."]
@@ -213,6 +239,10 @@
 	quest.5ABAEAB9AEA1E77E.title: "Forge Your Own Scrolls"
 	quest.5BA85FD9B98F5D48.quest_desc: ["Brew inks up to Legendary in the Alchemist Cauldron to inscribe the strongest scrolls."]
 	quest.5BA85FD9B98F5D48.title: "Legendary Ink"
+	quest.5BE2B5EB7598863B.quest_desc: ["Handcrafted adds tables, chairs, couches, shelves, counters and more. Right-click a chair, bench or couch to sit.", "Put a sheet or cushion on furniture to change its color."]
+	quest.5BE2B5EB7598863B.title: "Pull Up a Chair"
+	quest.5CAADD6D28DFB2A7.quest_desc: ["A Wither-tech machine under the Ancient Factory (Mech Eye). It recharges at its stations, so break them first."]
+	quest.5CAADD6D28DFB2A7.title: "The Harbinger"
 	quest.5D28063DCC577A9A.quest_desc: ["A disk drive and floppy disks carry programs between computers.", "A program saved as `startup.lua` runs every time the computer boots."]
 	quest.5D28063DCC577A9A.title: "Save to Floppy"
 	quest.5E58BA919E75A7B8.quest_desc: ["A turtle is a computer that moves. Craft one with a diamond pickaxe to make a mining turtle.", "Fuel it with coal (`refuel`), then run `excavate 8` and watch it dig an 8 by 8 shaft for you."]
@@ -254,6 +284,10 @@
 	quest.69071F3CCD3370DB.title: "Chalk and Bowls"
 	quest.69D37BDB1E0C5297.quest_desc: ["A giant armoured knight sleeps in an underground arena. Hit it from behind after it swings its axe."]
 	quest.69D37BDB1E0C5297.title: "The Ferrous Wroughtnaut"
+	quest.69EBF27AE3D7E4C6.quest_desc: ["The Sunken City's abyssal horror (Abyss Eye). Bring Water Breathing, Night Vision and a Conduit."]
+	quest.69EBF27AE3D7E4C6.title: "The Leviathan"
+	quest.69ECF5A959FA8DE5.quest_desc: ["Guards the Ruined Citadel in the End (Void Eye). Its gravity attacks pull you off edges, so fight in the middle."]
+	quest.69ECF5A959FA8DE5.title: "The Ender Guardian"
 	quest.6A59B2A744804909.quest_desc: ["Create's Display Link can show a computer's output on Display Boards and Nixie Tubes.", "Computers can also read Create stress gauges and stock links. Build a status board for your factory."]
 	quest.6A59B2A744804909.title: "Create Displays"
 	quest.6AE4722E6BF2D844.quest_desc: ["A Torchmaster Mega Torch stops hostile spawns in a large radius. Your base will thank you."]
@@ -266,14 +300,20 @@
 	quest.6B6A0D3EAE3E71C3.title: "Rednet"
 	quest.6BB1D3A9F2EAC612.quest_desc: ["The chapter boss. The Night Lich haunts a tower in snowy biomes; its Soul Stars lead to the other Bosses of Mass Destruction.", "", "Beat it and you are ready for the Arcane Studies and the deeper bosses of the Ascension."]
 	quest.6BB1D3A9F2EAC612.title: "The Night Lich"
+	quest.6D456FC9CA5B57D1.quest_desc: ["A floating fist of blackstone guards a Nether arena. Hit its glowing eye when it opens, and break line of sight when it charges a laser."]
+	quest.6D456FC9CA5B57D1.title: "The Nether Gauntlet"
 	quest.6E39ADBDDE7DD094.quest_desc: ["Ars Delight cooks Source Berries and Ars fruit in the Farmer's Delight cooking pot. Some dishes restore mana."]
 	quest.6E39ADBDDE7DD094.title: "Arcane Kitchen"
+	quest.6E765D7E33CB4483.quest_desc: ["Macaw's Windows: framed windows, shutters, blinds and curtains. Shutters and blinds open with a right-click."]
+	quest.6E765D7E33CB4483.title: "Let the Light In"
 	quest.6E86874C19C83224.quest_desc: ["The Arcane Anvil combines scrolls into your Iron's spellbook and applies upgrade orbs to armour."]
 	quest.6E86874C19C83224.title: "Arcane Anvil"
 	quest.6EB23A777A9C78DE.quest_desc: ["Track, station, controls and a casing to glue it all to. Steam 'n' Rails adds more track types and conductors."]
 	quest.6EB23A777A9C78DE.title: "All Aboard"
 	quest.6ECC58FCBA436763.quest_desc: ["Every dungeon, mineshaft, temple and fortress is rebuilt by YUNG's, Structory and When Dungeons Arise.", "", "Chests are &eLootr&r chests: every player gets their own loot, so nobody on the team has to race for it."]
 	quest.6ECC58FCBA436763.title: "Into the Dark"
+	quest.6F2E5487D4AB732F.quest_desc: ["Put blocks in a Rechiseled Chisel to pick a variant. Many variants connect their textures across large walls and floors."]
+	quest.6F2E5487D4AB732F.title: "A Finer Finish"
 	quest.6FE2E3DFB1C1A276.quest_desc: ["In this pack the Inscriber is built from five steel plates instead of iron ingots, so digital storage starts after the IE steel age.", "Put a press in the top slot to copy it, or use it to print circuits."]
 	quest.6FE2E3DFB1C1A276.title: "The Inscriber"
 	quest.7044F67CE1B1E1E1.quest_desc: ["A huge serpent in a stone courtyard. Its scales make the first Twilight armour.", "Killing it lifts the curse on the Lich's tower."]
@@ -310,16 +350,23 @@
 	quest.7C40619B32F0ECF0.title: "Novice Spell Book"
 	quest.7C8C580E830B908C.quest_desc: ["Tech, magic and exploration, one chapter at a time.", "", "Press &eE&r in a recipe screen or hover an item and press &eR&r/&eU&r to see its recipes and uses in EMI.", "Quests unlock left to right. Claim rewards as you go."]
 	quest.7C8C580E830B908C.title: "Welcome to Bones Ascension"
+	quest.7C8DC94060E37CC8.quest_desc: ["A roof, windows, furniture, a kitchen and a bedroom. That's a home.", "Invite the team over and hang a painting."]
+	quest.7C8DC94060E37CC8.title: "Home Sweet Home"
 	quest.7CB0AB62B05403BE.quest_desc: ["Place it on a campfire or stove. Meals give long-lasting buffs; check AppleSkin's bar to see how much they restore."]
 	quest.7CB0AB62B05403BE.title: "Home Cooking"
 	quest.7CF912AAF74EDD8B.title: "Burn It All"
+	quest.7E66AAAF6F19B0E8.quest_desc: ["A corrupted flower grows in the deepest lush caves. Its spore balls and petal blades punish standing still.", "Bring a shield and keep moving."]
+	quest.7E66AAAF6F19B0E8.title: "The Void Blossom"
 	quest.7F1F249AAA4D899E.quest_desc: ["Three fire-breathing heads in the Fire Swamp. Bring fire resistance.", "Its blood makes fiery ingots, some of the best gear in the pack."]
 	quest.7F1F249AAA4D899E.title: "The Hydra"
 	quest.7FC6813F5D196354.quest_desc: ["Catch a blaze in an empty blaze burner. Feed it coal for heat, or blaze cakes for super-heating."]
 	quest.7FC6813F5D196354.title: "Captive Blaze"
+	reward_table.065B1C8B5C73E01E.title: "Boss Bounty"
 	task.03265A706FD7A8C3.title: "Got it"
+	task.0BAD5AD5B3DD59E3.title: "Give the team a tour"
 	task.10D994051F8E4BD5.title: "My Lua sorter moved items between chests"
 	task.223EA996037232C1.title: "A turtle ran excavate"
+	task.24FB3BFD47F6A39E.title: "Pick a spot for your base"
 	task.332A2E862B65B8D9.title: "Ready"
 	task.36804DEE255085B6.title: "Begin"
 	task.535243E1EF1F6174.title: "My dashboard shows live base data"

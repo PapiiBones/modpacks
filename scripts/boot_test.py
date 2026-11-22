@@ -39,14 +39,14 @@ def mod_url(entry):
 
 
 def missing_quest_ids(pack_dir, mods):
-    """Modded item, entity and advancement ids used in quests/*.json that no server-side jar defines.
+    """Modded item, entity and advancement ids used in quests/*.json that no server-side jar defines (tables/ included).
 
     Items: an item model or an item./block. lang key. Entities: an entity. lang key.
     Advancements: a data/<ns>/advancement(s)/<path>.json file. minecraft: ids are skipped.
     Returns a list of "kind id" strings.
     """
     used = {"item": set(), "entity": set(), "advancement": set()}
-    for f in (pack_dir / "quests").glob("*.json"):
+    for f in (pack_dir / "quests").rglob("*.json"):
         t = f.read_text()
         used["item"] |= set(re.findall(r'"(?:item|icon)": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', t))
         used["entity"] |= set(re.findall(r'"kill": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', t))

@@ -368,6 +368,11 @@
 					type: "xp_levels"
 					xp_levels: 10
 				}
+				{
+					id: "4CE6C0DFD7FE1D58"
+					table_id: 457991171985367070L
+					type: "random"
+				}
 			]
 			shape: "gear"
 			size: 1.25d
@@ -404,6 +409,11 @@
 					id: "7BBE888437DCF6B4"
 					type: "xp_levels"
 					xp_levels: 10
+				}
+				{
+					id: "114FF6B4E3A49CD6"
+					table_id: 457991171985367070L
+					type: "random"
 				}
 			]
 			shape: "gear"
@@ -442,6 +452,11 @@
 					type: "xp_levels"
 					xp_levels: 10
 				}
+				{
+					id: "57E3A974F276AAA3"
+					table_id: 457991171985367070L
+					type: "random"
+				}
 			]
 			shape: "gear"
 			size: 1.25d
@@ -478,6 +493,11 @@
 					type: "xp_levels"
 					xp_levels: 15
 				}
+				{
+					id: "4577FE03E04D47A4"
+					table_id: 457991171985367070L
+					type: "random"
+				}
 			]
 			shape: "gear"
 			size: 1.25d
@@ -513,6 +533,11 @@
 					id: "62ED73E96DA29A72"
 					type: "xp_levels"
 					xp_levels: 20
+				}
+				{
+					id: "12AE6356887A25A0"
+					table_id: 457991171985367070L
+					type: "random"
 				}
 			]
 			shape: "hexagon"
@@ -566,6 +591,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "25AB51295EDFAB97"
+					table_id: 457991171985367070L
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -586,6 +616,11 @@
 					id: "7EC44BBBCCEB50ED"
 					type: "xp_levels"
 					xp_levels: 10
+				}
+				{
+					id: "042615D98A0FCB7F"
+					table_id: 457991171985367070L
+					type: "random"
 				}
 			]
 			tasks: [
@@ -612,6 +647,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "7B9E6296008E9280"
+					table_id: 457991171985367070L
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -636,6 +676,11 @@
 						id: "twilightforest:fiery_ingot"
 					}
 					type: "item"
+				}
+				{
+					id: "0909F54365179D57"
+					table_id: 457991171985367070L
+					type: "random"
 				}
 			]
 			tasks: [
@@ -662,6 +707,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "0438560E3B05EE4F"
+					table_id: 457991171985367070L
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -685,6 +735,11 @@
 						id: "twilightforest:uncrafting_table"
 					}
 					type: "item"
+				}
+				{
+					id: "285F3F5A188F6E01"
+					table_id: 457991171985367070L
+					type: "random"
 				}
 			]
 			shape: "gear"
@@ -714,6 +769,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "5E17B38EE726E834"
+					table_id: 457991171985367070L
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -736,6 +796,11 @@
 					type: "xp_levels"
 					xp_levels: 15
 				}
+				{
+					id: "0510D4BA3B77A198"
+					table_id: 457991171985367070L
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -747,6 +812,294 @@
 			]
 			x: 16.0d
 			y: 6.0d
+		}
+		{
+			dependencies: ["6BB1D3A9F2EAC612"]
+			id: "7E66AAAF6F19B0E8"
+			rewards: [
+				{
+					id: "226C781700FFCF2D"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "7520C08BA8369935"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "bosses_of_mass_destruction:void_blossom"
+					id: "70BB2535636FC9A6"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E66AAAF6F19B0E8"]
+			id: "6D456FC9CA5B57D1"
+			rewards: [
+				{
+					id: "50E490138441F16C"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "0083048E6C9254A8"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "bosses_of_mass_destruction:gauntlet"
+					id: "794A157DF9E9E4DD"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D456FC9CA5B57D1"]
+			id: "2F906CAAD04BB56C"
+			rewards: [
+				{
+					id: "0B4DDF5724A3C601"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "11B101CB4FED001E"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "bosses_of_mass_destruction:obsidilith"
+					id: "3F68876CA5FB9F37"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6BB1D3A9F2EAC612", "60520DD9C1F7AE75"]
+			id: "2BDC475F1DCB4D63"
+			rewards: [
+				{
+					id: "4AA90CA60F744C16"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "7514CE0F6F03D1B1"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:netherite_monstrosity"
+					id: "484DFFC89042AD52"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 14.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2BDC475F1DCB4D63"]
+			id: "156334EA5BD1489A"
+			rewards: [
+				{
+					id: "554C4923BDFEC24B"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "72B6088AD9C71AE3"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:ignis"
+					id: "4324F1DE5D6A4753"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 16.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6BB1D3A9F2EAC612"]
+			id: "38BB1A1950F8BC78"
+			rewards: [
+				{
+					id: "54430E6375D6563C"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "5D9913658C3CF9F4"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:ancient_remnant"
+					id: "60EE80C1CE68D20B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 14.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["38BB1A1950F8BC78"]
+			id: "42A64AA691D7D5A5"
+			rewards: [
+				{
+					id: "70668EC24C7CFA8D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "15FE5F9E473B0D1A"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:maledictus"
+					id: "20C77B7FBBB78B9D"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 16.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["42A64AA691D7D5A5"]
+			id: "5CAADD6D28DFB2A7"
+			rewards: [
+				{
+					id: "7B948A2E3F4910D0"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "18D21F6952699BB3"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:the_harbinger"
+					id: "4F4B82D9E3DF8BE9"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 18.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["156334EA5BD1489A", "5CAADD6D28DFB2A7"]
+			id: "69ECF5A959FA8DE5"
+			rewards: [
+				{
+					id: "0E1D7FC0546964ED"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "63A5AE27DB7E9341"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:ender_guardian"
+					id: "26710193112BDB11"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 18.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["38BB1A1950F8BC78"]
+			id: "69EBF27AE3D7E4C6"
+			rewards: [
+				{
+					id: "7A0D1195566CF801"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					id: "1F20C405645327C6"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:the_leviathan"
+					id: "47A0F35899CB4B39"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 16.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["69EBF27AE3D7E4C6"]
+			id: "2186B9E58C4C8EB5"
+			rewards: [
+				{
+					id: "1182CF31EDDDE75A"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					id: "7ED9424A4F29658B"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "cataclysm:scylla"
+					id: "694B8FDA9B931B9D"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 18.0d
+			y: -10.0d
 		}
 	]
 }

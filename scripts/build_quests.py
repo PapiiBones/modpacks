@@ -23,8 +23,14 @@ Chapter JSON:
                          | {"dimension": "minecraft:the_nether"}
                          | {"advancement": "minecraft:story/root"}
                          | {"kill": "minecraft:zombie", "count": 5}],
-               "rewards": [{"xp": 50} | {"levels": 5} | {"item": "mod:item", "count": 1}]}]}
+               "rewards": [{"xp": 50} | {"levels": 5} | {"item": "mod:item", "count": 1}
+                           | {"table": "boss-bounty"}]}]}
 A quest's "deps" may name a quest in an earlier chapter as "chapter-file:key".
+
+Reward tables: quests/tables/<name>.json, written to reward_tables/<name with _ for ->.snbt.
+A quest reward {"table": "<name>"} rolls it (FTB Quests "random" reward).
+  {"title": "...", "loot_size": 1,
+   "rewards": [{"item": "mod:item", "count": 1, "weight": 10} | {"xp": 100, "weight": 5}]}
 """
 import hashlib, json, pathlib, re, shutil, sys
 
@@ -91,7 +97,11 @@ def task(t, oid):
     raise ValueError(f"unknown task {t}")
 
 
-def reward(r, oid):
+def reward(r, oid, tables=None):
+    if "table" in r:
+        if tables is None or r["table"] not in tables:
+            raise ValueError(f"unknown reward table {r['table']}")
+        return {"id": oid, "type": "random", "table_id": Long(int(qid("table", r["table"]), 16))}
     if "xp" in r:
         return {"id": oid, "type": "xp", "xp": r["xp"]}
     if "levels" in r:
@@ -113,6 +123,8 @@ def build(name):
         shutil.rmtree(out)
     (out / "chapters").mkdir(parents=True)
     (out / "lang").mkdir()
+
+    tables = {f.stem: json.loads(f.read_text()) for f in sorted((src / "tables").glob("*.json"))}
 
     files = sorted(src.glob("*.json"))
     chapters = [(re.sub(r"^\d+-", "", f.stem).replace("-", "_"), json.loads(f.read_text())) for f in files]
@@ -139,7 +151,7 @@ def build(name):
                 "id": oid, "x": float(q.get("x", 0)), "y": float(q.get("y", 0)),
                 "dependencies": deps,
                 "tasks": [task(t, qid(cname, key, "task", str(i))) for i, t in enumerate(q["tasks"])],
-                "rewards": [reward(r, qid(cname, key, "reward", str(i))) for i, r in enumerate(q.get("rewards", []))],
+                "rewards": [reward(r, qid(cname, key, "reward", str(i)), tables) for i, r in enumerate(q.get("rewards", []))],
             }
             if not obj["tasks"]:
                 errors.append(f"{cname}:{key}: no tasks")
@@ -166,6 +178,28 @@ def build(name):
         }
         (out / "chapters" / f"{cname}.snbt").write_text(snbt(chapter) + "\n")
 
+    if tables:
+        (out / "reward_tables").mkdir()
+    for order, (tname, t) in enumerate(tables.items()):
+        tid = qid("table", tname)
+        rewards = []
+        for i, r in enumerate(t["rewards"]):
+            w = float(r.get("weight", 1))
+            entry = reward({k: v for k, v in r.items() if k != "weight"}, qid("table", tname, "reward", str(i)))
+            entry["weight"] = w
+            rewards.append(entry)
+        if not rewards:
+            errors.append(f"table {tname}: no rewards")
+        table = {
+            "id": tid, "order_index": order, "loot_size": int(t.get("loot_size", 1)),
+            "empty_weight": 0.0, "hide_tooltip": False, "use_title": True, "rewards": rewards,
+        }
+        if t.get("icon"):
+            table["icon"] = stack(t["icon"])
+        # FTB Quests only keeps [a-z0-9_] file names; any other name makes it re-save the table as a copy
+        (out / "reward_tables" / f"{tname.replace('-', '_')}.snbt").write_text(snbt(table) + "\n")
+        lang[f"reward_table.{tid}.title"] = t["title"]
+
     data = {
         "version": FILE_VERSION, "default_reward_team": False,
         "default_consume_items": False, "default_autoclaim_rewards": "disabled",
@@ -178,7 +212,7 @@ def build(name):
     (out / "chapter_groups.snbt").write_text(snbt({"chapter_groups": []}) + "\n")
     lang[f"file.{FILE_ID}.title"] = json.loads((ROOT / "packs" / name / "pack.json").read_text())["name"]
     (out / "lang" / "en_us.snbt").write_text(snbt(lang) + "\n")
-    print(f"quests: {len(chapters)} chapters, {sum(len(c['quests']) for _, c in chapters)} quests -> {out.relative_to(ROOT)}")
+    print(f"quests: {len(chapters)} chapters, {sum(len(c['quests']) for _, c in chapters)} quests, {len(tables)} reward tables -> {out.relative_to(ROOT)}")
     return errors
 
 
