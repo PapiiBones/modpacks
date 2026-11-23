@@ -13,6 +13,10 @@ file = "config/ftbquests/quests/chapters/arcane_studies.snbt"
 hash = "4804afb87cef2a11f415d05426cb56d7e36674114470f47b1a6156e2dbce8014"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/ascension.snbt"
+hash = "bc7b57cc5e31126368be3143608332910f450d428eab5182b3617b0e13d7f0ec"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
 hash = "c6c7ce81412c0ff75ba8efee984a8a2ee0b54ca64a56f0d327f01fad905a8693"
 
@@ -22,7 +26,7 @@ hash = "0113b8b432f6ed09d700a8f98d991cbf7412631ff9b4e08e71e9fc806dabd53a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "c1ace8f42bc046efde596f3476e533b2d47d36ad7080b0e876e0b52252d26ba1"
+hash = "8e168635d04978acb90166755e1ad6319c659eafad08a4a379ae6d2d80fe34eb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -50,15 +54,23 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "361d40778bc981059c8be75f5028a30f44bfca44e8eec242bbd681470a2f46db"
+hash = "48439948eea4b1744a26863df854174c03938da69d8f079422fa2aa9d0eff5fd"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
 hash = "a8469da232288707f2c9e190fb494ac625f603c34a4096585faf5646df5b42dd"
 
 [[files]]
+file = "config/ftbquests/quests/reward_tables/major_bounty.snbt"
+hash = "c03c91aba7e768da640d0274968801b29334bd22194ae8621fb7247a3d7cb8ec"
+
+[[files]]
 file = "config/ftbultimine-server.snbt"
 hash = "654f2e6ced26c731414407dfe1e664162f444b764761d943b8a4b5857404707b"
+
+[[files]]
+file = "kubejs/server_scripts/ascension.js"
+hash = "bcc0cf01261be825f230ec02b13b997f5411a399f095a3c50160a150e6fd6047"
 
 [[files]]
 file = "kubejs/server_scripts/gates.js"
@@ -655,6 +667,26 @@ hash = "cd75dd47b598547443028c0aab3dc6066ccb706e11bcb245dc78ea4e944f16bd"
 metafile = true
 
 [[files]]
+file = "mods/macaws-doors.pw.toml"
+hash = "6592b60d9d0992bf16fdb8e8629c3c5698e0093eabd4e987b02e3e223b6e5b8d"
+metafile = true
+
+[[files]]
+file = "mods/macaws-fences-and-walls.pw.toml"
+hash = "8fd5671468f8ccc7735abb2da334c0014e489e5d27b05bd27077c15b7ff84929"
+metafile = true
+
+[[files]]
+file = "mods/macaws-lights-and-lamps.pw.toml"
+hash = "a222ce5c5af6454699855899d8b275b8037391fcf762b90559d94094d0940712"
+metafile = true
+
+[[files]]
+file = "mods/macaws-paths-and-pavings.pw.toml"
+hash = "967125ac479eef22807debfb165f82152adc823230730eebcc9e668b82d61d72"
+metafile = true
+
+[[files]]
 file = "mods/macaws-roofs.pw.toml"
 hash = "2e68dbe0f7d0c5eaf82bf2c9425144b06cf4761a414d7da4626b68dd2bb35036"
 metafile = true
@@ -851,12 +883,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "257ed89fd1a8133650f0360875298e033311b48ebe78f6918bd120839ed17fc1"
+hash = "028554619ecbbdcbd64f1f49156fbb06508e62619e36a729985a07a457017647"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "6b518d7ad951a1379acf0ab7cc5574a2547ffcb7c78dfab582723f44cce66002"
+hash = "914be8e1bf377d4f8d0f9c1900a3fd2239ca0c6157a9bbac508ea6477a8abdb3"
 metafile = true
 
 [[files]]

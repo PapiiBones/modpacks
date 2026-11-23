@@ -131,6 +131,8 @@ def main():
     pw = pack_dir / "packwiz"
     idx = tomllib.loads((pw / "index.toml").read_text())
     n_over = 0
+    # start from only what the pack ships, so the re-save check sees this version's files
+    shutil.rmtree(work / "config" / "ftbquests" / "quests", ignore_errors=True)
     for entry in idx["files"]:
         if entry.get("metafile"):
             continue
@@ -190,13 +192,34 @@ def boot_once(work, a, pack):
             print(f"  quests: {l}")
         if notable:
             print(f"  ({len(notable)} ERROR/Exception lines logged; see {work}/logs/latest.log)")
-        return kubejs_check(work)
+        return kubejs_check(work) or quest_resave_check(work, a.pack)
     print(f"BOOT FAIL  {a.pack} {pack['version']} (exit {proc.returncode})")
     print("--- notable lines ---\n" + "\n".join(notable[:40]))
     print("--- last lines ---\n" + "\n".join(tail))
     for crash in sorted((work / "crash-reports").glob("*.txt")) if (work / "crash-reports").exists() else []:
         print(f"--- {crash.name} ---\n" + "\n".join(crash.read_text().splitlines()[:60]))
     return 1
+
+
+def quest_resave_check(work, pack_name):
+    """Fail if FTB Quests left questbook files after shutdown that the pack doesn't ship.
+
+    FTB Quests re-saves the book on stop; a file it can't take as-is (bad file
+    name, unknown field) comes back as a second copy with a new id, which a
+    player would then load twice (the 0.27.0 boss-bounty bug).
+    """
+    qdir = work / "config" / "ftbquests" / "quests"
+    shipped = ROOT / "packs" / pack_name / "overrides" / "config" / "ftbquests" / "quests"
+    if not qdir.exists() or not shipped.exists():
+        return 0
+    have = {p.relative_to(qdir).as_posix() for p in qdir.rglob("*.snbt")}
+    ship = {p.relative_to(shipped).as_posix() for p in shipped.rglob("*.snbt")}
+    extra = sorted(have - ship)
+    if extra:
+        print("QUEST RESAVE FAIL: FTB Quests wrote files the pack doesn't ship:\n  " + "\n  ".join(extra))
+        return 1
+    print(f"  quests: re-save check ok ({len(ship)} shipped files, no extras)")
+    return 0
 
 
 def kubejs_check(work):

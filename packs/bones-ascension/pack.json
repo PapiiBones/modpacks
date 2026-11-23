@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.27.0",
+  "version": "0.28.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1392,6 +1392,34 @@
       "side": "both",
       "category": "gameplay",
       "why": "Rope, log and stone bridges with railings for crossing rivers and ravines near base; Homestead decor, no power gain",
+      "chapter": "homestead"
+    },
+    {
+      "slug": "macaws-doors",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Barn, stable, glass, mystic and Japanese doors in every wood; Homestead front-door and barn quests, no power gain",
+      "chapter": "homestead"
+    },
+    {
+      "slug": "macaws-fences-and-walls",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Picket, railing, hedge and modern fences plus extra wall styles for yards and pens; Homestead decor, no power gain",
+      "chapter": "homestead"
+    },
+    {
+      "slug": "macaws-paths-and-pavings",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Cobbled, flagstone and brick paths and pavings to link base buildings; Homestead decor, no power gain",
+      "chapter": "homestead"
+    },
+    {
+      "slug": "macaws-lights-and-lamps",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Lanterns, chandeliers, wall lamps and street lights so a base is lit without torches everywhere; Homestead decor, no power gain",
       "chapter": "homestead"
     },
     {

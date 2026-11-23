@@ -8,6 +8,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: python3 scripts/validate.py
+      - run: python3 scripts/format_quests.py --check
       - run: python3 scripts/export_packwiz.py
       - name: packwiz output is committed and current
         run: git diff --exit-code packs/
