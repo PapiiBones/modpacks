@@ -6,13 +6,13 @@ Our own Minecraft modpacks, played through Prism Launcher.
 
 | Pack | MC | Loader | Idea |
 |---|---|---|---|
-| [Bones Ascension](packs/bones-ascension/pack.json) | 1.21.1 | NeoForge 21.1.265 | FTB-style tech + magic + exploration with a questbook, 195 mods (plan: [docs](docs/bones-ascension-progression.md), rules: [mission](docs/mission.md)) |
+| [Bones Ascension](packs/bones-ascension/pack.json) | 1.21.1 | NeoForge 21.1.265 | FTB-style tech + magic + exploration with a questbook, 199 mods (plan: [docs](docs/bones-ascension-progression.md), rules: [mission](docs/mission.md)) |
 
 ## Play it in Prism Launcher
 
 1. Download [`packs/bones-ascension/prism/Bones-Ascension.zip`](packs/bones-ascension/prism/Bones-Ascension.zip).
 2. In Prism: **Add Instance > Import**, pick the zip.
-3. Launch. Before every launch Prism runs packwiz-installer, which syncs the mods to the latest `main`. The first launch downloads all 195 mods. The FTB mods come through the CurseForge API, so packwiz-installer may ask you to confirm them.
+3. Launch. Before every launch Prism runs packwiz-installer, which syncs the mods to the latest `main`. The first launch downloads all 199 mods. The FTB mods come through the CurseForge API, so packwiz-installer may ask you to confirm them.
 
 **The pack URL must be public.** packwiz-installer cannot log in to GitHub, and this repo is private, so step 3 gets a 404 until one of these is done:
 - make this repo public, or
@@ -27,7 +27,7 @@ Our own Minecraft modpacks, played through Prism Launcher.
 - `packs/<name>/prism/`: generated Prism instance zip
 - `scripts/validate.py`: checks the manifests
 - `scripts/export_packwiz.py`: builds the quests, copies `overrides/` in, regenerates `packwiz/` from `pack.json`, and fails on missing builds or missing required dependencies (`--drift` warns about newer CurseForge copies, `--diff` lists the version bumps since HEAD)
-- `scripts/boot_test.py`: boots the committed pack (mods and overrides) as a headless NeoForge dedicated server, fails on any mod-loading crash, and prints the FTB Quests load line (also runs in CI)
+- `scripts/boot_test.py`: boots the committed pack (mods and overrides) as a headless NeoForge dedicated server, fails on any mod-loading crash, prints the FTB Quests load line, and runs `/locate` for every boss arena in `packs/<name>/locate.json` (also runs in CI)
 - `scripts/format_quests.py`: formats the questbook JSON in house style (`--check` runs in CI) and appends quests with `--add CHAPTER quest.json`
 - `scripts/build_prism.py`: regenerates the Prism zip (only needed when Minecraft/NeoForge, RAM or the pack URL changes)
 - `mods/bonescore`: optional custom Fabric mod (untested skeleton)
