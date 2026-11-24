@@ -48,6 +48,8 @@
 	quest.0DF10ED09D1BC451.title: "Return to the End"
 	quest.0EE1B815670A6A41.quest_desc: ["Dissolve ore with sulfuric acid, wash the slurry in a Chemical Washer and crystallize it: five ingots per ore, the top of the line.", "Optional, but your ore will thank you."]
 	quest.0EE1B815670A6A41.title: "5x: Crystallizer"
+	quest.10832824B2DDB34B.quest_desc: ["A Tweaked Linked Controller drives Create contraptions with a real gamepad, and its buttons and sticks can be read from Lua.", "Steer a train, a drill rig or a crane from the comfort of a lectern."]
+	quest.10832824B2DDB34B.title: "Game On"
 	quest.108D153EE5D7E167.quest_desc: ["Advanced AE's Reaction Chamber mixes items and fluids with power. It makes quantum alloy and the quantum processor."]
 	quest.108D153EE5D7E167.title: "Reaction Chamber"
 	quest.10F3C9DE6C944A67.title: "Huge Diesel Engine"
@@ -79,6 +81,8 @@
 	quest.1683383CCC6C9835.title: "Mage's Spell Book"
 	quest.16C72941D25D815E.quest_desc: ["Summon the &cWilden Chimera&r with a Wilden Tribute ritual and defeat it. It drops what the Archmage book needs."]
 	quest.16C72941D25D815E.title: "The Wilden Chimera"
+	quest.17046B115B17A028.quest_desc: ["A Chat Box lets a program talk in chat: warn the team when power runs low or a boss is spawned nearby."]
+	quest.17046B115B17A028.title: "Base Announcements"
 	quest.18ED9160A4EB19B8.quest_desc: ["A sleeping ice beast in snowy biomes. It drops the Ice Crystal."]
 	quest.18ED9160A4EB19B8.title: "Frostmaw"
 	quest.19025F24EA904D6B.quest_desc: ["A Spell Turret casts a spell from a parchment when powered by redstone. Mob farms, block breakers, anything."]
@@ -188,6 +192,8 @@
 	quest.41741BA9051794A4.title: "The Catacombs"
 	quest.422F6E480871A26F.quest_desc: ["Print a circuit and a silicon plate, then press them together with redstone.", "Logic (gold), calculation (certus) and engineering (diamond) processors build everything else.", "Mekanism's Digital Miner also needs a logic processor."]
 	quest.422F6E480871A26F.title: "Three Processors"
+	quest.42587D456CC63BFB.quest_desc: ["Super Factory Manager moves items, fluids and power with a tiny script written on a disk.", "Cable your machines to a Factory Manager, label them with the label gun, and write `EVERY 20 TICKS DO INPUT FROM a OUTPUT TO b END`."]
+	quest.42587D456CC63BFB.title: "Factory Manager"
 	quest.42939F244DDE64FD.quest_desc: ["Copper + zinc, mixed with heat. Brass gates logistics, trains and the next chapters."]
 	quest.42939F244DDE64FD.title: "The Brass Age"
 	quest.42A64AA691D7D5A5.quest_desc: ["A cursed warlord in the Frosted Prison (Cursed Eye). Bring Fire Resistance and a strong shield."]
@@ -295,6 +301,10 @@
 	quest.65A5DA2DB7F0DF5F.title: "Press Release"
 	quest.65DBE5CF68F8DC56.quest_desc: ["Yellowcake from uranium, then fissile fuel, then a fission reactor. Watch the temperature and keep the coolant flowing.", "Turn on the damage limiter before you leave it running."]
 	quest.65DBE5CF68F8DC56.title: "Fission"
+	quest.660D465EB101A075.quest_desc: ["The ME Bridge exposes your AE2 network to Lua: list items, check stock and request crafts from a program.", "A classic first script: show your 10 most-stocked items on a monitor and autocraft anything that drops below 64."]
+	quest.660D465EB101A075.title: "Talking to the Network"
+	quest.663B00C63C0AC3BB.quest_desc: ["Advanced Peripherals gives computers new senses. A Player Detector sees who is nearby; an Environment Detector reads time, weather and biome.", "Wrap one with `peripheral.wrap(\"left\")` and print what it reports."]
+	quest.663B00C63C0AC3BB.title: "Peripheral Vision"
 	quest.665EC9196C375F94.quest_desc: ["Ars Controle adds the Warp Scroll Holder and the Remote, for teleport networks and remote turrets."]
 	quest.665EC9196C375F94.title: "Warp Logistics"
 	quest.66F97C7BE479262D.quest_desc: ["Mixer + basin + heat makes alloys. Next stop: brass."]
@@ -309,6 +319,8 @@
 	quest.68FD4FB3ED767561.title: "Steel Casing"
 	quest.69071F3CCD3370DB.quest_desc: ["White Chalk draws the ritual pentacle; the Golden Ritual Bowl is its centre. Check the Dictionary of Spirits for each pattern."]
 	quest.69071F3CCD3370DB.title: "Chalk and Bowls"
+	quest.693074BC52FAFE1B.quest_desc: ["Tom's Peripherals adds a GPU that draws pixels, images and text on its own monitors. Add a keyboard and your dashboard gets a real UI."]
+	quest.693074BC52FAFE1B.title: "Real Graphics"
 	quest.69D37BDB1E0C5297.quest_desc: ["A giant armoured knight sleeps in an underground arena. Hit it from behind after it swings its axe."]
 	quest.69D37BDB1E0C5297.title: "The Ferrous Wroughtnaut"
 	quest.69EBF27AE3D7E4C6.quest_desc: ["The Sunken City's abyssal horror (Abyss Eye). Bring Water Breathing, Night Vision and a Conduit."]

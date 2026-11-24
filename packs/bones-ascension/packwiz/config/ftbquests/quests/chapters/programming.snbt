@@ -421,7 +421,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["14C24B0CA0F2D8AA", "6A59B2A744804909", "30AE231E1A2AF172"]
+			dependencies: ["14C24B0CA0F2D8AA", "6A59B2A744804909", "30AE231E1A2AF172", "660D465EB101A075"]
 			id: "034B70CA9DA1FDE1"
 			rewards: [
 				{
@@ -455,8 +455,228 @@
 					type: "checkmark"
 				}
 			]
-			x: 12.0d
+			x: 14.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["1D5D5F762EC6DCD8"]
+			id: "663B00C63C0AC3BB"
+			rewards: [
+				{
+					id: "14ECDD81EECEBCE6"
+					item: {
+						count: 1
+						id: "advancedperipherals:environment_detector"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "53F3EED7862250B9"
+					item: {
+						count: 1
+						id: "advancedperipherals:peripheral_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "399B3B85A5B9B653"
+					item: {
+						count: 1
+						id: "advancedperipherals:player_detector"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["663B00C63C0AC3BB"]
+			id: "17046B115B17A028"
+			optional: true
+			rewards: [
+				{
+					id: "52692CE30CD5DE03"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5AB28D8233D0465F"
+					item: {
+						count: 1
+						id: "advancedperipherals:chat_box"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["663B00C63C0AC3BB"]
+			id: "693074BC52FAFE1B"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "7E882473069E84C2"
+					item: {
+						count: 1
+						id: "minecraft:glowstone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "33E37690E21CE4C3"
+					item: {
+						count: 1
+						id: "toms_peripherals:gpu"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "64B101BA975D51B7"
+					item: {
+						count: 1
+						id: "toms_peripherals:monitor"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "749B67B4533DE531"
+					item: {
+						count: 1
+						id: "toms_peripherals:keyboard"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["663B00C63C0AC3BB", "3A3C22F07D6549DA"]
+			id: "660D465EB101A075"
+			rewards: [
+				{
+					count: 16
+					id: "6F80FA379DABE48E"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "525DFFB3A1D6C142"
+					item: {
+						count: 1
+						id: "advancedperipherals:me_bridge"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["28D7C7851442DB2C"]
+			id: "42587D456CC63BFB"
+			rewards: [
+				{
+					count: 32
+					id: "39D602DAB9182912"
+					item: {
+						count: 1
+						id: "sfm:cable"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7E6A9B293A76DE91"
+					item: {
+						count: 1
+						id: "sfm:manager"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3E788C3FFA9CCD99"
+					item: {
+						count: 1
+						id: "sfm:disk"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "0019D04C1E21D1B7"
+					item: {
+						count: 1
+						id: "sfm:labelgun"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "74917DDC1E130A93"
+					item: {
+						count: 1
+						id: "sfm:cable"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["663B00C63C0AC3BB", "3BF500A946B5288F"]
+			id: "10832824B2DDB34B"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "06075970A2277EBB"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "23A1E29161648DA9"
+					item: {
+						count: 1
+						id: "create_tweaked_controllers:tweaked_linked_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -6.0d
 		}
 	]
 }

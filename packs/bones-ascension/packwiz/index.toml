@@ -46,7 +46,7 @@ hash = "784175dc811a2333e28f448f80c64fe559ed79b5b26b80521c2ce5dfff1d8117"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/programming.snbt"
-hash = "46d42ea80862d3ca32d12c0b4f748ba306dfe940a732ca1ab80df5e4bbf876ec"
+hash = "091f807c6673e87f1a777fd98a31d71e84460baa39ddc1ea809979a4e143af08"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -54,7 +54,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "48439948eea4b1744a26863df854174c03938da69d8f079422fa2aa9d0eff5fd"
+hash = "39b4a36fe734224fa7933f4784625b59eaad7b95aa646be24a5d0b988d4b83c3"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
