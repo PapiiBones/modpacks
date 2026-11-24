@@ -17,7 +17,7 @@ boot before "stop"; an unknown id or a structure that can't be found fails the
 test (boss arenas that never generate are invisible to a plain boot). The last log lines, any crash report, and mod-loading errors are printed.
 Needs Java 21 on PATH.
 """
-import argparse, hashlib, json, pathlib, re, shutil, subprocess, sys, time, tomllib, urllib.parse, urllib.request, zipfile
+import argparse, fcntl, hashlib, json, pathlib, re, shutil, subprocess, sys, time, tomllib, urllib.parse, urllib.request, zipfile
 
 UA = {"User-Agent": "PapiiBones/modpacks boot_test"}
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -93,6 +93,12 @@ def main():
     work = pathlib.Path(a.dir or ROOT / "build" / f"{a.pack}-server").resolve()
     mods = work / "mods"
     mods.mkdir(parents=True, exist_ok=True)
+    lock = open(work / ".boot_test.lock", "w")  # held until exit; a second run in the same dir would share the world
+    try:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        print(f"BUSY: another boot_test.py is already running in {work}")
+        return 1
 
     # 1. NeoForge server
     nf = pack["loader_version"]
