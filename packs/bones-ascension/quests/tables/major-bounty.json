@@ -1,0 +1,17 @@
+{
+  "title": "Major Bounty",
+  "icon": "minecraft:nether_star",
+  "loot_size": 1,
+  "rewards": [
+    {"item": "minecraft:diamond_block", "count": 2, "weight": 12},
+    {"item": "numismatics:crown", "count": 2, "weight": 12},
+    {"item": "minecraft:netherite_ingot", "count": 1, "weight": 10},
+    {"item": "minecraft:experience_bottle", "count": 64, "weight": 10},
+    {"item": "mysticalagriculture:prosperity_shard", "count": 24, "weight": 8},
+    {"item": "minecraft:enchanted_golden_apple", "count": 2, "weight": 6},
+    {"item": "minecraft:totem_of_undying", "count": 2, "weight": 6},
+    {"item": "minecraft:heavy_core", "count": 1, "weight": 4},
+    {"item": "minecraft:netherite_upgrade_smithing_template", "count": 1, "weight": 4},
+    {"item": "numismatics:sun", "count": 1, "weight": 2}
+  ]
+}
