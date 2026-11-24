@@ -87,6 +87,11 @@ hash = "c8a0a45a5e843caea40da9027694a68a83b00dfcdc931e2a0f2b44fba85f4135"
 metafile = true
 
 [[files]]
+file = "mods/advancedperipherals.pw.toml"
+hash = "0fa2440c3083bb74b34515a89e793927eb73418d21aefb0045210b431eade881"
+metafile = true
+
+[[files]]
 file = "mods/ae2.pw.toml"
 hash = "1354e0c290cd901c85cdefa479ca63c873d42422e69757f88d6c0c85e74e5ca3"
 metafile = true
@@ -364,6 +369,11 @@ metafile = true
 [[files]]
 file = "mods/create-structures-arise.pw.toml"
 hash = "e6f7983ccf4d20d1bc5c136f9aa6c37dbaf13f1948713de8b98b8dea7db04c80"
+metafile = true
+
+[[files]]
+file = "mods/create-tweaked-controllers.pw.toml"
+hash = "32ea378fe129864cdfa2361fff9e25d402aa026e9dd56cebb06401d166f086d8"
 metafile = true
 
 [[files]]
@@ -748,7 +758,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "c272895ffe86ceef522c547b6265af12684c57c66775e8ea18d79548ce5ef5c5"
+hash = "54d5de4659087f87fbc49ae9383a54d0ea8fcd2fdb3347cad2b4ff77f945e8e5"
 metafile = true
 
 [[files]]
@@ -922,6 +932,11 @@ hash = "fb6f4e319b31b103b80b9793c5c3cf4248da9d8335d49cb920d15667638c8085"
 metafile = true
 
 [[files]]
+file = "mods/super-factory-manager.pw.toml"
+hash = "387c496396a5c1267a15c9e4336f66ac412f97027d9cd4b7553ca9433f51d6be"
+metafile = true
+
+[[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
 hash = "76b981a5525f8b2aa02e8d7c4ba276f94f61a5f697564682e7f14cd9de017e8e"
 metafile = true
@@ -954,6 +969,11 @@ metafile = true
 [[files]]
 file = "mods/titanium.pw.toml"
 hash = "0fd3c9aef0bcdb9e12dcd967fa00992dc125488a5ee93d2de0b577ea7f522617"
+metafile = true
+
+[[files]]
+file = "mods/toms-peripherals.pw.toml"
+hash = "b8744aa8e4426cf55255eb0ba579e7454c631818a3903f5077b276a93662eafc"
 metafile = true
 
 [[files]]

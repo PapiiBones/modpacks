@@ -2,6 +2,7 @@
 """Boot the pack as a headless NeoForge dedicated server and report the result.
 
 Usage: python3 scripts/boot_test.py [pack-name] [--dir WORKDIR] [--timeout SECONDS] [--boots N]
+                                   [--locate-timeout SECONDS] [--no-locate]
 
 Reads the committed packs/<name>/packwiz/ files (so it tests exactly what
 Prism ships), installs the pinned NeoForge server, downloads every mod whose
@@ -10,7 +11,10 @@ with a small pre-generated world and waits for "Done (". It then sends "stop".
 
 Exit code 0 = server reached "Done"; 1 = crash, timeout or download error.
 With --boots N the server is started N times (fresh world each time) to catch
-intermittent crashes. The last log lines, any crash report, and mod-loading errors are printed.
+intermittent crashes. If packs/<name>/locate.json exists (dimension -> list of
+structure ids), every listed structure is located with /locate on the first
+boot before "stop"; an unknown id or a structure that can't be found fails the
+test (boss arenas that never generate are invisible to a plain boot). The last log lines, any crash report, and mod-loading errors are printed.
 Needs Java 21 on PATH.
 """
 import argparse, hashlib, json, pathlib, re, shutil, subprocess, sys, time, tomllib, urllib.parse, urllib.request, zipfile
@@ -80,6 +84,8 @@ def main():
     ap.add_argument("--dir", default=None)
     ap.add_argument("--timeout", type=int, default=900)
     ap.add_argument("--boots", type=int, default=1, help="boot N times with a fresh world each time")
+    ap.add_argument("--locate-timeout", type=int, default=600, help="seconds allowed for all /locate commands")
+    ap.add_argument("--no-locate", action="store_true", help="skip the locate.json structure check")
     a = ap.parse_args()
 
     pack_dir = ROOT / "packs" / a.pack
@@ -153,6 +159,7 @@ def main():
         if a.boots > 1:
             print(f"--- boot {n}/{a.boots} ---")
             shutil.rmtree(work / "world", ignore_errors=True)
+        a.locate_now = n == 1  # locating once is enough; later boots only look for intermittent crashes
         if rc := boot_once(work, a, pack):
             return rc
     return 0
@@ -166,6 +173,8 @@ def boot_once(work, a, pack):
     proc = subprocess.Popen(["bash", "run.sh", "nogui"], cwd=work, stdin=subprocess.PIPE,
                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
     tail, done, notable = [], False, []
+    locate = load_locate(a) if getattr(a, "locate_now", False) else []
+    found, pending, loc_start = {}, set(), None
     pat = re.compile(r"(ERROR|FATAL|Exception|Missing or unsupported mandatory dependencies|Mod loading error)")
     quest_lines = []
     for line in proc.stdout:
@@ -176,9 +185,30 @@ def boot_once(work, a, pack):
             quest_lines.append(line.rstrip())
         if pat.search(line) and len(notable) < 80:
             notable.append(line.rstrip())
+        if pending and (m := LOCATE_RE.search(line)):
+            sid = m["ok"] or m["nf"] or m["bad"]
+            if sid in pending:
+                pending.discard(sid)
+                found[sid] = (f"{m['dist']} blocks" if m["ok"] else "NOT FOUND" if m["nf"] else "UNKNOWN ID")
+                if not pending:
+                    print(f"  locate: {len(found)} structures answered in {time.time() - loc_start:.0f}s")
+                    proc.stdin.write("stop\n")
+                    proc.stdin.flush()
         if re.search(r"Done \(\d", line):
             done = True
             secs = time.time() - start
+            if locate:
+                loc_start = time.time()
+                for dim, sid in locate:
+                    pending.add(sid)
+                    proc.stdin.write(f"execute in {dim} run locate structure {sid}\n")
+            else:
+                proc.stdin.write("stop\n")
+            proc.stdin.flush()
+        if pending and loc_start and time.time() - loc_start > a.locate_timeout:
+            for sid in pending:
+                found[sid] = "TIMEOUT"
+            pending.clear()
             proc.stdin.write("stop\n")
             proc.stdin.flush()
         if time.time() - start > a.timeout:
@@ -192,13 +222,42 @@ def boot_once(work, a, pack):
             print(f"  quests: {l}")
         if notable:
             print(f"  ({len(notable)} ERROR/Exception lines logged; see {work}/logs/latest.log)")
-        return kubejs_check(work) or quest_resave_check(work, a.pack)
+        return kubejs_check(work) or quest_resave_check(work, a.pack) or locate_report(locate, found)
     print(f"BOOT FAIL  {a.pack} {pack['version']} (exit {proc.returncode})")
     print("--- notable lines ---\n" + "\n".join(notable[:40]))
     print("--- last lines ---\n" + "\n".join(tail))
     for crash in sorted((work / "crash-reports").glob("*.txt")) if (work / "crash-reports").exists() else []:
         print(f"--- {crash.name} ---\n" + "\n".join(crash.read_text().splitlines()[:60]))
     return 1
+
+
+LOCATE_RE = re.compile(
+    r"The nearest (?P<ok>[a-z0-9_.-]+:[a-z0-9_/.-]+) is at .*?\((?P<dist>\d+) blocks away\)"
+    r"|Could not find a structure of type \"(?P<nf>[^\"]+)\""
+    r"|There is no structure with type \"(?P<bad>[^\"]+)\"")
+
+
+def load_locate(a):
+    f = ROOT / "packs" / a.pack / "locate.json"
+    if a.no_locate or not f.exists():
+        return []
+    return [(dim, sid) for dim, ids in json.loads(f.read_text()).items() if not dim.startswith("_") for sid in ids]
+
+
+def locate_report(locate, found):
+    """Print where each listed structure was found; fail on unknown, not found or timeout."""
+    if not locate:
+        return 0
+    bad = []
+    for dim, sid in locate:
+        res = found.get(sid, "NO ANSWER")
+        print(f"  locate: {sid:<48} {dim.split(':')[1]:<10} {res}")
+        if not res.endswith("blocks"):
+            bad.append(f"{sid} ({dim}): {res}")
+    if bad:
+        print("LOCATE FAIL:\n  " + "\n  ".join(bad))
+        return 1
+    return 0
 
 
 def quest_resave_check(work, pack_name):

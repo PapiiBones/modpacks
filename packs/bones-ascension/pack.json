@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.28.0",
+  "version": "0.29.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -709,6 +709,34 @@
       "side": "both",
       "category": "tech",
       "why": "Programmable computers, turtles and monitors: the core of the Programming chapter",
+      "chapter": "programming"
+    },
+    {
+      "slug": "advancedperipherals",
+      "side": "both",
+      "category": "tech",
+      "why": "ME Bridge, RS/energy detectors, player and environment sensors for CC: Tweaked; lets Lua read AE2 storage",
+      "chapter": "programming"
+    },
+    {
+      "slug": "toms-peripherals",
+      "side": "both",
+      "category": "tech",
+      "why": "GPU monitors, keyboards and redstone ports for CC: Tweaked; proper graphics for base dashboards",
+      "chapter": "programming"
+    },
+    {
+      "slug": "create-tweaked-controllers",
+      "side": "both",
+      "category": "tech",
+      "why": "Gamepad-style controllers that drive Create contraptions and CC: Tweaked programs",
+      "chapter": "programming"
+    },
+    {
+      "slug": "super-factory-manager",
+      "side": "both",
+      "category": "tech",
+      "why": "Program item/fluid/energy logistics with a small scripting language on a disk: the bridge between pipes and Lua",
       "chapter": "programming"
     },
     {
