@@ -77,6 +77,10 @@ file = "config/paxi/datapacks/bones-worldgen/data/cataclysm/tags/worldgen/biome/
 hash = "52d563960a2479c9717c143b41721342ff091921d541fe5fbe68184d282de1d6"
 
 [[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/cataclysm/tags/worldgen/biome/has_structure/cursed_pyramid_biomes.json"
+hash = "4f8b1ab1e71f3f4babccf6376499c5714ea4b6a87f84d57e938206fc222ed7f4"
+
+[[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/cataclysm/tags/worldgen/biome/has_structure/frosted_prison_biomes.json"
 hash = "9edcce4522f2be32870b8a6ef423b6da28e69ff0ecea45977293fce6929499e5"
 

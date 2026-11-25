@@ -166,6 +166,7 @@ def main():
             print(f"--- boot {n}/{a.boots} ---")
             shutil.rmtree(work / "world", ignore_errors=True)
         a.locate_now = n == 1  # locating once is enough; later boots only look for intermittent crashes
+        set_seed(props, locate_seed(a) if a.locate_now and load_locate(a) else None)
         if rc := boot_once(work, a, pack):
             return rc
     return 0
@@ -248,6 +249,19 @@ def load_locate(a):
     if a.no_locate or not f.exists():
         return []
     return [(dim, sid) for dim, ids in json.loads(f.read_text()).items() if not dim.startswith("_") for sid in ids]
+
+
+def locate_seed(a):
+    f = ROOT / "packs" / a.pack / "locate.json"
+    return json.loads(f.read_text()).get("_seed") if f.exists() else None
+
+
+def set_seed(props, seed):
+    """Pin level-seed for the locate boot so _max_distance is checked on the same world every run; other boots stay random."""
+    lines = [l for l in props.read_text().splitlines() if not l.startswith("level-seed=")]
+    if seed is not None:
+        lines.append(f"level-seed={seed}")
+    props.write_text("\n".join(lines) + "\n")
 
 
 def locate_max(a):
