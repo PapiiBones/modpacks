@@ -161,6 +161,14 @@
     {"key": "scylla", "title": "Scylla", "shape": "gear", "x": 18, "y": -10, "deps": ["leviathan"],
      "desc": ["The storm queen of the Sea Sanctuary (Storm Eye). Lightning follows her; don't fight in full metal on open water."],
      "tasks": [{"kill": "cataclysm:scylla"}],
-     "rewards": [{"levels": 30}, {"table": "major-bounty"}]}
+     "rewards": [{"levels": 30}, {"table": "major-bounty"}]},
+    {"key": "tavern", "title": "Last Orders", "x": 4, "y": 4, "deps": ["compass"],
+     "desc": ["Taverns from Dungeons and Taverns sit along roads and in villages. The barkeep trades maps and the notice board hands out a quest.", "A good first stop before you go after real dungeons."],
+     "tasks": [{"advancement": "nova_structures:adventure/find_tavern"}],
+     "rewards": [{"item": "minecraft:emerald", "count": 8}]},
+    {"key": "hideout", "title": "Raid the Raiders", "x": 6, "y": 4, "deps": ["tavern"], "optional": true,
+     "desc": ["Illager hideouts hide a vault of loot under a camp. Clear the guards and take it."],
+     "tasks": [{"advancement": "nova_structures:adventure/loot_illager_hideout"}],
+     "rewards": [{"item": "minecraft:golden_apple", "count": 2}]}
   ]
 }

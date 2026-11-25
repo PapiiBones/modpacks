@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.29.0",
+  "version": "0.30.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1463,6 +1463,41 @@
       "category": "library",
       "why": "Required by Handcrafted",
       "chapter": "core"
+    },
+    {
+      "slug": "mega",
+      "side": "both",
+      "category": "storage",
+      "why": "MEGA Cells: 1M-256M storage cells, bulk cells and crafting units for Digital Storage endgame; Applied Mekanistics adds MEGA chemical cells",
+      "chapter": "digital-storage"
+    },
+    {
+      "slug": "mekanismmoremachine",
+      "side": "both",
+      "category": "tech",
+      "why": "Mekanism More Machine: extra machines and factory tiers (recycler, planting station, CNC lathe etc.) so the Mekanism chapter has more than ore processing",
+      "chapter": "mekanism"
+    },
+    {
+      "slug": "create-railways-navigator",
+      "side": "both",
+      "category": "travel",
+      "why": "Train route planner, live schedules and station displays for Steam 'n' Rails networks: Brass Age logistics",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "dragonlib",
+      "side": "both",
+      "category": "library",
+      "why": "Required by Create Railways Navigator",
+      "chapter": "core"
+    },
+    {
+      "slug": "dungeons-and-taverns",
+      "side": "both",
+      "category": "world",
+      "why": "Dungeons and Taverns: taverns with cartographers, plus illager hideouts, swamp huts and ancient dungeons with loot; early Dungeon Delving targets near spawn",
+      "chapter": "dungeon-delving"
     }
   ]
 }

@@ -1101,5 +1101,56 @@
 			x: 18.0d
 			y: -10.0d
 		}
+		{
+			dependencies: ["2B60B38DB100D7C7"]
+			id: "688F4C081C4EECCD"
+			rewards: [
+				{
+					count: 8
+					id: "5490061413956BBB"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/find_tavern"
+					criterion: ""
+					id: "1FD229E9F2BA351A"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["688F4C081C4EECCD"]
+			id: "5C79E2087FD02F84"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "36D39628B16F7728"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/loot_illager_hideout"
+					criterion: ""
+					id: "007BC7657C3C2020"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+		}
 	]
 }

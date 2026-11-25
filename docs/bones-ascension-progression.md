@@ -25,6 +25,10 @@ Goal: an FTB-style questbook that walks players from a wooden pickaxe to endgame
 - Add shaders / resource packs (e.g. Faithful) if wanted.
 - Add a versions lockfile (script idea below).
 
+## Changelog 0.30.0
+- Boss spacing datapack (Paxi `bones-worldgen`): Cataclysm cursed pyramid, frosted prison and acropolis, and the BoMD lich tower spawn closer together; the boot test fails any arena beyond 8000 blocks.
+- Added `mega`, `mekanismmoremachine`, `dungeons-and-taverns`, `create-railways-navigator` (+ `dragonlib`); 8 new quests (see `docs/ideas-2026-11-25.md`).
+
 ## Changelog 0.5.0
 - Added `create-new-age`, `create-ore-excavation`, `create-central-kitchen`, `merequester`, `applied-energistics-2-wireless-terminals` (see `docs/ideas-2026-10-31.md`).
 

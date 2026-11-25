@@ -1,5 +1,6 @@
 {
-  "_comment": "Boss arenas the questbook sends players to. scripts/boot_test.py runs /locate for each one on the first boot and fails if any is unknown or can't be found.",
+  "_comment": "Boss arenas the questbook sends players to. scripts/boot_test.py runs /locate for each one on the first boot and fails if any is unknown or can't be found. _max_distance fails any arena found farther than that many blocks from spawn (see the Paxi bones-worldgen datapack).",
+  "_max_distance": 8000,
   "minecraft:overworld": [
     "cataclysm:ancient_factory", "cataclysm:cursed_pyramid", "cataclysm:frosted_prison", "cataclysm:sunken_city", "cataclysm:acropolis",
     "bosses_of_mass_destruction:lich_tower", "bosses_of_mass_destruction:void_blossom",

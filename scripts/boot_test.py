@@ -12,7 +12,7 @@ with a small pre-generated world and waits for "Done (". It then sends "stop".
 Exit code 0 = server reached "Done"; 1 = crash, timeout or download error.
 With --boots N the server is started N times (fresh world each time) to catch
 intermittent crashes. If packs/<name>/locate.json exists (dimension -> list of
-structure ids), every listed structure is located with /locate on the first
+structure ids, optional "_max_distance"), every listed structure is located with /locate on the first
 boot before "stop"; an unknown id or a structure that can't be found fails the
 test (boss arenas that never generate are invisible to a plain boot). The last log lines, any crash report, and mod-loading errors are printed.
 Needs Java 21 on PATH.
@@ -228,7 +228,7 @@ def boot_once(work, a, pack):
             print(f"  quests: {l}")
         if notable:
             print(f"  ({len(notable)} ERROR/Exception lines logged; see {work}/logs/latest.log)")
-        return kubejs_check(work) or quest_resave_check(work, a.pack) or locate_report(locate, found)
+        return kubejs_check(work) or quest_resave_check(work, a.pack) or locate_report(locate, found, locate_max(a))
     print(f"BOOT FAIL  {a.pack} {pack['version']} (exit {proc.returncode})")
     print("--- notable lines ---\n" + "\n".join(notable[:40]))
     print("--- last lines ---\n" + "\n".join(tail))
@@ -250,16 +250,24 @@ def load_locate(a):
     return [(dim, sid) for dim, ids in json.loads(f.read_text()).items() if not dim.startswith("_") for sid in ids]
 
 
-def locate_report(locate, found):
-    """Print where each listed structure was found; fail on unknown, not found or timeout."""
+def locate_max(a):
+    f = ROOT / "packs" / a.pack / "locate.json"
+    return json.loads(f.read_text()).get("_max_distance") if f.exists() else None
+
+
+def locate_report(locate, found, max_dist=None):
+    """Print where each listed structure was found; fail on unknown, not found, timeout or farther than max_dist."""
     if not locate:
         return 0
     bad = []
     for dim, sid in locate:
         res = found.get(sid, "NO ANSWER")
-        print(f"  locate: {sid:<48} {dim.split(':')[1]:<10} {res}")
+        far = max_dist and res.endswith("blocks") and int(res.split()[0]) > max_dist
+        print(f"  locate: {sid:<48} {dim.split(':')[1]:<10} {res}{'  (TOO FAR)' if far else ''}")
         if not res.endswith("blocks"):
             bad.append(f"{sid} ({dim}): {res}")
+        elif far:
+            bad.append(f"{sid} ({dim}): {res}, more than _max_distance {max_dist}")
     if bad:
         print("LOCATE FAIL:\n  " + "\n  ".join(bad))
         return 1

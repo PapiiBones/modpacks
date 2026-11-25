@@ -614,5 +614,70 @@
 			x: 14.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["7A9D89E41A72F83D", "4A6EC07F3B3D9F83"]
+			id: "0198068DF6384199"
+			rewards: [
+				{
+					count: 2
+					id: "382014B73D5A90FC"
+					item: {
+						count: 1
+						id: "megacells:accumulation_processor"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "5DC1E62237758F8E"
+					item: {
+						count: 1
+						id: "megacells:accumulation_processor"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "0EE52B37B9B9174E"
+					item: {
+						count: 1
+						id: "megacells:item_storage_cell_1m"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0198068DF6384199"]
+			id: "7C529681FB7DB9D8"
+			optional: true
+			rewards: [
+				{
+					id: "638D330DA251A0D4"
+					item: {
+						count: 1
+						id: "megacells:bulk_cell_component"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "6FF0198FAE3AEA8E"
+					item: {
+						count: 1
+						id: "megacells:bulk_item_cell"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+		}
 	]
 }

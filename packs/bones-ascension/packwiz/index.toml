@@ -18,15 +18,15 @@ hash = "bc7b57cc5e31126368be3143608332910f450d428eab5182b3617b0e13d7f0ec"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
-hash = "c6c7ce81412c0ff75ba8efee984a8a2ee0b54ca64a56f0d327f01fad905a8693"
+hash = "16493759a7e0c21f262b8bea38a14a368e3e6147416555d9bc405801e762b805"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/digital_storage.snbt"
-hash = "0113b8b432f6ed09d700a8f98d991cbf7412631ff9b4e08e71e9fc806dabd53a"
+hash = "f392c28308b27b7de5b64c80a93b81ce97180d9a4c38ddf91c254d18a6d3a3be"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "8e168635d04978acb90166755e1ad6319c659eafad08a4a379ae6d2d80fe34eb"
+hash = "7a718e75156f442956a362d5bb2fa4485b15e679e6e724b3202a4fb14c7676ca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -42,7 +42,7 @@ hash = "1b4c2d4605915095115b4f26c5e20035bfa1cd2d3e75621a181d23ba223edc09"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "784175dc811a2333e28f448f80c64fe559ed79b5b26b80521c2ce5dfff1d8117"
+hash = "2ad2c9c53174cf439f15a0a2611cece1e057f12bf30ea56957a0d573bcd48631"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/programming.snbt"
@@ -54,7 +54,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "39b4a36fe734224fa7933f4784625b59eaad7b95aa646be24a5d0b988d4b83c3"
+hash = "6949a1b3c9af5633825a6081882cbe6b2f14142e0efd10fae0d1c8d0f29a5d02"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -67,6 +67,34 @@ hash = "c03c91aba7e768da640d0274968801b29334bd22194ae8621fb7247a3d7cb8ec"
 [[files]]
 file = "config/ftbultimine-server.snbt"
 hash = "654f2e6ced26c731414407dfe1e664162f444b764761d943b8a4b5857404707b"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bosses_of_mass_destruction/worldgen/structure_set/lich_tower.json"
+hash = "2260d3fa807d5cd91807c530cc588f2f51b28d451692261f3229359a3ce7660c"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/cataclysm/tags/worldgen/biome/has_structure/acropolis_biomes.json"
+hash = "52d563960a2479c9717c143b41721342ff091921d541fe5fbe68184d282de1d6"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/cataclysm/tags/worldgen/biome/has_structure/frosted_prison_biomes.json"
+hash = "9edcce4522f2be32870b8a6ef423b6da28e69ff0ecea45977293fce6929499e5"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/cataclysm/worldgen/structure_set/acropolis.json"
+hash = "f58240610dd8cd1b4150c519454c6722bd824d1faf3e784dccbb96e93e1d7b8a"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/cataclysm/worldgen/structure_set/cursed_pyramid.json"
+hash = "5c05da0d54da5a91691e9810f4ad169f1a4d78e68f7a56e97d978b2362077c11"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/cataclysm/worldgen/structure_set/frosted_prison.json"
+hash = "e8d31370539102333c303487943d2180f33c255344736f1ac01d792956b8c9d6"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/pack.mcmeta"
+hash = "6b7de907dfe208bac35b32c9bb4edfee5290f6baca5f68f040fe745106db157d"
 
 [[files]]
 file = "kubejs/server_scripts/ascension.js"
@@ -357,6 +385,11 @@ hash = "82c7d10e68e5b9ebc5b81f3da69523138c00d8443da5ac8da155151b61441bea"
 metafile = true
 
 [[files]]
+file = "mods/create-railways-navigator.pw.toml"
+hash = "3f2cb15c26fb0d18cc5ae7c32b7f86a0db74215368cdf60b9b2e481f2cab643e"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails-1.21.1.pw.toml"
 hash = "6b2ebe31763f35ff6bc108e686d85b148a0bb50fea3835f2cf7ba5bdc89577cf"
 metafile = true
@@ -393,7 +426,7 @@ metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "060ed1a9ca389bfd59b2273d63cc28d0a27e89ad86d7a285709d24b55f70ed9f"
+hash = "4a4b48812c5e1787723c6282f379a0168eecbf93ecba8c5b2cb2b38044cb6186"
 metafile = true
 
 [[files]]
@@ -404,6 +437,16 @@ metafile = true
 [[files]]
 file = "mods/discerning-the-eldritch.pw.toml"
 hash = "3e6034fb08acefbe5471b79c99afc8304ac016606094f5f0b954836c359423e6"
+metafile = true
+
+[[files]]
+file = "mods/dragonlib.pw.toml"
+hash = "d74f319abc8e3738916bcc28c983bafad08afefa7f1a4f4b907d2f0c6d41923b"
+metafile = true
+
+[[files]]
+file = "mods/dungeons-and-taverns.pw.toml"
+hash = "6117dfe4889b363f3616b289a9c2e04181ebedb1e79b3698bfe5825cb5dc2656"
 metafile = true
 
 [[files]]
@@ -712,6 +755,11 @@ hash = "115557b78bc2a93f5919e6c0998cd2eb1a8786b9a7a509759f01463728829d71"
 metafile = true
 
 [[files]]
+file = "mods/mega.pw.toml"
+hash = "86fa557db8ffb440473a53ee0f013a6f72cc0aa0801343f23b7e7a194d773cfc"
+metafile = true
+
+[[files]]
 file = "mods/mekanism-additions.pw.toml"
 hash = "298328fee4c612b3c6c6fbdd5f42d441d1403d2fb933bfd149d2d51b76e4ef25"
 metafile = true
@@ -734,6 +782,11 @@ metafile = true
 [[files]]
 file = "mods/mekanism.pw.toml"
 hash = "aa7b2987a59dd7b9afbef5d55783a0e8093eed382edaa4c4443c54cbf98d1836"
+metafile = true
+
+[[files]]
+file = "mods/mekanismmoremachine.pw.toml"
+hash = "a2b89d76a2ef9e9bd8efc0c5b6e83eba62cc44e7fafd1014d9ce25cc4e21d530"
 metafile = true
 
 [[files]]
@@ -898,12 +951,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "914be8e1bf377d4f8d0f9c1900a3fd2239ca0c6157a9bbac508ea6477a8abdb3"
+hash = "29bf91a3f8d3ea4bf9425a8298a200d063b9dd6d25edd9ff3f5564e0e646df6a"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage-create-integration.pw.toml"
-hash = "bd77bce16d3d13124e07264d9043ee1476e6394f7ea4c1df5528555449ab577b"
+hash = "13b1a5636a8b7b877f0866a55a9a892a48205876ae5bd04e589c4e69681c2b68"
 metafile = true
 
 [[files]]
@@ -913,7 +966,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "c7072c50d3818da074d663d1728a49203325073ef94673633426d6c0a1003fe8"
+hash = "096e2389c89fb5482bcd57d83c45656cc69d114e83a4e5073f412fa2005db3e0"
 metafile = true
 
 [[files]]

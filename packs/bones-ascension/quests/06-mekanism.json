@@ -78,6 +78,18 @@
     {"key": "gadget", "title": "Laser Mining", "x": 2, "y": -4, "deps": ["tools"], "optional": true,
      "desc": ["The Mining Gadget is a powered laser that mines a 3x3 or bigger area. It charges in any Mekanism energy cube.", "Install size, range, silk touch and void-junk upgrades at the Modification Table."],
      "tasks": [{"item": "mininggadgets:mininggadget"}, {"item": "mininggadgets:modificationtable"}],
-     "rewards": [{"item": "mininggadgets:upgrade_size_1"}]}
+     "rewards": [{"item": "mininggadgets:upgrade_size_1"}]},
+    {"key": "cnc", "title": "Machine Shop", "x": 4, "y": -4, "deps": ["factory"],
+     "desc": ["Mekanism More Machine adds a CNC line: the Stamper, Lathe and Rolling Mill turn ingots into plates, rods and wire without Create or IE.", "Every new machine also has basic to ultimate factory tiers, so upgrade them the same way as your enrichment chambers."],
+     "tasks": [{"item": "mekmm:cnc_stamper"}, {"item": "mekmm:cnc_lathe"}, {"item": "mekmm:cnc_rolling_mill"}],
+     "rewards": [{"item": "mekanism:upgrade_speed", "count": 2}]},
+    {"key": "planting", "title": "Machine Garden", "x": 6, "y": -4, "deps": ["cnc"], "optional": true,
+     "desc": ["The Planting Station grows crops and saplings from seeds and power, no farmland needed. The Recycler turns junk into scrap for scrap boxes."],
+     "tasks": [{"item": "mekmm:planting_station"}, {"item": "mekmm:recycler"}],
+     "rewards": [{"item": "mekmm:scrap_box", "count": 4}]},
+    {"key": "replicator", "title": "Matter from Nothing", "x": 12, "y": 4, "deps": ["sps"], "optional": true,
+     "desc": ["The Replicator copies items from UU-Matter. It is the most powerful machine in the pack, so it sits after the SPS.", "Feed it a scan target and a lot of power."],
+     "tasks": [{"item": "mekmm:replicator"}, {"item": "mekmm:uu_matter"}],
+     "rewards": [{"item": "mekanism:pellet_antimatter"}]}
   ]
 }

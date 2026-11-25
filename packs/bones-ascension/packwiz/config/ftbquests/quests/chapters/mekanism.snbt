@@ -698,5 +698,126 @@
 			x: 2.0d
 			y: -4.0d
 		}
+		{
+			dependencies: ["4B42226B6277990E"]
+			id: "18851188C895C0E0"
+			rewards: [
+				{
+					count: 2
+					id: "0DB325D91F47D83E"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_speed"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4B4666981E4F0EDF"
+					item: {
+						count: 1
+						id: "mekmm:cnc_stamper"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3E471CC9C1E2D92E"
+					item: {
+						count: 1
+						id: "mekmm:cnc_lathe"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1E0E0BA69AEFF9E3"
+					item: {
+						count: 1
+						id: "mekmm:cnc_rolling_mill"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["18851188C895C0E0"]
+			id: "58A41987F83AA73B"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "66125A779FF47CB3"
+					item: {
+						count: 1
+						id: "mekmm:scrap_box"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3ADD7CFD15CDEB4D"
+					item: {
+						count: 1
+						id: "mekmm:planting_station"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "73C4FF237747C63B"
+					item: {
+						count: 1
+						id: "mekmm:recycler"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3265BFBA5A298FBA"]
+			id: "2E4134A530E1CB07"
+			optional: true
+			rewards: [
+				{
+					id: "15D429104EF396DF"
+					item: {
+						count: 1
+						id: "mekanism:pellet_antimatter"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "48B40943F683EA21"
+					item: {
+						count: 1
+						id: "mekmm:replicator"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1B07271B60F877DF"
+					item: {
+						count: 1
+						id: "mekmm:uu_matter"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
 	]
 }

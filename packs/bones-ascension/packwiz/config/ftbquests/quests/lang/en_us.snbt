@@ -22,6 +22,8 @@
 	file.0000000000000001.title: "Bones Ascension"
 	quest.013B8B7FEB8E4016.quest_desc: ["Soak planks in creosote to make treated wood for posts, windmills and scaffolding."]
 	quest.013B8B7FEB8E4016.title: "Creosote"
+	quest.0198068DF6384199.quest_desc: ["MEGA Cells adds the Accumulation Processor and cells from 1M up to 256M bytes, plus bigger crafting storage.", "Its press is found the same way as the others, or crafted once you have one."]
+	quest.0198068DF6384199.title: "Megabytes"
 	quest.01D649A8DA6DDA9B.quest_desc: ["Open 10 Lootr containers. Barrels, minecarts and pots count too."]
 	quest.01D649A8DA6DDA9B.title: "Seasoned Looter"
 	quest.034B70CA9DA1FDE1.quest_desc: ["The chapter capstone: a wall of advanced monitors showing your base at a glance.", "Put a wired modem on an AE2 ME Interface or a Mekanism energy cube and display item counts, power and machine status. Tick it when the wall is live."]
@@ -34,6 +36,8 @@
 	quest.063D215D8050D9F9.title: "Diesel Power"
 	quest.064F22D95384DEA4.quest_desc: ["Put a summoned familiar into a Familiar Ring and wear it as a Curio."]
 	quest.064F22D95384DEA4.title: "Occult Familiar"
+	quest.06ECAF5CB9616A4F.quest_desc: ["Create Railways Navigator plans routes across your train network, shows live departures and drives station displays.", "Hold the Navigator to find a connection between any two stations."]
+	quest.06ECAF5CB9616A4F.title: "Next Stop"
 	quest.078F8C0BAB30FA2A.quest_desc: ["Powah's Energizing Orb uses FE to craft energized steel and crystals for its generator tiers."]
 	quest.078F8C0BAB30FA2A.title: "Energizing Orb"
 	quest.0A05561E1E85D668.quest_desc: ["Macaw's Bridges: rope, log, rail and stone bridges with railings. Lay them in a line and the railings join up."]
@@ -83,6 +87,8 @@
 	quest.16C72941D25D815E.title: "The Wilden Chimera"
 	quest.17046B115B17A028.quest_desc: ["A Chat Box lets a program talk in chat: warn the team when power runs low or a boss is spawned nearby."]
 	quest.17046B115B17A028.title: "Base Announcements"
+	quest.18851188C895C0E0.quest_desc: ["Mekanism More Machine adds a CNC line: the Stamper, Lathe and Rolling Mill turn ingots into plates, rods and wire without Create or IE.", "Every new machine also has basic to ultimate factory tiers, so upgrade them the same way as your enrichment chambers."]
+	quest.18851188C895C0E0.title: "Machine Shop"
 	quest.18ED9160A4EB19B8.quest_desc: ["A sleeping ice beast in snowy biomes. It drops the Ice Crystal."]
 	quest.18ED9160A4EB19B8.title: "Frostmaw"
 	quest.19025F24EA904D6B.quest_desc: ["A Spell Turret casts a spell from a parchment when powered by redstone. Mob farms, block breakers, anything."]
@@ -141,6 +147,8 @@
 	quest.2CB49D7A55E9B7B9.title: "Strike Oil"
 	quest.2DFAD8DF3FD04540.quest_desc: ["The Dead King rules the Catacombs. Bring healing and fire resistance."]
 	quest.2DFAD8DF3FD04540.title: "Long Live the King"
+	quest.2E4134A530E1CB07.quest_desc: ["The Replicator copies items from UU-Matter. It is the most powerful machine in the pack, so it sits after the SPS.", "Feed it a scan target and a lot of power."]
+	quest.2E4134A530E1CB07.title: "Matter from Nothing"
 	quest.2F906CAAD04BB56C.quest_desc: ["An obsidian monolith waits on an End island. It walls you in and teleports you, so pack ender pearls and slow falling."]
 	quest.2F906CAAD04BB56C.title: "The Obsidilith"
 	quest.2F924AB1960B693D.quest_desc: ["Arcane Core on the floor, Apparatus on top, Arcane Pedestals around it. Most Ars gear is made here."]
@@ -256,6 +264,8 @@
 	quest.57E14A66D8E2256D.title: "That Chest Has Teeth"
 	quest.5824A4E58E354D51.quest_desc: ["Hammer steel ingots into plates by hand, or let a Metal Press or Create press do it in bulk. Mekanism's Metallurgic Infuser needs them."]
 	quest.5824A4E58E354D51.title: "Pressed Steel"
+	quest.58A41987F83AA73B.quest_desc: ["The Planting Station grows crops and saplings from seeds and power, no farmland needed. The Recycler turns junk into scrap for scrap boxes."]
+	quest.58A41987F83AA73B.title: "Machine Garden"
 	quest.590B44088A9F0B10.quest_desc: ["Crushing wheels turn one raw ore into crushed ore plus bonus nuggets. Wash it with an encased fan over water."]
 	quest.590B44088A9F0B10.title: "Ore Doubling"
 	quest.590FF0E72CEC7802.quest_desc: ["Light and heavy engineering blocks make up the crusher, metal press, arc furnace and excavator."]
@@ -272,6 +282,8 @@
 	quest.5BA85FD9B98F5D48.title: "Legendary Ink"
 	quest.5BE2B5EB7598863B.quest_desc: ["Handcrafted adds tables, chairs, couches, shelves, counters and more. Right-click a chair, bench or couch to sit.", "Put a sheet or cushion on furniture to change its color."]
 	quest.5BE2B5EB7598863B.title: "Pull Up a Chair"
+	quest.5C79E2087FD02F84.quest_desc: ["Illager hideouts hide a vault of loot under a camp. Clear the guards and take it."]
+	quest.5C79E2087FD02F84.title: "Raid the Raiders"
 	quest.5CAADD6D28DFB2A7.quest_desc: ["A Wither-tech machine under the Ancient Factory (Mech Eye). It recharges at its stations, so break them first."]
 	quest.5CAADD6D28DFB2A7.title: "The Harbinger"
 	quest.5D28063DCC577A9A.quest_desc: ["A disk drive and floppy disks carry programs between computers.", "A program saved as `startup.lua` runs every time the computer boots."]
@@ -313,6 +325,8 @@
 	quest.682DBC3C8931A6C4.title: "Drives and Cells"
 	quest.6878CB3388365818.quest_desc: ["In this pack the Metallurgic Infuser takes steel plates instead of iron ingots, so Mekanism starts after the steel age.", "Infusing makes more steel, and steel casings unlock every other Mekanism machine."]
 	quest.6878CB3388365818.title: "Gate to Mekanism"
+	quest.688F4C081C4EECCD.quest_desc: ["Taverns from Dungeons and Taverns sit along roads and in villages. The barkeep trades maps and the notice board hands out a quest.", "A good first stop before you go after real dungeons."]
+	quest.688F4C081C4EECCD.title: "Last Orders"
 	quest.68B8825895AAB96B.quest_desc: ["Build a 2x2 pool of water ringed with flowers and grass, then throw a diamond in. Lightning opens the portal.", "The Twilight Forest is a ladder: each boss unlocks the next biome. The magic map shows where the bosses live."]
 	quest.68B8825895AAB96B.title: "Into the Twilight"
 	quest.68FD4FB3ED767561.quest_desc: ["Every Mekanism machine starts as a steel casing: steel ingots, osmium and glass.", "Infuse redstone into iron for Infused Alloy, and into osmium for basic control circuits."]
@@ -395,6 +409,8 @@
 	quest.7B9B7DC16DB594B3.title: "Umvuthi, the Sunbird"
 	quest.7C40619B32F0ECF0.quest_desc: ["Craft a Novice Spell Book. Open the Worn Notebook for the Ars guide."]
 	quest.7C40619B32F0ECF0.title: "Novice Spell Book"
+	quest.7C529681FB7DB9D8.quest_desc: ["A Bulk Cell holds a single item type with no limit. Partition it to cobblestone, ores or anything you farm."]
+	quest.7C529681FB7DB9D8.title: "One Item, Forever"
 	quest.7C8C580E830B908C.quest_desc: ["Tech, magic and exploration, one chapter at a time.", "", "Press &eE&r in a recipe screen or hover an item and press &eR&r/&eU&r to see its recipes and uses in EMI.", "Quests unlock left to right. Claim rewards as you go."]
 	quest.7C8C580E830B908C.title: "Welcome to Bones Ascension"
 	quest.7C8DC94060E37CC8.quest_desc: ["A roof, windows, furniture, a kitchen and a bedroom. That's a home.", "Invite the team over and hang a painting."]

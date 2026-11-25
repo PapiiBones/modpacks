@@ -574,5 +574,43 @@
 			x: 14.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["6EB23A777A9C78DE"]
+			id: "06ECAF5CB9616A4F"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "3C35B6A98AF8A06E"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "24A19C50E7E3F8F1"
+					item: {
+						count: 1
+						id: "createrailwaysnavigator:navigator"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "0C0C300ABCF40609"
+					item: {
+						count: 1
+						id: "createrailwaysnavigator:advanced_display"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.0d
+		}
 	]
 }

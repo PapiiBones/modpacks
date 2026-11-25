@@ -68,6 +68,10 @@
     {"key": "jetpack", "title": "Rocket Man", "x": 14, "y": -2, "deps": ["steam"], "optional": true,
      "desc": ["A jetpack that runs on compressed air, like a Create backtank. Fill it by placing it next to rotation, then fly."],
      "tasks": [{"item": "create_jetpack:jetpack"}],
-     "rewards": [{"xp": 300}]}
+     "rewards": [{"xp": 300}]},
+    {"key": "navigator", "title": "Next Stop", "x": 12, "y": -4, "deps": ["train"], "optional": true,
+     "desc": ["Create Railways Navigator plans routes across your train network, shows live departures and drives station displays.", "Hold the Navigator to find a connection between any two stations."],
+     "tasks": [{"item": "createrailwaysnavigator:navigator"}, {"item": "createrailwaysnavigator:advanced_display"}],
+     "rewards": [{"item": "create:track", "count": 32}]}
   ]
 }

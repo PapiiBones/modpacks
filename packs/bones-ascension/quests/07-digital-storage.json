@@ -66,6 +66,14 @@
     {"key": "quantum", "title": "Quantum Computer", "shape": "gear", "size": 2.0, "x": 14, "y": 0, "deps": ["reaction", "extended"],
      "desc": ["The quantum computer is a crafting CPU multiblock with huge storage and multi-threading.", "It is the chapter capstone: one machine that crafts any pattern on the network, many at a time."],
      "tasks": [{"item": "advanced_ae:quantum_core"}, {"item": "advanced_ae:quantum_unit", "count": 4}, {"item": "advanced_ae:quantum_multi_threader"}],
-     "rewards": [{"item": "advanced_ae:quantum_accelerator", "count": 2}]}
+     "rewards": [{"item": "advanced_ae:quantum_accelerator", "count": 2}]},
+    {"key": "mega", "title": "Megabytes", "x": 12, "y": 2, "deps": ["big-cells", "autocraft"],
+     "desc": ["MEGA Cells adds the Accumulation Processor and cells from 1M up to 256M bytes, plus bigger crafting storage.", "Its press is found the same way as the others, or crafted once you have one."],
+     "tasks": [{"item": "megacells:accumulation_processor", "count": 4}, {"item": "megacells:item_storage_cell_1m"}],
+     "rewards": [{"item": "megacells:accumulation_processor", "count": 2}]},
+    {"key": "bulk", "title": "One Item, Forever", "x": 14, "y": 2, "deps": ["mega"], "optional": true,
+     "desc": ["A Bulk Cell holds a single item type with no limit. Partition it to cobblestone, ores or anything you farm."],
+     "tasks": [{"item": "megacells:bulk_item_cell"}],
+     "rewards": [{"item": "megacells:bulk_cell_component"}]}
   ]
 }
