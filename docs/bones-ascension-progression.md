@@ -19,11 +19,15 @@ Goal: an FTB-style questbook that walks players from a wooden pickaxe to endgame
 - Datapack/KubeJS recipe gating is a later step (e.g. require Create brass before AE2 certus).
 
 ## TODO
-- Write the actual quest files (needs FTB Quests running to author in-game).
-- Add default configs (`config/`), options, and key bindings.
+- Quest files: all chapters done. Chapters 1-8 (0.20.0-0.26.0), the optional Homestead side chapter and Boss Bounty table (0.27.0), and the Ascension finale with the Major Bounty table and the Creative Energy Cube recipe (0.28.0, `packs/bones-ascension/quests/`). Next: balance pass and a server pack.
+- Default configs: `overrides/config/` exists (FTB Ultimine done). Still to do: Almost Unified priorities, Create/Mekanism power balance, key bindings.
 - Verify FTB set + Botania on CurseForge for 1.21.1 (not on Modrinth); everything else is verified, see below.
 - Add shaders / resource packs (e.g. Faithful) if wanted.
 - Add a versions lockfile (script idea below).
+
+## Changelog 0.30.0
+- Boss spacing datapack (Paxi `bones-worldgen`): Cataclysm cursed pyramid, frosted prison and acropolis, and the BoMD lich tower spawn closer together; the boot test fails any arena beyond 8000 blocks.
+- Added `mega`, `mekanismmoremachine`, `dungeons-and-taverns`, `create-railways-navigator` (+ `dragonlib`); 8 new quests (see `docs/ideas-2026-11-25.md`).
 
 ## Changelog 0.5.0
 - Added `create-new-age`, `create-ore-excavation`, `create-central-kitchen`, `merequester`, `applied-energistics-2-wireless-terminals` (see `docs/ideas-2026-10-31.md`).
