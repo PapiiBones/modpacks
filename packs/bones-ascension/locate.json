@@ -11,5 +11,6 @@
   "minecraft:the_end": ["cataclysm:ruined_citadel", "bosses_of_mass_destruction:obsidilith_arena"],
   "deeperdarker:otherside": ["deeperdarker:ancient_temple"],
   "eternal_starlight:starlight": ["eternal_starlight:golem_forge", "eternal_starlight:cursed_garden"],
-  "twilightforest:twilight_forest": ["twilightforest:naga_courtyard", "twilightforest:lich_tower", "twilightforest:labyrinth", "twilightforest:hydra_lair", "twilightforest:knight_stronghold", "twilightforest:dark_tower", "twilightforest:aurora_palace"]
+  "twilightforest:twilight_forest": ["twilightforest:naga_courtyard", "twilightforest:lich_tower", "twilightforest:labyrinth", "twilightforest:hydra_lair", "twilightforest:knight_stronghold", "twilightforest:dark_tower", "twilightforest:aurora_palace"],
+  "aether:the_aether": ["aether:bronze_dungeon", "aether:silver_dungeon", "aether:gold_dungeon", "deep_aether:brass_dungeon"]
 }
