@@ -1,0 +1,12 @@
+name = "azurelib"
+filename = "azurelib-neo-1.21.1-3.2.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7zlUOZvb/versions/LgylIFAa/azurelib-neo-1.21.1-3.2.9.jar"
+hash-format = "sha512"
+hash = "415905bd20443312c6a92ee1e164f78636aa3b137cb061f590fd81fd6e76490bac6ee2792f4336b681e3c3f5561b336faae36df3aef7a2b6cbbe567843ff2a45"
+
+[update.modrinth]
+mod-id = "7zlUOZvb"
+version = "LgylIFAa"

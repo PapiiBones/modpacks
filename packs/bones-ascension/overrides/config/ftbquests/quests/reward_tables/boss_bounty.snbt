@@ -1,0 +1,129 @@
+{
+	empty_weight: 0.0d
+	hide_tooltip: false
+	icon: {
+		count: 1
+		id: "minecraft:wither_skeleton_skull"
+	}
+	id: "065B1C8B5C73E01E"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			count: 4
+			id: "55C8E6D1A14B5D0C"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			type: "item"
+			weight: 12.0d
+		}
+		{
+			count: 4
+			id: "7E8033811A8C3FC2"
+			item: {
+				count: 1
+				id: "numismatics:cog"
+			}
+			type: "item"
+			weight: 12.0d
+		}
+		{
+			count: 12
+			id: "486BCA1005906F0B"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			type: "item"
+			weight: 10.0d
+		}
+		{
+			count: 24
+			id: "16F8351DAEECB8EC"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			type: "item"
+			weight: 10.0d
+		}
+		{
+			id: "5652A1E8213699B0"
+			item: {
+				count: 1
+				id: "numismatics:crown"
+			}
+			type: "item"
+			weight: 6.0d
+		}
+		{
+			count: 16
+			id: "16D9C25C43FED7F8"
+			item: {
+				count: 1
+				id: "irons_spellbooks:arcane_essence"
+			}
+			type: "item"
+			weight: 8.0d
+		}
+		{
+			count: 8
+			id: "73E7F762B1E80540"
+			item: {
+				count: 1
+				id: "mysticalagriculture:prosperity_shard"
+			}
+			type: "item"
+			weight: 6.0d
+		}
+		{
+			count: 2
+			id: "49A8D8F2118E0848"
+			item: {
+				count: 1
+				id: "minecraft:netherite_scrap"
+			}
+			type: "item"
+			weight: 5.0d
+		}
+		{
+			id: "5608D0BEAB10A4B8"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			type: "item"
+			weight: 4.0d
+		}
+		{
+			id: "6038498139427928"
+			item: {
+				count: 1
+				id: "minecraft:ominous_trial_key"
+			}
+			type: "item"
+			weight: 3.0d
+		}
+		{
+			id: "7D8F9024B254DA2A"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+			type: "item"
+			weight: 2.0d
+		}
+		{
+			id: "4D9438022EA713CF"
+			item: {
+				count: 1
+				id: "minecraft:heavy_core"
+			}
+			type: "item"
+			weight: 1.0d
+		}
+	]
+	use_title: true
+}
