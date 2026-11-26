@@ -3,7 +3,7 @@
   "subtitle": "The finale: conquer the last frontiers and power your base forever.",
   "icon": "minecraft:dragon_egg",
   "quests": [
-    {"key": "ascend", "title": "The Ascension", "shape": "hexagon", "size": 2, "x": 0, "y": 0, "deps": ["mekanism:sps", "digital-storage:quantum", "programming:dashboard", "arcane-studies:archmage", "dungeon-delving:tf-ur-ghast"],
+    {"key": "ascend", "title": "The Ascension", "shape": "hexagon", "size": 2, "x": 0, "y": 0, "deps": ["mekanism:sps", "digital-storage:quantum", "programming:dashboard", "arcane-studies:archmage", "dungeon-delving:tf-ur-ghast", "skyward:sun-spirit"],
      "icon": "minecraft:dragon_egg",
      "desc": ["Antimatter, a Quantum Computer, a live base dashboard, an Archmage's book and the Ur-Ghast's tears. You've mastered every chapter.", "", "Three frontiers are left: the End, the Otherside below the Ancient Cities, and the starlit dimension of Eternal Starlight. Beat them, then forge the last recipe in the pack."],
      "tasks": [{"checkmark": "I'm ready to ascend"}],

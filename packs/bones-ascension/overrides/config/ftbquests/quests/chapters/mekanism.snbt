@@ -789,11 +789,8 @@
 			rewards: [
 				{
 					id: "15D429104EF396DF"
-					item: {
-						count: 1
-						id: "mekanism:pellet_antimatter"
-					}
-					type: "item"
+					type: "xp"
+					xp: 500
 				}
 			]
 			tasks: [

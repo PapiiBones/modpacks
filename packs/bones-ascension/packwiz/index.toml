@@ -14,7 +14,7 @@ hash = "4804afb87cef2a11f415d05426cb56d7e36674114470f47b1a6156e2dbce8014"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "bc7b57cc5e31126368be3143608332910f450d428eab5182b3617b0e13d7f0ec"
+hash = "14e5bec1d542b13850ce12852f2d1b64c0163245445cd25d081080d139bd542e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
@@ -42,11 +42,15 @@ hash = "1b4c2d4605915095115b4f26c5e20035bfa1cd2d3e75621a181d23ba223edc09"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "2ad2c9c53174cf439f15a0a2611cece1e057f12bf30ea56957a0d573bcd48631"
+hash = "8d98e6ff84dd28ab60655d17b854e43d7f055285fdc77ca21475708a9f78dbe5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/programming.snbt"
 hash = "091f807c6673e87f1a777fd98a31d71e84460baa39ddc1ea809979a4e143af08"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/skyward.snbt"
+hash = "2be08c92c9f27dc0c7427079616979882d3240e0ad55a3ba7f61c138e0f7ec5f"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -54,7 +58,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6949a1b3c9af5633825a6081882cbe6b2f14142e0efd10fae0d1c8d0f29a5d02"
+hash = "8a631d19464858d3d7f2df1496d96d04f74f0211ed334303de179a8aae6964d1"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -106,7 +110,7 @@ hash = "bcc0cf01261be825f230ec02b13b997f5411a399f095a3c50160a150e6fd6047"
 
 [[files]]
 file = "kubejs/server_scripts/gates.js"
-hash = "66f49e517a3a67ccc28736694c917585f24823a88e029d0ce88e94f13fc6ca12"
+hash = "a78b541562681433309524590d2d71006c722917a955817636fad6525cd8a374"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -129,6 +133,11 @@ hash = "1354e0c290cd901c85cdefa479ca63c873d42422e69757f88d6c0c85e74e5ca3"
 metafile = true
 
 [[files]]
+file = "mods/aether.pw.toml"
+hash = "3a073dbb528e4dd1162298e3e6195dc21ecbb7d60b1d5614bada72283920ad1a"
+metafile = true
+
+[[files]]
 file = "mods/almostunified.pw.toml"
 hash = "c1e9a7dbd8e5fa32b9d371dc5099bbda268b17a15978fade36d3426492d70ac7"
 metafile = true
@@ -140,7 +149,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "740ad8f14e0219b772e0d84c32a7a9072958427b95f5d74b4d471ebafad490a5"
+hash = "35d9ee9c9a861ed2826adeaeaf088da8fdac141d350c551b692763e7305c4d1a"
 metafile = true
 
 [[files]]
@@ -230,7 +239,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "f1442a444a2bdbe2cf49d312179658ee63d396080979b7742b1b54240ff1905b"
+hash = "f59be0ca442fec355465751ae712ee8ed54bf9e170234cb7dc7f5141b115787d"
 metafile = true
 
 [[files]]
@@ -431,6 +440,11 @@ metafile = true
 [[files]]
 file = "mods/curios.pw.toml"
 hash = "4a4b48812c5e1787723c6282f379a0168eecbf93ecba8c5b2cb2b38044cb6186"
+metafile = true
+
+[[files]]
+file = "mods/deep-aether.pw.toml"
+hash = "21572fefed74274dbda3737564463d385be33007396e8e0203d30686da4be834"
 metafile = true
 
 [[files]]
@@ -854,6 +868,11 @@ hash = "fc06a74c81d16b3ebc5a047507b2f2de02cf9fbe00b7c994c7e69eb3387668aa"
 metafile = true
 
 [[files]]
+file = "mods/owo-lib.pw.toml"
+hash = "6af04280c839509ef3b6d0163e78ef036ba853bdc4357cff1ebe9f75cc5c313d"
+metafile = true
+
+[[files]]
 file = "mods/patchouli.pw.toml"
 hash = "a08116862b57c8ff9b9e1b0223aac8e794f9b36a466babad5e5da146bc87c681"
 metafile = true
@@ -1011,6 +1030,11 @@ metafile = true
 [[files]]
 file = "mods/tectonic.pw.toml"
 hash = "201f2b15cc223da68f45664147f8abd61d64a8fa92bc05a16506624fd43a713e"
+metafile = true
+
+[[files]]
+file = "mods/terrablender.pw.toml"
+hash = "6d32f8537722677122f6f4578c6270e428d6ccb22e887cb03c903a53e2a118b7"
 metafile = true
 
 [[files]]

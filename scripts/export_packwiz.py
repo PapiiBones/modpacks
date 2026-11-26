@@ -14,7 +14,10 @@ Sources:
                is hashed from edge.forgecdn.net and packwiz-installer fetches it
                through the CurseForge API at install time.
 
-It also fails if a Modrinth mod's required dependency is not in the pack.
+It also fails if a Modrinth mod's required dependency is not in the pack, and
+(scripts/modtoml.py) if any jar's own neoforge.mods.toml requires a mod id that
+no jar provides or declares a pack mod incompatible. That check caches what it
+read in packs/<name>/modids.json and only downloads new or bumped jars.
 
 Pinning: "pin" in a pack.json mod entry locks it to one build instead of the
 newest (Modrinth: version_number; CurseForge: file id). Use it when an update
@@ -38,6 +41,7 @@ into the instance folder (.minecraft) on every launch.
 import hashlib, json, pathlib, re, shutil, subprocess, sys, urllib.error, urllib.parse, urllib.request
 
 import build_quests
+import modtoml
 
 UA = {"User-Agent": "PapiiBones/modpacks export_packwiz"}
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -265,6 +269,9 @@ def main():
                 errors.append(f"{slug}: required dependency {names[dep]} is not in pack.json")
             else:  # the dependency's Modrinth project was deleted; nothing to add
                 print(f"WARN {slug}: required dependency {dep} no longer exists on Modrinth")
+
+    if "--no-modtoml" not in sys.argv:
+        errors += modtoml.check(pack_dir, pack, lock, get)
 
     neo = (pack.get("loader_version") or latest_neoforge(mc)) if loader == "neoforge" else None
     files = sorted(p for p in out.rglob("*") if p.is_file() and p.name not in ("pack.toml", "index.toml"))

@@ -88,8 +88,8 @@
      "tasks": [{"item": "mekmm:planting_station"}, {"item": "mekmm:recycler"}],
      "rewards": [{"item": "mekmm:scrap_box", "count": 4}]},
     {"key": "replicator", "title": "Matter from Nothing", "x": 12, "y": 4, "deps": ["sps"], "optional": true,
-     "desc": ["The Replicator copies items from UU-Matter. It is the most powerful machine in the pack, so it sits after the SPS.", "Feed it a scan target and a lot of power."],
+     "desc": ["The Replicator copies items from UU-Matter. It is the most powerful machine in the pack, so in Bones Ascension its recipe takes an antimatter pellet from the SPS.", "Feed it a scan target and a lot of power."],
      "tasks": [{"item": "mekmm:replicator"}, {"item": "mekmm:uu_matter"}],
-     "rewards": [{"item": "mekanism:pellet_antimatter"}]}
+     "rewards": [{"xp": 500}]}
   ]
 }

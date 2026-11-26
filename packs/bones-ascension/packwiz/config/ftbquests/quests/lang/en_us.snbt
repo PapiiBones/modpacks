@@ -9,6 +9,8 @@
 	chapter.2D4F47188292042E.title: "Arcane Studies"
 	chapter.36DEB80074584C1D.chapter_subtitle: ["Survive the first nights, eat well, and find your way."]
 	chapter.36DEB80074584C1D.title: "Getting Started"
+	chapter.41B48B722295A63C.chapter_subtitle: ["Light a glowstone portal and climb above the clouds. Four dungeons, four bosses, then the sky is yours."]
+	chapter.41B48B722295A63C.title: "Skyward"
 	chapter.50C3B19AE6E5D28F.chapter_subtitle: ["Ore multiplication, factories, a digital miner, then fission and antimatter."]
 	chapter.50C3B19AE6E5D28F.title: "Mekanism"
 	chapter.532B1D2627B2E401.chapter_subtitle: ["Meteorites, processors, an ME network, then autocrafting and a quantum computer."]
@@ -28,6 +30,8 @@
 	quest.01D649A8DA6DDA9B.title: "Seasoned Looter"
 	quest.034B70CA9DA1FDE1.quest_desc: ["The chapter capstone: a wall of advanced monitors showing your base at a glance.", "Put a wired modem on an AE2 ME Interface or a Mekanism energy cube and display item counts, power and machine status. Tick it when the wall is live."]
 	quest.034B70CA9DA1FDE1.title: "Base Dashboard"
+	quest.03D4239A4FB936F0.quest_desc: ["A full set of gravitite armor gives you a much higher jump and no fall damage. Very handy in a dimension made of floating islands."]
+	quest.03D4239A4FB936F0.title: "Defying Gravity"
 	quest.04065116B8523840.quest_desc: ["Immersive Petroleum hides oil reservoirs underground. Use a Seismic Survey Tool to find one before you build."]
 	quest.04065116B8523840.title: "Black Gold"
 	quest.0445D151E4BEA270.quest_desc: ["Mine Starlit Diamond in Eternal Starlight. The final recipe needs two."]
@@ -81,6 +85,8 @@
 	quest.156334EA5BD1489A.title: "Ignis"
 	quest.157ADA4F6DCE2FC5.quest_desc: ["A giant plant boss in the starlit forests. Fire hurts it most."]
 	quest.157ADA4F6DCE2FC5.title: "The Lunar Monstrosity"
+	quest.1585A6FCACD62FE1.quest_desc: ["The hardest challenge in the sky: beat every Aether boss without taking a single hit."]
+	quest.1585A6FCACD62FE1.title: "Champion of the Aether"
 	quest.1683383CCC6C9835.quest_desc: ["Upgrade your book on the Apparatus. More glyph slots, more mana."]
 	quest.1683383CCC6C9835.title: "Mage's Spell Book"
 	quest.16C72941D25D815E.quest_desc: ["Summon the &cWilden Chimera&r with a Wilden Tribute ritual and defeat it. It drops what the Archmage book needs."]
@@ -89,6 +95,8 @@
 	quest.17046B115B17A028.title: "Base Announcements"
 	quest.18851188C895C0E0.quest_desc: ["Mekanism More Machine adds a CNC line: the Stamper, Lathe and Rolling Mill turn ingots into plates, rods and wire without Create or IE.", "Every new machine also has basic to ultimate factory tiers, so upgrade them the same way as your enrichment chambers."]
 	quest.18851188C895C0E0.title: "Machine Shop"
+	quest.18A542FFA50BD3D9.quest_desc: ["The Gold Dungeon sits on a golden island at the edge of the Aether. The Sun Spirit has kept the Aether in eternal day.", "Fire resistance and ice accessories help. Bounce its fireballs and ice crystals back at it. When it falls, night comes back to the Aether and you can finally sleep there."]
+	quest.18A542FFA50BD3D9.title: "Extinguished"
 	quest.18ED9160A4EB19B8.quest_desc: ["A sleeping ice beast in snowy biomes. It drops the Ice Crystal."]
 	quest.18ED9160A4EB19B8.title: "Frostmaw"
 	quest.19025F24EA904D6B.quest_desc: ["A Spell Turret casts a spell from a parchment when powered by redstone. Mob farms, block breakers, anything."]
@@ -103,6 +111,10 @@
 	quest.1DE5666A403EDEC7.title: "The Gatekeeper"
 	quest.2186B9E58C4C8EB5.quest_desc: ["The storm queen of the Sea Sanctuary (Storm Eye). Lightning follows her; don't fight in full metal on open water."]
 	quest.2186B9E58C4C8EB5.title: "Scylla"
+	quest.21B1AFB181F0F770.quest_desc: ["Skyroot tools double the drops of Aether wood and dirt, holystone tools sometimes drop ambrosium, and zanite tools get faster as they wear down.", "Mine your first zanite gemstone."]
+	quest.21B1AFB181F0F770.title: "Exotic Hardware"
+	quest.2234CEF7ED507D4E.quest_desc: ["The Altar is the Aether's furnace for enchanting. It runs on ambrosium shards.", "Use it to turn gravitite ore into enchanted gravitite, the metal that falls upwards."]
+	quest.2234CEF7ED507D4E.title: "Do You Believe in Magic?"
 	quest.224C93D92F146C5F.quest_desc: ["A multiblock turbine turns steam into a lot of power. Pair it with the fission reactor's heated coolant or a boiler."]
 	quest.224C93D92F146C5F.title: "Industrial Turbine"
 	quest.232E4C603A20F70B.quest_desc: ["Iron's Spells 'n Spellbooks: scrolls from dungeon loot can be inscribed into a spell book here.", "Arcane Essence comes from disenchanting and from wizard loot."]
@@ -147,8 +159,10 @@
 	quest.2CB49D7A55E9B7B9.title: "Strike Oil"
 	quest.2DFAD8DF3FD04540.quest_desc: ["The Dead King rules the Catacombs. Bring healing and fire resistance."]
 	quest.2DFAD8DF3FD04540.title: "Long Live the King"
-	quest.2E4134A530E1CB07.quest_desc: ["The Replicator copies items from UU-Matter. It is the most powerful machine in the pack, so it sits after the SPS.", "Feed it a scan target and a lot of power."]
+	quest.2E4134A530E1CB07.quest_desc: ["The Replicator copies items from UU-Matter. It is the most powerful machine in the pack, so in Bones Ascension its recipe takes an antimatter pellet from the SPS.", "Feed it a scan target and a lot of power."]
 	quest.2E4134A530E1CB07.title: "Matter from Nothing"
+	quest.2F0107E2902D04D0.quest_desc: ["Deep Aether's stratus armor is the top tier of sky gear. Craft a full set from stratus ingots."]
+	quest.2F0107E2902D04D0.title: "Cover Me in Sunshine"
 	quest.2F906CAAD04BB56C.quest_desc: ["An obsidian monolith waits on an End island. It walls you in and teleports you, so pack ender pearls and slow falling."]
 	quest.2F906CAAD04BB56C.title: "The Obsidilith"
 	quest.2F924AB1960B693D.quest_desc: ["Arcane Core on the floor, Apparatus on top, Arcane Pedestals around it. Most Ars gear is made here."]
@@ -163,6 +177,10 @@
 	quest.3265BFBA5A298FBA.title: "Antimatter"
 	quest.3315B74B38DAD001.quest_desc: ["Iron is the start of everything: Create, backpacks, and your first real tools."]
 	quest.3315B74B38DAD001.title: "Iron Will"
+	quest.331BEEC212DA2B24.quest_desc: ["Build a Nether-portal-sized frame out of glowstone blocks and pour water inside it to open a portal to the Aether.", "The Aether is a sky dimension. Bring blocks to bridge gaps: falling off an island drops you back into the Overworld, high above the ground."]
+	quest.331BEEC212DA2B24.title: "Hostile Paradise"
+	quest.33ECC1433BE50B15.quest_desc: ["Moa eggs drop from moas. Hatch one in an Incubator, raise the chick, and ride it: a black moa can jump eight times in mid-air."]
+	quest.33ECC1433BE50B15.title: "Let's Fly!"
 	quest.35E26FD350C30461.quest_desc: ["Three schools of magic live in this pack:", "", "&dArs Nouveau&r (top row): build your own spells from glyphs, powered by Source.", "&5Occultism&r (bottom row): bind spirits to do your work.", "&9Iron's Spells&r (right): the spellbooks and inks you met in Dungeon Delving.", "", "Ars 'n Spells links Ars and Iron's so mana and spell power carry across."]
 	quest.35E26FD350C30461.title: "The Arcane Path"
 	quest.35EA389E7B30DDD2.quest_desc: ["The distillation tower splits crude into diesel, gasoline and lubricant. Bitumen and paraffin are by-products."]
@@ -208,6 +226,8 @@
 	quest.42A64AA691D7D5A5.title: "Maledictus"
 	quest.4375047C0D6297DD.quest_desc: ["The mechanical press makes plates, the base of most Create Additions and New Age parts."]
 	quest.4375047C0D6297DD.title: "Under Pressure"
+	quest.444C7C8670BACB73.quest_desc: ["A Freezer runs on icestone. Freeze an accessory to make ice pendants and rings that let you walk on water and lava."]
+	quest.444C7C8670BACB73.title: "Cold as Ice"
 	quest.44EDA0B3D23C2B21.quest_desc: ["A teleporter frame and a portable teleporter link any two bases, across dimensions."]
 	quest.44EDA0B3D23C2B21.title: "Teleporter"
 	quest.44F0C69044B9D4AA.quest_desc: ["Item pipes with colour-coded routing. Feed the ore line, and let AE2 take the output when you get there."]
@@ -240,6 +260,8 @@
 	quest.4E9E439ACFA86238.title: "Camping Out"
 	quest.4EFEA816F2CE6D73.quest_desc: ["Fluid tanks + blaze burners + steam engines: the strongest Create power. Diesel generators come later."]
 	quest.4EFEA816F2CE6D73.title: "Full Steam"
+	quest.5262E77D00CA70E7.quest_desc: ["Deep Aether adds the Brass Dungeon, home of Eots, a storm serpent made of segments. Hit the glowing segments to break it apart.", "Its loot includes the storm sword and storm bow."]
+	quest.5262E77D00CA70E7.title: "Storm Ruler"
 	quest.52EACE2202F14534.quest_desc: ["Applied Energistics starts with a meteorite. Craft a Meteorite Compass from certus quartz and follow it.", "Every meteorite holds one of the four inscriber presses in its core. Look for the mysterious cube."]
 	quest.52EACE2202F14534.title: "Fallen Star"
 	quest.52F7FBE872B99CF5.quest_desc: ["Kill the Ender Dragon. Already did it earlier? Four End Crystals on the exit portal bring her back for a rematch."]
@@ -256,6 +278,8 @@
 	quest.545A197B10E8E0BC.title: "The Alpha Yeti"
 	quest.54BB5CE86C0FF5CC.quest_desc: ["Malum: a crude scythe tears spirits out of the mobs you kill. Read the Encyclopedia Arcana to start."]
 	quest.54BB5CE86C0FF5CC.title: "Soul Hunting"
+	quest.5589F8381822F0D6.quest_desc: ["Bronze Dungeons hide inside the hills of the Aether. Watch out for the mimic chests and sentries guarding the corridors.", "The Slider is the stone block that guards the vault. Only a pickaxe hurts it, and it hits hard when it slides into you."]
+	quest.5589F8381822F0D6.title: "Like a Bossaru!"
 	quest.5777ACBD2309984C.quest_desc: ["The Purification Chamber burns oxygen to make three clumps per ore. Clumps go Crusher, then Enrichment Chamber.", "Get oxygen from an Electrolytic Separator fed with water."]
 	quest.5777ACBD2309984C.title: "3x: Purification"
 	quest.57A380A079C3EBCE.quest_desc: ["A Charger turns certus into charged certus. Drop charged certus, redstone and nether quartz in water to make fluix.", "Crank the charger by hand, or feed it FE from your Industrial Revolution grid."]
@@ -297,6 +321,8 @@
 	quest.608BA71763E02CA1.quest_desc: ["Create: New Age generates power with magnets, generator coils and carbon brushes. It scales better than an alternator."]
 	quest.608BA71763E02CA1.title: "Magnets and Coils"
 	quest.6096F7A9FA78B441.title: "Shiny!"
+	quest.60B6038A61D85BCC.quest_desc: ["Deep Aether adds new biomes: roseroot forests, yagroot swamps, golden grove and more. Visit them all."]
+	quest.60B6038A61D85BCC.title: "Aether Explorer"
 	quest.61BC25F3F49AF81F.quest_desc: ["End's Delight cooks the dragon too: dragon legs, chorus fruit and shulker meat all go in the pot."]
 	quest.61BC25F3F49AF81F.title: "A Feast at World's End"
 	quest.62C72A91021E0139.quest_desc: ["Nuclear waste becomes polonium and plutonium in a Solar Neutron Activator and an Isotopic Centrifuge. Polonium feeds the SPS."]
@@ -391,6 +417,8 @@
 	quest.7340B4676347B9E4.title: "Waypoints"
 	quest.73659E6F89753352.quest_desc: ["Create Crafts & Additions links Create to FE: alternators make power from rotation, electric motors make rotation from power."]
 	quest.73659E6F89753352.title: "Rotation to FE"
+	quest.73B549D8DB328E29.quest_desc: ["Silver Dungeons float in the open sky, full of valkyries. Beat enough of them to earn a medal from each, then bring the medals to the Valkyrie Queen to start the fight.", "She flies. Bring a bow, or the Valkyrie Lance from the Bronze Dungeon."]
+	quest.73B549D8DB328E29.title: "Dethroned"
 	quest.7416EE2CDA6B6189.quest_desc: ["Sophisticated Storage barrels and chests upgrade in place. Functional Storage drawers hold one item type in bulk."]
 	quest.7416EE2CDA6B6189.title: "Somewhere to Put It"
 	quest.7470789CEC3E682D.quest_desc: ["Create Enchantment Industry drains XP into a fluid and pours it into enchantments. Use a deployer to kill mobs into a drain for automatic XP."]
@@ -418,6 +446,8 @@
 	quest.7CB0AB62B05403BE.quest_desc: ["Place it on a campfire or stove. Meals give long-lasting buffs; check AppleSkin's bar to see how much they restore."]
 	quest.7CB0AB62B05403BE.title: "Home Cooking"
 	quest.7CF912AAF74EDD8B.title: "Burn It All"
+	quest.7E0A87C64725E92E.quest_desc: ["Phoenix armor from the Gold Dungeon makes you immune to fire. Wear it in water and it cools into obsidian armor."]
+	quest.7E0A87C64725E92E.title: "Fireproof"
 	quest.7E66AAAF6F19B0E8.quest_desc: ["A corrupted flower grows in the deepest lush caves. Its spore balls and petal blades punish standing still.", "Bring a shield and keep moving."]
 	quest.7E66AAAF6F19B0E8.title: "The Void Blossom"
 	quest.7F1F249AAA4D899E.quest_desc: ["Three fire-breathing heads in the Fire Swamp. Bring fire resistance.", "Its blood makes fiery ingots, some of the best gear in the pack."]

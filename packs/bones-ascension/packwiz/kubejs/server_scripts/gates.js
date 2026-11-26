@@ -49,3 +49,24 @@ ServerEvents.recipes(event => {
     X: 'mekanism:steel_casing'
   }).id('bonesascension:gates/digital_miner')
 })
+
+ServerEvents.recipes(event => {
+  // Mekanism More Machine Replicator: copies any item from UU-Matter, which
+  // skips most of the pack. The chest becomes an antimatter pellet, so it
+  // only arrives after the SPS and the antimatter line.
+  // Quest: mekanism "Matter from Nothing". Fluid and chemical replicators keep
+  // their own recipes: copying fluids and gases doesn't skip progression.
+  // The replicating factories are crafted from a replicator, so they inherit the gate.
+  event.remove({ id: 'mekmm:replicator' })
+  event.shaped('mekmm:replicator', [
+    'A#A',
+    'CXC',
+    'APA'
+  ], {
+    A: '#mekanism:alloys/atomic',
+    '#': 'mekmm:uu_matter',
+    C: '#c:circuits/ultimate',
+    X: 'mekanism:steel_casing',
+    P: 'mekanism:pellet_antimatter'
+  }).id('bonesascension:gates/replicator')
+})

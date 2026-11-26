@@ -11,6 +11,7 @@ Goal: an FTB-style questbook that walks players from a wooden pickaxe to endgame
 | 5. Industrial Revolution | Power and processing | Immersive Engineering, Create Additions, Powah | Electricity, ore multiplication |
 | 6. Digital Storage | Item network | Applied Energistics 2, Sophisticated Storage | Autocrafting |
 | 7. Mekanism | Late-game machines | Mekanism + Generators | Fission, fusion, upgraded tools |
+| Skyward | Sky dimension, four dungeon bosses | The Aether, Deep Aether | Gravitite and Valkyrie gear; the Sun Spirit gates Ascension |
 | 8. Ascension | Endgame capstone | Everything | Final boss quest and rewards |
 
 ## Design rules
