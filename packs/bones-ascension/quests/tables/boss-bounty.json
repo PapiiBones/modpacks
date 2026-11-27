@@ -14,6 +14,9 @@
     {"item": "minecraft:totem_of_undying", "count": 1, "weight": 4},
     {"item": "minecraft:ominous_trial_key", "count": 1, "weight": 3},
     {"item": "minecraft:enchanted_golden_apple", "count": 1, "weight": 2},
-    {"item": "minecraft:heavy_core", "count": 1, "weight": 1}
+    {"item": "minecraft:heavy_core", "count": 1, "weight": 1},
+    {"item": "simplyswords:runic_tablet", "count": 2, "weight": 5},
+    {"item": "aether:zanite_gemstone", "count": 16, "weight": 6},
+    {"item": "aether:enchanted_gravitite", "count": 4, "weight": 3}
   ]
 }

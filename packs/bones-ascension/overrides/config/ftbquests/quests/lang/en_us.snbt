@@ -22,6 +22,8 @@
 	chapter.786B6BAE50059F17.chapter_subtitle: ["The finale: conquer the last frontiers and power your base forever."]
 	chapter.786B6BAE50059F17.title: "Ascension"
 	file.0000000000000001.title: "Bones Ascension"
+	quest.00FF0B59A3E1B7A6.quest_desc: ["Levitite is a block that floats by itself, so ships stay up without burners. Crystallize Levitite Blend into Levitite."]
+	quest.00FF0B59A3E1B7A6.title: "Unidentified Floating Object"
 	quest.013B8B7FEB8E4016.quest_desc: ["Soak planks in creosote to make treated wood for posts, windmills and scaffolding."]
 	quest.013B8B7FEB8E4016.title: "Creosote"
 	quest.0198068DF6384199.quest_desc: ["MEGA Cells adds the Accumulation Processor and cells from 1M up to 256M bytes, plus bigger crafting storage.", "Its press is found the same way as the others, or crafted once you have one."]
@@ -36,6 +38,8 @@
 	quest.04065116B8523840.title: "Black Gold"
 	quest.0445D151E4BEA270.quest_desc: ["Mine Starlit Diamond in Eternal Starlight. The final recipe needs two."]
 	quest.0445D151E4BEA270.title: "Starlit Diamond"
+	quest.050D5DD18C93FAC4.quest_desc: ["Create Big Cannons casts barrels from molten metal and fires them with Create rotation. Start with a cast iron barrel on a Cannon Mount.", "Mount one on an airship for a flying fortress, or use autocannons against Aether whirlwinds and raids."]
+	quest.050D5DD18C93FAC4.title: "Heavier Artillery"
 	quest.063D215D8050D9F9.quest_desc: ["Create Diesel Generators burns any #c:diesel fuel, Immersive Petroleum's included, for heavy rotation. Pipe it into Create or an alternator."]
 	quest.063D215D8050D9F9.title: "Diesel Power"
 	quest.064F22D95384DEA4.quest_desc: ["Put a summoned familiar into a Familiar Ring and wear it as a Curio."]
@@ -87,6 +91,8 @@
 	quest.157ADA4F6DCE2FC5.title: "The Lunar Monstrosity"
 	quest.1585A6FCACD62FE1.quest_desc: ["The hardest challenge in the sky: beat every Aether boss without taking a single hit."]
 	quest.1585A6FCACD62FE1.title: "Champion of the Aether"
+	quest.1594CD71AE894BCA.quest_desc: ["Simply Swords adds new weapon types (katanas, greataxes, chakrams, scythes) that work with Better Combat's swing animations.", "Runic Tablets turn up in dungeon chests and add runic power to a weapon. Rare unique weapons such as Emberblade and Stormbringer drop in dungeon loot and from Boss Bounties."]
+	quest.1594CD71AE894BCA.title: "Runic Arts"
 	quest.1683383CCC6C9835.quest_desc: ["Upgrade your book on the Apparatus. More glyph slots, more mana."]
 	quest.1683383CCC6C9835.title: "Mage's Spell Book"
 	quest.16C72941D25D815E.quest_desc: ["Summon the &cWilden Chimera&r with a Wilden Tribute ritual and defeat it. It drops what the Archmage book needs."]
@@ -119,6 +125,8 @@
 	quest.224C93D92F146C5F.title: "Industrial Turbine"
 	quest.232E4C603A20F70B.quest_desc: ["Iron's Spells 'n Spellbooks: scrolls from dungeon loot can be inscribed into a spell book here.", "Arcane Essence comes from disenchanting and from wizard loot."]
 	quest.232E4C603A20F70B.title: "Scribe's Desk"
+	quest.246959CB5E77DBE9.quest_desc: ["Create Aeronautics turns any glued Create build into a physics contraption that can move and fly.", "Get a Physics Assembler, the heart of every flying build, then place and power a Propeller to feel the thrust."]
+	quest.246959CB5E77DBE9.title: "Up, Up and Away"
 	quest.246C20E9E59596D3.quest_desc: ["The Chemical Injection Chamber uses hydrogen chloride to make four shards per ore.", "Shards go into the Purification Chamber and follow the 3x line."]
 	quest.246C20E9E59596D3.title: "4x: Injection"
 	quest.24BCE5257D532DEE.quest_desc: ["27 coke bricks make a 3x3x3 coke oven. It turns coal into coal coke and pays out creosote oil."]
@@ -200,6 +208,8 @@
 	quest.3A3C22F07D6549DA.title: "Crafting Terminal"
 	quest.3ADDB2ACF145F215.quest_desc: ["Cast a spell across both systems. You have mastered every school in Bones Ascension."]
 	quest.3ADDB2ACF145F215.title: "Two Schools, One Mind"
+	quest.3B448274F677B8FD.quest_desc: ["Build an airtight Hot Air Envelope, light a Hot Air Burner under it and fill it until your ship lifts off. Grab the Steering Wheel to fly.", "An airship is the Brass Age way to reach the Skyward chapter: the Aether's Gold Dungeon floats far from any island you can bridge to."]
+	quest.3B448274F677B8FD.title: "Head in the Clouds"
 	quest.3BF500A946B5288F.quest_desc: ["Brass funnels and tunnels split and filter belts. A smart chute is a filtered hopper."]
 	quest.3BF500A946B5288F.title: "Brass Logistics"
 	quest.3C3E5C2B80EF2DCA.quest_desc: ["A side chapter for builders. Nothing here is needed to progress, and every reward is a building block, not power.", "", "Most decor in this chapter comes in every wood and stone type. The quests ask for oak to keep things simple; craft the oak version once, then build in whatever you like."]
@@ -254,6 +264,8 @@
 	quest.4A96EEF953E52531.title: "Wind and Water"
 	quest.4B42226B6277990E.quest_desc: ["Tier installers turn a machine into a factory that works on 3, 5, 7 or 9 items at once. Speed and energy upgrades stack on top."]
 	quest.4B42226B6277990E.title: "Factories"
+	quest.4BD0FFA18A4E4DE6.quest_desc: ["Mekanism Turrets fire lasers powered from your grid. Set them to hit hostile mobs only and your base stays safe through any night or raid.", "An Electric Fence is a cheaper way to keep mobs off your farms."]
+	quest.4BD0FFA18A4E4DE6.title: "Perimeter Defense"
 	quest.4D0C1E8B929DCCD9.quest_desc: ["A thermoelectric generator between lava and ice. Hands-off power once it is set up."]
 	quest.4D0C1E8B929DCCD9.title: "Hot and Cold"
 	quest.4E9E439ACFA86238.quest_desc: ["A Comforts sleeping bag skips the night without moving your spawn point."]

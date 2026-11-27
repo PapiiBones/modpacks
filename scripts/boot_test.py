@@ -273,15 +273,20 @@ def locate_report(locate, found, max_dist=None):
     """Print where each listed structure was found; fail on unknown, not found, timeout or farther than max_dist."""
     if not locate:
         return 0
-    bad = []
+    bad, dims = [], {}
     for dim, sid in locate:
         res = found.get(sid, "NO ANSWER")
+        dims.setdefault(dim, [0, 0])[1] += 1
+        dims[dim][0] += res.endswith("blocks")
         far = max_dist and res.endswith("blocks") and int(res.split()[0]) > max_dist
         print(f"  locate: {sid:<48} {dim.split(':')[1]:<10} {res}{'  (TOO FAR)' if far else ''}")
         if not res.endswith("blocks"):
             bad.append(f"{sid} ({dim}): {res}")
         elif far:
             bad.append(f"{sid} ({dim}): {res}, more than _max_distance {max_dist}")
+    ok = sum(a for a, _ in dims.values())
+    print(f"  locate: {ok}/{len(locate)} found, expected from locate.json; per dimension: "
+          + ", ".join(f"{d.split(':')[1]} {a}/{b}" for d, (a, b) in dims.items()))
     if bad:
         print("LOCATE FAIL:\n  " + "\n  ".join(bad))
         return 1

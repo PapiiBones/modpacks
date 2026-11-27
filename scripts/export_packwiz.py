@@ -29,6 +29,13 @@ version and loader that is more than DRIFT_DAYS newer. Modrinth and CurseForge
 copies can drift by months (ars-elemancy 1.17 vs 1.18.3 broke a boot); the fix
 is to switch that mod to "source": "curseforge" with its cf_id.
 
+Quarantine: a Modrinth build published less than QUARANTINE_HOURS ago is held
+back and the newest older build is locked instead ("HELD" in the output), so a
+same-day broken release never reaches players before a boot test has seen it.
+A mod whose only builds are that fresh (a brand-new addition) still locks the
+newest one, and a build already in the committed lock is kept (never
+downgraded). "pin" skips the quarantine. --no-quarantine turns it off.
+
 --diff: after locking, print every mod whose jar differs from the lock
 committed at git HEAD (BUMP old -> new, NEW, GONE). Use it to list the
 upstream updates a run picked up in the day's notes.
@@ -82,12 +89,26 @@ def latest_neoforge(mc):
 # pack.json "loader_version" pins the loader; without it the newest stable build is used.
 
 
-def pick(versions):
+QUARANTINE_HOURS = 48
+QUARANTINE = "--no-quarantine" not in sys.argv
+
+
+def pick(versions, quarantine=False):
+    """Newest release (else newest build). With quarantine, builds younger than
+    QUARANTINE_HOURS are skipped when an older one exists; returns (version, held)."""
+    import datetime
     rel = [v for v in versions if v["version_type"] == "release"] or versions
-    return max(rel, key=lambda v: v["date_published"])
+    best = max(rel, key=lambda v: v["date_published"])
+    if not quarantine:
+        return best, None
+    cutoff = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=QUARANTINE_HOURS)).isoformat()
+    old = [v for v in rel if v["date_published"] < cutoff]
+    if not old or best in old:
+        return best, None
+    return max(old, key=lambda v: v["date_published"]), best
 
 
-def modrinth(mod, mc, loader):
+def modrinth(mod, mc, loader, committed=None):
     vs = get(f"https://api.modrinth.com/v2/project/{mod['slug']}/version"
              f"?loaders={q([loader])}&game_versions={q([mc])}")
     if not vs:
@@ -96,7 +117,9 @@ def modrinth(mod, mc, loader):
         vs = [v for v in vs if v["version_number"] == str(pin)]
         if not vs:
             raise LookupError(f"pinned version {pin} not found on Modrinth")
-    v = pick(vs)
+    v, held = pick(vs, quarantine=QUARANTINE and not mod.get("pin"))
+    if held and committed in {f["filename"] for f in held["files"]}:
+        v, held = held, None  # already shipped in the committed lock: quarantine never downgrades
     f = next((f for f in v["files"] if f["primary"]), v["files"][0])
     meta = {
         "filename": f["filename"],
@@ -107,6 +130,8 @@ def modrinth(mod, mc, loader):
         "version": v["version_number"],
         "date": v["date_published"][:10],
     }
+    if held:
+        meta["held"] = f'{held["version_number"]} ({held["date_published"][:16].replace("T", " ")} UTC)'
     deps = [d["project_id"] for d in v["dependencies"] if d["dependency_type"] == "required" and d.get("project_id")]
     return meta, v["project_id"], deps
 
@@ -237,6 +262,7 @@ def main():
     for old in mods_dir.glob("*.pw.toml"):
         old.unlink()
 
+    committed = committed_filenames(mods_dir)
     errors, lock, ids, wanted = list(quest_errors), {}, {}, {}
     for mod in pack["mods"]:
         slug, src = mod["slug"], mod.get("source", "modrinth")
@@ -244,7 +270,7 @@ def main():
             if src == "curseforge":
                 meta, pid, deps = curseforge(mod, mc, loader, prev_locks.get(slug))
             else:
-                meta, pid, deps = modrinth(mod, mc, loader)
+                meta, pid, deps = modrinth(mod, mc, loader, committed.get(slug))
         except Exception as e:  # report every bad mod, not just the first
             errors.append(f"{slug}: {e}")
             continue
@@ -259,7 +285,10 @@ def main():
             body += 'mode = "metadata:curseforge"\n'
         body += f'hash-format = "{meta["hash-format"]}"\nhash = "{meta["hash"]}"\n\n{meta["update"]}'
         (mods_dir / f"{slug}.pw.toml").write_text(body)
-        print(f"ok   {slug:45} {meta['version']}")
+        if meta.get("held"):
+            print(f"HELD {slug:45} {meta['version']}  (newer {meta['held']} is under {QUARANTINE_HOURS}h old)")
+        else:
+            print(f"ok   {slug:45} {meta['version']}")
 
     missing = sorted({(slug, dep) for slug, deps in wanted.items() for dep in deps if dep not in ids})
     if missing:

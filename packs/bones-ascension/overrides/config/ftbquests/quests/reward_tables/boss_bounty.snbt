@@ -124,6 +124,36 @@
 			type: "item"
 			weight: 1.0d
 		}
+		{
+			count: 2
+			id: "0B0AC219D0676CD1"
+			item: {
+				count: 1
+				id: "simplyswords:runic_tablet"
+			}
+			type: "item"
+			weight: 5.0d
+		}
+		{
+			count: 16
+			id: "3092B487EE201761"
+			item: {
+				count: 1
+				id: "aether:zanite_gemstone"
+			}
+			type: "item"
+			weight: 6.0d
+		}
+		{
+			count: 4
+			id: "5BF8F49E1CB7A65C"
+			item: {
+				count: 1
+				id: "aether:enchanted_gravitite"
+			}
+			type: "item"
+			weight: 3.0d
+		}
 	]
 	use_title: true
 }

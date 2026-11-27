@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.31.0",
+  "version": "0.32.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1527,6 +1527,62 @@
       "category": "library",
       "why": "Biome library required by Deep Aether",
       "chapter": "core"
+    },
+    {
+      "slug": "create-aeronautics",
+      "side": "both",
+      "category": "tech",
+      "why": "Create airships and contraption flight: the Brass Age bridge to Skyward, so players can fly a Create airship up to the Aether dungeons",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "sable",
+      "side": "both",
+      "category": "library",
+      "why": "Physics library required by Create Aeronautics",
+      "chapter": "core"
+    },
+    {
+      "slug": "create-big-cannons",
+      "side": "both",
+      "category": "tech",
+      "why": "Create siege cannons, autocannons and munitions: late Brass Age optionals, and armed airships alongside Aeronautics",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "rpl",
+      "side": "both",
+      "category": "library",
+      "why": "Ritchie's Projectile Library, required by Create Big Cannons",
+      "chapter": "core"
+    },
+    {
+      "slug": "simply-swords",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Unique and legendary weapons that pair with Better Combat; uniques are added to the Boss Bounty loot so Dungeon Delving rewards feel special",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "fzzy-config",
+      "side": "both",
+      "category": "library",
+      "why": "Config library required by Simply Swords",
+      "chapter": "core"
+    },
+    {
+      "slug": "simply-tooltips",
+      "side": "client",
+      "category": "library",
+      "why": "Tooltip library required by Simply Swords",
+      "chapter": "core"
+    },
+    {
+      "slug": "mekanism-turrets",
+      "side": "both",
+      "category": "tech",
+      "why": "Mekanism-powered base defense turrets for raids and night mobs; a Mekanism chapter optional",
+      "chapter": "mekanism"
     }
   ]
 }

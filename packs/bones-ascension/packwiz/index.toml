@@ -18,7 +18,7 @@ hash = "14e5bec1d542b13850ce12852f2d1b64c0163245445cd25d081080d139bd542e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
-hash = "16493759a7e0c21f262b8bea38a14a368e3e6147416555d9bc405801e762b805"
+hash = "f6f765cd8324353ea9a95f3e077df4d33f0766351c955e9ac3d6ef251beb392c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/digital_storage.snbt"
@@ -26,7 +26,7 @@ hash = "f392c28308b27b7de5b64c80a93b81ce97180d9a4c38ddf91c254d18a6d3a3be"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "7a718e75156f442956a362d5bb2fa4485b15e679e6e724b3202a4fb14c7676ca"
+hash = "566039892e14f3c079fa678543824bb3882b7302ec0dbe80bd52c07546b9db9c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -42,7 +42,7 @@ hash = "1b4c2d4605915095115b4f26c5e20035bfa1cd2d3e75621a181d23ba223edc09"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "8d98e6ff84dd28ab60655d17b854e43d7f055285fdc77ca21475708a9f78dbe5"
+hash = "d40df7267059bdcc889081566c994bdfcc84f22a36096998d1102a1cbcb1eb27"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/programming.snbt"
@@ -58,15 +58,15 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8a631d19464858d3d7f2df1496d96d04f74f0211ed334303de179a8aae6964d1"
+hash = "a91b45827f1003eda62764e5ee5ad9a8beebf1986fcc01868f0f04d880534bc6"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
-hash = "a8469da232288707f2c9e190fb494ac625f603c34a4096585faf5646df5b42dd"
+hash = "cf0f363577790a0a06e0ccbb484e27abb618afe1147a8462eec527f004044ca2"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/major_bounty.snbt"
-hash = "c03c91aba7e768da640d0274968801b29334bd22194ae8621fb7247a3d7cb8ec"
+hash = "6586164b9061a0b6572d7e0a356f682ae6a4be3bae452cab4ee3958708956e76"
 
 [[files]]
 file = "config/ftbultimine-server.snbt"
@@ -199,7 +199,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-n-spells.pw.toml"
-hash = "37e25823778d5363528f238d0077e5abfe4a1eae494be0ed7d005927b2054df7"
+hash = "5e73e108f23d10276ca19ec6e3f5b8a2cb387782164ece8c62704273bb834829"
 metafile = true
 
 [[files]]
@@ -320,6 +320,16 @@ metafile = true
 [[files]]
 file = "mods/crafting-tweaks.pw.toml"
 hash = "f987f36133acbda3446f7c3d161aef6c445ff6a1def52be83b61a4c60dd018c2"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics.pw.toml"
+hash = "3c2b4dd5b6d8c71154fc4a9b1d5b42c527ea56010266a0a83abf133cf4c00072"
+metafile = true
+
+[[files]]
+file = "mods/create-big-cannons.pw.toml"
+hash = "f456228cf0ade195f866de42d6df3b4f2cd9a3b7787629103efe5b9e9627b0d8"
 metafile = true
 
 [[files]]
@@ -588,6 +598,11 @@ hash = "5059c2c4cf01c6abc4ffda0c4f927402145f79f2b42c4f26705e1ba75d22203f"
 metafile = true
 
 [[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "3ac210f1255e9be717f9157ceb73a80bffc032418995b5eeb49d255c64877fa6"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "4c9314c8b654ddef2679d6f94299a1da3e5f1cbfb38512199a74b751ebf8cf4d"
 metafile = true
@@ -793,6 +808,11 @@ hash = "eb7a3f0da2240527cb23652a4e9e68c93bb6413aa4a10566f71f0b059dbb3107"
 metafile = true
 
 [[files]]
+file = "mods/mekanism-turrets.pw.toml"
+hash = "8eabbe57d8f58fd6b2b0aee4fef5c4fc593f2e32b23a52b71cda1bbc0eafdfc2"
+metafile = true
+
+[[files]]
 file = "mods/mekanism-weapons.pw.toml"
 hash = "f6044a35fb42f852dc1d28169c63f9a6e9836531e5f3214b914ce5109558e165"
 metafile = true
@@ -938,6 +958,16 @@ hash = "70c3f294aaaaf0be8659508d1f3e3aec43e4ff0ba7e4c07f724fff9cc7cbcadc"
 metafile = true
 
 [[files]]
+file = "mods/rpl.pw.toml"
+hash = "a71846fe0b3dfb8001f01f2ad0cb276e4a6ec16d2978d15a0086b9b4d927a1f0"
+metafile = true
+
+[[files]]
+file = "mods/sable.pw.toml"
+hash = "a59c4ce15b366b7e27795c3886bdf91e6a62e1116782e46d7ce064bbf5f243ec"
+metafile = true
+
+[[files]]
 file = "mods/searchables.pw.toml"
 hash = "b24ab113615ece8a010cd7c21d729507d3ccf90f325c63b4f0fc0508a69ad68d"
 metafile = true
@@ -945,6 +975,16 @@ metafile = true
 [[files]]
 file = "mods/simple-backups.pw.toml"
 hash = "517e6a95108e93afe8ceb3778ac851f9eff72a550c468a8df6b9f187179ce493"
+metafile = true
+
+[[files]]
+file = "mods/simply-swords.pw.toml"
+hash = "9e27d9dbfc238e0433e0c033f0b4b5a09b3bf5559e17e90fda0b10a1d95a4781"
+metafile = true
+
+[[files]]
+file = "mods/simply-tooltips.pw.toml"
+hash = "e71f53ec4bb180ae0fd9f890f68d18791832be876b04f16c2b47380c185aae06"
 metafile = true
 
 [[files]]

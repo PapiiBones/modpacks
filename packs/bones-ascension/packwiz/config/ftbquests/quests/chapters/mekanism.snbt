@@ -816,5 +816,38 @@
 			x: 12.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["7B3F462B7FF93407"]
+			id: "4BD0FFA18A4E4DE6"
+			optional: true
+			rewards: [
+				{
+					id: "511ECA6ADDA4AA8E"
+					item: {
+						count: 1
+						id: "mekanism:basic_energy_cube"
+					}
+					type: "item"
+				}
+				{
+					id: "1DD96FA6989CE087"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7AFFE6549C964054"
+					item: {
+						count: 1
+						id: "mekanism_turrets:basic_laser_turret"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
 	]
 }

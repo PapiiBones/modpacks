@@ -105,6 +105,33 @@
 			type: "item"
 			weight: 2.0d
 		}
+		{
+			id: "0200AF62F05F61AE"
+			item: {
+				count: 1
+				id: "simplyswords:emberblade"
+			}
+			type: "item"
+			weight: 2.0d
+		}
+		{
+			id: "50B83A7C7394DDCA"
+			item: {
+				count: 1
+				id: "simplyswords:stormbringer"
+			}
+			type: "item"
+			weight: 2.0d
+		}
+		{
+			id: "030CEDE2B02BF176"
+			item: {
+				count: 1
+				id: "simplyswords:frostfall"
+			}
+			type: "item"
+			weight: 2.0d
+		}
 	]
 	use_title: true
 }

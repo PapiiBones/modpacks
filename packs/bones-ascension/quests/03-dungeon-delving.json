@@ -169,6 +169,10 @@
     {"key": "hideout", "title": "Raid the Raiders", "x": 6, "y": 4, "deps": ["tavern"], "optional": true,
      "desc": ["Illager hideouts hide a vault of loot under a camp. Clear the guards and take it."],
      "tasks": [{"advancement": "nova_structures:adventure/loot_illager_hideout"}],
-     "rewards": [{"item": "minecraft:golden_apple", "count": 2}]}
+     "rewards": [{"item": "minecraft:golden_apple", "count": 2}]},
+    {"key": "runic", "title": "Runic Arts", "x": 0, "y": -2, "deps": ["first-chest"], "optional": true,
+     "desc": ["Simply Swords adds new weapon types (katanas, greataxes, chakrams, scythes) that work with Better Combat's swing animations.", "Runic Tablets turn up in dungeon chests and add runic power to a weapon. Rare unique weapons such as Emberblade and Stormbringer drop in dungeon loot and from Boss Bounties."],
+     "tasks": [{"advancement": "simplyswords:simplyswords"}],
+     "rewards": [{"item": "simplyswords:runic_tablet", "count": 1}]}
   ]
 }

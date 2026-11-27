@@ -12,6 +12,9 @@
     {"item": "minecraft:totem_of_undying", "count": 2, "weight": 6},
     {"item": "minecraft:heavy_core", "count": 1, "weight": 4},
     {"item": "minecraft:netherite_upgrade_smithing_template", "count": 1, "weight": 4},
-    {"item": "numismatics:sun", "count": 1, "weight": 2}
+    {"item": "numismatics:sun", "count": 1, "weight": 2},
+    {"item": "simplyswords:emberblade", "count": 1, "weight": 2},
+    {"item": "simplyswords:stormbringer", "count": 1, "weight": 2},
+    {"item": "simplyswords:frostfall", "count": 1, "weight": 2}
   ]
 }

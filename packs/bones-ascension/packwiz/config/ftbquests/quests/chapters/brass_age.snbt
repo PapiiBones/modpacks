@@ -612,5 +612,141 @@
 			x: 12.0d
 			y: -4.0d
 		}
+		{
+			dependencies: ["607B4A0B945A215D"]
+			id: "246959CB5E77DBE9"
+			rewards: [
+				{
+					count: 32
+					id: "2A6BB9FE6AD78FF3"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					id: "24A465BC71D92EA5"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "simulated:applied_kinematics"
+					criterion: ""
+					id: "48945DEFDD55CDBB"
+					type: "advancement"
+				}
+				{
+					advancement: "aeronautics:for_every_action"
+					criterion: ""
+					id: "0DD395FB1CEC9388"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["246959CB5E77DBE9"]
+			id: "3B448274F677B8FD"
+			rewards: [
+				{
+					id: "63DBA541CB8FC568"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "59468E9FC2B5CDF1"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "aeronautics:head_in_the_clouds"
+					criterion: ""
+					id: "600AB173B91B5B1F"
+					type: "advancement"
+				}
+				{
+					advancement: "simulated:unpowered_steering"
+					criterion: ""
+					id: "16D16DDF23D836F3"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3B448274F677B8FD"]
+			id: "00FF0B59A3E1B7A6"
+			optional: true
+			rewards: [
+				{
+					id: "11C4553C03AED28B"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "aeronautics:unidentified_floating_object"
+					criterion: ""
+					id: "0A95642999DF99FC"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["607B4A0B945A215D", "4EFEA816F2CE6D73"]
+			id: "050D5DD18C93FAC4"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "0F9B2937E28FCB4D"
+					item: {
+						count: 1
+						id: "createbigcannons:solid_shot"
+					}
+					type: "item"
+				}
+				{
+					id: "0C5EFE166F0ECDC7"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7DCCA8F12E522DE5"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_mount"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "02109280C86B34D0"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_cannon_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
 	]
 }

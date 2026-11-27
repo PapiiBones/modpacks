@@ -1152,5 +1152,30 @@
 			x: 6.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["13B3DFAC31233332"]
+			id: "1594CD71AE894BCA"
+			optional: true
+			rewards: [
+				{
+					id: "7D0D6A50AC2B0509"
+					item: {
+						count: 1
+						id: "simplyswords:runic_tablet"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "simplyswords:simplyswords"
+					criterion: ""
+					id: "2A05D4EE1A65DDC9"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
 	]
 }
