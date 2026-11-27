@@ -19,6 +19,8 @@ Needs Java 21 on PATH.
 """
 import argparse, fcntl, hashlib, json, pathlib, re, shutil, subprocess, sys, time, tomllib, urllib.parse, urllib.request, zipfile
 
+import ids
+
 UA = {"User-Agent": "PapiiBones/modpacks boot_test"}
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -58,23 +60,7 @@ def missing_quest_ids(pack_dir, mods):
     used = {k: {i for i in v if not i.startswith("minecraft:")} for k, v in used.items()}
     if not any(used.values()):
         return []
-    known = {"item": set(), "entity": set(), "advancement": set()}
-    for jar in mods.glob("*.jar"):
-        with zipfile.ZipFile(jar) as z:
-            for n in z.namelist():
-                if m := re.fullmatch(r"assets/([^/]+)/models/item/([^/]+)\.json", n):
-                    known["item"].add(f"{m[1]}:{m[2]}")
-                elif m := re.fullmatch(r"data/([^/]+)/advancements?/(.+)\.json", n):
-                    known["advancement"].add(f"{m[1]}:{m[2]}")
-                elif re.fullmatch(r"assets/[^/]+/lang/en_us\.json", n):
-                    try:
-                        for k in json.loads(z.read(n)):
-                            if m := re.fullmatch(r"(?:item|block)\.([^.]+)\.([^.]+)", k):
-                                known["item"].add(f"{m[1]}:{m[2]}")
-                            elif m := re.fullmatch(r"entity\.([^.]+)\.([^.]+)", k):
-                                known["entity"].add(f"{m[1]}:{m[2]}")
-                    except ValueError:
-                        pass
+    known = ids.scan(mods)  # same scanner as scripts/ids.py, jar-in-jar included
     return sorted(f"{k} {i}" for k, v in used.items() for i in v - known[k])
 
 

@@ -14,32 +14,41 @@ gates, e.g.:
   python3 scripts/ids.py --kind entity --ns twilightforest
   python3 scripts/ids.py --recipes ae2 --grep inscriber     # recipe ids for gates
 """
-import argparse, json, pathlib, re, sys, zipfile
+import argparse, io, json, pathlib, re, sys, zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
 def scan(mods):
+    """Ids defined by every jar in mods/, including jar-in-jar mods (META-INF/jarjar/*.jar),
+    so bundles such as Create Aeronautics (which ships Simulated and Offroad inside) count."""
     known = {"item": set(), "entity": set(), "advancement": set(), "recipe": set()}
     for jar in sorted(mods.glob("*.jar")):
         with zipfile.ZipFile(jar) as z:
-            for n in z.namelist():
-                if m := re.fullmatch(r"assets/([^/]+)/models/item/([^/]+)\.json", n):
-                    known["item"].add(f"{m[1]}:{m[2]}")
-                elif m := re.fullmatch(r"data/([^/]+)/advancements?/(.+)\.json", n):
-                    known["advancement"].add(f"{m[1]}:{m[2]}")
-                elif m := re.fullmatch(r"data/([^/]+)/recipes?/(.+)\.json", n):
-                    known["recipe"].add(f"{m[1]}:{m[2]}")
-                elif re.fullmatch(r"assets/[^/]+/lang/en_us\.json", n):
-                    try:
-                        for k in json.loads(z.read(n)):
-                            if m := re.fullmatch(r"(?:item|block)\.([^.]+)\.([^.]+)", k):
-                                known["item"].add(f"{m[1]}:{m[2]}")
-                            elif m := re.fullmatch(r"entity\.([^.]+)\.([^.]+)", k):
-                                known["entity"].add(f"{m[1]}:{m[2]}")
-                    except ValueError:
-                        pass
+            scan_zip(z, known)
     return known
+
+
+def scan_zip(z, known, depth=0):
+    for n in z.namelist():
+        if m := re.fullmatch(r"assets/([^/]+)/models/item/([^/]+)\.json", n):
+            known["item"].add(f"{m[1]}:{m[2]}")
+        elif m := re.fullmatch(r"data/([^/]+)/advancements?/(.+)\.json", n):
+            known["advancement"].add(f"{m[1]}:{m[2]}")
+        elif m := re.fullmatch(r"data/([^/]+)/recipes?/(.+)\.json", n):
+            known["recipe"].add(f"{m[1]}:{m[2]}")
+        elif re.fullmatch(r"assets/[^/]+/lang/en_us\.json", n):
+            try:
+                for k in json.loads(z.read(n)):
+                    if m := re.fullmatch(r"(?:item|block)\.([^.]+)\.([^.]+)", k):
+                        known["item"].add(f"{m[1]}:{m[2]}")
+                    elif m := re.fullmatch(r"entity\.([^.]+)\.([^.]+)", k):
+                        known["entity"].add(f"{m[1]}:{m[2]}")
+            except ValueError:
+                pass
+        elif depth < 2 and re.fullmatch(r"META-INF/jarjar/[^/]+\.jar", n):
+            with zipfile.ZipFile(io.BytesIO(z.read(n))) as inner:
+                scan_zip(inner, known, depth + 1)
 
 
 def main():
