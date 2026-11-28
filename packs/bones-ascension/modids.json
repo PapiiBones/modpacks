@@ -7,6 +7,18 @@
   "requires": {},
   "incompatible": {}
  },
+ "ad-astra": {
+  "filename": "adastra-1.21.1-1.16.26-neoforge.jar",
+  "provides": {
+   "ad_astra": "1.16.26"
+  },
+  "requires": {
+   "common_storage_lib": "BOTH",
+   "resourcefulconfig": "BOTH",
+   "resourcefullib": "BOTH"
+  },
+  "incompatible": {}
+ },
  "advancedae": {
   "filename": "AdvancedAE-1.6.12-1.21.1.jar",
   "provides": {
@@ -373,6 +385,17 @@
   "requires": {},
   "incompatible": {}
  },
+ "common-storage-lib": {
+  "filename": "common-storage-lib-neoforge-1.21.1-0.0.10.jar",
+  "provides": {
+   "common_storage_lib": "0.0.10",
+   "common_storage_lib_data": "0.0.10",
+   "common_storage_lib_lookup": "0.0.10",
+   "common_storage_lib_resources": "0.0.10"
+  },
+  "requires": {},
+  "incompatible": {}
+ },
  "controlling": {
   "filename": "Controlling-neoforge-1.21.1-19.0.5.jar",
   "provides": {
@@ -560,6 +583,16 @@
   "filename": "createendertransmission-2.1.1-1.21.1.jar",
   "provides": {
    "createendertransmission": "2.1.1-1.21.1"
+  },
+  "requires": {
+   "create": "BOTH"
+  },
+  "incompatible": {}
+ },
+ "create-garnished": {
+  "filename": "garnished-2.1.9.2+1.21.1-neoforged.jar",
+  "provides": {
+   "garnished": "2.1.9.2"
   },
   "requires": {
    "create": "BOTH"
@@ -1628,6 +1661,14 @@
   "incompatible": {
    "sodiumoptionsapi": "[0,)"
   }
+ },
+ "resourceful-config": {
+  "filename": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+  "provides": {
+   "resourcefulconfig": "3.0.11"
+  },
+  "requires": {},
+  "incompatible": {}
  },
  "resourceful-lib": {
   "filename": "resourcefullib-neoforge-1.21-3.0.12.jar",

@@ -1,6 +1,8 @@
 {
 	chapter.15683034BF485D52.chapter_subtitle: ["Coke, steel, wires and oil. Power the grid that unlocks Mekanism."]
 	chapter.15683034BF485D52.title: "Industrial Revolution"
+	chapter.1CCC788F8E18A0F8.chapter_subtitle: ["Build a rocket, breathe bottled air, and plant a flag on four planets and an ice world beyond the sun."]
+	chapter.1CCC788F8E18A0F8.title: "Space Race"
 	chapter.22F9F4B5E449DF95.chapter_subtitle: ["An optional side chapter: build a base worth coming home to."]
 	chapter.22F9F4B5E449DF95.title: "Homestead"
 	chapter.2B2620F9B7154D9F.chapter_subtitle: ["Computers, turtles and monitors. Teach the base to run itself in Lua."]
@@ -54,6 +56,8 @@
 	quest.0A8392A80E03741E.title: "Treasure Hunter"
 	quest.0B92EBA6DDB589CF.quest_desc: ["Under the swamp lies a maze. Its heart holds the Minoshroom and its axe.", "Its meef stroganoff cures the swamp's hunger curse."]
 	quest.0B92EBA6DDB589CF.title: "The Labyrinth"
+	quest.0C0FAB2045F7DFF5.quest_desc: ["It's true after all."]
+	quest.0C0FAB2045F7DFF5.title: "Made of Cheese"
 	quest.0DB614DA11ED1D81.quest_desc: ["Bind a Djinni into a Dimensional Storage Actuator: a magic alternative to AE2 for your first big storage."]
 	quest.0DB614DA11ED1D81.title: "Dimensional Storage"
 	quest.0DF10ED09D1BC451.quest_desc: ["YUNG's Better End Island reworked the main island. Bring Eyes of Ender, fire resistance and a lot of blocks."]
@@ -177,6 +181,8 @@
 	quest.2F924AB1960B693D.title: "Enchanting Apparatus"
 	quest.3029E594B2C3E54F.quest_desc: ["A proper bedroom: a fancy bed and a nightstand. Your respawn point never looked this good."]
 	quest.3029E594B2C3E54F.title: "Sweet Dreams"
+	quest.3045D4B1D4DB1C01.quest_desc: ["Fly your Create airship above the Aether's clouds. An altitude sensor reading empty air means you have reached the very top of the sky."]
+	quest.3045D4B1D4DB1C01.title: "Sky Captain"
 	quest.30AE231E1A2AF172.quest_desc: ["A pocket computer is a computer in your hand. Add a wireless modem and you can control the base from anywhere in range."]
 	quest.30AE231E1A2AF172.title: "Pocket Computer"
 	quest.3166A48D6D1B68B5.quest_desc: ["Hostile Neural Networks trains data models on the mobs you kill, then simulates them for loot.", "Put a blank data model in a Deep Learner, then run it in a Simulation Chamber and a Loot Fabricator."]
@@ -189,6 +195,10 @@
 	quest.331BEEC212DA2B24.title: "Hostile Paradise"
 	quest.33ECC1433BE50B15.quest_desc: ["Moa eggs drop from moas. Hatch one in an Incubator, raise the chick, and ride it: a black moa can jump eight times in mid-air."]
 	quest.33ECC1433BE50B15.title: "Let's Fly!"
+	quest.34D53C212AC3438D.quest_desc: ["Create: Garnished adds nut trees, hatchets and Create-made snacks. Crack nuts with a Crushing Wheel, then glaze them with a Spout."]
+	quest.34D53C212AC3438D.title: "Nuts About Create"
+	quest.35D8CEBE10614D2B.quest_desc: ["Space has no air and no warmth. A full Space Suit, with oxygen loaded into it, keeps you alive on the Moon and in orbit."]
+	quest.35D8CEBE10614D2B.title: "Dress for Vacuum"
 	quest.35E26FD350C30461.quest_desc: ["Three schools of magic live in this pack:", "", "&dArs Nouveau&r (top row): build your own spells from glyphs, powered by Source.", "&5Occultism&r (bottom row): bind spirits to do your work.", "&9Iron's Spells&r (right): the spellbooks and inks you met in Dungeon Delving.", "", "Ars 'n Spells links Ars and Iron's so mana and spell power carry across."]
 	quest.35E26FD350C30461.title: "The Arcane Path"
 	quest.35EA389E7B30DDD2.quest_desc: ["The distillation tower splits crude into diesel, gasoline and lubricant. Bitumen and paraffin are by-products."]
@@ -270,14 +280,20 @@
 	quest.4D0C1E8B929DCCD9.title: "Hot and Cold"
 	quest.4E9E439ACFA86238.quest_desc: ["A Comforts sleeping bag skips the night without moving your spawn point."]
 	quest.4E9E439ACFA86238.title: "Camping Out"
+	quest.4EAC78F487141BF3.quest_desc: ["A Tier 4 rocket built with calorite leaves the solar system. Glacio is a frozen world orbiting another star."]
+	quest.4EAC78F487141BF3.title: "Interstellar"
 	quest.4EFEA816F2CE6D73.quest_desc: ["Fluid tanks + blaze burners + steam engines: the strongest Create power. Diesel generators come later."]
 	quest.4EFEA816F2CE6D73.title: "Full Steam"
+	quest.520A1945C156CD59.quest_desc: ["A Tier 2 rocket is built with desh. Fly to Mars and mine ostrum."]
+	quest.520A1945C156CD59.title: "The Red Planet"
 	quest.5262E77D00CA70E7.quest_desc: ["Deep Aether adds the Brass Dungeon, home of Eots, a storm serpent made of segments. Hit the glowing segments to break it apart.", "Its loot includes the storm sword and storm bow."]
 	quest.5262E77D00CA70E7.title: "Storm Ruler"
 	quest.52EACE2202F14534.quest_desc: ["Applied Energistics starts with a meteorite. Craft a Meteorite Compass from certus quartz and follow it.", "Every meteorite holds one of the four inscriber presses in its core. Look for the mysterious cube."]
 	quest.52EACE2202F14534.title: "Fallen Star"
 	quest.52F7FBE872B99CF5.quest_desc: ["Kill the Ender Dragon. Already did it earlier? Four End Crystals on the exit portal bring her back for a rematch."]
 	quest.52F7FBE872B99CF5.title: "Slay the Dragon"
+	quest.52FE09D272CDCE1D.quest_desc: ["Mercury is a scorched rock right next to the sun. A Tier 3 rocket reaches it too."]
+	quest.52FE09D272CDCE1D.title: "Close to the Sun"
 	quest.53B609683AE8FDE7.quest_desc: ["Burn Demon's Dream (datura) to light Spiritfire, then throw a diamond into it for a Spirit Attuned Gem."]
 	quest.53B609683AE8FDE7.title: "Spiritfire"
 	quest.53E9E536F4B419E4.quest_desc: ["A jetpack that runs on compressed air, like a Create backtank. Fill it by placing it next to rotation, then fly."]
@@ -292,6 +308,8 @@
 	quest.54BB5CE86C0FF5CC.title: "Soul Hunting"
 	quest.5589F8381822F0D6.quest_desc: ["Bronze Dungeons hide inside the hills of the Aether. Watch out for the mimic chests and sentries guarding the corridors.", "The Slider is the stone block that guards the vault. Only a pickaxe hurts it, and it hits hard when it slides into you."]
 	quest.5589F8381822F0D6.title: "Like a Bossaru!"
+	quest.5643509F4CE2DC8A.quest_desc: ["The Fuel Refinery turns oil into rocket fuel. Find oil in the oceans, or pump it from a Mekanism or Create setup.", "A Tier 1 rocket needs 3 buckets."]
+	quest.5643509F4CE2DC8A.title: "Rocket Fuel"
 	quest.5777ACBD2309984C.quest_desc: ["The Purification Chamber burns oxygen to make three clumps per ore. Clumps go Crusher, then Enrichment Chamber.", "Get oxygen from an Electrolytic Separator fed with water."]
 	quest.5777ACBD2309984C.title: "3x: Purification"
 	quest.57A380A079C3EBCE.quest_desc: ["A Charger turns certus into charged certus. Drop charged certus, redstone and nether quartz in water to make fluix.", "Crank the charger by hand, or feed it FE from your Industrial Revolution grid."]
@@ -302,10 +320,14 @@
 	quest.5824A4E58E354D51.title: "Pressed Steel"
 	quest.58A41987F83AA73B.quest_desc: ["The Planting Station grows crops and saplings from seeds and power, no farmland needed. The Recycler turns junk into scrap for scrap boxes."]
 	quest.58A41987F83AA73B.title: "Machine Garden"
+	quest.58DA2C3734A04023.quest_desc: ["Ad Astra rockets are built at the NASA Workbench from steel plates, engines, fins and a nose cone.", "Steel from Mekanism, Create or Ad Astra's own Compressor all unify into one ingot, so use whichever line you already run."]
+	quest.58DA2C3734A04023.title: "Rocket Science"
 	quest.590B44088A9F0B10.quest_desc: ["Crushing wheels turn one raw ore into crushed ore plus bonus nuggets. Wash it with an encased fan over water."]
 	quest.590B44088A9F0B10.title: "Ore Doubling"
 	quest.590FF0E72CEC7802.quest_desc: ["Light and heavy engineering blocks make up the crusher, metal press, arc furnace and excavator."]
 	quest.590FF0E72CEC7802.title: "Engineering Blocks"
+	quest.5959D4D9B926F112.quest_desc: ["Craft a Tier 1 rocket, put it on a Launch Pad, fill it and launch. Land on the Moon and look back at home.", "The Moon has desh ore: you need it for a Tier 2 rocket."]
+	quest.5959D4D9B926F112.title: "One Small Step"
 	quest.597B70A55127D388.quest_desc: ["Monitors placed next to each other merge into one big screen.", "Run `monitor right hello` to show a program on a monitor beside the computer."]
 	quest.597B70A55127D388.title: "Bigger Screens"
 	quest.5A30D49502985CD5.quest_desc: ["Starbuncles carry items between chests for you. Bind them with a Dominion Wand."]
@@ -324,6 +346,8 @@
 	quest.5CAADD6D28DFB2A7.title: "The Harbinger"
 	quest.5D28063DCC577A9A.quest_desc: ["A disk drive and floppy disks carry programs between computers.", "A program saved as `startup.lua` runs every time the computer boots."]
 	quest.5D28063DCC577A9A.title: "Save to Floppy"
+	quest.5E1A0C725D4503AE.quest_desc: ["An Oxygen Distributor fills a sealed room with breathable air. Build a moon base you can walk around in without the helmet."]
+	quest.5E1A0C725D4503AE.title: "A Breath of Fresh Air"
 	quest.5E58BA919E75A7B8.quest_desc: ["A turtle is a computer that moves. Craft one with a diamond pickaxe to make a mining turtle.", "Fuel it with coal (`refuel`), then run `excavate 8` and watch it dig an 8 by 8 shaft for you."]
 	quest.5E58BA919E75A7B8.title: "Turtle Power"
 	quest.60520DD9C1F7AE75.quest_desc: ["Fortresses here are rebuilt by YUNG's Better Nether Fortresses. Bring blaze rods home: Create needs them for the Blaze Burner."]
@@ -431,6 +455,8 @@
 	quest.73659E6F89753352.title: "Rotation to FE"
 	quest.73B549D8DB328E29.quest_desc: ["Silver Dungeons float in the open sky, full of valkyries. Beat enough of them to earn a medal from each, then bring the medals to the Valkyrie Queen to start the fight.", "She flies. Bring a bow, or the Valkyrie Lance from the Bronze Dungeon."]
 	quest.73B549D8DB328E29.title: "Dethroned"
+	quest.73CD051743875090.quest_desc: ["Venus needs a Tier 3 rocket built with ostrum. Its rain burns, so bring a Netherite Space Suit, and mine calorite."]
+	quest.73CD051743875090.title: "Acid Rain"
 	quest.7416EE2CDA6B6189.quest_desc: ["Sophisticated Storage barrels and chests upgrade in place. Functional Storage drawers hold one item type in bulk."]
 	quest.7416EE2CDA6B6189.title: "Somewhere to Put It"
 	quest.7470789CEC3E682D.quest_desc: ["Create Enchantment Industry drains XP into a fluid and pours it into enchantments. Use a deployer to kill mobs into a drain for automatic XP."]
@@ -440,6 +466,8 @@
 	quest.7558886BF4182863.quest_desc: ["Water wheels give steady rotation. Watch the stress units with the goggles."]
 	quest.7558886BF4182863.title: "Free Power"
 	quest.79028A715CCA311C.title: "Gears and Shafts"
+	quest.790FBF9BFD6DDD67.quest_desc: ["The Jet Suit is a calorite space suit with thrusters: flight in any dimension, powered from your grid."]
+	quest.790FBF9BFD6DDD67.title: "Jet Setter"
 	quest.79276F09ED03CFF1.title: "Grind It Down"
 	quest.7A9D89E41A72F83D.quest_desc: ["64k cells hold a whole base. Add fluid cells so tanks of lava, diesel and sulfuric acid live on the network too."]
 	quest.7A9D89E41A72F83D.title: "64k Storage"

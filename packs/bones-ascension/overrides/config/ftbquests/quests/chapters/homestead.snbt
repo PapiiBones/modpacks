@@ -370,5 +370,31 @@
 			x: 10.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["45D2A7AC438F9D17"]
+			id: "34D53C212AC3438D"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "76A28139F4FEBE08"
+					item: {
+						count: 1
+						id: "garnished:chocolate_glazed_nut_mix"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "garnished:garnished_nuts"
+					criterion: ""
+					id: "3E3F13BC0A7ACAC6"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
 	]
 }

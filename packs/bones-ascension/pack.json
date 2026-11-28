@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.32.0",
+  "version": "0.33.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -19,6 +19,7 @@
     "mekanism",
     "programming",
     "skyward",
+    "space-race",
     "ascension"
   ],
   "categories": [
@@ -1583,6 +1584,34 @@
       "category": "tech",
       "why": "Mekanism-powered base defense turrets for raids and night mobs; a Mekanism chapter optional",
       "chapter": "mekanism"
+    },
+    {
+      "slug": "ad-astra",
+      "side": "both",
+      "category": "tech",
+      "why": "Rockets, oxygen and space suits to the Moon, Mars, Venus, Mercury and Glacio: the post-Mekanism Space Race step on the way to Ascension, with desh, ostrum and calorite as new metals",
+      "chapter": "space-race"
+    },
+    {
+      "slug": "resourceful-config",
+      "side": "both",
+      "category": "library",
+      "why": "Config library required by Ad Astra",
+      "chapter": "core"
+    },
+    {
+      "slug": "common-storage-lib",
+      "side": "both",
+      "category": "library",
+      "why": "Storage/energy API library required by Ad Astra",
+      "chapter": "core"
+    },
+    {
+      "slug": "create-garnished",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Create-made nuts, sauces and dishes plus new foliage: more Homestead food and a reason to automate a kitchen",
+      "chapter": "homestead"
     }
   ]
 }

@@ -20,7 +20,7 @@ Goal: an FTB-style questbook that walks players from a wooden pickaxe to endgame
 - Datapack/KubeJS recipe gating is a later step (e.g. require Create brass before AE2 certus).
 
 ## TODO
-- Quest files: all chapters done. Chapters 1-8 (0.20.0-0.26.0), the optional Homestead side chapter and Boss Bounty table (0.27.0), and the Ascension finale with the Major Bounty table and the Creative Energy Cube recipe (0.28.0, `packs/bones-ascension/quests/`). Next: balance pass and a server pack.
+- Quest files: all chapters done. Chapters 1-8 (0.20.0-0.26.0), the optional Homestead side chapter and Boss Bounty table (0.27.0), and the Ascension finale with the Major Bounty table and the Creative Energy Cube recipe (0.28.0, `packs/bones-ascension/quests/`). Skyward (0.31.0) and the Space Race chapter (0.33.0, Ad Astra, before the finale) were added later. Next: balance pass and a server pack.
 - Default configs: `overrides/config/` exists (FTB Ultimine done). Still to do: Almost Unified priorities, Create/Mekanism power balance, key bindings.
 - Verify FTB set + Botania on CurseForge for 1.21.1 (not on Modrinth); everything else is verified, see below.
 - Add shaders / resource packs (e.g. Faithful) if wanted.

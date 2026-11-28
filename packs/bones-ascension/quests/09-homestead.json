@@ -48,6 +48,10 @@
      "icon": "handcrafted:fancy_painting",
      "desc": ["A roof, windows, furniture, a kitchen and a bedroom. That's a home.", "Invite the team over and hang a painting."],
      "tasks": [{"checkmark": "Give the team a tour"}],
-     "rewards": [{"item": "handcrafted:fancy_painting", "count": 2}, {"levels": 5}]}
+     "rewards": [{"item": "handcrafted:fancy_painting", "count": 2}, {"levels": 5}]},
+    {"key": "garnished", "title": "Nuts About Create", "x": 6, "y": 2, "deps": ["kitchen"], "optional": true,
+     "desc": ["Create: Garnished adds nut trees, hatchets and Create-made snacks. Crack nuts with a Crushing Wheel, then glaze them with a Spout."],
+     "tasks": [{"advancement": "garnished:garnished_nuts"}],
+     "rewards": [{"item": "garnished:chocolate_glazed_nut_mix", "count": 8}]}
   ]
 }

@@ -14,7 +14,7 @@ hash = "4804afb87cef2a11f415d05426cb56d7e36674114470f47b1a6156e2dbce8014"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "14e5bec1d542b13850ce12852f2d1b64c0163245445cd25d081080d139bd542e"
+hash = "57da076675c66a9e5762e2948e3896712c64886fc8a3fd1773f01f2215cfa565"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
@@ -34,7 +34,7 @@ hash = "13da4f4734a638f145a2a75766d9d94c8cb880d9e0f64734257535537122f474"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
-hash = "652e9cc0b3682dc6e1ddd91b8f07180a1e65083c94e5f9f69d442ff09159ba03"
+hash = "cf4254357d9683a37f2e2be278070ebc3105b76a412795e2f0f12a045eb1aa0f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
@@ -50,7 +50,11 @@ hash = "091f807c6673e87f1a777fd98a31d71e84460baa39ddc1ea809979a4e143af08"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skyward.snbt"
-hash = "2be08c92c9f27dc0c7427079616979882d3240e0ad55a3ba7f61c138e0f7ec5f"
+hash = "5048b507a845bd4e97d12efb5bc2b1e036f177f6fef32bca8b9d5d6c261eb1ad"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/space_race.snbt"
+hash = "b7ecd88497b2956e0e554c79633836fbbf356c3fcb02cac2836bef2b7da6f60c"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -58,7 +62,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a91b45827f1003eda62764e5ee5ad9a8beebf1986fcc01868f0f04d880534bc6"
+hash = "d628f6d176a45b555d7172d7194bdd544034a9a847e3076368b38089be3c0c00"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -115,6 +119,11 @@ hash = "a78b541562681433309524590d2d71006c722917a955817636fad6525cd8a374"
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
 hash = "62ac8d1527d4ea8e667e3cb8c652067f93aa4b0203addc350c905690c57310d5"
+metafile = true
+
+[[files]]
+file = "mods/ad-astra.pw.toml"
+hash = "57085621044548889dfdece8f33220bfb25342268b84cb5cb6ded9293ca21d11"
 metafile = true
 
 [[files]]
@@ -303,6 +312,11 @@ hash = "2c29c470f29a7fde5025c161e1c9e9d78c4aeb77f160f960cfe7e9fe72a0f272"
 metafile = true
 
 [[files]]
+file = "mods/common-storage-lib.pw.toml"
+hash = "78d31a944e1547632ae020d08e7dca400c767d0dc2057e93bdf6f3af862320f4"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "ee4caf9a75a418b842e4a181a8e0a6d8c8d21314297fde7de7189e446ffd690b"
 metafile = true
@@ -385,6 +399,11 @@ metafile = true
 [[files]]
 file = "mods/create-ender-transmission.pw.toml"
 hash = "2f11ff66c5c57908195c0749437d3b05aa4bc18b37a7492d36a7db916091efc1"
+metafile = true
+
+[[files]]
+file = "mods/create-garnished.pw.toml"
+hash = "cb335f9f3e10f4341e4426b0ef3458a1b1a1878df188c9d95432fae1c13f8491"
 metafile = true
 
 [[files]]
@@ -945,6 +964,11 @@ metafile = true
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "573d1db102a9b5105652523b3ef7f04dc44b3298d451b599adec6b55246ea0c4"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "1bc70200f2e90db257981f312e48ddcc2aede82ae0b2918efbf1a6cbc3089df6"
 metafile = true
 
 [[files]]

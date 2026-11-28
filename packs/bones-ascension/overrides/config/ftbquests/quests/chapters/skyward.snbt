@@ -419,5 +419,27 @@
 			x: 12.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["331BEEC212DA2B24", "3B448274F677B8FD"]
+			id: "3045D4B1D4DB1C01"
+			optional: true
+			rewards: [
+				{
+					id: "65868F4849E6595A"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "simulated:can_we_get_much_higher"
+					criterion: ""
+					id: "12954E5F87229022"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
 	]
 }
