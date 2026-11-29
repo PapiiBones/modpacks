@@ -748,5 +748,43 @@
 			x: 10.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["6B2C7BC16554E10C"]
+			id: "4102F541030B2F0C"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "56538F84FED56451"
+					item: {
+						count: 1
+						id: "create_mobile_packages:robo_bee"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "210F6453C11DE586"
+					item: {
+						count: 1
+						id: "create_mobile_packages:bee_port"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "776E2AF8E18FDE6B"
+					item: {
+						count: 1
+						id: "create_mobile_packages:portable_stock_ticker"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
 	]
 }

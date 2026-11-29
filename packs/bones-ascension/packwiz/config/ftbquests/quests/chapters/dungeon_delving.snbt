@@ -1177,5 +1177,37 @@
 			x: 0.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["60520DD9C1F7AE75"]
+			id: "273194639F2EAC06"
+			rewards: [
+				{
+					id: "69C8EEBF9A5604FC"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "13F544613BF38DB8"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "friendsandfoes:nether/find_citadel"
+					criterion: ""
+					id: "1FA22EB9D754CE13"
+					type: "advancement"
+				}
+				{
+					entity: "friendsandfoes:wildfire"
+					id: "37787199807E67E9"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
 	]
 }

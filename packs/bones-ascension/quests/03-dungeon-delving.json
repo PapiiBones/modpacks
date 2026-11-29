@@ -173,6 +173,10 @@
     {"key": "runic", "title": "Runic Arts", "x": 0, "y": -2, "deps": ["first-chest"], "optional": true,
      "desc": ["Simply Swords adds new weapon types (katanas, greataxes, chakrams, scythes) that work with Better Combat's swing animations.", "Runic Tablets turn up in dungeon chests and add runic power to a weapon. Rare unique weapons such as Emberblade and Stormbringer drop in dungeon loot and from Boss Bounties."],
      "tasks": [{"advancement": "simplyswords:simplyswords"}],
-     "rewards": [{"item": "simplyswords:runic_tablet", "count": 1}]}
+     "rewards": [{"item": "simplyswords:runic_tablet", "count": 1}]},
+    {"key": "wildfire", "title": "Where There's Smoke", "x": 12, "y": -2, "deps": ["getting-started:nether"],
+     "desc": ["Friends & Foes hides a &cCitadel&r of red nether brick in the Nether. Its master, the Wildfire, circles behind four fire shields.", "Break the shields with ranged hits, then go for the crown."],
+     "tasks": [{"advancement": "friendsandfoes:nether/find_citadel"}, {"kill": "friendsandfoes:wildfire"}],
+     "rewards": [{"levels": 10}, {"table": "boss-bounty"}]}
   ]
 }

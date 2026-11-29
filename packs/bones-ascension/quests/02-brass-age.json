@@ -88,6 +88,10 @@
     {"key": "cannons", "title": "Heavier Artillery", "x": 10, "y": 6, "deps": ["precision", "steam"], "optional": true,
      "desc": ["Create Big Cannons casts barrels from molten metal and fires them with Create rotation. Start with a cast iron barrel on a Cannon Mount.", "Mount one on an airship for a flying fortress, or use autocannons against Aether whirlwinds and raids."],
      "tasks": [{"item": "createbigcannons:cannon_mount"}, {"item": "createbigcannons:cast_iron_cannon_barrel"}],
-     "rewards": [{"item": "createbigcannons:solid_shot", "count": 8}, {"xp": 300}]}
+     "rewards": [{"item": "createbigcannons:solid_shot", "count": 8}, {"xp": 300}]},
+    {"key": "robo-bee", "title": "Special Delivery", "x": 16, "y": 0, "deps": ["stock"], "optional": true,
+     "desc": ["Robo Bees carry Create packages from a Bee Port straight to a player. Bind a Portable Stock Ticker to your network and order from the factory wherever you are."],
+     "tasks": [{"item": "create_mobile_packages:bee_port"}, {"item": "create_mobile_packages:portable_stock_ticker"}],
+     "rewards": [{"item": "create_mobile_packages:robo_bee", "count": 4}]}
   ]
 }

@@ -70,3 +70,30 @@ ServerEvents.recipes(event => {
     P: 'mekanism:pellet_antimatter'
   }).id('bonesascension:gates/replicator')
 })
+
+ServerEvents.recipes(event => {
+  // Ad Astra rocket tiers. Each engine is crafted from the one below it, so
+  // swapping its fan for a part from another chapter gates every later rocket:
+  //   Tier 2 (Mars):   desh engine needs a Mekanism elite control circuit
+  //   Tier 3 (Venus):  ostrum engine needs an AE2 engineering processor
+  //   Tier 4 (Glacio): calorite engine needs a Mekanism antimatter pellet (SPS)
+  // Quests: space-race "The Red Planet", "Acid Rain" and "Interstellar".
+  const engines = [
+    ['desh', '#c:circuits/elite', 'ad_astra:steel_engine'],
+    ['ostrum', 'ae2:engineering_processor', 'ad_astra:desh_engine'],
+    ['calorite', 'mekanism:pellet_antimatter', 'ad_astra:ostrum_engine']
+  ]
+  engines.forEach(([metal, part, below]) => {
+    event.remove({ id: `ad_astra:${metal}_engine` })
+    event.shaped(`ad_astra:${metal}_engine`, [
+      '###',
+      '#E#',
+      'PFP'
+    ], {
+      '#': `#ad_astra:${metal}_plates`,
+      E: below,
+      F: 'ad_astra:fan',
+      P: part
+    }).id(`bonesascension:gates/${metal}_engine`)
+  })
+})

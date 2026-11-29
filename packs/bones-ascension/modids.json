@@ -19,6 +19,18 @@
   },
   "incompatible": {}
  },
+ "ad-astra-giselle-addon": {
+  "filename": "Ad-Astra-Giselle-Addon-neoforge-1.21.1-8.1.jar",
+  "provides": {
+   "ad_astra_giselle_addon": "8.1"
+  },
+  "requires": {
+   "ad_astra": "BOTH",
+   "common_storage_lib": "BOTH",
+   "resourcefulconfig": "BOTH"
+  },
+  "incompatible": {}
+ },
  "advancedae": {
   "filename": "AdvancedAE-1.6.12-1.21.1.jar",
   "provides": {
@@ -611,6 +623,17 @@
   },
   "incompatible": {}
  },
+ "create-mobile-packages": {
+  "filename": "create_mobile_packages-1.21.1-0.7.8.jar",
+  "provides": {
+   "create_factory_abstractions": "1.6.0",
+   "create_mobile_packages": "0.7.8"
+  },
+  "requires": {
+   "create": "BOTH"
+  },
+  "incompatible": {}
+ },
  "create-new-age": {
   "filename": "create-new-age-1.2.0+neoforge-mc1.21.1.jar",
   "provides": {
@@ -899,6 +922,16 @@
   "requires": {},
   "incompatible": {}
  },
+ "friends-and-foes-forge": {
+  "filename": "friendsandfoes-neoforge-5.0.5+mc1.21.1.jar",
+  "provides": {
+   "friendsandfoes": "5.0.5"
+  },
+  "requires": {
+   "resourcefullib": "BOTH"
+  },
+  "incompatible": {}
+ },
  "ftb-chunks": {
   "filename": "ftb-chunks-neoforge-2101.1.24.jar",
   "provides": {
@@ -1016,9 +1049,9 @@
   "incompatible": {}
  },
  "geckolib": {
-  "filename": "geckolib-neoforge-1.21.1-4.9.4.jar",
+  "filename": "geckolib-neoforge-1.21.1-4.9.5.jar",
   "provides": {
-   "geckolib": "4.9.4"
+   "geckolib": "4.9.5"
   },
   "requires": {},
   "incompatible": {

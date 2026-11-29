@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.33.0",
+  "version": "0.34.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1612,6 +1612,27 @@
       "category": "gameplay",
       "why": "Create-made nuts, sauces and dishes plus new foliage: more Homestead food and a reason to automate a kitchen",
       "chapter": "homestead"
+    },
+    {
+      "slug": "ad-astra-giselle-addon",
+      "side": "both",
+      "category": "tech",
+      "why": "Ad Astra compat: MekaSuit and PneumaticCraft space modules, Industrial Foregoing laser-drill desh/ostrum/calorite, an Automation NASA Workbench and Fuel Loader, so Space Race plugs into the tech chapters",
+      "chapter": "space-race"
+    },
+    {
+      "slug": "friends-and-foes-forge",
+      "side": "both",
+      "category": "world",
+      "why": "Mob-vote mobs (Copper Golem, Glare, Moobloom, Iceologer, Illusioner) and the Wildfire boss in a new Nether Citadel: more overworld life and one more boss for Dungeon Delving",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "create-mobile-packages",
+      "side": "both",
+      "category": "tech",
+      "why": "Robo Bees fly Create packages from Bee Ports to players, plus a Portable Stock Ticker: the Factory Floor reaches you anywhere",
+      "chapter": "brass-age"
     }
   ]
 }

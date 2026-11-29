@@ -209,7 +209,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["520A1945C156CD59"]
+			dependencies: ["520A1945C156CD59", "422F6E480871A26F"]
 			id: "73CD051743875090"
 			rewards: [
 				{
@@ -284,7 +284,7 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["73CD051743875090", "52FE09D272CDCE1D"]
+			dependencies: ["73CD051743875090", "52FE09D272CDCE1D", "3265BFBA5A298FBA"]
 			id: "4EAC78F487141BF3"
 			rewards: [
 				{
@@ -321,6 +321,76 @@
 			]
 			x: 10.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["5959D4D9B926F112"]
+			id: "7F80C6129D71024F"
+			optional: true
+			rewards: [
+				{
+					id: "145B2499A7E74518"
+					item: {
+						count: 1
+						id: "ad_astra_giselle_addon:rocket_sensor"
+					}
+					type: "item"
+				}
+				{
+					id: "0D3A42237602D6BA"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "0610BCC2D866596C"
+					item: {
+						count: 1
+						id: "ad_astra_giselle_addon:automation_nasa_workbench"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "52360F51AFD3F7D1"
+					item: {
+						count: 1
+						id: "ad_astra_giselle_addon:fuel_loader"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5E1A0C725D4503AE", "62FE7087FB73F39C"]
+			id: "29A45167646CC040"
+			optional: true
+			rewards: [
+				{
+					id: "5E52F0DF87BAE389"
+					item: {
+						count: 1
+						id: "ad_astra_giselle_addon:netherite_oxygen_can"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1CF28A72321003EC"
+					item: {
+						count: 1
+						id: "ad_astra_giselle_addon:module_space_breathing_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -3.0d
 		}
 	]
 }

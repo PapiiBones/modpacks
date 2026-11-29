@@ -14,11 +14,11 @@ hash = "4804afb87cef2a11f415d05426cb56d7e36674114470f47b1a6156e2dbce8014"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "57da076675c66a9e5762e2948e3896712c64886fc8a3fd1773f01f2215cfa565"
+hash = "190e3f10b9cce4cfe2a2e10b6d9acf91ea27dc6450d644361d6dc65e818d956a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
-hash = "f6f765cd8324353ea9a95f3e077df4d33f0766351c955e9ac3d6ef251beb392c"
+hash = "c0b2afdec4d40338cc95a4d29ba21c1c0dc8154bf735caf232253f66d1289c44"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/digital_storage.snbt"
@@ -26,7 +26,7 @@ hash = "f392c28308b27b7de5b64c80a93b81ce97180d9a4c38ddf91c254d18a6d3a3be"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "566039892e14f3c079fa678543824bb3882b7302ec0dbe80bd52c07546b9db9c"
+hash = "450107954e1f940eb243a677bff3ff7ec87e22528715ad6639ce5a8c50678ef7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -54,7 +54,7 @@ hash = "5048b507a845bd4e97d12efb5bc2b1e036f177f6fef32bca8b9d5d6c261eb1ad"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/space_race.snbt"
-hash = "b7ecd88497b2956e0e554c79633836fbbf356c3fcb02cac2836bef2b7da6f60c"
+hash = "5467cb3a4a4f6b67f8c1de592e49490445e8003658ff55f8338d212fab054cf0"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -62,7 +62,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d628f6d176a45b555d7172d7194bdd544034a9a847e3076368b38089be3c0c00"
+hash = "49ba1b707c14d4db3695e010f744a72d3d1fffea402723d4d20d19cab852b870"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -114,11 +114,16 @@ hash = "bcc0cf01261be825f230ec02b13b997f5411a399f095a3c50160a150e6fd6047"
 
 [[files]]
 file = "kubejs/server_scripts/gates.js"
-hash = "a78b541562681433309524590d2d71006c722917a955817636fad6525cd8a374"
+hash = "ec3c23d69479d7c614991263de21faaec3b62b03ea0846d14d0288bd8db67532"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
 hash = "62ac8d1527d4ea8e667e3cb8c652067f93aa4b0203addc350c905690c57310d5"
+metafile = true
+
+[[files]]
+file = "mods/ad-astra-giselle-addon.pw.toml"
+hash = "303e674d72eddfb1d8d042f5ada43e99da9bcd35c434c8fbe138df746dab94ea"
 metafile = true
 
 [[files]]
@@ -412,6 +417,11 @@ hash = "40ff09ef452ecdda7e514456e9461dc3ffebc951a327e578546fbb5ce0b2868a"
 metafile = true
 
 [[files]]
+file = "mods/create-mobile-packages.pw.toml"
+hash = "9792efd3beda6e2d44bce8e6dcfae2518c422b0e71ff1586cf5c342066f359a5"
+metafile = true
+
+[[files]]
 file = "mods/create-new-age.pw.toml"
 hash = "32567455f20d9767613ae8b8c572c2cb42e65241d238dcad65323f26854a9d79"
 metafile = true
@@ -567,6 +577,11 @@ hash = "4e083bd1f8405238864347947dc9f64e022c2270c21cb126dd32e95e79093441"
 metafile = true
 
 [[files]]
+file = "mods/friends-and-foes-forge.pw.toml"
+hash = "a268804c6eda250642882186288e8bc6aebf34e766f62321aa9f25697157e5f5"
+metafile = true
+
+[[files]]
 file = "mods/ftb-chunks.pw.toml"
 hash = "2619146b0c07abf0aa7d9171efed3cd7797d4ffa092a06c4383ed697044afeeb"
 metafile = true
@@ -623,7 +638,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "4c9314c8b654ddef2679d6f94299a1da3e5f1cbfb38512199a74b751ebf8cf4d"
+hash = "a33ba67b93a20e4766907f6026dffcc8bef048cdf84fd74497ab1b4998013f82"
 metafile = true
 
 [[files]]
