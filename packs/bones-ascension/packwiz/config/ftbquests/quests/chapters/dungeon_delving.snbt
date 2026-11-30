@@ -1209,5 +1209,119 @@
 			x: 12.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			id: "61BC87C3B5ED375C"
+			rewards: [
+				{
+					count: 8
+					id: "4EE4FE507451A4CA"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "5BF4FED06CD43F77"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "aquamirae:adventure/find_ice_maze"
+					criterion: ""
+					id: "0321E6BF80FB94C8"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["61BC87C3B5ED375C"]
+			id: "53D58EEB0F17A1DA"
+			rewards: [
+				{
+					id: "760659FB1C45C1A3"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "08AA8ECC47D34979"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "aquamirae:captain_cornelia"
+					id: "70015EF6858E1389"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["53D58EEB0F17A1DA"]
+			id: "4739A958D55E5D97"
+			rewards: [
+				{
+					id: "25027293EA1BD128"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "57A591775AC13C78"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "aquamirae:maze_mother"
+					id: "34E129DA27A7B901"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "aquamirae:adventure/obtain_abyssal_upgrade_smithing_template"
+					criterion: ""
+					id: "3773B695F58D9246"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["273194639F2EAC06"]
+			id: "49F3EC1DA8E6A7E5"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "0EC95B5D962540E0"
+					item: {
+						count: 1
+						id: "minecraft:blaze_rod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "friendsandfoes:nether/obtain_wildfire_crown"
+					criterion: ""
+					id: "32A482DCBD2F2D55"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: -2.0d
+		}
 	]
 }

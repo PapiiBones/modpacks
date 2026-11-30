@@ -392,5 +392,39 @@
 			x: 8.0d
 			y: -3.0d
 		}
+		{
+			dependencies: ["58DA2C3734A04023"]
+			id: "1CE509012619E915"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "0E83BF8E7116091D"
+					item: {
+						count: 1
+						id: "minecraft:bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "48F0B19E3632429F"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "295CAED3B42F9410"
+					item: {
+						count: 1
+						id: "ad_astra:oil_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
 	]
 }

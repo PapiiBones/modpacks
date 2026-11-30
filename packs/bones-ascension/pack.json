@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.34.0",
+  "version": "0.35.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1633,6 +1633,41 @@
       "category": "tech",
       "why": "Robo Bees fly Create packages from Bee Ports to players, plus a Portable Stock Ticker: the Factory Floor reaches you anywhere",
       "chapter": "brass-age"
+    },
+    {
+      "slug": "fragmentum",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Aquamirae",
+      "chapter": "core"
+    },
+    {
+      "slug": "valhelsia-core",
+      "side": "both",
+      "category": "library",
+      "why": "Library for Forbidden & Arcanus",
+      "chapter": "core"
+    },
+    {
+      "slug": "aquamirae",
+      "side": "both",
+      "category": "world",
+      "why": "Frozen-ocean Ice Mazes and ship graveyards with deep-sea horrors, Captain Cornelia and the Maze Mother: the ocean finally gets a Dungeon Delving rung",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "forbidden-arcanus",
+      "side": "both",
+      "category": "magic",
+      "why": "Hephaestus Forge rituals, arcane crystals, Deorum and Mundabitur dust: a ritual-forging branch of Arcane Studies that feeds enchanted gear",
+      "chapter": "arcane-studies"
+    },
+    {
+      "slug": "brewin-and-chewin",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Farmer's Delight fermenting: keg-brewed drinks, cheese wheels and pickles give Homestead a long-term food line",
+      "chapter": "homestead"
     }
   ]
 }

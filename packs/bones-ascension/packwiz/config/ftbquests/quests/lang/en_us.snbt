@@ -50,6 +50,8 @@
 	quest.06ECAF5CB9616A4F.title: "Next Stop"
 	quest.078F8C0BAB30FA2A.quest_desc: ["Powah's Energizing Orb uses FE to craft energized steel and crystals for its generator tiers."]
 	quest.078F8C0BAB30FA2A.title: "Energizing Orb"
+	quest.09D6BDA32B0523CE.quest_desc: ["Forbidden & Arcanus hides &dArcane Crystal&r ore deep underground, near bedrock. It is the base of every ritual in the mod.", "Grind some into dust; you will need a lot of it."]
+	quest.09D6BDA32B0523CE.title: "Forbidden Knowledge"
 	quest.0A05561E1E85D668.quest_desc: ["Macaw's Bridges: rope, log, rail and stone bridges with railings. Lay them in a line and the railings join up."]
 	quest.0A05561E1E85D668.title: "Over the River"
 	quest.0A8392A80E03741E.quest_desc: ["The Explorer's Compass points to any structure. With Terralith, YUNG's and When Dungeons Arise there are a lot to find."]
@@ -113,6 +115,8 @@
 	quest.19025F24EA904D6B.title: "Spell Turrets"
 	quest.199BDEF8D81625A6.quest_desc: ["Place an Imbuement Chamber and turn amethyst into &dSource Gems&r."]
 	quest.199BDEF8D81625A6.title: "Imbuement"
+	quest.1CE509012619E915.quest_desc: ["Rocket fuel starts as oil. Ad Astra oil wells dot the oceans, and with the Giselle addon an Industrial Foregoing &eFluid Laser Drill&r can mine oil from any spot.", "Fill a bucket, then feed the Fuel Refinery."]
+	quest.1CE509012619E915.title: "Black Gold"
 	quest.1D33CE1E16324C2C.quest_desc: ["Flawless budding quartz grows certus forever. Growth accelerators speed it up a lot."]
 	quest.1D33CE1E16324C2C.title: "Certus Farm"
 	quest.1D5D5F762EC6DCD8.quest_desc: ["Advanced computers, turtles and monitors are made of gold. They show colour and take mouse clicks, so you can build touchscreen menus."]
@@ -218,6 +222,8 @@
 	quest.3971CFB51F90011A.title: "Trial by Breeze"
 	quest.39728E59A3304D90.quest_desc: ["The controller powers the network and gives it 32 channels per face. Feed it FE through an Energy Acceptor.", "Smart cables show how many channels each line carries."]
 	quest.39728E59A3304D90.title: "ME Controller"
+	quest.3A28C695D67723D0.quest_desc: ["Ferment milk into a whole Flaxen Cheese wheel. Slice it for pasta, fondue and the best sandwiches in the pack."]
+	quest.3A28C695D67723D0.title: "Say Cheese"
 	quest.3A3C22F07D6549DA.quest_desc: ["One screen for every item on the network, with a crafting grid that pulls from storage."]
 	quest.3A3C22F07D6549DA.title: "Crafting Terminal"
 	quest.3ADDB2ACF145F215.quest_desc: ["Cast a spell across both systems. You have mastered every school in Bones Ascension."]
@@ -266,8 +272,12 @@
 	quest.45D2A7AC438F9D17.title: "A Proper Kitchen"
 	quest.4697383B6AA0F56F.quest_desc: ["Bind a familiar with a Familiar Script. It buffs your spells while summoned."]
 	quest.4697383B6AA0F56F.title: "Ars Familiar"
+	quest.4739A958D55E5D97.quest_desc: ["The &cMaze Mother&r swims the deepest corridors of the Ice Maze. Her drops make the Abyssal armor set, the best deep-sea gear in the pack."]
+	quest.4739A958D55E5D97.title: "Mother of the Maze"
 	quest.4898ADC8AE7CBDB9.quest_desc: ["Iron nuggets (or zinc) plus andesite. This is the backbone of every Create machine.", "Press &eW&r while hovering a Create item for its Ponder scene."]
 	quest.4898ADC8AE7CBDB9.title: "Andesite Alloy"
+	quest.49F3EC1DA8E6A7E5.quest_desc: ["The Wildfire drops its crown. Wear it for fire immunity, or keep it as a trophy for the Hall of Champions."]
+	quest.49F3EC1DA8E6A7E5.title: "Crown of Embers"
 	quest.4A44A18A5718E571.quest_desc: ["The Enrichment Chamber turns one ore into two dusts. It is also how you make enriched redstone, carbon and diamond for alloys."]
 	quest.4A44A18A5718E571.title: "2x: Enrichment"
 	quest.4A67C413161EF76D.quest_desc: ["Extended pattern providers hold 36 patterns. The Assembler Matrix is a multiblock that replaces a wall of molecular assemblers."]
@@ -302,6 +312,8 @@
 	quest.52FE09D272CDCE1D.title: "Close to the Sun"
 	quest.53B609683AE8FDE7.quest_desc: ["Burn Demon's Dream (datura) to light Spiritfire, then throw a diamond into it for a Spirit Attuned Gem."]
 	quest.53B609683AE8FDE7.title: "Spiritfire"
+	quest.53D58EEB0F17A1DA.quest_desc: ["Under the deck of a pirate ship in the maze, the &cGhost of Captain Cornelia&r guards her treasure.", "She summons cursed anchors and her crew. Fight her on solid ice, not in the water."]
+	quest.53D58EEB0F17A1DA.title: "Ghost of the Captain"
 	quest.53E9E536F4B419E4.quest_desc: ["A jetpack that runs on compressed air, like a Create backtank. Fill it by placing it next to rotation, then fly."]
 	quest.53E9E536F4B419E4.title: "Rocket Man"
 	quest.541FAB88D80B87B4.quest_desc: ["Macaw's Roofs adds pitched, steep, attic and top roof pieces for every wood and stone. Place them like stairs; they connect on their own."]
@@ -314,7 +326,7 @@
 	quest.54BB5CE86C0FF5CC.title: "Soul Hunting"
 	quest.5589F8381822F0D6.quest_desc: ["Bronze Dungeons hide inside the hills of the Aether. Watch out for the mimic chests and sentries guarding the corridors.", "The Slider is the stone block that guards the vault. Only a pickaxe hurts it, and it hits hard when it slides into you."]
 	quest.5589F8381822F0D6.title: "Like a Bossaru!"
-	quest.5643509F4CE2DC8A.quest_desc: ["The Fuel Refinery turns oil into rocket fuel. Find oil in the oceans, or pump it from a Mekanism or Create setup.", "A Tier 1 rocket needs 3 buckets."]
+	quest.5643509F4CE2DC8A.quest_desc: ["The Fuel Refinery turns oil into rocket fuel. Find oil wells in the oceans, pump it with a Fluid Laser Drill (see Black Gold), or bring it from a Mekanism or Create setup.", "A Tier 1 rocket needs 3 buckets."]
 	quest.5643509F4CE2DC8A.title: "Rocket Fuel"
 	quest.5777ACBD2309984C.quest_desc: ["The Purification Chamber burns oxygen to make three clumps per ore. Clumps go Crusher, then Enrichment Chamber.", "Get oxygen from an Electrolytic Separator fed with water."]
 	quest.5777ACBD2309984C.title: "3x: Purification"
@@ -367,6 +379,10 @@
 	quest.60B6038A61D85BCC.title: "Aether Explorer"
 	quest.61BC25F3F49AF81F.quest_desc: ["End's Delight cooks the dragon too: dragon legs, chorus fruit and shulker meat all go in the pot."]
 	quest.61BC25F3F49AF81F.title: "A Feast at World's End"
+	quest.61BC87C3B5ED375C.quest_desc: ["Aquamirae turns frozen oceans into an &bIce Maze&r: ice walls, sunken pirate ships and things in the deep that hunt by sound.", "Bring a boat, warm armor and a lot of torches."]
+	quest.61BC87C3B5ED375C.title: "The Frozen Labyrinth"
+	quest.6280E06EC3223AE4.quest_desc: ["The &6Hephaestus Forge&r is a ritual altar. Ring it with Darkstone Pedestals, place ingredients on them, and the forge crafts with essences: aureal, souls, blood and experience.", "Better enhancers raise its tier and unlock stronger rituals."]
+	quest.6280E06EC3223AE4.title: "Light the Forge"
 	quest.62C72A91021E0139.quest_desc: ["Nuclear waste becomes polonium and plutonium in a Solar Neutron Activator and an Isotopic Centrifuge. Polonium feeds the SPS."]
 	quest.62C72A91021E0139.title: "Spent Fuel"
 	quest.62D4E22862F0F6AD.quest_desc: ["CC: Tweaked adds computers you program in Lua. Craft one, right-click it and type `help`.", "Try `edit hello` to write your first program, then run it by typing `hello`."]
@@ -425,6 +441,8 @@
 	quest.6BB1D3A9F2EAC612.title: "The Night Lich"
 	quest.6C06504DDE29C911.quest_desc: ["Deeper and Darker hides a portal frame in every Ancient City. Light it with a Heart of the Deep... or find one first.", "Sneak. The Warden hears everything."]
 	quest.6C06504DDE29C911.title: "The Otherside"
+	quest.6C0EC84324494D76.quest_desc: ["Deorum is gold refined by ritual. It makes Deorum tools, the Clibano furnace and the higher Forge tiers."]
+	quest.6C0EC84324494D76.title: "Gold of the Gods"
 	quest.6D456FC9CA5B57D1.quest_desc: ["A floating fist of blackstone guards a Nether arena. Hit its glowing eye when it opens, and break line of sight when it charges a laser."]
 	quest.6D456FC9CA5B57D1.title: "The Nether Gauntlet"
 	quest.6E39ADBDDE7DD094.quest_desc: ["Ars Delight cooks Source Berries and Ars fruit in the Farmer's Delight cooking pot. Some dishes restore mana."]
@@ -485,6 +503,10 @@
 	quest.7C40619B32F0ECF0.title: "Novice Spell Book"
 	quest.7C529681FB7DB9D8.quest_desc: ["A Bulk Cell holds a single item type with no limit. Partition it to cobblestone, ores or anything you farm."]
 	quest.7C529681FB7DB9D8.title: "One Item, Forever"
+	quest.7C6444433DB71D65.quest_desc: ["Friends & Foes brings back the Copper Golem. Put a carved pumpkin on top of a copper block with a lightning rod and it wakes up.", "It presses copper buttons at random and polishes itself when you wax it. A small friend for the first base."]
+	quest.7C6444433DB71D65.title: "Little Copper Helper"
+	quest.7C78B2D627EF8089.quest_desc: ["Brewin' and Chewin' adds the &6Keg&r. Fill it with ingredients and a liquid, then wait: beer, mead, rice wine and stranger drinks take days to ferment.", "Keep it warm or cold with heat sources and ice next to it; some recipes care."]
+	quest.7C78B2D627EF8089.title: "Something Brewing"
 	quest.7C8C580E830B908C.quest_desc: ["Tech, magic and exploration, one chapter at a time.", "", "Press &eE&r in a recipe screen or hover an item and press &eR&r/&eU&r to see its recipes and uses in EMI.", "Quests unlock left to right. Claim rewards as you go."]
 	quest.7C8C580E830B908C.title: "Welcome to Bones Ascension"
 	quest.7C8DC94060E37CC8.quest_desc: ["A roof, windows, furniture, a kitchen and a bedroom. That's a home.", "Invite the team over and hang a painting."]

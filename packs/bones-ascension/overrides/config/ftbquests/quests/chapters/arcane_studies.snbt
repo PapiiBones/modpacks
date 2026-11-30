@@ -764,5 +764,105 @@
 			x: 6.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["35E26FD350C30461"]
+			id: "09D6BDA32B0523CE"
+			rewards: [
+				{
+					id: "651E4E4A3EA01698"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2622A161046654FE"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:arcane_crystal"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3A58C17A9467336D"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:arcane_crystal_dust"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["09D6BDA32B0523CE"]
+			id: "6280E06EC3223AE4"
+			rewards: [
+				{
+					count: 8
+					id: "782498E344170812"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:arcane_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "2D9FE65AC2D5183C"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "6DE4D53859FE3294"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:hephaestus_forge"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6AAE764D9FC7C1FA"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:darkstone_pedestal"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6280E06EC3223AE4"]
+			id: "6C0EC84324494D76"
+			rewards: [
+				{
+					id: "2779FBD814E4B3E4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1F023AC4BB6B369D"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:deorum_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 9.0d
+		}
 	]
 }

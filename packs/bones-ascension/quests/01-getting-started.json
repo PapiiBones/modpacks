@@ -66,6 +66,10 @@
     {"key": "gravestone", "title": "Death Insurance", "x": 0, "y": 2, "deps": ["welcome"], "optional": true,
      "desc": ["When you die, a gravestone keeps your items. Find it with the death waypoint on your minimap."],
      "tasks": [{"checkmark": "Got it"}],
-     "rewards": [{"xp": 20}]}
+     "rewards": [{"xp": 20}]},
+    {"key": "copper-golem", "title": "Little Copper Helper", "x": 4, "y": 4, "deps": ["iron"], "optional": true,
+     "desc": ["Friends & Foes brings back the Copper Golem. Put a carved pumpkin on top of a copper block with a lightning rod and it wakes up.", "It presses copper buttons at random and polishes itself when you wax it. A small friend for the first base."],
+     "tasks": [{"advancement": "friendsandfoes:adventure/summon_copper_golem"}],
+     "rewards": [{"item": "minecraft:copper_ingot", "count": 16}, {"xp": 100}]}
   ]
 }

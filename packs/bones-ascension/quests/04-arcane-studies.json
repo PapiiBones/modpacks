@@ -110,6 +110,18 @@
     {"key": "soul-steel", "title": "Soul-Stained Steel", "x": 6, "y": 6, "deps": ["spirit-altar"], "optional": true,
      "desc": ["Soul-stained steel and hallowed gold make Malum's best gear: a dark path next to Occultism."],
      "tasks": [{"item": "malum:soul_stained_steel_ingot", "count": 8}, {"item": "malum:hallowed_gold_ingot", "count": 4}],
-     "rewards": [{"levels": 10}]}
+     "rewards": [{"levels": 10}]},
+    {"key": "arcane-crystal", "title": "Forbidden Knowledge", "x": 2, "y": 9, "deps": ["arcane"],
+     "desc": ["Forbidden & Arcanus hides &dArcane Crystal&r ore deep underground, near bedrock. It is the base of every ritual in the mod.", "Grind some into dust; you will need a lot of it."],
+     "tasks": [{"item": "forbidden_arcanus:arcane_crystal", "count": 4}, {"item": "forbidden_arcanus:arcane_crystal_dust", "count": 4}],
+     "rewards": [{"xp": 200}]},
+    {"key": "hephaestus", "title": "Light the Forge", "shape": "hexagon", "x": 4, "y": 9, "deps": ["arcane-crystal"],
+     "desc": ["The &6Hephaestus Forge&r is a ritual altar. Ring it with Darkstone Pedestals, place ingredients on them, and the forge crafts with essences: aureal, souls, blood and experience.", "Better enhancers raise its tier and unlock stronger rituals."],
+     "tasks": [{"item": "forbidden_arcanus:hephaestus_forge"}, {"item": "forbidden_arcanus:darkstone_pedestal", "count": 4}],
+     "rewards": [{"item": "forbidden_arcanus:arcane_crystal", "count": 8}, {"xp": 300}]},
+    {"key": "deorum", "title": "Gold of the Gods", "x": 6, "y": 9, "deps": ["hephaestus"],
+     "desc": ["Deorum is gold refined by ritual. It makes Deorum tools, the Clibano furnace and the higher Forge tiers."],
+     "tasks": [{"item": "forbidden_arcanus:deorum_ingot", "count": 4}],
+     "rewards": [{"levels": 5}]}
   ]
 }

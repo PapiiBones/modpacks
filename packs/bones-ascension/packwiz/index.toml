@@ -10,7 +10,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arcane_studies.snbt"
-hash = "4804afb87cef2a11f415d05426cb56d7e36674114470f47b1a6156e2dbce8014"
+hash = "91f34b387974df3d1b8d68a1ddc2c92df9341aff7c9781b21f75368eaed95c20"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
@@ -26,15 +26,15 @@ hash = "f392c28308b27b7de5b64c80a93b81ce97180d9a4c38ddf91c254d18a6d3a3be"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "450107954e1f940eb243a677bff3ff7ec87e22528715ad6639ce5a8c50678ef7"
+hash = "2e9326b620c901f98cac7c86ea802d1d9f7079e46540cf494a8996d3c84d7a14"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "13da4f4734a638f145a2a75766d9d94c8cb880d9e0f64734257535537122f474"
+hash = "9db85af51c16166ceee25d73d5043258914f911827dd7bc27f7cafa982a104d2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
-hash = "cf4254357d9683a37f2e2be278070ebc3105b76a412795e2f0f12a045eb1aa0f"
+hash = "605efabc9c23f91a514c21f4c01aa3b8c59be373b7b25ddc4d4fb3d80d16ee25"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
@@ -54,7 +54,7 @@ hash = "5048b507a845bd4e97d12efb5bc2b1e036f177f6fef32bca8b9d5d6c261eb1ad"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/space_race.snbt"
-hash = "5467cb3a4a4f6b67f8c1de592e49490445e8003658ff55f8338d212fab054cf0"
+hash = "4bb0e21ef703a72789bd10d6868e50f6c30c9e0ac1c9a74c49551d03584aa968"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -62,7 +62,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "49ba1b707c14d4db3695e010f744a72d3d1fffea402723d4d20d19cab852b870"
+hash = "cafbe254159c4180aa6592f372b8376461c09e7cbf5ef7a3ceb0c3c31702c6e2"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -187,6 +187,11 @@ hash = "2a2e0a317444b83e48f2560ea31b7ae1c63d7f14a5c3f992c9267431d2621b72"
 metafile = true
 
 [[files]]
+file = "mods/aquamirae.pw.toml"
+hash = "fe3b239a29fd8a266d46f5d1077ea6f1f2d4c8c813cad3da4633f84999652d67"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "c5c7adfe29fb664055f493dfdd0949c37b5d385a7a39d8fdf26cc9904dba06ce"
 metafile = true
@@ -282,6 +287,11 @@ hash = "2c5dc6a34a9ff5ea45fbc2861a5eeb6c1937df6e305693ad12aeb019becc60fc"
 metafile = true
 
 [[files]]
+file = "mods/brewin-and-chewin.pw.toml"
+hash = "519d22c66425d66eeac4369951543f67473d2feb2feb6b744beb4572eacf1e7e"
+metafile = true
+
+[[files]]
 file = "mods/caelus.pw.toml"
 hash = "9001761662144c834868afc6b1d113789457f512bee824a28263b2aaf966243c"
 metafile = true
@@ -368,7 +378,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-connected.pw.toml"
-hash = "eebdc814fda5dd2c288c58b11a179d50c05d76976d4590958aa2e1826989b6ce"
+hash = "fd6fbbac416d604d4730beffddefa89ef1c390c356316679bfcb82f31cb9a0a6"
 metafile = true
 
 [[files]]
@@ -438,7 +448,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-railways-navigator.pw.toml"
-hash = "3f2cb15c26fb0d18cc5ae7c32b7f86a0db74215368cdf60b9b2e481f2cab643e"
+hash = "09e75459ce7da81a6b735d18fa1f2ca1e72893ec8e54338a94b366c0f3ed8115"
 metafile = true
 
 [[files]]
@@ -572,6 +582,16 @@ hash = "d3f956fcff49ecae3ffd37c0a069295308f0979a3157132f7d41d0ece6c19eff"
 metafile = true
 
 [[files]]
+file = "mods/forbidden-arcanus.pw.toml"
+hash = "c76c15bf1b892fb29fab0f03dcf1020900146aa52840a1911cc5dc4dc2b056ca"
+metafile = true
+
+[[files]]
+file = "mods/fragmentum.pw.toml"
+hash = "4d28134db9086e648f5adb8628309208571c6d696366e8ac82f8fe9783f86965"
+metafile = true
+
+[[files]]
 file = "mods/framedblocks.pw.toml"
 hash = "4e083bd1f8405238864347947dc9f64e022c2270c21cb126dd32e95e79093441"
 metafile = true
@@ -698,7 +718,7 @@ metafile = true
 
 [[files]]
 file = "mods/industrial-foregoing.pw.toml"
-hash = "d1e1b150453dddd22e88ae09318c70b8aae49ec29752d622e7e590dd4235ddfc"
+hash = "c0d3c397c8bb79987fb228b1f0468d1f167e556dae95d2712a2d7b6f1f3cad0e"
 metafile = true
 
 [[files]]
@@ -873,7 +893,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "a88b3219d85b1128a20f7553c4c18aad78b9da7651a1e853351e2efe13b80145"
+hash = "2b17ef431e1fcbae6a189b3b7a3a948da70d3f73daf810317650a0aeabd14142"
 metafile = true
 
 [[files]]
@@ -1149,6 +1169,11 @@ metafile = true
 [[files]]
 file = "mods/travelers-titles.pw.toml"
 hash = "e8c7a048d342c6d504cdb0e9774eb915164a8f500927aceeb97c08eec093f56f"
+metafile = true
+
+[[files]]
+file = "mods/valhelsia-core.pw.toml"
+hash = "ae985cd47160f31e7a104a61c50f7ee5f48e4323abbb8a90094b14eb625a8a1c"
 metafile = true
 
 [[files]]

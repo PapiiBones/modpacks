@@ -396,5 +396,63 @@
 			x: 6.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["45D2A7AC438F9D17"]
+			id: "7C78B2D627EF8089"
+			rewards: [
+				{
+					count: 8
+					id: "26CB171DD85DE581"
+					item: {
+						count: 1
+						id: "minecraft:honey_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "35D0F16365E5AC20"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "brewinandchewin:main/place_keg"
+					criterion: ""
+					id: "4A1138C1BFA2271A"
+					type: "advancement"
+				}
+				{
+					advancement: "brewinandchewin:main/brew_drink"
+					criterion: ""
+					id: "06DD2B9CBE36F4DE"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7C78B2D627EF8089"]
+			id: "3A28C695D67723D0"
+			optional: true
+			rewards: [
+				{
+					id: "1B5CBB2F66D8263E"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "brewinandchewin:main/ferment_cheese"
+					criterion: ""
+					id: "2ECF44973C344C27"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
 	]
 }

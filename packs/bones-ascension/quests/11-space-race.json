@@ -12,7 +12,7 @@
      "tasks": [{"advancement": "ad_astra:astronaut"}],
      "rewards": [{"item": "ad_astra:oxygen_gear", "count": 2}]},
     {"key": "fuel", "title": "Rocket Fuel", "x": 2, "y": 2, "deps": ["workbench"],
-     "desc": ["The Fuel Refinery turns oil into rocket fuel. Find oil in the oceans, or pump it from a Mekanism or Create setup.", "A Tier 1 rocket needs 3 buckets."],
+     "desc": ["The Fuel Refinery turns oil into rocket fuel. Find oil wells in the oceans, pump it with a Fluid Laser Drill (see Black Gold), or bring it from a Mekanism or Create setup.", "A Tier 1 rocket needs 3 buckets."],
      "tasks": [{"item": "ad_astra:fuel_refinery"}],
      "rewards": [{"xp": 200}]},
     {"key": "moon", "title": "One Small Step", "shape": "hexagon", "x": 4, "y": 0, "deps": ["suit", "fuel"],
@@ -54,6 +54,10 @@
     {"key": "space-module", "title": "Suit Up, Upgraded", "x": 8, "y": -3, "deps": ["oxygen", "mekanism:mekasuit"], "optional": true,
      "desc": ["Skip the Space Suit. The &eSpace Breathing Unit&r module lets a MekaSuit breathe in vacuum, and the acid rain, fire proof and gravity modules cover Venus, Mercury and Glacio.", "PneumaticCraft armor gets the same four upgrades."],
      "tasks": [{"item": "ad_astra_giselle_addon:module_space_breathing_unit"}],
-     "rewards": [{"item": "ad_astra_giselle_addon:netherite_oxygen_can"}]}
+     "rewards": [{"item": "ad_astra_giselle_addon:netherite_oxygen_can"}]},
+    {"key": "black-gold", "title": "Black Gold", "x": 0, "y": 3, "deps": ["workbench"], "optional": true,
+     "desc": ["Rocket fuel starts as oil. Ad Astra oil wells dot the oceans, and with the Giselle addon an Industrial Foregoing &eFluid Laser Drill&r can mine oil from any spot.", "Fill a bucket, then feed the Fuel Refinery."],
+     "tasks": [{"item": "ad_astra:oil_bucket"}],
+     "rewards": [{"item": "minecraft:bucket", "count": 4}, {"xp": 150}]}
   ]
 }

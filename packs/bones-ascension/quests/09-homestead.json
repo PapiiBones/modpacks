@@ -52,6 +52,14 @@
     {"key": "garnished", "title": "Nuts About Create", "x": 6, "y": 2, "deps": ["kitchen"], "optional": true,
      "desc": ["Create: Garnished adds nut trees, hatchets and Create-made snacks. Crack nuts with a Crushing Wheel, then glaze them with a Spout."],
      "tasks": [{"advancement": "garnished:garnished_nuts"}],
-     "rewards": [{"item": "garnished:chocolate_glazed_nut_mix", "count": 8}]}
+     "rewards": [{"item": "garnished:chocolate_glazed_nut_mix", "count": 8}]},
+    {"key": "keg", "title": "Something Brewing", "x": 8, "y": -2, "deps": ["kitchen"],
+     "desc": ["Brewin' and Chewin' adds the &6Keg&r. Fill it with ingredients and a liquid, then wait: beer, mead, rice wine and stranger drinks take days to ferment.", "Keep it warm or cold with heat sources and ice next to it; some recipes care."],
+     "tasks": [{"advancement": "brewinandchewin:main/place_keg"}, {"advancement": "brewinandchewin:main/brew_drink"}],
+     "rewards": [{"item": "minecraft:honey_bottle", "count": 8}, {"xp": 150}]},
+    {"key": "cheese", "title": "Say Cheese", "x": 10, "y": -2, "deps": ["keg"], "optional": true,
+     "desc": ["Ferment milk into a whole Flaxen Cheese wheel. Slice it for pasta, fondue and the best sandwiches in the pack."],
+     "tasks": [{"advancement": "brewinandchewin:main/ferment_cheese"}],
+     "rewards": [{"xp": 150}]}
   ]
 }

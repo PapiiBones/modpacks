@@ -447,5 +447,36 @@
 			x: 0.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["3315B74B38DAD001"]
+			id: "7C6444433DB71D65"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "515B3C8B2AEE8C59"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "2919E3454C4194DF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "friendsandfoes:adventure/summon_copper_golem"
+					criterion: ""
+					id: "34C6F7E2DDE095B9"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
 	]
 }

@@ -177,6 +177,22 @@
     {"key": "wildfire", "title": "Where There's Smoke", "x": 12, "y": -2, "deps": ["getting-started:nether"],
      "desc": ["Friends & Foes hides a &cCitadel&r of red nether brick in the Nether. Its master, the Wildfire, circles behind four fire shields.", "Break the shields with ranged hits, then go for the crown."],
      "tasks": [{"advancement": "friendsandfoes:nether/find_citadel"}, {"kill": "friendsandfoes:wildfire"}],
-     "rewards": [{"levels": 10}, {"table": "boss-bounty"}]}
+     "rewards": [{"levels": 10}, {"table": "boss-bounty"}]},
+    {"key": "ice-maze", "title": "The Frozen Labyrinth", "x": 2, "y": -6, "deps": ["delve"],
+     "desc": ["Aquamirae turns frozen oceans into an &bIce Maze&r: ice walls, sunken pirate ships and things in the deep that hunt by sound.", "Bring a boat, warm armor and a lot of torches."],
+     "tasks": [{"advancement": "aquamirae:adventure/find_ice_maze"}],
+     "rewards": [{"item": "minecraft:golden_carrot", "count": 8}, {"xp": 200}]},
+    {"key": "cornelia", "title": "Ghost of the Captain", "x": 4, "y": -6, "deps": ["ice-maze"],
+     "desc": ["Under the deck of a pirate ship in the maze, the &cGhost of Captain Cornelia&r guards her treasure.", "She summons cursed anchors and her crew. Fight her on solid ice, not in the water."],
+     "tasks": [{"kill": "aquamirae:captain_cornelia"}],
+     "rewards": [{"levels": 10}, {"table": "boss-bounty"}]},
+    {"key": "maze-mother", "title": "Mother of the Maze", "x": 6, "y": -6, "deps": ["cornelia"],
+     "desc": ["The &cMaze Mother&r swims the deepest corridors of the Ice Maze. Her drops make the Abyssal armor set, the best deep-sea gear in the pack."],
+     "tasks": [{"kill": "aquamirae:maze_mother"}, {"advancement": "aquamirae:adventure/obtain_abyssal_upgrade_smithing_template"}],
+     "rewards": [{"levels": 15}, {"table": "boss-bounty"}]},
+    {"key": "wildfire-crown", "title": "Crown of Embers", "x": 14, "y": -2, "deps": ["wildfire"], "optional": true,
+     "desc": ["The Wildfire drops its crown. Wear it for fire immunity, or keep it as a trophy for the Hall of Champions."],
+     "tasks": [{"advancement": "friendsandfoes:nether/obtain_wildfire_crown"}],
+     "rewards": [{"item": "minecraft:blaze_rod", "count": 16}]}
   ]
 }
