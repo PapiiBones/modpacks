@@ -1,0 +1,20 @@
+{
+  "_comment": "Boss arenas the questbook sends players to. scripts/boot_test.py runs /locate for each one on the first boot and fails if any is unknown or can't be found. _max_distance fails any arena found farther than that many blocks from spawn (see the Paxi bones-worldgen datapack). _seed pins level-seed for the locate boot so the distance check is the same world on every run.",
+  "_max_distance": 8000,
+  "_seed": "bones-ascension",
+  "minecraft:overworld": [
+    "cataclysm:ancient_factory", "cataclysm:cursed_pyramid", "cataclysm:frosted_prison", "cataclysm:sunken_city", "cataclysm:acropolis",
+    "bosses_of_mass_destruction:lich_tower", "bosses_of_mass_destruction:void_blossom",
+    "mowziesmobs:wrought_chamber", "mowziesmobs:frostmaw_spawn", "mowziesmobs:umvuthana_grove",
+    "aquamirae:pirate_ship"
+  ],
+  "minecraft:the_nether": ["cataclysm:burning_arena", "cataclysm:soul_black_smith", "bosses_of_mass_destruction:gauntlet_arena", "friendsandfoes:citadel"],
+  "minecraft:the_end": ["cataclysm:ruined_citadel", "bosses_of_mass_destruction:obsidilith_arena"],
+  "deeperdarker:otherside": ["deeperdarker:ancient_temple"],
+  "eternal_starlight:starlight": ["eternal_starlight:golem_forge", "eternal_starlight:cursed_garden"],
+  "twilightforest:twilight_forest": ["twilightforest:naga_courtyard", "twilightforest:lich_tower", "twilightforest:labyrinth", "twilightforest:hydra_lair", "twilightforest:knight_stronghold", "twilightforest:dark_tower", "twilightforest:aurora_palace"],
+  "aether:the_aether": ["aether:bronze_dungeon", "aether:silver_dungeon", "aether:gold_dungeon", "deep_aether:brass_dungeon"],
+  "ad_astra:moon": ["ad_astra:moon_dungeon", "ad_astra:lunarian_village"],
+  "ad_astra:mars": ["ad_astra:mars_temple"],
+  "ad_astra:venus": ["ad_astra:venus_bullet", "ad_astra:pygro_village"]
+}
