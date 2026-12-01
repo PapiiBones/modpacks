@@ -69,6 +69,6 @@ for p in sorted(pathlib.Path("packs").glob("*/pack.json")):
     bad += bool(errs)
 # a daily doc whose boot test never ran still says BOOT_RESULTS; warn (not fail) so the next run fills it in
 for d in sorted(pathlib.Path("docs").glob("ideas-*.md")):
-    if "BOOT_RESULTS" in d.read_text():
+    if "BOOT_RESULTS" in d.read_text().splitlines():
         print(f"WARN {d}: boot results never filled in (run scripts/boot_test.py and replace BOOT_RESULTS)")
 sys.exit(1 if bad else 0)
