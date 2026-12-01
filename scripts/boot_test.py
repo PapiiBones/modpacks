@@ -146,6 +146,11 @@ def main():
     props = work / "server.properties"
     if not props.exists():
         props.write_text("online-mode=false\nspawn-protection=0\nmax-players=1\nview-distance=4\nsimulation-distance=4\n")
+    # /locate runs on the server thread; Twilight Forest's landmark search can take over a minute on a
+    # slow CI runner and trip the 60 s watchdog (seen on #35 and #36). Allow 5 minutes per tick so a
+    # real hang still crashes with a stack trace.
+    props.write_text("\n".join([l for l in props.read_text().splitlines() if not l.startswith("max-tick-time=")]
+                               + ["max-tick-time=300000"]) + "\n")
     (work / "user_jvm_args.txt").write_text(f"-Xms2G\n-Xmx{max(4, pack.get('recommended_ram_gb', 6) - 2)}G\n")
     for n in range(1, a.boots + 1):
         if a.boots > 1:
