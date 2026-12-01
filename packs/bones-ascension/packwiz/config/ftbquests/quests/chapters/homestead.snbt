@@ -1,0 +1,458 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "homestead"
+	group: ""
+	icon: {
+		count: 1
+		id: "mcwroofs:oak_roof"
+	}
+	id: "22F9F4B5E449DF95"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3962AD38DD307681"]
+			icon: {
+				count: 1
+				id: "minecraft:oak_door"
+			}
+			id: "3C3E5C2B80EF2DCA"
+			rewards: [
+				{
+					count: 32
+					id: "0849E86AD1B9A2CF"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "24FB3BFD47F6A39E"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C3E5C2B80EF2DCA"]
+			id: "541FAB88D80B87B4"
+			rewards: [
+				{
+					count: 8
+					id: "21DE3828522F0B79"
+					item: {
+						count: 1
+						id: "mcwroofs:oak_top_roof"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "2BBBED99FF9DBC18"
+					item: {
+						count: 1
+						id: "mcwroofs:oak_roof"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["541FAB88D80B87B4"]
+			id: "6E765D7E33CB4483"
+			rewards: [
+				{
+					count: 4
+					id: "5CE7667639DE7367"
+					item: {
+						count: 1
+						id: "mcwwindows:oak_shutter"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "0B9A8A2473574A48"
+					item: {
+						count: 1
+						id: "mcwwindows:oak_plank_window"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["541FAB88D80B87B4"]
+			id: "2645E5B4C43D5D66"
+			rewards: [
+				{
+					count: 16
+					id: "2814EE321E0797ED"
+					item: {
+						count: 1
+						id: "framedblocks:framed_cube"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "558570CF063DE7E7"
+					item: {
+						count: 1
+						id: "framedblocks:framed_slope"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6580439CD82C7F1D"
+					item: {
+						count: 1
+						id: "framedblocks:framed_panel"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3C3E5C2B80EF2DCA"]
+			id: "6F2E5487D4AB732F"
+			rewards: [
+				{
+					count: 32
+					id: "4ACB7CAADDE1AFAF"
+					item: {
+						count: 1
+						id: "minecraft:stone_bricks"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5BEBEA0A8266D1E2"
+					item: {
+						count: 1
+						id: "rechiseled:chisel"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C3E5C2B80EF2DCA"]
+			id: "0A05561E1E85D668"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "411E886B803864DE"
+					item: {
+						count: 1
+						id: "mcwbridges:oak_bridge_pier"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "338544B3CA50CFD2"
+					item: {
+						count: 1
+						id: "mcwbridges:rope_oak_bridge"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6E765D7E33CB4483", "2645E5B4C43D5D66"]
+			id: "5BE2B5EB7598863B"
+			rewards: [
+				{
+					count: 2
+					id: "318B9DBFD3338B19"
+					item: {
+						count: 1
+						id: "handcrafted:oak_shelf"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1B0ECF5618B58F3A"
+					item: {
+						count: 1
+						id: "handcrafted:oak_table"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6FF4068A9BB78DC1"
+					item: {
+						count: 1
+						id: "handcrafted:oak_chair"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5BE2B5EB7598863B"]
+			id: "3029E594B2C3E54F"
+			rewards: [
+				{
+					count: 4
+					id: "76EA313CF158F4B1"
+					item: {
+						count: 1
+						id: "handcrafted:white_cushion"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "424394F677A010B1"
+					item: {
+						count: 1
+						id: "handcrafted:oak_fancy_bed"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "44B4CD8C09692845"
+					item: {
+						count: 1
+						id: "handcrafted:oak_nightstand"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5BE2B5EB7598863B", "4E9E439ACFA86238"]
+			id: "2A623993B284E687"
+			optional: true
+			rewards: [
+				{
+					id: "2730B4AEFFF91CA5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "23E93F186F3757AF"
+					item: {
+						count: 1
+						id: "comforts:hammock_white"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5BE2B5EB7598863B", "7CB0AB62B05403BE"]
+			id: "45D2A7AC438F9D17"
+			rewards: [
+				{
+					count: 4
+					id: "5E31AF4FA767C105"
+					item: {
+						count: 1
+						id: "cookingforblockheads:counter"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "43AF504D1949076C"
+					item: {
+						count: 1
+						id: "cookingforblockheads:cooking_table"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "27EB373CB97E3013"
+					item: {
+						count: 1
+						id: "cookingforblockheads:fridge"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7CEEF341EE1D4F20"
+					item: {
+						count: 1
+						id: "cookingforblockheads:sink"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["45D2A7AC438F9D17", "3029E594B2C3E54F", "6F2E5487D4AB732F"]
+			icon: {
+				count: 1
+				id: "handcrafted:fancy_painting"
+			}
+			id: "7C8DC94060E37CC8"
+			rewards: [
+				{
+					count: 2
+					id: "5A6176D21B33F16B"
+					item: {
+						count: 1
+						id: "handcrafted:fancy_painting"
+					}
+					type: "item"
+				}
+				{
+					id: "64D7D121ECDA1486"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0BAD5AD5B3DD59E3"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["45D2A7AC438F9D17"]
+			id: "34D53C212AC3438D"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "76A28139F4FEBE08"
+					item: {
+						count: 1
+						id: "garnished:chocolate_glazed_nut_mix"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "garnished:garnished_nuts"
+					criterion: ""
+					id: "3E3F13BC0A7ACAC6"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["45D2A7AC438F9D17"]
+			id: "7C78B2D627EF8089"
+			rewards: [
+				{
+					count: 8
+					id: "26CB171DD85DE581"
+					item: {
+						count: 1
+						id: "minecraft:honey_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "35D0F16365E5AC20"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "brewinandchewin:main/place_keg"
+					criterion: ""
+					id: "4A1138C1BFA2271A"
+					type: "advancement"
+				}
+				{
+					advancement: "brewinandchewin:main/brew_drink"
+					criterion: ""
+					id: "06DD2B9CBE36F4DE"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7C78B2D627EF8089"]
+			id: "3A28C695D67723D0"
+			optional: true
+			rewards: [
+				{
+					id: "1B5CBB2F66D8263E"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "brewinandchewin:main/ferment_cheese"
+					criterion: ""
+					id: "2ECF44973C344C27"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+	]
+}

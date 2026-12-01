@@ -1,0 +1,12 @@
+name = "eternal-starlight"
+filename = "eternalstarlight-0.9.2+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XvcfUGfB/versions/ZEC9940M/eternalstarlight-0.9.2%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "7c567c5761a82b3c136bf69615813c5c91d9100e0a81a8e9000e42ca03819b204d5e347df7ee2277091900aefb57289b83204e844e40aebad7a229c5b177d8d9"
+
+[update.modrinth]
+mod-id = "XvcfUGfB"
+version = "ZEC9940M"
