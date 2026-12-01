@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.35.0",
+  "version": "0.36.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1668,6 +1668,34 @@
       "category": "gameplay",
       "why": "Farmer's Delight fermenting: keg-brewed drinks, cheese wheels and pickles give Homestead a long-term food line",
       "chapter": "homestead"
+    },
+    {
+      "slug": "the-bumblezone",
+      "side": "both",
+      "category": "world",
+      "why": "The Bumblezone: a bee dimension reached through a bee nest, with honey crystals, the Essence trials and the Cosmic Crystal boss; pairs with Productive Bees",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "emi-loot",
+      "side": "both",
+      "category": "ui",
+      "why": "Shows chest, mob and block loot tables in EMI so players can see which structure or boss drops what",
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "akashic-tome",
+      "side": "both",
+      "category": "ui",
+      "why": "Akashic Tome: merges the pack's dozen guide books (Patchouli, Modonomicon, GuideME) into one item to save inventory",
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "explorify",
+      "side": "both",
+      "category": "world",
+      "why": "Explorify: small vanilla-style ruins, camps and towers so the space between big structures has something to find",
+      "chapter": "getting-started"
     }
   ]
 }

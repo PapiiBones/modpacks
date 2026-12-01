@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Validate every packs/*/pack.json. Usage: python3 scripts/validate.py"""
-import json, pathlib, sys
+import re, json, pathlib, sys
 
 REQUIRED = {"name", "version", "minecraft", "loader", "mods"}
 LOADERS = {"fabric", "forge", "neoforge", "quilt"}
@@ -49,6 +49,12 @@ def check_locate(pack_dir):
             if ":" not in rid or ns not in ids:
                 errs.append(f"locate.json: {rid} uses namespace {ns!r}, which no jar in the pack provides")
         n += len(sids)
+    # structure quest tasks must be listed here too, so the boot test's /locate proves they generate
+    listed = {sid for k, v in json.loads(loc.read_text()).items() if not k.startswith("_") for sid in v}
+    for qf in sorted((pack_dir / "quests").glob("*.json")):
+        for sid in re.findall(r'"structure": "([^"]+)"', qf.read_text()):
+            if sid not in listed:
+                errs.append(f"{qf.name}: structure task {sid} is not in locate.json, so no boot checks it exists")
     print(f"      locate.json: {n} structures in {sum(1 for k in json.loads(loc.read_text()) if not k.startswith('_'))} dimensions")
     return errs
 
@@ -61,4 +67,8 @@ for p in sorted(pathlib.Path("packs").glob("*/pack.json")):
     for e in errs:
         print(f"      - {e}")
     bad += bool(errs)
+# a daily doc whose boot test never ran still says BOOT_RESULTS; warn (not fail) so the next run fills it in
+for d in sorted(pathlib.Path("docs").glob("ideas-*.md")):
+    if "BOOT_RESULTS" in d.read_text():
+        print(f"WARN {d}: boot results never filled in (run scripts/boot_test.py and replace BOOT_RESULTS)")
 sys.exit(1 if bad else 0)

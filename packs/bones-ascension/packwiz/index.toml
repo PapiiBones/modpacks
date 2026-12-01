@@ -26,7 +26,7 @@ hash = "f392c28308b27b7de5b64c80a93b81ce97180d9a4c38ddf91c254d18a6d3a3be"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "2e9326b620c901f98cac7c86ea802d1d9f7079e46540cf494a8996d3c84d7a14"
+hash = "d31b1898e52e218bcc7f506424376c3d261f2a89569deb8ecedf8ed3e4fec076"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -54,7 +54,7 @@ hash = "5048b507a845bd4e97d12efb5bc2b1e036f177f6fef32bca8b9d5d6c261eb1ad"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/space_race.snbt"
-hash = "4bb0e21ef703a72789bd10d6868e50f6c30c9e0ac1c9a74c49551d03584aa968"
+hash = "db32af5c2dbfb230cb403aac76288e376107d771a8b7650f10d4f1c2ae96bb2c"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -62,7 +62,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "cafbe254159c4180aa6592f372b8376461c09e7cbf5ef7a3ceb0c3c31702c6e2"
+hash = "cb15b7610c39310e39d6cda3dc5f59319513f9bcb9c0eee36a54ebbc28f74dad"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -149,6 +149,11 @@ metafile = true
 [[files]]
 file = "mods/aether.pw.toml"
 hash = "3a073dbb528e4dd1162298e3e6195dc21ecbb7d60b1d5614bada72283920ad1a"
+metafile = true
+
+[[files]]
+file = "mods/akashic-tome.pw.toml"
+hash = "0fe364943cfedfbf4fcaed7c4ca354394f10b251b2cf409bee364a5ddddfc6a4"
 metafile = true
 
 [[files]]
@@ -258,7 +263,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "f59be0ca442fec355465751ae712ee8ed54bf9e170234cb7dc7f5141b115787d"
+hash = "648d82b580044079758632ea47cabe034f8f210b5577680ef06e55f68c1b002e"
 metafile = true
 
 [[files]]
@@ -333,7 +338,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "ee4caf9a75a418b842e4a181a8e0a6d8c8d21314297fde7de7189e446ffd690b"
+hash = "13717b2ca7ea8d2192cf6469ec339911b66057d7cd346305465c5221d759ee10"
 metafile = true
 
 [[files]]
@@ -522,6 +527,11 @@ hash = "77a0b326da5884c8184c6279bac6fce8740e3d52f2566130b1e51c72bb1e135d"
 metafile = true
 
 [[files]]
+file = "mods/emi-loot.pw.toml"
+hash = "5131ffd783eecf647ebbeb84730a9dab1ea1176e421cbffcb1649135901420fa"
+metafile = true
+
+[[files]]
 file = "mods/emi-ores.pw.toml"
 hash = "efd6d102f37e494ccadc1ff8109b5d8ce6653275d9c9a91c495a0c7505387611"
 metafile = true
@@ -543,7 +553,7 @@ metafile = true
 
 [[files]]
 file = "mods/eternal-starlight.pw.toml"
-hash = "a243bb4209bc66a2a992071638da769d1f378dbd6e5dc304834dace1c006e4c0"
+hash = "a691d5b1e2b2c454dc45ef29edaa2507c40207403cd79de285292caac42a138e"
 metafile = true
 
 [[files]]
@@ -554,6 +564,11 @@ metafile = true
 [[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "78143ab9986aa326465847c2f55a12f53887dc914ed219e28cd8796d4f44c54a"
+metafile = true
+
+[[files]]
+file = "mods/explorify.pw.toml"
+hash = "f756a4f1ca1b96ad5d50b48c00e3eced384274db3b5e111d27251ec7a6201f5f"
 metafile = true
 
 [[files]]
@@ -1073,22 +1088,22 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "29bf91a3f8d3ea4bf9425a8298a200d063b9dd6d25edd9ff3f5564e0e646df6a"
+hash = "46f10bd98fd9883f7bf8ed7e1787083309543d7bcf828dbe73ed438a02b8a89e"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage-create-integration.pw.toml"
-hash = "13b1a5636a8b7b877f0866a55a9a892a48205876ae5bd04e589c4e69681c2b68"
+hash = "28de203a807b04e04d508fb9bf9a3360b8c48ee7187cf342c1bd123e0313b4ed"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage-in-motion.pw.toml"
-hash = "50eb65f071e8652a12f632351525948cf1748b425234b23e9eaa4eeb290c1011"
+hash = "a595e8b9a7ac168934e91bde9b4860728494cf2ad40f6b6043da1ab60b011786"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "096e2389c89fb5482bcd57d83c45656cc69d114e83a4e5073f412fa2005db3e0"
+hash = "1b0e8f4bd833ebbcabf5bb6fa69580f25cf7866f871e2d86cf2dac95e79498e3"
 metafile = true
 
 [[files]]
@@ -1139,6 +1154,11 @@ metafile = true
 [[files]]
 file = "mods/terralith.pw.toml"
 hash = "805d7d2900ee61fad075a95daae3e543549b0691c976329fe487c5e54ae60b0f"
+metafile = true
+
+[[files]]
+file = "mods/the-bumblezone.pw.toml"
+hash = "5cb4276cef508ffe812ae6b014b04949484d2ba8588961a3373c7b6442157eb3"
 metafile = true
 
 [[files]]

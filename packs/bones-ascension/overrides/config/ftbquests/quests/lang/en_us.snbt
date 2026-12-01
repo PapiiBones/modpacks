@@ -143,10 +143,14 @@
 	quest.24C1F21362F23B69.title: "Digital Miner"
 	quest.24EC16AA3257C277.quest_desc: ["The Mining Gadget is a powered laser that mines a 3x3 or bigger area. It charges in any Mekanism energy cube.", "Install size, range, silk touch and void-junk upgrades at the Modification Table."]
 	quest.24EC16AA3257C277.title: "Laser Mining"
+	quest.25D15EFB3FF74997.quest_desc: ["Finish every Queen's Desire task, then right-click the Bee Queen for her final gift: &6Essence of the Bees&r.", "Productive Bees hives and Create honey lines make the honey-heavy tasks a lot faster."]
+	quest.25D15EFB3FF74997.title: "Journey's End"
 	quest.263675F44BCCC4BB.quest_desc: ["Steel opens the rest of this chapter: engineering blocks, wire, oil rigs and, at the end, Mekanism."]
 	quest.263675F44BCCC4BB.title: "Age of Steel"
 	quest.2645E5B4C43D5D66.quest_desc: ["FramedBlocks copy the look of any block you right-click into them: slopes, panels, doors and more.", "Use them where a roof or wall needs an odd angle."]
 	quest.2645E5B4C43D5D66.title: "Shape Anything"
+	quest.270A3DFD2E1AC7A2.quest_desc: ["The Moon hides &7dungeons&r below its craters, guarded by Lunarians gone wrong. Find one and step inside."]
+	quest.270A3DFD2E1AC7A2.title: "Under the Regolith"
 	quest.273194639F2EAC06.quest_desc: ["Friends & Foes hides a &cCitadel&r of red nether brick in the Nether. Its master, the Wildfire, circles behind four fire shields.", "Break the shields with ranged hits, then go for the crown."]
 	quest.273194639F2EAC06.title: "Where There's Smoke"
 	quest.27A651FF14278718.quest_desc: ["Hold the &eUltimine&r key (default &e`&r) while chopping to fell a whole tree.", "It costs hunger per block, so keep food on you."]
@@ -217,6 +221,8 @@
 	quest.3846695E749D80C9.title: "Coin of the Realm"
 	quest.38BB1A1950F8BC78.quest_desc: ["A pharaoh's guardian under a desert Cursed Pyramid (Desert Eye). Sandstorms blind you; fight near a wall."]
 	quest.38BB1A1950F8BC78.title: "The Ancient Remnant"
+	quest.3958672143E45044.quest_desc: ["Set foot on one of the wrecked &bpirate ships&r frozen into the Ice Maze. Cornelia's crew still walks the deck, and the hold has loot worth the chill."]
+	quest.3958672143E45044.title: "Dead Men's Decks"
 	quest.3962AD38DD307681.title: "Stone Age"
 	quest.3971CFB51F90011A.quest_desc: ["Trial Chambers sit deep underground. Beat the spawners to earn trial keys, and take down a Breeze."]
 	quest.3971CFB51F90011A.title: "Trial by Breeze"
@@ -224,6 +230,8 @@
 	quest.39728E59A3304D90.title: "ME Controller"
 	quest.3A28C695D67723D0.quest_desc: ["Ferment milk into a whole Flaxen Cheese wheel. Slice it for pasta, fondue and the best sandwiches in the pack."]
 	quest.3A28C695D67723D0.title: "Say Cheese"
+	quest.3A357067E7275EEA.quest_desc: ["Win the red Sanctum's trial and claim the &cEssence of Raging&r: every kill of a highlighted mob makes you stronger.", "The other five Sanctums hold their own Essences. Collect them all if you're brave."]
+	quest.3A357067E7275EEA.title: "Unstoppable Anger"
 	quest.3A3C22F07D6549DA.quest_desc: ["One screen for every item on the network, with a crafting grid that pulls from storage."]
 	quest.3A3C22F07D6549DA.title: "Crafting Terminal"
 	quest.3ADDB2ACF145F215.quest_desc: ["Cast a spell across both systems. You have mastered every school in Bones Ascension."]
@@ -276,6 +284,8 @@
 	quest.4739A958D55E5D97.title: "Mother of the Maze"
 	quest.4898ADC8AE7CBDB9.quest_desc: ["Iron nuggets (or zinc) plus andesite. This is the backbone of every Create machine.", "Press &eW&r while hovering a Create item for its Ponder scene."]
 	quest.4898ADC8AE7CBDB9.title: "Andesite Alloy"
+	quest.49E4471248007E1F.quest_desc: ["With the Essence of the Bees in you, the &dSempiternal Sanctums&r open. Each colour holds a trial and an Essence: Raging, Knowing, Calming, Life, Radiance or Continuity.", "Enter any Sanctum. The trials inside are the Bumblezone's real boss fights."]
+	quest.49E4471248007E1F.title: "Ancient Origins"
 	quest.49F3EC1DA8E6A7E5.quest_desc: ["The Wildfire drops its crown. Wear it for fire immunity, or keep it as a trophy for the Hall of Champions."]
 	quest.49F3EC1DA8E6A7E5.title: "Crown of Embers"
 	quest.4A44A18A5718E571.quest_desc: ["The Enrichment Chamber turns one ore into two dusts. It is also how you make enriched redstone, carbon and diamond for alloys."]
@@ -300,6 +310,8 @@
 	quest.4EAC78F487141BF3.title: "Interstellar"
 	quest.4EFEA816F2CE6D73.quest_desc: ["Fluid tanks + blaze burners + steam engines: the strongest Create power. Diesel generators come later."]
 	quest.4EFEA816F2CE6D73.title: "Full Steam"
+	quest.50E9F60BF0A38485.quest_desc: ["Somewhere in the hive the &6Bee Queen&r sits on her Throne Pillar. A Honey Compass from a chest will point you there.", "Meet her to start her own advancement line, &6The Queen's Desire&r. She trades for honey and rewards each finished task with Royal Jelly."]
+	quest.50E9F60BF0A38485.title: "The Queen's Desire"
 	quest.520A1945C156CD59.quest_desc: ["A Tier 2 rocket is built with desh. Fly to Mars and mine ostrum.", "Bones gate: the Desh Engine needs two Mekanism &eElite Control Circuits&r."]
 	quest.520A1945C156CD59.title: "The Red Planet"
 	quest.5262E77D00CA70E7.quest_desc: ["Deep Aether adds the Brass Dungeon, home of Eots, a storm serpent made of segments. Hit the glowing segments to break it apart.", "Its loot includes the storm sword and storm bow."]
@@ -368,6 +380,8 @@
 	quest.5E1A0C725D4503AE.title: "A Breath of Fresh Air"
 	quest.5E58BA919E75A7B8.quest_desc: ["A turtle is a computer that moves. Craft one with a diamond pickaxe to make a mining turtle.", "Fuel it with coal (`refuel`), then run `excavate 8` and watch it dig an 8 by 8 shaft for you."]
 	quest.5E58BA919E75A7B8.title: "Turtle Power"
+	quest.5FA984A78D47B4DD.quest_desc: ["Throw an ender pearl at a &ebee nest or beehive&r and you fall into &eThe Bumblezone&r: a whole dimension of honeycomb, sugar water and very protective bees.", "Don't mine the brood blocks or pick up honey in front of the bees unless you want the Wrath of the Hive. To leave, fly or fall below the bottom of the world."]
+	quest.5FA984A78D47B4DD.title: "Into the Hive"
 	quest.60520DD9C1F7AE75.quest_desc: ["Fortresses here are rebuilt by YUNG's Better Nether Fortresses. Bring blaze rods home: Create needs them for the Blaze Burner."]
 	quest.60520DD9C1F7AE75.title: "Into the Nether"
 	quest.607B4A0B945A215D.quest_desc: ["A sequenced assembly: press, deploy cogs, deploy nuggets, deploy again. Build a small line on a belt."]
@@ -427,6 +441,8 @@
 	quest.69ECF5A959FA8DE5.title: "The Ender Guardian"
 	quest.6A59B2A744804909.quest_desc: ["Create's Display Link can show a computer's output on Display Boards and Nixie Tubes.", "Computers can also read Create stress gauges and stock links. Build a status board for your factory."]
 	quest.6A59B2A744804909.title: "Create Displays"
+	quest.6A7417CA05310A4B.quest_desc: ["Someone built &ctemples&r on Mars long before you landed. Explore one."]
+	quest.6A7417CA05310A4B.title: "Red Planet Ruins"
 	quest.6AB0386BBC15A0A8.quest_desc: ["Kill a Warden. Its carapace makes the best armor in the Otherside."]
 	quest.6AB0386BBC15A0A8.title: "Silence the Warden"
 	quest.6AE4722E6BF2D844.quest_desc: ["A Torchmaster Mega Torch stops hostile spawns in a large radius. Your base will thank you."]
@@ -493,6 +509,8 @@
 	quest.790FBF9BFD6DDD67.quest_desc: ["The Jet Suit is a calorite space suit with thrusters: flight in any dimension, powered from your grid."]
 	quest.790FBF9BFD6DDD67.title: "Jet Setter"
 	quest.79276F09ED03CFF1.title: "Grind It Down"
+	quest.797979949C0DF7C9.quest_desc: ["Venus has &6Pygro villages&r: piglin-like locals who trade, as long as you don't start anything."]
+	quest.797979949C0DF7C9.title: "Neighbours on Venus"
 	quest.7A9D89E41A72F83D.quest_desc: ["64k cells hold a whole base. Add fluid cells so tanks of lava, diesel and sulfuric acid live on the network too."]
 	quest.7A9D89E41A72F83D.title: "64k Storage"
 	quest.7B3F462B7FF93407.quest_desc: ["Universal cables carry FE from your Industrial Revolution grid into Mekanism. An energy cube buffers it."]
@@ -514,6 +532,8 @@
 	quest.7CB0AB62B05403BE.quest_desc: ["Place it on a campfire or stove. Meals give long-lasting buffs; check AppleSkin's bar to see how much they restore."]
 	quest.7CB0AB62B05403BE.title: "Home Cooking"
 	quest.7CF912AAF74EDD8B.title: "Burn It All"
+	quest.7DF4AAA5926A4399.quest_desc: ["Honey Crystals grow all over the hive. Turn them into a &eHoney Crystal Shield&r: it gets tougher every time you repair it with more crystal."]
+	quest.7DF4AAA5926A4399.title: "Crystal Clear"
 	quest.7E0A87C64725E92E.quest_desc: ["Phoenix armor from the Gold Dungeon makes you immune to fire. Wear it in water and it cools into obsidian armor."]
 	quest.7E0A87C64725E92E.title: "Fireproof"
 	quest.7E66AAAF6F19B0E8.quest_desc: ["A corrupted flower grows in the deepest lush caves. Its spore balls and petal blades punish standing still.", "Bring a shield and keep moving."]

@@ -1323,5 +1323,196 @@
 			x: 14.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["61BC87C3B5ED375C"]
+			id: "3958672143E45044"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "4C102BB93ECE5DAB"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "31F9C077E2A58BEE"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "41FCB8058EA3A1A1"
+					structure: "aquamirae:pirate_ship"
+					type: "structure"
+				}
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			icon: {
+				count: 1
+				id: "minecraft:bee_nest"
+			}
+			id: "5FA984A78D47B4DD"
+			rewards: [
+				{
+					count: 8
+					id: "53C3309F479D1C31"
+					item: {
+						count: 1
+						id: "minecraft:honey_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "2F340B3B02A66758"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					dimension: "the_bumblezone:the_bumblezone"
+					id: "2CD15C2EEF4466F4"
+					type: "dimension"
+				}
+			]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["5FA984A78D47B4DD"]
+			id: "7DF4AAA5926A4399"
+			optional: true
+			rewards: [
+				{
+					id: "7CB7991570FB0EEF"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3C3EFB33137FD389"
+					item: {
+						count: 1
+						id: "the_bumblezone:honey_crystal_shield"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5FA984A78D47B4DD"]
+			icon: {
+				count: 1
+				id: "the_bumblezone:honey_compass"
+			}
+			id: "50E9F60BF0A38485"
+			rewards: [
+				{
+					id: "00658F0C680E976C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_bumblezone:the_queens_desire/the_beginning"
+					criterion: ""
+					id: "664EE536EDD74536"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["50E9F60BF0A38485"]
+			icon: {
+				count: 1
+				id: "the_bumblezone:essence_of_the_bees"
+			}
+			id: "25D15EFB3FF74997"
+			rewards: [
+				{
+					id: "41A806B2246722F3"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+				{
+					id: "5FF8A3C5E2C17890"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					advancement: "the_bumblezone:the_queens_desire/journeys_end"
+					criterion: ""
+					id: "4F914B91D1FA2CB9"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["25D15EFB3FF74997"]
+			icon: {
+				count: 1
+				id: "the_bumblezone:essence_raging"
+			}
+			id: "49E4471248007E1F"
+			rewards: [
+				{
+					id: "23B98A0521A921D7"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_bumblezone:structures/enter_sempiternal_sanctum"
+					criterion: ""
+					id: "19DC8D8AD8EE41A6"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["49E4471248007E1F"]
+			id: "3A357067E7275EEA"
+			optional: true
+			rewards: [
+				{
+					id: "317F39A7E6A9E812"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_bumblezone:essence/essence_raging"
+					criterion: ""
+					id: "7EED43E149D941F9"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 10.0d
+		}
 	]
 }

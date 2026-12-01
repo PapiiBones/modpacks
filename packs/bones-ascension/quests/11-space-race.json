@@ -58,6 +58,18 @@
     {"key": "black-gold", "title": "Black Gold", "x": 0, "y": 3, "deps": ["workbench"], "optional": true,
      "desc": ["Rocket fuel starts as oil. Ad Astra oil wells dot the oceans, and with the Giselle addon an Industrial Foregoing &eFluid Laser Drill&r can mine oil from any spot.", "Fill a bucket, then feed the Fuel Refinery."],
      "tasks": [{"item": "ad_astra:oil_bucket"}],
-     "rewards": [{"item": "minecraft:bucket", "count": 4}, {"xp": 150}]}
+     "rewards": [{"item": "minecraft:bucket", "count": 4}, {"xp": 150}]},
+    {"key": "moon-dungeon", "title": "Under the Regolith", "x": 4, "y": -4, "deps": ["moon"], "optional": true,
+     "desc": ["The Moon hides &7dungeons&r below its craters, guarded by Lunarians gone wrong. Find one and step inside."],
+     "tasks": [{"structure": "ad_astra:moon_dungeon"}],
+     "rewards": [{"table": "boss-bounty"}]},
+    {"key": "mars-temple", "title": "Red Planet Ruins", "x": 6, "y": -4, "deps": ["mars"], "optional": true,
+     "desc": ["Someone built &ctemples&r on Mars long before you landed. Explore one."],
+     "tasks": [{"structure": "ad_astra:mars_temple"}],
+     "rewards": [{"table": "boss-bounty"}]},
+    {"key": "pygro-village", "title": "Neighbours on Venus", "x": 8, "y": -5, "deps": ["venus"], "optional": true,
+     "desc": ["Venus has &6Pygro villages&r: piglin-like locals who trade, as long as you don't start anything."],
+     "tasks": [{"structure": "ad_astra:pygro_village"}],
+     "rewards": [{"table": "boss-bounty"}]}
   ]
 }

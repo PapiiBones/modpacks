@@ -426,5 +426,68 @@
 			x: 0.0d
 			y: 3.0d
 		}
+		{
+			dependencies: ["5959D4D9B926F112"]
+			id: "270A3DFD2E1AC7A2"
+			optional: true
+			rewards: [
+				{
+					id: "23DBAE934D52C34F"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4E83973A04A70F5F"
+					structure: "ad_astra:moon_dungeon"
+					type: "structure"
+				}
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["520A1945C156CD59"]
+			id: "6A7417CA05310A4B"
+			optional: true
+			rewards: [
+				{
+					id: "430DEDC127423D9B"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "47C0C9F107276FE0"
+					structure: "ad_astra:mars_temple"
+					type: "structure"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["73CD051743875090"]
+			id: "797979949C0DF7C9"
+			optional: true
+			rewards: [
+				{
+					id: "2579CED29F18FB1D"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2F8A4D90806AEA91"
+					structure: "ad_astra:pygro_village"
+					type: "structure"
+				}
+			]
+			x: 8.0d
+			y: -5.0d
+		}
 	]
 }

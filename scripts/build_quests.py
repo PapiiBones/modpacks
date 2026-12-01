@@ -21,6 +21,7 @@ Chapter JSON:
                "shape": "hexagon", "size": 1.5, "optional": false,
                "tasks": [{"item": "mod:item", "count": 1} | {"checkmark": "label"}
                          | {"dimension": "minecraft:the_nether"}
+                         | {"structure": "ad_astra:moon_dungeon"}  (must also be in locate.json)
                          | {"advancement": "minecraft:story/root"}
                          | {"kill": "minecraft:zombie", "count": 5}],
                "rewards": [{"xp": 50} | {"levels": 5} | {"item": "mod:item", "count": 1}
@@ -90,6 +91,8 @@ def task(t, oid):
         return {"id": oid, "type": "checkmark"}
     if "dimension" in t:
         return {"id": oid, "type": "dimension", "dimension": t["dimension"]}
+    if "structure" in t:
+        return {"id": oid, "type": "structure", "structure": t["structure"]}
     if "advancement" in t:
         return {"id": oid, "type": "advancement", "advancement": t["advancement"], "criterion": ""}
     if "kill" in t:
