@@ -1,12 +1,12 @@
-name = "industrial-foregoing"
-filename = "industrialforegoing-1.21-3.6.27.jar"
+name = "Industrial Foregoing"
+filename = "industrialforegoing-1.21-3.6.40.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/lWxpUd04/versions/erRsRPki/industrialforegoing-1.21-3.6.27.jar"
-hash-format = "sha512"
-hash = "2bbf101c323a71623ec48e745a2b798d83baf1b5d0c146a1816e6d1ecf4dd4299791d2a54a60a70ee8c0293c14029b7c5f1c40bf36e2838f38ff8bffa3326f04"
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "09c02a1bbc87dfce2d3672049a41492dc83cf7b7"
 
-[update.modrinth]
-mod-id = "lWxpUd04"
-version = "erRsRPki"
+[update.curseforge]
+file-id = 9917947
+project-id = 266515

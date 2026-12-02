@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Validate every packs/*/pack.json. Usage: python3 scripts/validate.py"""
-import json, pathlib, sys
+import re, json, pathlib, sys
 
 REQUIRED = {"name", "version", "minecraft", "loader", "mods"}
 LOADERS = {"fabric", "forge", "neoforge", "quilt"}
@@ -26,14 +26,49 @@ def check(path):
             errs.append(f"{slug}: bad source")
         if m.get("side") not in SIDES:
             errs.append(f"{slug}: bad side {m.get('side')}")
+        if "chapters" in pack and m.get("chapter") not in pack["chapters"]:
+            errs.append(f"{slug}: chapter {m.get('chapter')!r} not in pack chapters")
+        if "categories" in pack and m.get("category") not in pack["categories"]:
+            errs.append(f"{slug}: category {m.get('category')!r} not in pack categories")
+        if not m.get("why"):
+            errs.append(f"{slug}: missing why")
     return pack, errs
+
+def check_locate(pack_dir):
+    """locate.json: every dimension and structure namespace must be a mod id some jar provides (modids.json)."""
+    loc, cache = pack_dir / "locate.json", pack_dir / "modids.json"
+    if not loc.exists() or not cache.exists():
+        return []
+    ids = {"minecraft"} | {i for e in json.loads(cache.read_text()).values() for i in e.get("provides", {})}
+    errs, n = [], 0
+    for dim, sids in json.loads(loc.read_text()).items():
+        if dim.startswith("_"):
+            continue
+        for rid in [dim] + sids:
+            ns = rid.split(":")[0]
+            if ":" not in rid or ns not in ids:
+                errs.append(f"locate.json: {rid} uses namespace {ns!r}, which no jar in the pack provides")
+        n += len(sids)
+    # structure quest tasks must be listed here too, so the boot test's /locate proves they generate
+    listed = {sid for k, v in json.loads(loc.read_text()).items() if not k.startswith("_") for sid in v}
+    for qf in sorted((pack_dir / "quests").glob("*.json")):
+        for sid in re.findall(r'"structure": "([^"]+)"', qf.read_text()):
+            if sid not in listed:
+                errs.append(f"{qf.name}: structure task {sid} is not in locate.json, so no boot checks it exists")
+    print(f"      locate.json: {n} structures in {sum(1 for k in json.loads(loc.read_text()) if not k.startswith('_'))} dimensions")
+    return errs
 
 bad = 0
 for p in sorted(pathlib.Path("packs").glob("*/pack.json")):
     pack, errs = check(p)
+    errs += check_locate(p.parent)
     status = "FAIL" if errs else "ok"
     print(f"{status}  {p.parent.name}  ({pack.get('minecraft')}, {pack.get('loader')}, {len(pack.get('mods', []))} mods)")
     for e in errs:
         print(f"      - {e}")
     bad += bool(errs)
+# a daily doc whose boot test never ran still says BOOT_RESULTS; warn (not fail) so the next run fills it in
+for d in sorted(pathlib.Path("docs").glob("ideas-*.md")):
+    if "BOOT_RESULTS" in d.read_text().splitlines():
+        print(f"WARN {d}: boot results never filled in (run scripts/boot_test.py and replace BOOT_RESULTS)")
 sys.exit(1 if bad else 0)
