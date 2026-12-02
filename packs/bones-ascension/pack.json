@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.36.0",
+  "version": "0.37.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1696,6 +1696,33 @@
       "category": "world",
       "why": "Explorify: small vanilla-style ruins, camps and towers so the space between big structures has something to find",
       "chapter": "getting-started"
+    },
+    {
+      "slug": "building-gadgets",
+      "side": "both",
+      "category": "tech",
+      "why": "Building Gadgets 2: powered building, exchanging, copy-paste and cut-paste gadgets, so big Create and Homestead builds go up fast once FE is online",
+      "chapter": "industrial-revolution",
+      "source": "curseforge",
+      "cf_id": 298187
+    },
+    {
+      "slug": "laserio",
+      "side": "both",
+      "category": "tech",
+      "why": "LaserIO: wireless item, fluid, energy and redstone routing between nodes with card filters; the step between Pipez and AE2 for busy machine rooms",
+      "chapter": "industrial-revolution",
+      "source": "curseforge",
+      "cf_id": 626839
+    },
+    {
+      "slug": "sliceanddice",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Create Slice & Dice: the Slicer automates Farmer's Delight cutting-board recipes with Create kinetics, filling the gap Central Kitchen leaves",
+      "chapter": "brass-age",
+      "source": "curseforge",
+      "cf_id": 659674
     }
   ]
 }

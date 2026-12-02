@@ -168,7 +168,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "35d9ee9c9a861ed2826adeaeaf088da8fdac141d350c551b692763e7305c4d1a"
+hash = "5eecff0a75c742e0b51f769c7d2fb6754ee6b38737ce1e0916259c958f812de6"
 metafile = true
 
 [[files]]
@@ -228,7 +228,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-nouveau.pw.toml"
-hash = "e94995dbbb845afbbd66e47382d5a1f2f93e66d48fa00aa043987896501c4506"
+hash = "e1f8e8452cb13e75defe0af7ed21284d22d69c61ba15ec8137c3b8fa56d812b1"
 metafile = true
 
 [[files]]
@@ -294,6 +294,11 @@ metafile = true
 [[files]]
 file = "mods/brewin-and-chewin.pw.toml"
 hash = "519d22c66425d66eeac4369951543f67473d2feb2feb6b744beb4572eacf1e7e"
+metafile = true
+
+[[files]]
+file = "mods/building-gadgets.pw.toml"
+hash = "8e19f211cba3b0042c2eb472990a53ca427d1c0d61f6192caaa6478e33abbde2"
 metafile = true
 
 [[files]]
@@ -553,7 +558,7 @@ metafile = true
 
 [[files]]
 file = "mods/eternal-starlight.pw.toml"
-hash = "a691d5b1e2b2c454dc45ef29edaa2507c40207403cd79de285292caac42a138e"
+hash = "f2c594f3f914af05c0d56039b61d038f7792ddbd720c4dec8f6b293483d369e3"
 metafile = true
 
 [[files]]
@@ -613,7 +618,7 @@ metafile = true
 
 [[files]]
 file = "mods/friends-and-foes-forge.pw.toml"
-hash = "a268804c6eda250642882186288e8bc6aebf34e766f62321aa9f25697157e5f5"
+hash = "8da54fbe977bc02781c8d45f5c330796d6f3eb53e4b296de56d8bbc6a4b0402c"
 metafile = true
 
 [[files]]
@@ -787,6 +792,11 @@ hash = "1682eb0dc5eb84943ef28340f9cb7e1d7c9b7b9d680e55be295f4c03b64c04ca"
 metafile = true
 
 [[files]]
+file = "mods/laserio.pw.toml"
+hash = "5ae27451c2da0e55af0704ae9a7675d238dbef862572fadbf0432a06b2f5ad4c"
+metafile = true
+
+[[files]]
 file = "mods/libipn.pw.toml"
 hash = "e9761f89a50bd190a56ed1e7de93ef3fd2c1d2817b74130d564e32fa39f33c57"
 metafile = true
@@ -913,7 +923,7 @@ metafile = true
 
 [[files]]
 file = "mods/modonomicon.pw.toml"
-hash = "c7469b2fe42984020ec18d402c2eb5bb8cb5856f6d56c686a37ac1b6c4ba53fd"
+hash = "9b85be05c619928def05ab352fc164dce934fa5078052ce98aab8604635d61e1"
 metafile = true
 
 [[files]]
@@ -1062,6 +1072,11 @@ hash = "e71f53ec4bb180ae0fd9f890f68d18791832be876b04f16c2b47380c185aae06"
 metafile = true
 
 [[files]]
+file = "mods/sliceanddice.pw.toml"
+hash = "44a30f4b733b5875dc6ddb6c3ab0c1cb788287555732bd50e9f51e4d949fb504"
+metafile = true
+
+[[files]]
 file = "mods/smartbrainlib.pw.toml"
 hash = "1b36c679602e0916d77080734553b1c7c539de3d07671b57b30f9db8ca59b4e6"
 metafile = true
@@ -1103,7 +1118,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "1b0e8f4bd833ebbcabf5bb6fa69580f25cf7866f871e2d86cf2dac95e79498e3"
+hash = "f2d99dc6839f2ec16f2131aa090b1f7fa3f31e69602e24df0f13d8128a5bba0b"
 metafile = true
 
 [[files]]
@@ -1168,7 +1183,7 @@ metafile = true
 
 [[files]]
 file = "mods/titanium.pw.toml"
-hash = "0fd3c9aef0bcdb9e12dcd967fa00992dc125488a5ee93d2de0b577ea7f522617"
+hash = "db31cb1ce7aa96e5ef0e5009d33d8bc0bcf3abb772c3e6fa18078b62163142ce"
 metafile = true
 
 [[files]]
