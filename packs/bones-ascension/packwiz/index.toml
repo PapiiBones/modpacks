@@ -18,11 +18,11 @@ hash = "190e3f10b9cce4cfe2a2e10b6d9acf91ea27dc6450d644361d6dc65e818d956a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
-hash = "c0b2afdec4d40338cc95a4d29ba21c1c0dc8154bf735caf232253f66d1289c44"
+hash = "36184886aa12b6e7db837b59eaeabebb9fa38e1aca37aa639b990d1827d34763"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/digital_storage.snbt"
-hash = "f392c28308b27b7de5b64c80a93b81ce97180d9a4c38ddf91c254d18a6d3a3be"
+hash = "2796d4ee0e85dedecb98f222a9523d664efd5ec7aae1476a435877dd7a58b86b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
@@ -30,15 +30,15 @@ hash = "d31b1898e52e218bcc7f506424376c3d261f2a89569deb8ecedf8ed3e4fec076"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "9db85af51c16166ceee25d73d5043258914f911827dd7bc27f7cafa982a104d2"
+hash = "ddf201389c6342ab171284c401a63befb3f29821673e20ebd1f16869bca8bf52"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
-hash = "605efabc9c23f91a514c21f4c01aa3b8c59be373b7b25ddc4d4fb3d80d16ee25"
+hash = "469360c3c80e8e16da7315218ba07cbb7fcc73c394ebe55eab5e791a4441a9f9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
-hash = "1b4c2d4605915095115b4f26c5e20035bfa1cd2d3e75621a181d23ba223edc09"
+hash = "74b640ecd5c24679d86e55388a4e4c4858f083596ebcd84654843a068504560b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
@@ -50,7 +50,7 @@ hash = "091f807c6673e87f1a777fd98a31d71e84460baa39ddc1ea809979a4e143af08"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skyward.snbt"
-hash = "5048b507a845bd4e97d12efb5bc2b1e036f177f6fef32bca8b9d5d6c261eb1ad"
+hash = "00e5f424ac24b47e11882e06b19e95dddf267cc20474772cc2e1b577bcd86545"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/space_race.snbt"
@@ -62,7 +62,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "cb15b7610c39310e39d6cda3dc5f59319513f9bcb9c0eee36a54ebbc28f74dad"
+hash = "943ee07581bcf745a7b97a05d1d30e6626923ca571fe4e0e8a8eeb3c43581c0f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -307,6 +307,11 @@ hash = "9001761662144c834868afc6b1d113789457f512bee824a28263b2aaf966243c"
 metafile = true
 
 [[files]]
+file = "mods/carry-on.pw.toml"
+hash = "20266e65db8d011397d71e0b5e0ef27ebb083e96b8750f25700eabf7d33c043f"
+metafile = true
+
+[[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "cb6cb7b3f30a6e31d238d745ad99d15dfce1e0ff8f178b556d94fc389220b636"
 metafile = true
@@ -532,6 +537,11 @@ hash = "77a0b326da5884c8184c6279bac6fce8740e3d52f2566130b1e51c72bb1e135d"
 metafile = true
 
 [[files]]
+file = "mods/easy-villagers.pw.toml"
+hash = "43750b208767a6eb12549026f2a00b834a7a4f262da5d606788d5acaa971b442"
+metafile = true
+
+[[files]]
 file = "mods/emi-loot.pw.toml"
 hash = "5131ffd783eecf647ebbeb84730a9dab1ea1176e421cbffcb1649135901420fa"
 metafile = true
@@ -608,7 +618,7 @@ metafile = true
 
 [[files]]
 file = "mods/fragmentum.pw.toml"
-hash = "4d28134db9086e648f5adb8628309208571c6d696366e8ac82f8fe9783f86965"
+hash = "fd22c4340cb3b3bda94855284a1b3e9f66588f100cfda7a8f37be50119f4fb2c"
 metafile = true
 
 [[files]]
@@ -678,7 +688,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "a33ba67b93a20e4766907f6026dffcc8bef048cdf84fd74497ab1b4998013f82"
+hash = "807ae1ccdd67a0e2d7905e949732cf21cfb12e768e061059a20b0e893f8a84d8"
 metafile = true
 
 [[files]]
@@ -864,6 +874,11 @@ metafile = true
 [[files]]
 file = "mods/malum.pw.toml"
 hash = "115557b78bc2a93f5919e6c0998cd2eb1a8786b9a7a509759f01463728829d71"
+metafile = true
+
+[[files]]
+file = "mods/map-atlases-forge.pw.toml"
+hash = "caa0530a927becdda94bf23288ea02848de16ed3f66d39d1100b37b7247ced41"
 metafile = true
 
 [[files]]
@@ -1173,7 +1188,7 @@ metafile = true
 
 [[files]]
 file = "mods/the-bumblezone.pw.toml"
-hash = "5cb4276cef508ffe812ae6b014b04949484d2ba8588961a3373c7b6442157eb3"
+hash = "d8bb2504115ae72a783ec95744f1f42c47f6c8bc4c942e8f6091dfe8960137f5"
 metafile = true
 
 [[files]]

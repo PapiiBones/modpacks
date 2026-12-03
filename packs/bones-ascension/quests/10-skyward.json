@@ -59,7 +59,7 @@
      "desc": ["The hardest challenge in the sky: beat every Aether boss without taking a single hit."],
      "tasks": [{"advancement": "deep_aether:aether_champion"}],
      "rewards": [{"item": "numismatics:sun"}, {"table": "major-bounty"}]},
-    {"key": "sky-captain", "title": "Sky Captain", "x": 4, "y": -2, "deps": ["portal", "brass-age:airship"], "optional": true,
+    {"key": "sky-captain", "title": "Sky Captain", "x": 4, "y": -4, "deps": ["portal", "brass-age:airship"], "optional": true,
      "desc": ["Fly your Create airship above the Aether's clouds. An altitude sensor reading empty air means you have reached the very top of the sky."],
      "tasks": [{"advancement": "simulated:can_we_get_much_higher"}],
      "rewards": [{"table": "major-bounty"}]}

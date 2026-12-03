@@ -66,6 +66,8 @@
 	quest.0DF10ED09D1BC451.title: "Return to the End"
 	quest.0EE1B815670A6A41.quest_desc: ["Dissolve ore with sulfuric acid, wash the slurry in a Chemical Washer and crystallize it: five ingots per ore, the top of the line.", "Optional, but your ore will thank you."]
 	quest.0EE1B815670A6A41.title: "5x: Crystallizer"
+	quest.0F3E1944D3EF271F.quest_desc: ["A drawer full of paper maps gets messy. Craft a Map Atlas: it holds a stack of maps, fills in new ones as you walk, and shows them all stitched together.", "Add empty maps and paper to keep it growing. Each dimension gets its own atlas."]
+	quest.0F3E1944D3EF271F.title: "Atlas of the World"
 	quest.10832824B2DDB34B.quest_desc: ["A Tweaked Linked Controller drives Create contraptions with a real gamepad, and its buttons and sticks can be read from Lua.", "Steer a train, a drill rig or a crane from the comfort of a lectern."]
 	quest.10832824B2DDB34B.title: "Game On"
 	quest.108D153EE5D7E167.quest_desc: ["Advanced AE's Reaction Chamber mixes items and fluids with power. It makes quantum alloy and the quantum processor."]
@@ -91,6 +93,8 @@
 	quest.14C24B0CA0F2D8AA.title: "Smart Sorting"
 	quest.14CCE3B29D5417F8.quest_desc: ["A powered mining tool with vein mining and a hoe, shears and axe built in. The jetpack runs on hydrogen from the separator."]
 	quest.14CCE3B29D5417F8.title: "Atomic Disassembler"
+	quest.1555A1B820473102.quest_desc: ["Pipes everywhere get old. LaserIO's Laser Nodes link up to 8 blocks apart with beams, and cards in each node's sides move items, fluids, energy and redstone.", "Use an Extract card on the source, an Insert card on the target, and filters to sort. It's a good step before Applied Energistics takes over storage."]
+	quest.1555A1B820473102.title: "Point to Point"
 	quest.156334EA5BD1489A.quest_desc: ["The knight of the Burning Arena (Flame Eye). Its blue-flame phase breaks shields, so dodge instead of blocking."]
 	quest.156334EA5BD1489A.title: "Ignis"
 	quest.157ADA4F6DCE2FC5.quest_desc: ["A giant plant boss in the starlit forests. Fire hurts it most."]
@@ -105,6 +109,8 @@
 	quest.16C72941D25D815E.title: "The Wilden Chimera"
 	quest.17046B115B17A028.quest_desc: ["A Chat Box lets a program talk in chat: warn the team when power runs low or a boss is spawned nearby."]
 	quest.17046B115B17A028.title: "Base Announcements"
+	quest.17BAB8FAFE02EF3A.quest_desc: ["Building Gadgets run on FE. The Building Gadget places rows and walls of blocks from your inventory, and the Exchanger swaps whole surfaces in one click.", "The Copy-Paste Gadget saves a build and pastes it somewhere else. Charge it first."]
+	quest.17BAB8FAFE02EF3A.title: "Copy That"
 	quest.18851188C895C0E0.quest_desc: ["Mekanism More Machine adds a CNC line: the Stamper, Lathe and Rolling Mill turn ingots into plates, rods and wire without Create or IE.", "Every new machine also has basic to ultimate factory tiers, so upgrade them the same way as your enrichment chambers."]
 	quest.18851188C895C0E0.title: "Machine Shop"
 	quest.18A542FFA50BD3D9.quest_desc: ["The Gold Dungeon sits on a golden island at the edge of the Aether. The Sun Spirit has kept the Aether in eternal day.", "Fire resistance and ice accessories help. Bounce its fireballs and ice crystals back at it. When it falls, night comes back to the Aether and you can finally sleep there."]
@@ -207,6 +213,8 @@
 	quest.331BEEC212DA2B24.title: "Hostile Paradise"
 	quest.33ECC1433BE50B15.quest_desc: ["Moa eggs drop from moas. Hatch one in an Incubator, raise the chick, and ride it: a black moa can jump eight times in mid-air."]
 	quest.33ECC1433BE50B15.title: "Let's Fly!"
+	quest.346F5EBCFF4B7AAC.quest_desc: ["The Slicer is a Create machine that holds a knife. Put it over a belt or depot and it runs every cutting-board recipe: cabbage leaves, bacon, salmon slices, pie slices.", "Pair it with Central Kitchen's automated cooking pots and the kitchen runs itself."]
+	quest.346F5EBCFF4B7AAC.title: "Mise en Place"
 	quest.34D53C212AC3438D.quest_desc: ["Create: Garnished adds nut trees, hatchets and Create-made snacks. Crack nuts with a Crushing Wheel, then glaze them with a Spout."]
 	quest.34D53C212AC3438D.title: "Nuts About Create"
 	quest.35D8CEBE10614D2B.quest_desc: ["Space has no air and no warmth. A full Space Suit, with oxygen loaded into it, keeps you alive on the Moon and in orbit."]
@@ -217,6 +225,8 @@
 	quest.35EA389E7B30DDD2.title: "Refined"
 	quest.35F291C8F7A8D6EA.quest_desc: ["The last spellbook upgrade: every glyph tier and the biggest mana pool."]
 	quest.35F291C8F7A8D6EA.title: "Archmage"
+	quest.3636C9C1DF1366DD.quest_desc: ["Moving house? With both hands empty, sneak and right-click a chest to pick it up with everything inside, then right-click to put it down.", "It works on small animals too. Some machines are blacklisted so nothing breaks."]
+	quest.3636C9C1DF1366DD.title: "Heavy Lifting"
 	quest.3846695E749D80C9.quest_desc: ["Numismatics adds coins, a bank and vendors. Sell your factory output to other players."]
 	quest.3846695E749D80C9.title: "Coin of the Realm"
 	quest.38BB1A1950F8BC78.quest_desc: ["A pharaoh's guardian under a desert Cursed Pyramid (Desert Eye). Sandstorms blind you; fight near a wall."]
@@ -322,6 +332,8 @@
 	quest.52F7FBE872B99CF5.title: "Slay the Dragon"
 	quest.52FE09D272CDCE1D.quest_desc: ["Mercury is a scorched rock right next to the sun. A Tier 3 rocket reaches it too."]
 	quest.52FE09D272CDCE1D.title: "Close to the Sun"
+	quest.53A3F0DBCE5A0E05.quest_desc: ["Sneak and right-click a villager to pick it up as an item. Put it in a Trader block with a workstation and it trades from one block instead of a hall full of pens.", "Breeders, Farmers and Iron Farms fit in a room the same way. Sell the results through your Numismatics vendors."]
+	quest.53A3F0DBCE5A0E05.title: "Trading Hall in a Box"
 	quest.53B609683AE8FDE7.quest_desc: ["Burn Demon's Dream (datura) to light Spiritfire, then throw a diamond into it for a Spirit Attuned Gem."]
 	quest.53B609683AE8FDE7.title: "Spiritfire"
 	quest.53D58EEB0F17A1DA.quest_desc: ["Under the deck of a pirate ship in the maze, the &cGhost of Captain Cornelia&r guards her treasure.", "She summons cursed anchors and her crew. Fight her on solid ice, not in the water."]
@@ -403,6 +415,8 @@
 	quest.62D4E22862F0F6AD.title: "Hello, World"
 	quest.62FE7087FB73F39C.quest_desc: ["Powered armour with module slots: jetpack, gravitational modulation, radiation shielding and more.", "Modules install in the Modification Station."]
 	quest.62FE7087FB73F39C.title: "MekaSuit"
+	quest.63618E96C43E482B.quest_desc: ["An Iron Farm block holds a villager and spawns iron golems inside, which drop iron and poppies into its inventory. Hook it up with a hopper or a Laser Node."]
+	quest.63618E96C43E482B.title: "Golem in a Jar"
 	quest.652C6B54FD9400EC.quest_desc: ["When you die, a gravestone keeps your items. Find it with the death waypoint on your minimap."]
 	quest.652C6B54FD9400EC.title: "Death Insurance"
 	quest.65803F63821132BC.quest_desc: ["Summon an &cunbound Afrit&r in the Nether and defeat it. Its essence powers the strongest rituals."]
@@ -547,6 +561,7 @@
 	reward_table.065B1C8B5C73E01E.title: "Boss Bounty"
 	reward_table.17DD0025C23F5979.title: "Major Bounty"
 	task.03265A706FD7A8C3.title: "Got it"
+	task.06BE65E2B28E6422.title: "Carried a full chest to a new spot"
 	task.0BAD5AD5B3DD59E3.title: "Give the team a tour"
 	task.10D994051F8E4BD5.title: "My Lua sorter moved items between chests"
 	task.223EA996037232C1.title: "A turtle ran excavate"

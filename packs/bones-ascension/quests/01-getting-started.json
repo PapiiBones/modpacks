@@ -70,6 +70,14 @@
     {"key": "copper-golem", "title": "Little Copper Helper", "x": 4, "y": 4, "deps": ["iron"], "optional": true,
      "desc": ["Friends & Foes brings back the Copper Golem. Put a carved pumpkin on top of a copper block with a lightning rod and it wakes up.", "It presses copper buttons at random and polishes itself when you wax it. A small friend for the first base."],
      "tasks": [{"advancement": "friendsandfoes:adventure/summon_copper_golem"}],
-     "rewards": [{"item": "minecraft:copper_ingot", "count": 16}, {"xp": 100}]}
+     "rewards": [{"item": "minecraft:copper_ingot", "count": 16}, {"xp": 100}]},
+    {"key": "atlas", "title": "Atlas of the World", "x": 4, "y": -4, "deps": ["map"], "optional": true,
+     "desc": ["A drawer full of paper maps gets messy. Craft a Map Atlas: it holds a stack of maps, fills in new ones as you walk, and shows them all stitched together.", "Add empty maps and paper to keep it growing. Each dimension gets its own atlas."],
+     "tasks": [{"item": "map_atlases:atlas"}],
+     "rewards": [{"item": "minecraft:paper", "count": 16}]},
+    {"key": "carry", "title": "Heavy Lifting", "x": 8, "y": 4, "deps": ["storage"], "optional": true,
+     "desc": ["Moving house? With both hands empty, sneak and right-click a chest to pick it up with everything inside, then right-click to put it down.", "It works on small animals too. Some machines are blacklisted so nothing breaks."],
+     "tasks": [{"checkmark": "Carried a full chest to a new spot"}],
+     "rewards": [{"xp": 25}]}
   ]
 }

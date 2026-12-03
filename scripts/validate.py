@@ -34,6 +34,18 @@ def check(path):
             errs.append(f"{slug}: missing why")
     return pack, errs
 
+def check_layout(pack_dir):
+    """Two quests at the same x/y in one chapter are drawn on top of each other, so one can't be clicked."""
+    errs = []
+    for qf in sorted((pack_dir / "quests").glob("*.json")):
+        seen = {}
+        for q in json.loads(qf.read_text()).get("quests", []):
+            pos = (q.get("x"), q.get("y"))
+            if pos in seen:
+                errs.append(f"{qf.name}: quests {seen[pos]!r} and {q.get('key')!r} share position {pos}")
+            seen.setdefault(pos, q.get("key"))
+    return errs
+
 def check_locate(pack_dir):
     """locate.json: every dimension and structure namespace must be a mod id some jar provides (modids.json)."""
     loc, cache = pack_dir / "locate.json", pack_dir / "modids.json"
@@ -62,6 +74,7 @@ bad = 0
 for p in sorted(pathlib.Path("packs").glob("*/pack.json")):
     pack, errs = check(p)
     errs += check_locate(p.parent)
+    errs += check_layout(p.parent)
     status = "FAIL" if errs else "ok"
     print(f"{status}  {p.parent.name}  ({pack.get('minecraft')}, {pack.get('loader')}, {len(pack.get('mods', []))} mods)")
     for e in errs:

@@ -478,5 +478,54 @@
 			x: 4.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["70B479C284654B7C"]
+			id: "0F3E1944D3EF271F"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "380D2A54BD405B66"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "0444AE991F3EB979"
+					item: {
+						count: 1
+						id: "map_atlases:atlas"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7416EE2CDA6B6189"]
+			id: "3636C9C1DF1366DD"
+			optional: true
+			rewards: [
+				{
+					id: "4BE3EBA36404C836"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "06BE65E2B28E6422"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
 	]
 }

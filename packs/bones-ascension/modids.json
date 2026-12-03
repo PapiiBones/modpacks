@@ -388,6 +388,14 @@
   "requires": {},
   "incompatible": {}
  },
+ "carry-on": {
+  "filename": "carryon-neoforge-1.21.1-2.2.6.13.jar",
+  "provides": {
+   "carryon": "2.2.6"
+  },
+  "requires": {},
+  "incompatible": {}
+ },
  "cc-tweaked": {
   "filename": "cc-tweaked-1.21.1-forge-1.122.0.jar",
   "provides": {
@@ -843,6 +851,14 @@
   "requires": {},
   "incompatible": {}
  },
+ "easy-villagers": {
+  "filename": "easy-villagers-neoforge-1.21.1-1.1.49.jar",
+  "provides": {
+   "easy_villagers": "1.21.1-1.1.49"
+  },
+  "requires": {},
+  "incompatible": {}
+ },
  "emi": {
   "filename": "emi-1.1.24+1.21.1+neoforge.jar",
   "provides": {
@@ -984,9 +1000,9 @@
   "incompatible": {}
  },
  "fragmentum": {
-  "filename": "fragmentum-5.4.0+1.21.1-neoforge.jar",
+  "filename": "fragmentum-5.5.0+1.21.1-neoforge.jar",
   "provides": {
-   "fragmentum": "5.4.0",
+   "fragmentum": "5.5.0",
    "yet_another_config_lib_v3": "3.6.6+1.21.1-neoforge"
   },
   "requires": {},
@@ -1127,9 +1143,9 @@
   "incompatible": {}
  },
  "geckolib": {
-  "filename": "geckolib-neoforge-1.21.1-4.9.5.jar",
+  "filename": "geckolib-neoforge-1.21.1-4.9.6.jar",
   "provides": {
-   "geckolib": "4.9.5"
+   "geckolib": "4.9.6"
   },
   "requires": {},
   "incompatible": {
@@ -1472,6 +1488,16 @@
   "requires": {
    "curios": "BOTH",
    "lodestone": "BOTH"
+  },
+  "incompatible": {}
+ },
+ "map-atlases-forge": {
+  "filename": "map_atlases-1.21-7.0.1-neoforge.jar",
+  "provides": {
+   "map_atlases": "1.21-7.0.1"
+  },
+  "requires": {
+   "moonlight": "BOTH"
   },
   "incompatible": {}
  },
@@ -2065,11 +2091,11 @@
   "incompatible": {}
  },
  "the-bumblezone": {
-  "filename": "the_bumblezone-7.20.1+1.21.1-neoforge.jar",
+  "filename": "the_bumblezone-7.20.2+1.21.1-neoforge.jar",
   "provides": {
    "athena": "4.0.6",
    "resourcefullib": "3.0.12",
-   "the_bumblezone": "7.20.1+1.21.1-neoforge"
+   "the_bumblezone": "7.20.2+1.21.1-neoforge"
   },
   "requires": {},
   "incompatible": {

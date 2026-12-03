@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.37.0",
+  "version": "0.38.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1723,6 +1723,27 @@
       "chapter": "brass-age",
       "source": "curseforge",
       "cf_id": 659674
+    },
+    {
+      "slug": "map-atlases-forge",
+      "side": "both",
+      "category": "travel",
+      "why": "Map Atlases: one atlas item holds a stack of maps and stitches them as you walk, so the paper-map quests and Explorer's Compass trips leave a real record of the world",
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "carry-on",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Carry On: pick up chests (with their contents) and small animals with an empty hand, so moving a starter base into the Homestead doesn't mean emptying every chest",
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "easy-villagers",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Easy Villagers: villagers as items, plus compact trader, breeder, farmer and iron-farm blocks, so the Homestead trading hall fits in a room and feeds the Numismatics economy",
+      "chapter": "homestead"
     }
   ]
 }

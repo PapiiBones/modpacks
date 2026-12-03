@@ -393,7 +393,7 @@
 					type: "advancement"
 				}
 			]
-			x: 6.0d
+			x: 8.0d
 			y: 2.0d
 		}
 		{
@@ -453,6 +453,73 @@
 			]
 			x: 10.0d
 			y: -2.0d
+		}
+		{
+			dependencies: ["7C8DC94060E37CC8", "3846695E749D80C9"]
+			id: "53A3F0DBCE5A0E05"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "171F652FF461676A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "513D2A80EC43CD0A"
+					item: {
+						count: 1
+						id: "easy_villagers:villager"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "652DE317447D06AA"
+					item: {
+						count: 1
+						id: "easy_villagers:trader"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["53A3F0DBCE5A0E05"]
+			id: "63618E96C43E482B"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "337FB68B985040F9"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5892B9ED5734892B"
+					item: {
+						count: 1
+						id: "easy_villagers:iron_farm"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
 		}
 	]
 }

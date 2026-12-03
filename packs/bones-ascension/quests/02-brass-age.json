@@ -92,6 +92,10 @@
     {"key": "robo-bee", "title": "Special Delivery", "x": 16, "y": 0, "deps": ["stock"], "optional": true,
      "desc": ["Robo Bees carry Create packages from a Bee Port straight to a player. Bind a Portable Stock Ticker to your network and order from the factory wherever you are."],
      "tasks": [{"item": "create_mobile_packages:bee_port"}, {"item": "create_mobile_packages:portable_stock_ticker"}],
-     "rewards": [{"item": "create_mobile_packages:robo_bee", "count": 4}]}
+     "rewards": [{"item": "create_mobile_packages:robo_bee", "count": 4}]},
+    {"key": "slicer", "title": "Mise en Place", "x": 8, "y": 2, "deps": ["mixer", "getting-started:knife"], "optional": true,
+     "desc": ["The Slicer is a Create machine that holds a knife. Put it over a belt or depot and it runs every cutting-board recipe: cabbage leaves, bacon, salmon slices, pie slices.", "Pair it with Central Kitchen's automated cooking pots and the kitchen runs itself."],
+     "tasks": [{"item": "sliceanddice:slicer"}],
+     "rewards": [{"item": "sliceanddice:sprinkler", "count": 2}]}
   ]
 }

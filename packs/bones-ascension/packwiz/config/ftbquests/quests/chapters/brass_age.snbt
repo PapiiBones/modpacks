@@ -786,5 +786,34 @@
 			x: 16.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["66F97C7BE479262D", "284A7C54333D8A84"]
+			id: "346F5EBCFF4B7AAC"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "428285693F01204F"
+					item: {
+						count: 1
+						id: "sliceanddice:sprinkler"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "082F85DE9114E374"
+					item: {
+						count: 1
+						id: "sliceanddice:slicer"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
 	]
 }

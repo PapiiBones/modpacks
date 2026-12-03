@@ -3,7 +3,7 @@
   "subtitle": "Meteorites, processors, an ME network, then autocrafting and a quantum computer.",
   "icon": "ae2:controller",
   "quests": [
-    {"key": "meteor", "title": "Fallen Star", "shape": "hexagon", "size": 1.5, "x": 0, "y": 0, "deps": ["industrial-revolution:plates"],
+    {"key": "meteor", "title": "Fallen Star", "shape": "hexagon", "size": 1.5, "x": 0, "y": 0, "deps": ["industrial-revolution:plates", "industrial-revolution:laserio"],
      "desc": ["Applied Energistics starts with a meteorite. Craft a Meteorite Compass from certus quartz and follow it.", "Every meteorite holds one of the four inscriber presses in its core. Look for the mysterious cube."],
      "tasks": [{"item": "ae2:certus_quartz_crystal", "count": 8}, {"advancement": "ae2:main/presses"}],
      "rewards": [{"item": "ae2:certus_quartz_crystal", "count": 8}]},

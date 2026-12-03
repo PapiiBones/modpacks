@@ -49,7 +49,7 @@
      "desc": ["A roof, windows, furniture, a kitchen and a bedroom. That's a home.", "Invite the team over and hang a painting."],
      "tasks": [{"checkmark": "Give the team a tour"}],
      "rewards": [{"item": "handcrafted:fancy_painting", "count": 2}, {"levels": 5}]},
-    {"key": "garnished", "title": "Nuts About Create", "x": 6, "y": 2, "deps": ["kitchen"], "optional": true,
+    {"key": "garnished", "title": "Nuts About Create", "x": 8, "y": 2, "deps": ["kitchen"], "optional": true,
      "desc": ["Create: Garnished adds nut trees, hatchets and Create-made snacks. Crack nuts with a Crushing Wheel, then glaze them with a Spout."],
      "tasks": [{"advancement": "garnished:garnished_nuts"}],
      "rewards": [{"item": "garnished:chocolate_glazed_nut_mix", "count": 8}]},
@@ -60,6 +60,14 @@
     {"key": "cheese", "title": "Say Cheese", "x": 10, "y": -2, "deps": ["keg"], "optional": true,
      "desc": ["Ferment milk into a whole Flaxen Cheese wheel. Slice it for pasta, fondue and the best sandwiches in the pack."],
      "tasks": [{"advancement": "brewinandchewin:main/ferment_cheese"}],
-     "rewards": [{"xp": 150}]}
+     "rewards": [{"xp": 150}]},
+    {"key": "trading-hall", "title": "Trading Hall in a Box", "x": 12, "y": 0, "deps": ["home", "brass-age:money"], "optional": true,
+     "desc": ["Sneak and right-click a villager to pick it up as an item. Put it in a Trader block with a workstation and it trades from one block instead of a hall full of pens.", "Breeders, Farmers and Iron Farms fit in a room the same way. Sell the results through your Numismatics vendors."],
+     "tasks": [{"item": "easy_villagers:villager"}, {"item": "easy_villagers:trader"}],
+     "rewards": [{"item": "numismatics:cog", "count": 4}]},
+    {"key": "iron-farm", "title": "Golem in a Jar", "x": 12, "y": 2, "deps": ["trading-hall"], "optional": true,
+     "desc": ["An Iron Farm block holds a villager and spawns iron golems inside, which drop iron and poppies into its inventory. Hook it up with a hopper or a Laser Node."],
+     "tasks": [{"item": "easy_villagers:iron_farm"}],
+     "rewards": [{"item": "minecraft:iron_ingot", "count": 16}]}
   ]
 }

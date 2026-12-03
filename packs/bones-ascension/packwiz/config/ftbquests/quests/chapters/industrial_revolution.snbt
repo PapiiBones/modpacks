@@ -666,5 +666,97 @@
 			x: 14.0d
 			y: -1.0d
 		}
+		{
+			dependencies: ["590FF0E72CEC7802"]
+			id: "1555A1B820473102"
+			rewards: [
+				{
+					count: 2
+					id: "13ED258054025F1F"
+					item: {
+						count: 1
+						id: "laserio:card_item"
+					}
+					type: "item"
+				}
+				{
+					id: "1E2EFCD84EF8A0C3"
+					item: {
+						count: 1
+						id: "laserio:filter_basic"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "4CAF50250CF04977"
+					item: {
+						count: 1
+						id: "laserio:laser_node"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "14CE230F65A09642"
+					item: {
+						count: 1
+						id: "laserio:laser_wrench"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7DFA5B1161624289"
+					item: {
+						count: 1
+						id: "laserio:card_item"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["078F8C0BAB30FA2A"]
+			id: "17BAB8FAFE02EF3A"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "30C51B116E1C38CA"
+					item: {
+						count: 1
+						id: "buildinggadgets2:template"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "55103E1BE5C81221"
+					item: {
+						count: 1
+						id: "buildinggadgets2:gadget_building"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "331731DB6DCC5812"
+					item: {
+						count: 1
+						id: "buildinggadgets2:gadget_copy_paste"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
 	]
 }

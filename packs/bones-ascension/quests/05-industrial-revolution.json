@@ -80,6 +80,14 @@
     {"key": "infuser", "title": "Gate to Mekanism", "shape": "hexagon", "size": 2.0, "x": 14, "y": -1, "deps": ["engineering", "new-age", "powah"],
      "desc": ["In this pack the Metallurgic Infuser takes steel plates instead of iron ingots, so Mekanism starts after the steel age.", "Infusing makes more steel, and steel casings unlock every other Mekanism machine."],
      "tasks": [{"item": "mekanism:metallurgic_infuser"}],
-     "rewards": [{"item": "mekanism:steel_casing"}, {"item": "mekanism:basic_control_circuit", "count": 2}]}
+     "rewards": [{"item": "mekanism:steel_casing"}, {"item": "mekanism:basic_control_circuit", "count": 2}]},
+    {"key": "laserio", "title": "Point to Point", "x": 12, "y": 0, "deps": ["engineering"],
+     "desc": ["Pipes everywhere get old. LaserIO's Laser Nodes link up to 8 blocks apart with beams, and cards in each node's sides move items, fluids, energy and redstone.", "Use an Extract card on the source, an Insert card on the target, and filters to sort. It's a good step before Applied Energistics takes over storage."],
+     "tasks": [{"item": "laserio:laser_node", "count": 2}, {"item": "laserio:laser_wrench"}, {"item": "laserio:card_item"}],
+     "rewards": [{"item": "laserio:card_item", "count": 2}, {"item": "laserio:filter_basic"}]},
+    {"key": "gadgets", "title": "Copy That", "x": 12, "y": -2, "deps": ["powah"], "optional": true,
+     "desc": ["Building Gadgets run on FE. The Building Gadget places rows and walls of blocks from your inventory, and the Exchanger swaps whole surfaces in one click.", "The Copy-Paste Gadget saves a build and pastes it somewhere else. Charge it first."],
+     "tasks": [{"item": "buildinggadgets2:gadget_building"}, {"item": "buildinggadgets2:gadget_copy_paste"}],
+     "rewards": [{"item": "buildinggadgets2:template", "count": 4}]}
   ]
 }

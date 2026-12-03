@@ -10,11 +10,13 @@ before editing pack.json; export_packwiz.py still does the real lock and checks.
 
 With --cf the slugs are CurseForge slugs (the last part of the project URL). It
 prints the cf_id to paste into pack.json and the newest build for the pack's
-Minecraft version and loader. cfwidget has no dependency data, so check the
-mod page for required dependencies; export_packwiz.py's mods.toml check catches
-any that are missed.
+Minecraft version and loader. cfwidget has no dependency data, so the newest
+jar is downloaded and its mods.toml read (the same reader export_packwiz.py
+uses): "needs" lists required mod ids that no jar in modids.json provides.
 """
 import argparse, json, pathlib, sys, urllib.parse, urllib.request
+
+import modtoml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 API = "https://api.modrinth.com/v2"
@@ -28,7 +30,18 @@ def get(path):
         return json.load(r)
 
 
-def curseforge(slugs, pack):
+def cf_needs(f, provided):
+    """Required mod ids in a CurseForge file's mods.toml that the pack does not provide yet."""
+    url = f"https://edge.forgecdn.net/files/{f['id'] // 1000}/{f['id'] % 1000}/{urllib.parse.quote(f['name'])}"
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
+            _, requires, _ = modtoml._scan_jar(r.read())
+    except Exception as e:
+        return f"? (jar not read: {type(e).__name__})"
+    return ", ".join(sorted(set(requires) - provided)) or "-"
+
+
+def curseforge(slugs, pack, provided):
     have = {m.get("cf_id") for m in pack["mods"]}
     loader = CF_LOADERS.get(pack["loader"], pack["loader"])
     for slug in slugs:
@@ -47,7 +60,7 @@ def curseforge(slugs, pack):
             continue
         f = fs[0]
         print(f"{slug:32} cf_id {d['id']:<8} {len(fs):3} builds  {f['name']}  {f['uploaded_at'][:10]}  "
-              f"{f['type']:7} {d['downloads']['total']:>12,} dl{tag}")
+              f"{f['type']:7} {d['downloads']['total']:>12,} dl  needs: {cf_needs(f, provided)}{tag}")
 
 
 def main():
@@ -58,7 +71,10 @@ def main():
     a = ap.parse_args()
     pack = json.loads((ROOT / "packs" / a.pack / "pack.json").read_text())
     if a.cf:
-        return curseforge(a.slugs, pack)
+        cache = ROOT / "packs" / a.pack / "modids.json"
+        provided = {"minecraft"} | ({i for e in json.loads(cache.read_text()).values() for i in e.get("provides", {})}
+                                    if cache.exists() else set())
+        return curseforge(a.slugs, pack, provided)
     have = {m.get("slug") for m in pack["mods"]}
     q = urllib.parse.urlencode({"loaders": json.dumps([pack["loader"]]),
                                 "game_versions": json.dumps([pack["minecraft"]])})
