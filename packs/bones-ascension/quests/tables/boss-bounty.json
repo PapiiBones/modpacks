@@ -1,0 +1,22 @@
+{
+  "title": "Boss Bounty",
+  "icon": "minecraft:wither_skeleton_skull",
+  "loot_size": 1,
+  "rewards": [
+    {"item": "minecraft:diamond", "count": 4, "weight": 12},
+    {"item": "numismatics:cog", "count": 4, "weight": 12},
+    {"item": "minecraft:emerald", "count": 12, "weight": 10},
+    {"item": "minecraft:experience_bottle", "count": 24, "weight": 10},
+    {"item": "numismatics:crown", "count": 1, "weight": 6},
+    {"item": "irons_spellbooks:arcane_essence", "count": 16, "weight": 8},
+    {"item": "mysticalagriculture:prosperity_shard", "count": 8, "weight": 6},
+    {"item": "minecraft:netherite_scrap", "count": 2, "weight": 5},
+    {"item": "minecraft:totem_of_undying", "count": 1, "weight": 4},
+    {"item": "minecraft:ominous_trial_key", "count": 1, "weight": 3},
+    {"item": "minecraft:enchanted_golden_apple", "count": 1, "weight": 2},
+    {"item": "minecraft:heavy_core", "count": 1, "weight": 1},
+    {"item": "simplyswords:runic_tablet", "count": 2, "weight": 5},
+    {"item": "aether:zanite_gemstone", "count": 16, "weight": 6},
+    {"item": "aether:enchanted_gravitite", "count": 4, "weight": 3}
+  ]
+}
