@@ -31,6 +31,8 @@ Our own Minecraft modpacks, played through Prism Launcher.
 - `scripts/format_quests.py`: formats the questbook JSON in house style (`--check` runs in CI) and appends quests with `--add CHAPTER quest.json`
 - `scripts/candidates.py`: checks candidate Modrinth slugs for a build on the pack's Minecraft version and loader, and lists required dependencies the pack lacks
 - `scripts/build_prism.py`: regenerates the Prism zip (only needed when Minecraft/NeoForge, RAM or the pack URL changes)
+- `scripts/boot_test.py`: headless dedicated-server boot (CI runs it)
+- `scripts/client_shots.py`: launches the real client in a virtual display and screenshots the tour in `packs/<name>/shots.json` into `docs/screenshots/<date>/`
 - `mods/bonescore`: optional custom Fabric mod (untested skeleton)
 
 FTB mods are CurseForge-only and are listed by `cf_id`; everything else comes from Modrinth.

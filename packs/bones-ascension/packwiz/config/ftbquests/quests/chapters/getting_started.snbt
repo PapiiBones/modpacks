@@ -403,6 +403,31 @@
 			y: -2.0d
 		}
 		{
+			dependencies: ["0A8392A80E03741E"]
+			id: "324B87693B760A0A"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "434661B4722C2502"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6E42B23A470727F1"
+					structure: "ribbits:ribbit_village"
+					type: "structure"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
 			dependencies: ["6096F7A9FA78B441"]
 			id: "6AE4722E6BF2D844"
 			optional: true

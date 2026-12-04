@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.39.0",
+  "version": "0.40.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1767,6 +1767,20 @@
       "category": "travel",
       "why": "Aileron: elytra rework with campfire updrafts and elytra enchantments, so the Ascension elytra is a real travel reward instead of firework spam",
       "chapter": "ascension"
+    },
+    {
+      "slug": "nullscape",
+      "side": "both",
+      "category": "world",
+      "why": "Nullscape: reshapes the outer End into floating islands, crystal spires and void canyons, so the trip past the dragon is worth an Ascension chapter step instead of empty end-stone",
+      "chapter": "ascension"
+    },
+    {
+      "slug": "ribbits",
+      "side": "both",
+      "category": "world",
+      "why": "Ribbits: frog villages in swamps with their own traders and an Amethyst trading loop, a small exploration goal for Getting Started and a second trading partner for the Numismatics economy",
+      "chapter": "getting-started"
     }
   ]
 }

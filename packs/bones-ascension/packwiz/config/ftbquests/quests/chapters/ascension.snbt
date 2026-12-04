@@ -162,6 +162,30 @@
 			y: 1.0d
 		}
 		{
+			dependencies: ["6ED664DB561424CE"]
+			id: "1BA926C70EDFC02D"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6B982E45520522FE"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6B7751F12D1F8B1F"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
 			dependencies: ["40AD333B82680165"]
 			id: "6C06504DDE29C911"
 			rewards: [

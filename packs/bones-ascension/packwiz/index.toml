@@ -18,7 +18,7 @@ hash = "91f34b387974df3d1b8d68a1ddc2c92df9341aff7c9781b21f75368eaed95c20"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "b5ed14e38f4b3e4763667766f56e939df89e09725a4cf310258900a78cd3edfc"
+hash = "f66b245a6859ffdb2aa3748a1d102e9ec041c685c9ff75c4096488d8d5a3d489"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
@@ -34,7 +34,7 @@ hash = "d31b1898e52e218bcc7f506424376c3d261f2a89569deb8ecedf8ed3e4fec076"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "ddf201389c6342ab171284c401a63befb3f29821673e20ebd1f16869bca8bf52"
+hash = "9e2032e6622be81a88f6dad87d9d75fd6244dce4720727fb2ce0ef4a0b2abfac"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
@@ -66,7 +66,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "dd0b9c4dba52752f0530496229fa21a3ae66d97a46076eeeb7274b47cf339071"
+hash = "6e283e65a12d04492b301224c2391070f0565cd8e13a1d006809acded9850fcc"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -986,6 +986,11 @@ hash = "8ff4393134974697c169f4f92b56d6c6af80e547195cdb57498c045f9e33c288"
 metafile = true
 
 [[files]]
+file = "mods/nullscape.pw.toml"
+hash = "be285a43eb7ec0cb8a78dafab6a56a5df04a86b292fd79bb5253c8db85c7cb6c"
+metafile = true
+
+[[files]]
 file = "mods/numismatics.pw.toml"
 hash = "8d1bba0e2a8db702746612b20e72d0fac9fcf35c587d669f39bb9145e11ccb91"
 metafile = true
@@ -1073,6 +1078,11 @@ metafile = true
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "70c3f294aaaaf0be8659508d1f3e3aec43e4ff0ba7e4c07f724fff9cc7cbcadc"
+metafile = true
+
+[[files]]
+file = "mods/ribbits.pw.toml"
+hash = "c66d675e05f8740d734276162f3763dd0e8da3c9d8f4555a04456f7f0f523d60"
 metafile = true
 
 [[files]]

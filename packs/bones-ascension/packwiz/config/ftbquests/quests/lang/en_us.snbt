@@ -123,6 +123,8 @@
 	quest.19025F24EA904D6B.title: "Spell Turrets"
 	quest.199BDEF8D81625A6.quest_desc: ["Place an Imbuement Chamber and turn amethyst into &dSource Gems&r."]
 	quest.199BDEF8D81625A6.title: "Imbuement"
+	quest.1BA926C70EDFC02D.quest_desc: ["The main island is only the start. Past 1000 blocks out, Nullscape breaks the End into floating continents, crystal spires and canyons that drop into the void.", "Glide out with the elytra, and bring Ender Pearls: the gaps are wider than they look."]
+	quest.1BA926C70EDFC02D.title: "Beyond the Islands"
 	quest.1CE509012619E915.quest_desc: ["Rocket fuel starts as oil. Ad Astra oil wells dot the oceans, and with the Giselle addon an Industrial Foregoing &eFluid Laser Drill&r can mine oil from any spot.", "Fill a bucket, then feed the Fuel Refinery."]
 	quest.1CE509012619E915.title: "Black Gold"
 	quest.1D33CE1E16324C2C.quest_desc: ["Flawless budding quartz grows certus forever. Growth accelerators speed it up a lot."]
@@ -209,6 +211,8 @@
 	quest.30AE231E1A2AF172.title: "Pocket Computer"
 	quest.3166A48D6D1B68B5.quest_desc: ["Hostile Neural Networks trains data models on the mobs you kill, then simulates them for loot.", "Put a blank data model in a Deep Learner, then run it in a Simulation Chamber and a Loot Fabricator."]
 	quest.3166A48D6D1B68B5.title: "Simulated Mobs"
+	quest.324B87693B760A0A.quest_desc: ["Swamps hide Ribbit villages: frog folk on stilts with their own traders.", "They pay in &eAmethyst&r, not emeralds. Bring shards from a geode."]
+	quest.324B87693B760A0A.title: "Hop to It"
 	quest.3265BFBA5A298FBA.quest_desc: ["The Supercritical Phase Shifter turns polonium into antimatter. It needs a huge power draw, so this is where the reactor pays off.", "Antimatter pellets craft the MekaSuit's best modules and feed the Ascension finale."]
 	quest.3265BFBA5A298FBA.title: "Antimatter"
 	quest.3315B74B38DAD001.quest_desc: ["Iron is the start of everything: Create, backpacks, and your first real tools."]

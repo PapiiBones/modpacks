@@ -1,0 +1,283 @@
+#!/usr/bin/env python3
+"""Play the pack for real and screenshot a tour of it.
+
+Usage: python3 scripts/client_shots.py [pack-name] [--out DIR] [--only NAME[,NAME]] [--keep]
+
+Needs a server dir prepared by scripts/boot_test.py (build/<pack>-server, mods
+already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
+
+1. Installs the NeoForge client with portablemc into build/pmc (cached).
+2. Fills build/<pack>-client/mods with every client and "both" jar from the
+   committed packwiz files (hash-checked) and copies the overrides.
+3. Starts the dedicated server (offline mode, player "Bones" opped) and the
+   client in a virtual display (Mesa llvmpipe, no GPU needed), joined to it.
+4. Walks packs/<pack>/shots.json: each stop runs server console commands
+   (tp, time...) then waits and grabs the screen. A stop with "locate":
+   "[dim@]structure" uses the nearest one (all are located before the client
+   joins, because /locate can stall the server past the client's keep-alive);
+   {x} and {z} in its commands become its position. "sleep N" as a command waits N seconds (chunk generation).
+5. Saves <out>/NN-name.jpg and <out>/index.md (caption per shot).
+
+The tour is driven from the server console, so it needs no input tools; the
+player is in spectator mode so it can't die or fall mid-tour.
+"""
+import argparse, datetime, fcntl, hashlib, json, os, pathlib, queue, re, shutil, subprocess, sys, threading, time, tomllib
+
+from boot_test import fetch, mod_url
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+PLAYER = "Bones"
+RES = "1280x720"
+
+OPTIONS = """renderDistance:5
+simulationDistance:4
+guiScale:2
+fov:0.25
+pauseOnLostFocus:false
+onboardAccessibility:false
+skipMultiplayerWarning:true
+joinedFirstServer:true
+tutorialStep:none
+narrator:0
+soundCategory_master:0.0
+hideServerAddress:true
+"""
+
+
+class Proc:
+    """A child process whose output lines are kept and searchable."""
+
+    def __init__(self, cmd, cwd, env=None, log=None):
+        self.p = subprocess.Popen(cmd, cwd=cwd, env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                                  stderr=subprocess.STDOUT, text=True, bufsize=1, errors="replace")
+        self.lines, self.q, self.log = [], queue.Queue(), open(log, "w") if log else None
+        threading.Thread(target=self._pump, daemon=True).start()
+
+    def _pump(self):
+        for line in self.p.stdout:
+            self.lines.append(line)
+            self.q.put(line)
+            if self.log:
+                self.log.write(line)
+                self.log.flush()
+
+    def send(self, cmd):
+        self.p.stdin.write(cmd + "\n")
+        self.p.stdin.flush()
+
+    def wait_for(self, pattern, timeout, since=0):
+        """Return the first match of pattern in lines[since:] within timeout seconds, else None."""
+        rx, end, i = re.compile(pattern), time.time() + timeout, since
+        while time.time() < end:
+            while i < len(self.lines):
+                if m := rx.search(self.lines[i]):
+                    return m
+                i += 1
+            if self.p.poll() is not None:
+                return None
+            time.sleep(0.5)
+        return None
+
+    def stop(self, cmd=None, grace=60):
+        if self.p.poll() is None and cmd:
+            try:
+                self.send(cmd)
+                self.p.wait(grace)
+            except Exception:
+                pass
+        if self.p.poll() is None:
+            self.p.kill()
+
+
+def client_mods(pack_dir, mods):
+    want, errors = set(), []
+    mods.mkdir(parents=True, exist_ok=True)
+    for f in sorted((pack_dir / "packwiz" / "mods").glob("*.pw.toml")):
+        e = tomllib.loads(f.read_text())
+        if e["side"] == "server":
+            continue
+        want.add(e["filename"])
+        dest = mods / e["filename"]
+        algo, expect = e["download"]["hash-format"], e["download"]["hash"]
+        if dest.exists() and hashlib.new(algo, dest.read_bytes()).hexdigest() == expect:
+            continue
+        try:
+            data = fetch(mod_url(e))
+        except Exception as ex:
+            errors.append(f"{f.name}: {ex}")
+            continue
+        if hashlib.new(algo, data).hexdigest() != expect:
+            errors.append(f"{f.name}: hash mismatch")
+            continue
+        dest.write_bytes(data)
+    for jar in mods.glob("*.jar"):
+        if jar.name not in want:
+            jar.unlink()
+    return want, errors
+
+
+def copy_overrides(pack_dir, work):
+    pw = pack_dir / "packwiz"
+    for entry in tomllib.loads((pw / "index.toml").read_text())["files"]:
+        if not entry.get("metafile"):
+            dest = work / entry["file"]
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes((pw / entry["file"]).read_bytes())
+
+
+def grab(display, path):
+    raw = path.with_suffix(".png")
+    subprocess.run(["import", "-display", display, "-window", "root", str(raw)], check=True)
+    subprocess.run(["convert", str(raw), "-quality", "82", str(path)], check=True)
+    raw.unlink()
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("pack", nargs="?", default="bones-ascension")
+    ap.add_argument("--out", default=None)
+    ap.add_argument("--only", default=None, help="comma-separated shot names to take (default: all)")
+    ap.add_argument("--load-timeout", type=int, default=1500)
+    ap.add_argument("--keep", action="store_true", help="leave the server world in place for the next run")
+    a = ap.parse_args()
+
+    pack_dir = ROOT / "packs" / a.pack
+    pack = json.loads((pack_dir / "pack.json").read_text())
+    shots = json.loads((pack_dir / "shots.json").read_text())["shots"]
+    if a.only:
+        keep = set(a.only.split(","))
+        shots = [s for s in shots if s["name"] in keep or s.get("always")]
+    out = pathlib.Path(a.out or ROOT / "docs" / "screenshots" / datetime.date.today().isoformat())
+    out.mkdir(parents=True, exist_ok=True)
+    server = (ROOT / "build" / f"{a.pack}-server").resolve()
+    client = (ROOT / "build" / f"{a.pack}-client").resolve()
+    pmc = (ROOT / "build" / "pmc").resolve()
+    if not (server / "run.sh").exists():
+        print(f"no server in {server}: run scripts/boot_test.py first")
+        return 1
+    lock = open(server / ".boot_test.lock", "w")
+    try:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        print(f"BUSY: a boot test is running in {server}")
+        return 1
+
+    # client files
+    want, errors = client_mods(pack_dir, client / "mods")
+    if errors:
+        print("DOWNLOAD FAIL\n  " + "\n  ".join(errors))
+        return 1
+    print(f"{len(want)} client mods")
+    copy_overrides(pack_dir, client)
+    (client / "options.txt").write_text(OPTIONS)
+
+    # server: fresh world, offline, our player opped and in spectator on join
+    shutil.rmtree(server / "world", ignore_errors=True)
+    props = server / "server.properties"
+    kv = dict(l.split("=", 1) for l in props.read_text().splitlines() if "=" in l and not l.startswith("#"))
+    kv.update({"online-mode": "false", "view-distance": "5", "simulation-distance": "4", "spawn-protection": "0",
+               "level-seed": str(pack.get("screenshot_seed", "bones-ascension")), "max-tick-time": "300000",
+               "enforce-secure-profile": "false"})
+    props.write_text("".join(f"{k}={v}\n" for k, v in kv.items()))
+    # both JVMs share one box: each JVM uses ~3 GB on top of its heap (seen: 6 GB heap -> 7.6 GB RSS), so keep the heaps at 4 + 4 GB (3 GB ran out generating the End) on a 16 GB box so the kernel doesn't kill one
+    (server / "user_jvm_args.txt").write_text("-Xms1G\n-Xmx4G\n-XX:ReservedCodeCacheSize=160m\n")
+    print("starting server...")
+    t0 = time.time()
+    srv = Proc(["bash", "run.sh", "nogui"], server, log=ROOT / "build" / "client_shots-server.log")
+    if not srv.wait_for(r"\]: Done \(", a.load_timeout):
+        print("server did not start:\n" + "".join(srv.lines[-40:]))
+        srv.stop()
+        return 1
+    print(f"server up in {time.time() - t0:.0f} s")
+    srv.send(f"op {PLAYER}")
+    srv.send("gamerule doDaylightCycle false")
+    srv.send("gamerule doWeatherCycle false")
+    srv.send("gamerule doMobSpawning true")
+
+    # /locate blocks the server thread, sometimes for over 30 s; with the client connected that trips
+    # its keep-alive ("Timed out"). So find every structure now, before anyone joins.
+    where = {}
+    for sh in shots:
+        if loc := sh.get("locate"):
+            dim, sid = loc.split("@") if "@" in loc else ("minecraft:overworld", loc)
+            mark = len(srv.lines)
+            srv.send(f"execute in {dim} run locate structure {sid}")
+            m = srv.wait_for(r"nearest \S+ is at \[(-?\d+), [~\d-]+, (-?\d+)\]|Could not find|[Nn]o structure", 600, mark)
+            if m and m.group(1) is not None:
+                where[sh["name"]] = (int(m.group(1)), int(m.group(2)))
+            else:
+                print(f"  {sh['name']}: {sid} not found, stop skipped")
+    print(f"located {len(where)} structures in {time.time() - t0:.0f} s")
+
+    # client in a virtual display
+    disp = ":77"
+    xvfb = subprocess.Popen(["Xvfb", disp, "-screen", "0", RES + "x24", "-nolisten", "tcp"],
+                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    env = dict(os.environ, DISPLAY=disp, LIBGL_ALWAYS_SOFTWARE="1", GALLIUM_DRIVER="llvmpipe",
+               LP_NUM_THREADS=str(os.cpu_count() or 4))
+    ram = min(4, pack.get("recommended_ram_gb", 6))
+    cmd = ["portablemc", "--main-dir", str(pmc), "start", "--mc-dir", str(client),
+           f"neoforge::{pack['loader_version']}", "-u", PLAYER, "--resolution", RES,
+           "--join-server", "127.0.0.1", f"--jvm-arg=-Xms1G,-Xmx{ram}G,-XX:ReservedCodeCacheSize=160m"]
+    print("starting client...")
+    t1 = time.time()
+    cli = Proc(cmd, ROOT / "build", env=env, log=ROOT / "build" / "client_shots-client.log")
+    index = [f"# {pack['name']} {pack['version']}: screenshot tour\n",
+             f"Taken {datetime.date.today().isoformat()} by `scripts/client_shots.py` (software rendering, 1280x720, render distance 5).\n"]
+    n = 0
+    try:
+        # loading screen while mods initialise
+        time.sleep(90)
+        if cli.p.poll() is None:
+            n += 1
+            grab(disp, out / f"{n:02d}-loading.jpg")
+            index.append(f"\n## {n:02d}. Loading\n![loading]({n:02d}-loading.jpg)\n\nNeoForge loading {len(want)} client mods.\n")
+        end = time.time() + a.load_timeout
+        while not srv.wait_for(rf"{PLAYER} joined the game", 10) and cli.p.poll() is None and srv.p.poll() is None and time.time() < end:
+            pass
+        if not srv.wait_for(rf"{PLAYER} joined the game", 1):
+            print("client never joined:\n" + "".join(cli.lines[-60:]))
+            return 1
+        print(f"client joined in {time.time() - t1:.0f} s")
+        srv.send(f"gamemode spectator {PLAYER}")
+        time.sleep(60)  # first chunks
+        for s in shots:
+            mark, ok = len(srv.lines), True
+            loc = s.get("locate")
+            if loc:
+                if s["name"] not in where:
+                    continue
+                x, z = where[s["name"]]
+            for c in s.get("commands", []) if ok else []:
+                if loc:
+                    c = c.replace("{x}", str(x)).replace("{z}", str(z))
+                if c.startswith("sleep "):
+                    time.sleep(int(c.split()[1]))
+                else:
+                    srv.send(c.replace("@p", PLAYER))
+                    time.sleep(1)
+            if not ok:
+                continue
+            time.sleep(s.get("wait", 40))
+            if cli.p.poll() is not None or any(f"{PLAYER} lost connection" in l for l in srv.lines[mark:]):
+                print(f"client disconnected or exited at {s['name']}; tour stopped")
+                break
+            n += 1
+            fn = f"{n:02d}-{s['name']}.jpg"
+            grab(disp, out / fn)
+            index.append(f"\n## {n:02d}. {s['title']}\n![{s['name']}]({fn})\n\n{s.get('caption', '')}\n")
+            print(f"  shot {fn}")
+    finally:
+        (out / "index.md").write_text("".join(index))
+        cli.stop()
+        srv.stop("stop", 90)
+        xvfb.kill()
+        if not a.keep:
+            shutil.rmtree(server / "world", ignore_errors=True)
+    crash = sorted((client / "crash-reports").glob("*.txt")) if (client / "crash-reports").exists() else []
+    print(f"{n} screenshots in {out}" + (f"; client crash report: {crash[-1]}" if crash else ""))
+    return 0 if n > 1 else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

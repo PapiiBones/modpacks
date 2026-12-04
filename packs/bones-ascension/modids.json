@@ -1691,6 +1691,14 @@
   "requires": {},
   "incompatible": {}
  },
+ "nullscape": {
+  "filename": "Nullscape_1.21.x_v1.2.14.jar",
+  "provides": {
+   "nullscape": "1.2.14"
+  },
+  "requires": {},
+  "incompatible": {}
+ },
  "numismatics": {
   "filename": "CreateNumismatics-1.1.0+neoforge-mc1.21.1.jar",
   "provides": {
@@ -1855,6 +1863,17 @@
    "rhino": "2101.2.7-build.85"
   },
   "requires": {},
+  "incompatible": {}
+ },
+ "ribbits": {
+  "filename": "Ribbits-1.21.1-NeoForge-4.1.6.jar",
+  "provides": {
+   "ribbits": "1.21.1-NeoForge-4.1.6"
+  },
+  "requires": {
+   "geckolib": "BOTH",
+   "yungsapi": "BOTH"
+  },
   "incompatible": {}
  },
  "rpl": {
