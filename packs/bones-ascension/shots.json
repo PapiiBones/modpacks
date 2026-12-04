@@ -1,0 +1,138 @@
+{
+ "_comment": "Screenshot tour for scripts/client_shots.py. Each stop runs its server console commands (@p = the tour player, in spectator), waits, then grabs the screen. 'locate' finds the nearest structure first and fills {x} {z}. Put new-this-version stops near the top so a short run still shows them.",
+ "shots": [
+  {
+   "name": "spawn",
+   "title": "World spawn",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute at @p positioned over world_surface run tp @p ~ ~2 ~ 135 8"
+   ],
+   "wait": 40,
+   "caption": "Where every new world starts: Terralith and Tectonic terrain, Structory and YUNG's structures around it."
+  },
+  {
+   "name": "vista",
+   "title": "Overworld from above",
+   "commands": [
+    "execute at @p positioned over world_surface run tp @p ~ ~45 ~ facing ~70 ~ ~70"
+   ],
+   "wait": 45,
+   "caption": "The same spot from 45 blocks up."
+  },
+  {
+   "name": "ribbits",
+   "title": "New in 0.40.0: a Ribbit village",
+   "locate": "ribbits:ribbit_village",
+   "commands": [
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~22 ~-28 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "Ribbits frog village in a swamp: a second trading partner for the Homestead and Numismatics economy."
+  },
+  {
+   "name": "nullscape",
+   "title": "New in 0.40.0: the outer End with Nullscape",
+   "commands": [
+    "execute in minecraft:the_end run tp @p 1400 200 0",
+    "sleep 35",
+    "execute in minecraft:the_end run tp @p 1400 140 0 facing 1450 70 40"
+   ],
+   "wait": 50,
+   "caption": "Past the dragon: Nullscape turns the outer End into floating islands, spires and void canyons for the Ascension chapter."
+  },
+  {
+   "name": "create-arise",
+   "title": "Create: Structures Arise",
+   "locate": "create_structures_arise:createlosttrainstation",
+   "commands": [
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~22 ~-28 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "A lost train station from Create: Structures Arise, an early Brass Age find."
+  },
+  {
+   "name": "dungeons-arise",
+   "title": "When Dungeons Arise",
+   "locate": "dungeons_arise:bandit_towers",
+   "commands": [
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-50 ~60 ~-50 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "Bandit Towers from When Dungeons Arise, a Dungeon Delving target."
+  },
+  {
+   "name": "cataclysm",
+   "title": "Cataclysm: Cursed Pyramid",
+   "locate": "cataclysm:cursed_pyramid",
+   "commands": [
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-40 ~30 ~-40 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "L_Ender's Cataclysm desert pyramid (Ancient Remnant's lair), part of the Boss Bounty table."
+  },
+  {
+   "name": "twilight",
+   "title": "The Twilight Forest",
+   "locate": "twilightforest:twilight_forest@twilightforest:naga_courtyard",
+   "commands": [
+    "execute in twilightforest:twilight_forest run tp @p {x} 200 {z}",
+    "sleep 25",
+    "execute in twilightforest:twilight_forest positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~25 ~-30 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "The Naga Courtyard, first rung of the Twilight Forest boss ladder."
+  },
+  {
+   "name": "aether",
+   "title": "The Aether",
+   "commands": [
+    "execute in aether:the_aether run tp @p 0 200 0",
+    "sleep 30",
+    "execute in aether:the_aether positioned 0 0 0 positioned over world_surface run tp @p ~-20 ~20 ~-20 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "The Aether and Deep Aether: the Skyward chapter."
+  },
+  {
+   "name": "bumblezone",
+   "title": "The Bumblezone",
+   "commands": [
+    "execute in the_bumblezone:the_bumblezone run tp @p 0 120 0 45 10"
+   ],
+   "wait": 45,
+   "caption": "Inside the Bumblezone hive dimension."
+  },
+  {
+   "name": "moon",
+   "title": "Ad Astra: the Moon",
+   "locate": "ad_astra:moon@ad_astra:lunarian_village",
+   "commands": [
+    "execute in ad_astra:moon run tp @p {x} 200 {z}",
+    "sleep 25",
+    "execute in ad_astra:moon positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~25 ~-30 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "A Lunarian village on the Moon, the first stop of the Space Race."
+  },
+  {
+   "name": "questbook",
+   "title": "The questbook",
+   "commands": [
+    "execute in minecraft:overworld run tp @p 0 120 0 0 30",
+    "execute as @p run ftbquests open_book"
+   ],
+   "wait": 20,
+   "caption": "The FTB Quests book the whole pack is built around."
+  }
+ ]
+}

@@ -6,10 +6,11 @@ Build the best, most amazing ultimate modpack. Bones Ascension grows every day; 
 1. Check open PRs and `main` first; stack on unmerged work instead of duplicating it.
 2. Add new mods every day. Add them to `pack.json` (Modrinth slug, or `"source": "curseforge"` plus `"cf_id"`), each with a `why` that fits a progression chapter.
 3. Improve, not just add: fix slugs, resolve conflicts, trim duplicates, and keep performance and stability healthy.
-4. Run `python3 scripts/validate.py` and `python3 scripts/export_packwiz.py`. The exporter locks every mod to an exact file and fails on a missing build or a missing required dependency; fix every FAIL before pushing. Commit the regenerated `packs/<name>/packwiz/`.
+4. Run `python3 scripts/validate.py`, `python3 scripts/export_packwiz.py` and `python3 scripts/boot_test.py` (needs Java 21; the server must reach `Done`). The exporter locks every mod to an exact file and fails on a missing build or a missing required dependency; fix every FAIL before pushing. Commit the regenerated `packs/<name>/packwiz/` and `overrides/`. Check that the boot test's `Loaded ... chapters, ... quests` line matches the quest JSON.
 5. Run `python3 scripts/build_prism.py` only when the Prism instance itself changes (Minecraft/NeoForge version, RAM, pack URL). Mod changes need no new zip.
-6. Write `docs/ideas-YYYY-MM-DD.md` with what was added, what was checked and skipped, new ideas, and a short retrospective.
-7. Open a draft PR and notify the owner. Once it is merged to `main`, Prism picks it up on the next launch.
+6. Run `python3 scripts/client_shots.py` (after `boot_test.py`) for screenshots of what changed; put new stops at the top of `shots.json`.
+7. Write `docs/ideas-YYYY-MM-DD.md` with what was added, what was checked and skipped, new ideas, and a short retrospective.
+8. Open a draft PR and notify the owner. Once it is merged to `main`, Prism picks it up on the next launch.
 
 ## How Prism updates
 The Prism instance (`packs/bones-ascension/prism/Bones-Ascension.zip`) runs packwiz-installer before every launch. It reads `packs/bones-ascension/packwiz/pack.toml` on `main` and downloads only what changed. packwiz-installer cannot log in to GitHub, so the pack URL must be public (see the README).
@@ -27,3 +28,7 @@ The Prism instance (`packs/bones-ascension/prism/Bones-Ascension.zip`) runs pack
 - **Questbook:** build our own FTB Quests chapters as SNBT in the pack, one chapter per run, in the order above.
 - **Bones Core:** archive it (Fabric-only, no use in a NeoForge pack) unless the owner objects.
 - **Vanilla+ variant:** postponed until the shared `lists/*.json` split exists.
+
+## Decisions (2026-11-15)
+- **Questbook source is JSON**: `packs/<name>/quests/NN-<chapter>.json`, built to SNBT by `scripts/build_quests.py` with stable ids (progress survives rebuilds). Daily runs add or extend one chapter alongside new mods.
+- **Configs ship through `overrides/`**: the exporter mirrors it into `packwiz/` as plain index entries.
