@@ -436,5 +436,25 @@
 			x: 11.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["6ED664DB561424CE"]
+			id: "01BBDABE2402079C"
+			optional: true
+			rewards: [
+				{
+					id: "6D72380CEE9FF299"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "34ECA3983903EDE8"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: -1.0d
+		}
 	]
 }

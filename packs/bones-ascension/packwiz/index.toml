@@ -5,6 +5,10 @@ file = "config/almostunified/unification/materials.json"
 hash = "2124e2dfabfabee5e615bc6eb8a22a03cf141dc57171d443b5fe6a209214268f"
 
 [[files]]
+file = "config/carryon-common.toml"
+hash = "161762157838606038818e64f3e4d6ffbb596262706dd5ed1949666f7465977b"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
@@ -14,7 +18,7 @@ hash = "91f34b387974df3d1b8d68a1ddc2c92df9341aff7c9781b21f75368eaed95c20"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "190e3f10b9cce4cfe2a2e10b6d9acf91ea27dc6450d644361d6dc65e818d956a"
+hash = "b5ed14e38f4b3e4763667766f56e939df89e09725a4cf310258900a78cd3edfc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
@@ -34,7 +38,7 @@ hash = "ddf201389c6342ab171284c401a63befb3f29821673e20ebd1f16869bca8bf52"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
-hash = "469360c3c80e8e16da7315218ba07cbb7fcc73c394ebe55eab5e791a4441a9f9"
+hash = "950b7e37b69eccc4a56c4605ba2fe13b8ef97196c49c72e15e765e33c750950c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
@@ -62,7 +66,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "943ee07581bcf745a7b97a05d1d30e6626923ca571fe4e0e8a8eeb3c43581c0f"
+hash = "dd0b9c4dba52752f0530496229fa21a3ae66d97a46076eeeb7274b47cf339071"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -152,6 +156,11 @@ hash = "3a073dbb528e4dd1162298e3e6195dc21ecbb7d60b1d5614bada72283920ad1a"
 metafile = true
 
 [[files]]
+file = "mods/aileron.pw.toml"
+hash = "5a1bd764da8309866c49eca06ff5f80d2804acb5a369a457957d74e220cc522c"
+metafile = true
+
+[[files]]
 file = "mods/akashic-tome.pw.toml"
 hash = "0fe364943cfedfbf4fcaed7c4ca354394f10b251b2cf409bee364a5ddddfc6a4"
 metafile = true
@@ -168,7 +177,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "5eecff0a75c742e0b51f769c7d2fb6754ee6b38737ce1e0916259c958f812de6"
+hash = "fc1cb52b4d8c8faa9d5e2e694b48b1afafe6c33375b318e07aa3b866dd55c967"
 metafile = true
 
 [[files]]
@@ -359,6 +368,11 @@ metafile = true
 [[files]]
 file = "mods/copycats.pw.toml"
 hash = "21ab4cfb4fec2cbe2196b2f9efb4356d8bf0614bc1d0092f4c8d6b6e518e83d5"
+metafile = true
+
+[[files]]
+file = "mods/cosmetic-armor-reworked.pw.toml"
+hash = "5ad3336a052370ccb2d74845d007ccdc96f13ca796ac32bce54698f827597fa0"
 metafile = true
 
 [[files]]
@@ -943,7 +957,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "0db50f23d2a1933a8fa243ac9b5cad056bc7503418b6476e53c0aa2d2ac6c2cc"
+hash = "d9896f8ab83c55636164982e681ff2f118d9d1e88d147dfeb6d8c8c1d19791f2"
 metafile = true
 
 [[files]]
@@ -979,6 +993,11 @@ metafile = true
 [[files]]
 file = "mods/occultism.pw.toml"
 hash = "fc06a74c81d16b3ebc5a047507b2f2de02cf9fbe00b7c994c7e69eb3387668aa"
+metafile = true
+
+[[files]]
+file = "mods/oceans-delight.pw.toml"
+hash = "377c9ec70c058de908ea384f5cfa306e54a9d20da5595f0451f20bea43788d24"
 metafile = true
 
 [[files]]

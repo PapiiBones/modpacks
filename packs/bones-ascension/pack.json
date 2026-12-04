@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.38.0",
+  "version": "0.39.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1744,6 +1744,29 @@
       "category": "gameplay",
       "why": "Easy Villagers: villagers as items, plus compact trader, breeder, farmer and iron-farm blocks, so the Homestead trading hall fits in a room and feeds the Numismatics economy",
       "chapter": "homestead"
+    },
+    {
+      "slug": "oceans-delight",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Ocean's Delight: seafood dishes for Aquaculture fish, squid and guardians through Farmer's Delight, so the fishing side path pays into Homestead cooking",
+      "chapter": "homestead"
+    },
+    {
+      "slug": "cosmetic-armor-reworked",
+      "side": "both",
+      "category": "ui",
+      "why": "Cosmetic Armor Reworked: wear Mekanism/Ad Astra suits for stats while showing any armour you like; standard kitchen-sink QoL",
+      "source": "curseforge",
+      "cf_id": 237307,
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "aileron",
+      "side": "both",
+      "category": "travel",
+      "why": "Aileron: elytra rework with campfire updrafts and elytra enchantments, so the Ascension elytra is a real travel reward instead of firework spam",
+      "chapter": "ascension"
     }
   ]
 }

@@ -68,6 +68,10 @@
      "icon": "mekanism:creative_energy_cube",
      "desc": ["The last recipe in Bones Ascension: a Creative Energy Cube.", "", "Antimatter, a Quantum Core, a Nether Star, the Heart of the Deep, Ignitium, Cursium, a Void Core and two Starlit Diamonds. One piece from every chapter and frontier.", "", "Check EMI for the layout. Then put it in the middle of your base and never think about power again."],
      "tasks": [{"item": "mekanism:creative_energy_cube"}],
-     "rewards": [{"item": "numismatics:sun", "count": 2}, {"table": "major-bounty"}, {"table": "major-bounty"}, {"levels": 30}]}
+     "rewards": [{"item": "numismatics:sun", "count": 2}, {"table": "major-bounty"}, {"table": "major-bounty"}, {"levels": 30}]},
+    {"key": "smokestack", "title": "Ride the Smoke", "x": 8, "y": -1, "deps": ["elytra"], "optional": true,
+     "desc": ["With Aileron, an elytra is more than a firework glider. Smoke rising from a lit campfire lifts you when you glide through it, and new elytra enchantments help you climb and stay in the air.", "Build a line of campfires and ride the updraft back into the sky without a single rocket."],
+     "tasks": [{"checkmark": "Gained height from a campfire updraft"}],
+     "rewards": [{"xp": 50}]}
   ]
 }

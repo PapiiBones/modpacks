@@ -68,6 +68,10 @@
     {"key": "iron-farm", "title": "Golem in a Jar", "x": 12, "y": 2, "deps": ["trading-hall"], "optional": true,
      "desc": ["An Iron Farm block holds a villager and spawns iron golems inside, which drop iron and poppies into its inventory. Hook it up with a hopper or a Laser Node."],
      "tasks": [{"item": "easy_villagers:iron_farm"}],
-     "rewards": [{"item": "minecraft:iron_ingot", "count": 16}]}
+     "rewards": [{"item": "minecraft:iron_ingot", "count": 16}]},
+    {"key": "seafood", "title": "Catch of the Day", "x": 10, "y": 2, "deps": ["kitchen"], "optional": true,
+     "desc": ["Ocean's Delight turns squid, cod, pufferfish and even guardians into proper meals in the Cooking Pot and on the Cutting Board.", "Fry up some squid rings, then roll a fugu with rice. The Aquaculture fishing trip finally pays off at the dinner table."],
+     "tasks": [{"item": "oceansdelight:squid_rings"}, {"item": "oceansdelight:fugu_roll"}],
+     "rewards": [{"item": "numismatics:cog", "count": 2}]}
   ]
 }

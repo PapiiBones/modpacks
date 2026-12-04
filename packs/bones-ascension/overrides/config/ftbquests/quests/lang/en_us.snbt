@@ -30,6 +30,8 @@
 	quest.013B8B7FEB8E4016.title: "Creosote"
 	quest.0198068DF6384199.quest_desc: ["MEGA Cells adds the Accumulation Processor and cells from 1M up to 256M bytes, plus bigger crafting storage.", "Its press is found the same way as the others, or crafted once you have one."]
 	quest.0198068DF6384199.title: "Megabytes"
+	quest.01BBDABE2402079C.quest_desc: ["With Aileron, an elytra is more than a firework glider. Smoke rising from a lit campfire lifts you when you glide through it, and new elytra enchantments help you climb and stay in the air.", "Build a line of campfires and ride the updraft back into the sky without a single rocket."]
+	quest.01BBDABE2402079C.title: "Ride the Smoke"
 	quest.01D649A8DA6DDA9B.quest_desc: ["Open 10 Lootr containers. Barrels, minecarts and pots count too."]
 	quest.01D649A8DA6DDA9B.title: "Seasoned Looter"
 	quest.034B70CA9DA1FDE1.quest_desc: ["The chapter capstone: a wall of advanced monitors showing your base at a glance.", "Put a wired modem on an AE2 ME Interface or a Mekanism energy cube and display item counts, power and machine status. Tick it when the wall is live."]
@@ -129,6 +131,8 @@
 	quest.1D5D5F762EC6DCD8.title: "Golden Hardware"
 	quest.1DE5666A403EDEC7.quest_desc: ["The Gatekeeper guards the way into the Golem Forge. Challenge it at its arena."]
 	quest.1DE5666A403EDEC7.title: "The Gatekeeper"
+	quest.1FB259B970A688B5.quest_desc: ["Ocean's Delight turns squid, cod, pufferfish and even guardians into proper meals in the Cooking Pot and on the Cutting Board.", "Fry up some squid rings, then roll a fugu with rice. The Aquaculture fishing trip finally pays off at the dinner table."]
+	quest.1FB259B970A688B5.title: "Catch of the Day"
 	quest.2186B9E58C4C8EB5.quest_desc: ["The storm queen of the Sea Sanctuary (Storm Eye). Lightning follows her; don't fight in full metal on open water."]
 	quest.2186B9E58C4C8EB5.title: "Scylla"
 	quest.21B1AFB181F0F770.quest_desc: ["Skyroot tools double the drops of Aether wood and dirt, holystone tools sometimes drop ambrosium, and zanite tools get faster as they wear down.", "Mine your first zanite gemstone."]
@@ -568,6 +572,7 @@
 	task.24FB3BFD47F6A39E.title: "Pick a spot for your base"
 	task.27F25BF72076E4E9.title: "I'm ready to ascend"
 	task.332A2E862B65B8D9.title: "Ready"
+	task.34ECA3983903EDE8.title: "Gained height from a campfire updraft"
 	task.36804DEE255085B6.title: "Begin"
 	task.535243E1EF1F6174.title: "My dashboard shows live base data"
 	task.593F6B44F4409130.title: "Read me"

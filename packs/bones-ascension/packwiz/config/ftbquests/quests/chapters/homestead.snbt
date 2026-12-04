@@ -521,5 +521,43 @@
 			x: 12.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["45D2A7AC438F9D17"]
+			id: "1FB259B970A688B5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "16496B3715AEB02D"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3607A38ADD242AAD"
+					item: {
+						count: 1
+						id: "oceansdelight:squid_rings"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "4D59C059682450AA"
+					item: {
+						count: 1
+						id: "oceansdelight:fugu_roll"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
 	]
 }
