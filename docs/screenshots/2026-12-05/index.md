@@ -1,6 +1,8 @@
 # Bones Ascension 0.41.0: screenshot tour
 Taken 2026-12-05 by `scripts/client_shots.py` (software rendering, 1280x720, render distance 5).
 
+New today: the **Ascension ladder** (06 to 11), one milestone build per chapter, placed on a sky platform from the server console so each picture shows what that chapter's machines look like.
+
 ## 01. Loading
 ![loading](01-loading.jpg)
 
@@ -21,10 +23,6 @@ The same spot from 45 blocks up.
 
 ChoiceTheorem's Overhauled Village: the nearest village to spawn, rebuilt for its biome. Getting Started players meet this town first.
 
-## 05. New in 0.41.0: a ship from Seven Seas
-![seven-seas](05-seven-seas.jpg)
-
-When Dungeons Arise: Seven Seas, a Victory Frigate at sea. Ships are a new Dungeon Delving target with loot below deck.
 
 ## 06. Milestone 1, Brass Age: the first Create line
 ![ladder-brass](06-ladder-brass.jpg)
@@ -105,3 +103,6 @@ A Lunarian village on the Moon, the first stop of the Space Race.
 ![questbook](21-questbook.jpg)
 
 The FTB Quests book the whole pack is built around.
+
+## Not shown this time
+Seven Seas: the nearest Victory Frigate (4514 blocks out) generated in a frozen ocean, and two camera angles missed it. The stop gets re-aimed next run. The Nullscape End shot is still nearly black, because the End has no sky light at render distance 5.
