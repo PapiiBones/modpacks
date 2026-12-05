@@ -30,15 +30,15 @@ hash = "2796d4ee0e85dedecb98f222a9523d664efd5ec7aae1476a435877dd7a58b86b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "d31b1898e52e218bcc7f506424376c3d261f2a89569deb8ecedf8ed3e4fec076"
+hash = "152f8c8bf55a645d9dbb13f188030431ef79140c280413b0408a2f2261c16bc0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "9e2032e6622be81a88f6dad87d9d75fd6244dce4720727fb2ce0ef4a0b2abfac"
+hash = "fb125dbf3b3f8e764a43b1429f38119f099900a51487684b1f41df5839602cef"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
-hash = "950b7e37b69eccc4a56c4605ba2fe13b8ef97196c49c72e15e765e33c750950c"
+hash = "205695d6d21560222ac85ee89f4b700d6de4749b89602a448c64ca9c00cb99dd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
@@ -66,7 +66,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6e283e65a12d04492b301224c2391070f0565cd8e13a1d006809acded9850fcc"
+hash = "97d1284212323714958c0a89c55f93d7f9891c0267832b64391adf13f9116a6c"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -508,6 +508,11 @@ metafile = true
 [[files]]
 file = "mods/createaddition.pw.toml"
 hash = "6c7ed2f452ffc424293d5cfb7b199d7459c33a7b82b2d1bbc783982b84342df9"
+metafile = true
+
+[[files]]
+file = "mods/ct-overhaul-village.pw.toml"
+hash = "e47e58cfbd97f2c052650f5090c38eea3cb9e5d57fd3089ca57e4dd5ebd5df85"
 metafile = true
 
 [[files]]
@@ -981,6 +986,11 @@ hash = "97f043c9f83f99709aade614cd02c71b23ffefb4dec032ee303e4d7df8f5d7e5"
 metafile = true
 
 [[files]]
+file = "mods/nether-depths-upgrade.pw.toml"
+hash = "b12512731b8d8a4f678a4ed1c7f867988619d38e25a93845a83af200ecf6feaa"
+metafile = true
+
+[[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "8ff4393134974697c169f4f92b56d6c6af80e547195cdb57498c045f9e33c288"
 metafile = true
@@ -1008,6 +1018,11 @@ metafile = true
 [[files]]
 file = "mods/owo-lib.pw.toml"
 hash = "6af04280c839509ef3b6d0163e78ef036ba853bdc4357cff1ebe9f75cc5c313d"
+metafile = true
+
+[[files]]
+file = "mods/packet-fixer.pw.toml"
+hash = "b245457151f650d7e0c99a9f505fd8cf87da0163c17b5ce73ddbcbed3b77e76c"
 metafile = true
 
 [[files]]
@@ -1258,6 +1273,11 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "df7143f3a68f087f67404d29897996b257cc9321cc5747a989b8fda3a94fee7d"
+metafile = true
+
+[[files]]
+file = "mods/when-dungeons-arise-seven-seas.pw.toml"
+hash = "8bdd03bd9d7361c95e4ca8be4c722a40aae2c0ea3ff914288ac8083e131b0611"
 metafile = true
 
 [[files]]

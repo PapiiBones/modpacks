@@ -111,6 +111,8 @@
 	quest.16C72941D25D815E.title: "The Wilden Chimera"
 	quest.17046B115B17A028.quest_desc: ["A Chat Box lets a program talk in chat: warn the team when power runs low or a boss is spawned nearby."]
 	quest.17046B115B17A028.title: "Base Announcements"
+	quest.1788EDCA135514E2.quest_desc: ["Villages here are rebuilt for their biome: oasis towns in deserts, alpine lodges in the mountains, tree towns in the jungle, walled towns on the plains.", "Find one and say hello. It is the best early place to trade for food and enchanted books."]
+	quest.1788EDCA135514E2.title: "Town Square"
 	quest.17BAB8FAFE02EF3A.quest_desc: ["Building Gadgets run on FE. The Building Gadget places rows and walls of blocks from your inventory, and the Exchanger swaps whole surfaces in one click.", "The Copy-Paste Gadget saves a build and pastes it somewhere else. Charge it first."]
 	quest.17BAB8FAFE02EF3A.title: "Copy That"
 	quest.18851188C895C0E0.quest_desc: ["Mekanism More Machine adds a CNC line: the Stamper, Lathe and Rolling Mill turn ingots into plates, rods and wire without Create or IE.", "Every new machine also has basic to ultimate factory tiers, so upgrade them the same way as your enrichment chambers."]
@@ -233,7 +235,7 @@
 	quest.35EA389E7B30DDD2.title: "Refined"
 	quest.35F291C8F7A8D6EA.quest_desc: ["The last spellbook upgrade: every glyph tier and the biggest mana pool."]
 	quest.35F291C8F7A8D6EA.title: "Archmage"
-	quest.3636C9C1DF1366DD.quest_desc: ["Moving house? With both hands empty, sneak and right-click a chest to pick it up with everything inside, then right-click to put it down.", "It works on small animals too. Some machines are blacklisted so nothing breaks."]
+	quest.3636C9C1DF1366DD.quest_desc: ["Moving house? With both hands empty, sneak and right-click a chest to pick it up with everything inside, then right-click to put it down.", "It works on small animals too. Spawners, boss altars, loot chests, graves and networked machines (Mekanism, AE2, LaserIO, Ad Astra, Occultism) can't be picked up, so nothing breaks."]
 	quest.3636C9C1DF1366DD.title: "Heavy Lifting"
 	quest.3846695E749D80C9.quest_desc: ["Numismatics adds coins, a bank and vendors. Sell your factory output to other players."]
 	quest.3846695E749D80C9.title: "Coin of the Realm"
@@ -286,6 +288,8 @@
 	quest.4375047C0D6297DD.title: "Under Pressure"
 	quest.444C7C8670BACB73.quest_desc: ["A Freezer runs on icestone. Freeze an accessory to make ice pendants and rings that let you walk on water and lava."]
 	quest.444C7C8670BACB73.title: "Cold as Ice"
+	quest.444DC04317804DE9.quest_desc: ["Fish live in the Nether lava lakes too. Craft a &6Lava Fishing Rod&r and cast it into lava.", "The catch cooks into food, and some of it makes gear: Soul Sucker boots let you walk on soul sand at full speed."]
+	quest.444DC04317804DE9.title: "Fishing in Lava"
 	quest.44EDA0B3D23C2B21.quest_desc: ["A teleporter frame and a portable teleporter link any two bases, across dimensions."]
 	quest.44EDA0B3D23C2B21.title: "Teleporter"
 	quest.44F0C69044B9D4AA.quest_desc: ["Item pipes with colour-coded routing. Feed the ore line, and let AE2 take the output when you get there."]
@@ -322,6 +326,8 @@
 	quest.4BD0FFA18A4E4DE6.title: "Perimeter Defense"
 	quest.4D0C1E8B929DCCD9.quest_desc: ["A thermoelectric generator between lava and ice. Hands-off power once it is set up."]
 	quest.4D0C1E8B929DCCD9.title: "Hot and Cold"
+	quest.4D4A99301AD5F578.quest_desc: ["Warships sail the open ocean now: galleons, frigates, corvettes, pirate junks and yachts.", "Board one, fight the crew and loot the hold below deck. Bring a boat and blocks to climb the hull."]
+	quest.4D4A99301AD5F578.title: "All Hands on Deck"
 	quest.4E9E439ACFA86238.quest_desc: ["A Comforts sleeping bag skips the night without moving your spawn point."]
 	quest.4E9E439ACFA86238.title: "Camping Out"
 	quest.4EAC78F487141BF3.quest_desc: ["A Tier 4 rocket built with calorite leaves the solar system. Glacio is a frozen world orbiting another star.", "Bones gate: the Calorite Engine needs two &eAntimatter Pellets&r from the SPS."]
@@ -572,6 +578,7 @@
 	task.06BE65E2B28E6422.title: "Carried a full chest to a new spot"
 	task.0BAD5AD5B3DD59E3.title: "Give the team a tour"
 	task.10D994051F8E4BD5.title: "My Lua sorter moved items between chests"
+	task.16B8CF14FC524198.title: "Visited an overhauled village"
 	task.223EA996037232C1.title: "A turtle ran excavate"
 	task.24FB3BFD47F6A39E.title: "Pick a spot for your base"
 	task.27F25BF72076E4E9.title: "I'm ready to ascend"

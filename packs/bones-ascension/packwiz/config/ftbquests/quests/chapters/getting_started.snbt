@@ -428,6 +428,30 @@
 			y: -2.0d
 		}
 		{
+			dependencies: ["0A8392A80E03741E"]
+			id: "1788EDCA135514E2"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "10D7A6CC29359734"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "16B8CF14FC524198"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
 			dependencies: ["6096F7A9FA78B441"]
 			id: "6AE4722E6BF2D844"
 			optional: true

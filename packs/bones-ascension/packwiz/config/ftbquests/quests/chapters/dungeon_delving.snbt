@@ -1354,6 +1354,31 @@
 			y: -4.0d
 		}
 		{
+			dependencies: ["3958672143E45044"]
+			icon: {
+				count: 1
+				id: "minecraft:oak_boat"
+			}
+			id: "4D4A99301AD5F578"
+			optional: true
+			rewards: [
+				{
+					id: "052134FAC0CA5454"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "30248DECF73331CB"
+					structure: "dungeons_arise_seven_seas:victory_frigate"
+					type: "structure"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
 			dependencies: ["6ECC58FCBA436763"]
 			icon: {
 				count: 1

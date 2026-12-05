@@ -72,6 +72,10 @@
     {"key": "seafood", "title": "Catch of the Day", "x": 10, "y": 2, "deps": ["kitchen"], "optional": true,
      "desc": ["Ocean's Delight turns squid, cod, pufferfish and even guardians into proper meals in the Cooking Pot and on the Cutting Board.", "Fry up some squid rings, then roll a fugu with rice. The Aquaculture fishing trip finally pays off at the dinner table."],
      "tasks": [{"item": "oceansdelight:squid_rings"}, {"item": "oceansdelight:fugu_roll"}],
-     "rewards": [{"item": "numismatics:cog", "count": 2}]}
+     "rewards": [{"item": "numismatics:cog", "count": 2}]},
+    {"key": "lava-fishing", "title": "Fishing in Lava", "x": 12, "y": 4, "deps": ["seafood", "getting-started:nether"], "optional": true,
+     "desc": ["Fish live in the Nether lava lakes too. Craft a &6Lava Fishing Rod&r and cast it into lava.", "The catch cooks into food, and some of it makes gear: Soul Sucker boots let you walk on soul sand at full speed."],
+     "tasks": [{"item": "netherdepthsupgrade:lava_fishing_rod"}, {"item": "netherdepthsupgrade:obsidianfish"}],
+     "rewards": [{"item": "minecraft:magma_cream", "count": 8}, {"xp": 150}]}
   ]
 }

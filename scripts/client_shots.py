@@ -202,7 +202,7 @@ def main():
             dim, sid = loc.split("@") if "@" in loc else ("minecraft:overworld", loc)
             mark = len(srv.lines)
             srv.send(f"execute in {dim} run locate structure {sid}")
-            m = srv.wait_for(r"nearest \S+ is at \[(-?\d+), [~\d-]+, (-?\d+)\]|Could not find|[Nn]o structure", 600, mark)
+            m = srv.wait_for(r"nearest .+? is at \[(-?\d+), [~\d-]+, (-?\d+)\]|Could not find|[Nn]o structure", 600, mark)
             if m and m.group(1) is not None:
                 where[sh["name"]] = (int(m.group(1)), int(m.group(2)))
             else:

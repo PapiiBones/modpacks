@@ -559,5 +559,48 @@
 			x: 10.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["1FB259B970A688B5", "60520DD9C1F7AE75"]
+			id: "444DC04317804DE9"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6A829FFD266481CF"
+					item: {
+						count: 1
+						id: "minecraft:magma_cream"
+					}
+					type: "item"
+				}
+				{
+					id: "226663854F67BC49"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "40BB181CF5626E04"
+					item: {
+						count: 1
+						id: "netherdepthsupgrade:lava_fishing_rod"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "61BC97CEE899DDA0"
+					item: {
+						count: 1
+						id: "netherdepthsupgrade:obsidianfish"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
 	]
 }

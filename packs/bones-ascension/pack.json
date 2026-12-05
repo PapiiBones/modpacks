@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.40.0",
+  "version": "0.41.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1781,6 +1781,34 @@
       "category": "world",
       "why": "Ribbits: frog villages in swamps with their own traders and an Amethyst trading loop, a small exploration goal for Getting Started and a second trading partner for the Numismatics economy",
       "chapter": "getting-started"
+    },
+    {
+      "slug": "ct-overhaul-village",
+      "side": "both",
+      "category": "world",
+      "why": "ChoiceTheorem's Overhauled Village: biome-specific villages and outposts (desert oasis, alpine, jungle tree, fortified plains, swamp, taiga), so the first town a Getting Started player finds feels like this pack, not vanilla",
+      "chapter": "getting-started"
+    },
+    {
+      "slug": "when-dungeons-arise-seven-seas",
+      "side": "both",
+      "category": "world",
+      "why": "When Dungeons Arise: Seven Seas: five lootable ships at sea (galleon, frigate, corvette, junk, yacht) from the same studio as Dungeons Arise, so the ocean is a Dungeon Delving destination too",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "nether-depths-upgrade",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Nether Depths Upgrade: lava fishing with ten Nether fish and Soul Sucker boots, carrying the Aquaculture/Ocean's Delight fishing path into the Nether",
+      "chapter": "homestead"
+    },
+    {
+      "slug": "packet-fixer",
+      "side": "both",
+      "category": "performance",
+      "why": "Packet Fixer: raises packet and NBT size limits so a 247-mod pack doesn't hit 'packet too big' disconnects on big inventories, backpacks and quest syncs",
+      "chapter": "core"
     }
   ]
 }
