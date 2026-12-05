@@ -50,9 +50,9 @@
    "title": "Milestone 1, Brass Age: the first Create line",
    "commands": [
     "execute in minecraft:overworld run tp @p 3991 306 -9",
-    "sleep 12",
+    "sleep 40",
     "execute in minecraft:overworld run fill 3994 300 -6 4006 300 6 create:andesite_casing",
-    "execute in minecraft:overworld run setblock 3996 301 0 create:water_wheel[axis=x]",
+    "execute in minecraft:overworld run setblock 3996 301 0 create:water_wheel[facing=east]",
     "execute in minecraft:overworld run fill 3997 301 0 3999 301 0 create:shaft[axis=x]",
     "execute in minecraft:overworld run setblock 4000 301 0 create:large_cogwheel[axis=x]",
     "execute in minecraft:overworld run setblock 4002 301 -2 create:basin",
@@ -69,7 +69,7 @@
     "execute in minecraft:overworld run setblock 4004 301 -4 create:mechanical_saw",
     "execute in minecraft:overworld run tp @p 3991.5 305 -8.5 facing 4000 301 0"
    ],
-   "wait": 20,
+   "wait": 45,
    "caption": "Shaft power from a water wheel into a press, a mixer over a blaze burner, a millstone and a steam engine on a tank: the Brass Age chapter's first factory, placed with commands for the shot."
   },
   {
@@ -77,7 +77,7 @@
    "title": "Milestone 2, Industrial Revolution",
    "commands": [
     "execute in minecraft:overworld run tp @p 4051 306 -9",
-    "sleep 12",
+    "sleep 40",
     "execute in minecraft:overworld run fill 4054 300 -6 4066 300 6 immersiveengineering:treated_wood_horizontal",
     "execute in minecraft:overworld run fill 4055 301 -5 4057 303 -3 immersiveengineering:cokebrick",
     "execute in minecraft:overworld run fill 4059 301 -5 4061 303 -3 immersiveengineering:blastbrick",
@@ -92,7 +92,7 @@
     "execute in minecraft:overworld run setblock 4058 301 0 powah:thermo_generator_basic",
     "execute in minecraft:overworld run tp @p 4051.5 305 -8.5 facing 4060 301 0"
    ],
-   "wait": 20,
+   "wait": 45,
    "caption": "Coke oven, blast furnace and alloy kiln bricks (the IE multiblocks before the hammer forms them) with Powah's energizing orb and starter generators."
   },
   {
@@ -100,7 +100,7 @@
    "title": "Milestone 3, Mekanism ore processing",
    "commands": [
     "execute in minecraft:overworld run tp @p 4111 306 -9",
-    "sleep 12",
+    "sleep 40",
     "execute in minecraft:overworld run fill 4114 300 -6 4126 300 6 mekanism:steel_casing",
     "execute in minecraft:overworld run setblock 4116 301 -3 mekanism:enrichment_chamber",
     "execute in minecraft:overworld run setblock 4118 301 -3 mekanism:crusher",
@@ -115,7 +115,7 @@
     "execute in minecraft:overworld run setblock 4124 301 2 mekanismgenerators:gas_burning_generator",
     "execute in minecraft:overworld run tp @p 4111.5 305 -8.5 facing 4120 301 0"
    ],
-   "wait": 20,
+   "wait": 45,
    "caption": "From 2x to 4x ore: enrichment, crushing, infusing, purification and injection chambers, with the energy-cube tiers behind them."
   },
   {
@@ -123,7 +123,7 @@
    "title": "Milestone 4, Digital Storage",
    "commands": [
     "execute in minecraft:overworld run tp @p 4171 306 -9",
-    "sleep 12",
+    "sleep 40",
     "execute in minecraft:overworld run fill 4174 300 -6 4186 300 6 ae2:smooth_sky_stone_block",
     "execute in minecraft:overworld run fill 4179 301 -1 4179 303 -1 ae2:controller",
     "execute in minecraft:overworld run fill 4181 301 -3 4183 302 -3 ae2:drive",
@@ -138,7 +138,7 @@
     "execute in minecraft:overworld run fill 4175 301 -5 4185 301 -5 ae2:quartz_glass",
     "execute in minecraft:overworld run tp @p 4171.5 305 -8.5 facing 4180 301 0"
    ],
-   "wait": 20,
+   "wait": 45,
    "caption": "An ME controller, a bank of drives, a crafting CPU and assemblers on sky stone: the end of chest sorting."
   },
   {
@@ -146,7 +146,7 @@
    "title": "Milestone 5, Arcane Studies",
    "commands": [
     "execute in minecraft:overworld run tp @p 4231 306 -9",
-    "sleep 12",
+    "sleep 40",
     "execute in minecraft:overworld run fill 4234 300 -6 4246 300 6 ars_nouveau:sourcestone",
     "execute in minecraft:overworld run setblock 4240 301 0 ars_nouveau:arcane_core",
     "execute in minecraft:overworld run setblock 4240 303 0 ars_nouveau:enchanting_apparatus",
@@ -169,7 +169,7 @@
     "execute in minecraft:overworld run setblock 4236 301 3 occultism:sacrificial_bowl",
     "execute in minecraft:overworld run tp @p 4231.5 305 -8.5 facing 4240 301 0"
    ],
-   "wait": 20,
+   "wait": 45,
    "caption": "Ars Nouveau's enchanting apparatus on its pedestals, Malum's spirit altar and an Occultism summoning bowl ring: the three magic paths side by side."
   },
   {
@@ -177,7 +177,7 @@
    "title": "Milestone 6, Space Race: first rocket",
    "commands": [
     "execute in minecraft:overworld run tp @p 4291 306 -9",
-    "sleep 12",
+    "sleep 40",
     "execute in minecraft:overworld run fill 4294 300 -6 4306 300 6 ad_astra:steel_plating",
     "execute in minecraft:overworld run setblock 4300 301 0 ad_astra:launch_pad",
     "execute in minecraft:overworld run setblock 4296 301 -3 ad_astra:nasa_workbench",
@@ -188,7 +188,7 @@
     "execute in minecraft:overworld run summon ad_astra:tier_1_rocket 4300.5 300.6 0.5",
     "execute in minecraft:overworld run tp @p 4291.5 305 -8.5 facing 4300 301 0"
    ],
-   "wait": 20,
+   "wait": 45,
    "caption": "A tier 1 rocket on its launch pad with the NASA workbench, fuel refinery and oxygen loader: the step from Mekanism to the Moon."
   },
   {
