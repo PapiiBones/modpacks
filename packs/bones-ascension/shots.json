@@ -38,9 +38,9 @@
    "title": "New in 0.41.0: a ship from Seven Seas",
    "locate": "dungeons_arise_seven_seas:victory_frigate",
    "commands": [
-    "execute in minecraft:overworld run tp @p {x} 200 {z}",
-    "sleep 25",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-35 ~18 ~-35 facing ~ ~ ~"
+    "execute in minecraft:overworld run tp @p {x} 120 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 92 {z} run tp @p ~-36 ~ ~-36 facing {x} 68 {z}"
    ],
    "wait": 45,
    "caption": "When Dungeons Arise: Seven Seas, a Victory Frigate at sea. Ships are a new Dungeon Delving target with loot below deck."
@@ -232,8 +232,8 @@
    "locate": "dungeons_arise:bandit_towers",
    "commands": [
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
-    "sleep 25",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-45 ~75 ~-45 facing ~ ~ ~"
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-70 ~45 ~-70 facing ~ ~10 ~"
    ],
    "wait": 45,
    "caption": "Bandit Towers from When Dungeons Arise, a Dungeon Delving target."
