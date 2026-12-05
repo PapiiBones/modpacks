@@ -80,7 +80,7 @@
      "tasks": [{"item": "map_atlases:atlas"}],
      "rewards": [{"item": "minecraft:paper", "count": 16}]},
     {"key": "carry", "title": "Heavy Lifting", "x": 8, "y": 4, "deps": ["storage"], "optional": true,
-     "desc": ["Moving house? With both hands empty, sneak and right-click a chest to pick it up with everything inside, then right-click to put it down.", "It works on small animals too. Some machines are blacklisted so nothing breaks."],
+     "desc": ["Moving house? With both hands empty, sneak and right-click a chest to pick it up with everything inside, then right-click to put it down.", "It works on small animals too. Spawners, boss altars, loot chests, graves and networked machines (Mekanism, AE2, LaserIO, Ad Astra, Occultism) can't be picked up, so nothing breaks."],
      "tasks": [{"checkmark": "Carried a full chest to a new spot"}],
      "rewards": [{"xp": 25}]}
   ]
