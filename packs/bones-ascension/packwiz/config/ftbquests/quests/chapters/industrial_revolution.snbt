@@ -1,0 +1,762 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "industrial_revolution"
+	group: ""
+	icon: {
+		count: 1
+		id: "immersiveengineering:hammer"
+	}
+	id: "15683034BF485D52"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3315B74B38DAD001"]
+			id: "6AE5DD1D9997F6B4"
+			rewards: [
+				{
+					id: "598D30311B356ED7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "6DBF4C2ED623B651"
+					item: {
+						count: 1
+						id: "immersiveengineering:hammer"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "031460263BFB1D03"
+					item: {
+						count: 1
+						id: "immersiveengineering:manual"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6AE5DD1D9997F6B4"]
+			id: "24BCE5257D532DEE"
+			rewards: [
+				{
+					count: 8
+					id: "65A934763CD2DEAB"
+					item: {
+						count: 1
+						id: "immersiveengineering:coal_coke"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 27L
+					id: "1E6E88A50E816204"
+					item: {
+						count: 1
+						id: "immersiveengineering:cokebrick"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["24BCE5257D532DEE"]
+			id: "013B8B7FEB8E4016"
+			rewards: [
+				{
+					count: 32
+					id: "156752EF07769D33"
+					item: {
+						count: 1
+						id: "immersiveengineering:treated_wood_horizontal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7B7A58D632C3DBC4"
+					item: {
+						count: 1
+						id: "immersiveengineering:creosote_bucket"
+					}
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "3D6F0B387D71FC75"
+					item: {
+						count: 1
+						id: "immersiveengineering:treated_wood_horizontal"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["24BCE5257D532DEE"]
+			id: "3E6374510CE1F83D"
+			rewards: [
+				{
+					count: 16
+					id: "23B178AF2CC0F595"
+					item: {
+						count: 1
+						id: "immersiveengineering:coal_coke"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 27L
+					id: "195C22BAEC70CAAB"
+					item: {
+						count: 1
+						id: "immersiveengineering:blastbrick"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E6374510CE1F83D"]
+			id: "263675F44BCCC4BB"
+			rewards: [
+				{
+					count: 8
+					id: "4FAFBD759E53271E"
+					item: {
+						count: 1
+						id: "immersiveengineering:ingot_steel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "5C6322EB695AEBAA"
+					item: {
+						count: 1
+						id: "immersiveengineering:ingot_steel"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["263675F44BCCC4BB"]
+			id: "5824A4E58E354D51"
+			rewards: [
+				{
+					count: 4
+					id: "48D1727F143020B4"
+					item: {
+						count: 1
+						id: "immersiveengineering:plate_steel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5AF333F6850F5628"
+					item: {
+						count: 1
+						id: "immersiveengineering:plate_steel"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5824A4E58E354D51"]
+			id: "590FF0E72CEC7802"
+			rewards: [
+				{
+					count: 4
+					id: "0370C63709FBD7A1"
+					item: {
+						count: 1
+						id: "immersiveengineering:component_steel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "2408040B3862749F"
+					item: {
+						count: 1
+						id: "immersiveengineering:light_engineering"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7E7EBDB4D749F45E"
+					item: {
+						count: 1
+						id: "immersiveengineering:heavy_engineering"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["24BCE5257D532DEE"]
+			id: "74DA6172315E24C0"
+			rewards: [
+				{
+					count: 8
+					id: "6D6F41394062245A"
+					item: {
+						count: 1
+						id: "immersiveengineering:wirecoil_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "2229C5DC21EE5B9E"
+					item: {
+						count: 1
+						id: "immersiveengineering:wirecoil_copper"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3334846F63CB7994"
+					item: {
+						count: 1
+						id: "immersiveengineering:connector_lv"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "28DEF690CF250DFF"
+					item: {
+						count: 1
+						id: "immersiveengineering:capacitor_lv"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["74DA6172315E24C0", "013B8B7FEB8E4016"]
+			id: "4A96EEF953E52531"
+			rewards: [
+				{
+					id: "2CF97EDC880DE250"
+					item: {
+						count: 1
+						id: "immersiveengineering:capacitor_lv"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "38D00F299D5D68E2"
+					item: {
+						count: 1
+						id: "immersiveengineering:dynamo"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "4451F4F38C046A20"
+					item: {
+						count: 1
+						id: "immersiveengineering:windmill"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["74DA6172315E24C0", "42939F244DDE64FD"]
+			id: "73659E6F89753352"
+			rewards: [
+				{
+					count: 4
+					id: "368454AC6A18B428"
+					item: {
+						count: 1
+						id: "createaddition:copper_spool"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3FA114A442929B51"
+					item: {
+						count: 1
+						id: "createaddition:alternator"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "25DC9E25228063AA"
+					item: {
+						count: 1
+						id: "createaddition:electric_motor"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["73659E6F89753352"]
+			id: "608BA71763E02CA1"
+			rewards: [
+				{
+					count: 16
+					id: "270C0835D1C82250"
+					item: {
+						count: 1
+						id: "create_new_age:copper_wire"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3D98D9DB87462556"
+					item: {
+						count: 1
+						id: "create_new_age:generator_coil"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3204524762808B2A"
+					item: {
+						count: 1
+						id: "create_new_age:carbon_brushes"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4A96EEF953E52531"]
+			id: "4D0C1E8B929DCCD9"
+			optional: true
+			rewards: [
+				{
+					id: "2F63AB681C9536FC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "27F30D856AF83C68"
+					item: {
+						count: 1
+						id: "immersiveengineering:thermoelectric_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4A96EEF953E52531"]
+			id: "078F8C0BAB30FA2A"
+			rewards: [
+				{
+					count: 16
+					id: "09EC2030C6BEE109"
+					item: {
+						count: 1
+						id: "powah:dielectric_paste"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1E6956FC1AE21C83"
+					item: {
+						count: 1
+						id: "powah:energizing_orb"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "53BDDF6EB4359D7F"
+					item: {
+						count: 1
+						id: "powah:energizing_rod_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["078F8C0BAB30FA2A"]
+			id: "7CF912AAF74EDD8B"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "5297C62A3C759DB1"
+					item: {
+						count: 1
+						id: "powah:energy_cable_starter"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3D2AF176538D9C96"
+					item: {
+						count: 1
+						id: "powah:furnator_starter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "281EDC9203CB4E15"
+					item: {
+						count: 1
+						id: "powah:energy_cell_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["263675F44BCCC4BB"]
+			id: "04065116B8523840"
+			rewards: [
+				{
+					id: "42B05C1FB194A6D5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "0768D13DBCD243A2"
+					item: {
+						count: 1
+						id: "immersivepetroleum:seismic_survey"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["04065116B8523840", "590FF0E72CEC7802"]
+			id: "2CB49D7A55E9B7B9"
+			rewards: [
+				{
+					count: 4
+					id: "53CBE78B5FDF1FBC"
+					item: {
+						count: 1
+						id: "immersiveengineering:plate_steel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "07569CFAA9A089BD"
+					item: {
+						count: 1
+						id: "immersivepetroleum:crudeoil_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2CB49D7A55E9B7B9"]
+			id: "35EA389E7B30DDD2"
+			rewards: [
+				{
+					id: "229F88DC1E73A96D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "0F3034719FD0C20B"
+					item: {
+						count: 1
+						id: "immersivepetroleum:diesel_bucket"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "550831D0B7992E63"
+					item: {
+						count: 1
+						id: "immersivepetroleum:bitumen"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["35EA389E7B30DDD2", "42939F244DDE64FD"]
+			id: "063D215D8050D9F9"
+			rewards: [
+				{
+					id: "5211969BA039D21F"
+					item: {
+						count: 1
+						id: "immersivepetroleum:diesel_bucket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "2854C0856C22B7A9"
+					item: {
+						count: 1
+						id: "createdieselgenerators:diesel_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["063D215D8050D9F9"]
+			id: "10F3C9DE6C944A67"
+			optional: true
+			rewards: [
+				{
+					id: "7A0E0552959AB669"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "08B7B5447D9DFEC8"
+					item: {
+						count: 1
+						id: "createdieselgenerators:huge_diesel_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["590FF0E72CEC7802", "608BA71763E02CA1", "078F8C0BAB30FA2A"]
+			id: "6878CB3388365818"
+			rewards: [
+				{
+					id: "325DA25313B2B6D9"
+					item: {
+						count: 1
+						id: "mekanism:steel_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6321E5916C45A81E"
+					item: {
+						count: 1
+						id: "mekanism:basic_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					count: 1L
+					id: "7BE080E0561A0C9E"
+					item: {
+						count: 1
+						id: "mekanism:metallurgic_infuser"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["590FF0E72CEC7802"]
+			id: "1555A1B820473102"
+			rewards: [
+				{
+					count: 2
+					id: "13ED258054025F1F"
+					item: {
+						count: 1
+						id: "laserio:card_item"
+					}
+					type: "item"
+				}
+				{
+					id: "1E2EFCD84EF8A0C3"
+					item: {
+						count: 1
+						id: "laserio:filter_basic"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "4CAF50250CF04977"
+					item: {
+						count: 1
+						id: "laserio:laser_node"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "14CE230F65A09642"
+					item: {
+						count: 1
+						id: "laserio:laser_wrench"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7DFA5B1161624289"
+					item: {
+						count: 1
+						id: "laserio:card_item"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["078F8C0BAB30FA2A"]
+			id: "17BAB8FAFE02EF3A"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "30C51B116E1C38CA"
+					item: {
+						count: 1
+						id: "buildinggadgets2:template"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "55103E1BE5C81221"
+					item: {
+						count: 1
+						id: "buildinggadgets2:gadget_building"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "331731DB6DCC5812"
+					item: {
+						count: 1
+						id: "buildinggadgets2:gadget_copy_paste"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+	]
+}

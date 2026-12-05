@@ -1,0 +1,309 @@
+{
+ "_comment": "Screenshot tour for scripts/client_shots.py. Each stop runs its server console commands (@p = the tour player, in spectator), waits, then grabs the screen. 'locate' finds the nearest structure first and fills {x} {z}. Put new-this-version stops near the top so a short run still shows them.",
+ "shots": [
+  {
+   "name": "spawn",
+   "title": "World spawn",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute at @p positioned over world_surface run tp @p ~ ~2 ~ 135 8"
+   ],
+   "wait": 40,
+   "caption": "Where every new world starts: Terralith and Tectonic terrain, Structory and YUNG's structures around it."
+  },
+  {
+   "name": "vista",
+   "title": "Overworld from above",
+   "commands": [
+    "execute at @p positioned over world_surface run tp @p ~ ~45 ~ facing ~70 ~ ~70"
+   ],
+   "wait": 45,
+   "caption": "The same spot from 45 blocks up."
+  },
+  {
+   "name": "ctov",
+   "title": "New in 0.41.0: an overhauled village",
+   "locate": "#ctov:village",
+   "commands": [
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~22 ~-30 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "ChoiceTheorem's Overhauled Village: the nearest village to spawn, rebuilt for its biome. Getting Started players meet this town first."
+  },
+  {
+   "name": "seven-seas",
+   "title": "New in 0.41.0: a ship from Seven Seas",
+   "locate": "dungeons_arise_seven_seas:victory_frigate",
+   "commands": [
+    "execute in minecraft:overworld run tp @p {x} 120 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 92 {z} run tp @p ~-36 ~ ~-36 facing {x} 68 {z}"
+   ],
+   "wait": 45,
+   "caption": "When Dungeons Arise: Seven Seas, a Victory Frigate at sea. Ships are a new Dungeon Delving target with loot below deck."
+  },
+  {
+   "name": "ladder-brass",
+   "title": "Milestone 1, Brass Age: the first Create line",
+   "commands": [
+    "execute in minecraft:overworld run tp @p 3991 306 -9",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 3994 300 -6 4006 300 6 create:andesite_casing",
+    "execute in minecraft:overworld run setblock 3996 301 0 create:water_wheel[facing=east]",
+    "execute in minecraft:overworld run fill 3997 301 0 3999 301 0 create:shaft[axis=x]",
+    "execute in minecraft:overworld run setblock 4000 301 0 create:large_cogwheel[axis=x]",
+    "execute in minecraft:overworld run setblock 4002 301 -2 create:basin",
+    "execute in minecraft:overworld run setblock 4002 303 -2 create:mechanical_press",
+    "execute in minecraft:overworld run setblock 4002 301 2 create:blaze_burner",
+    "execute in minecraft:overworld run setblock 4002 302 2 create:basin",
+    "execute in minecraft:overworld run setblock 4002 304 2 create:mechanical_mixer",
+    "execute in minecraft:overworld run setblock 3998 301 -3 create:millstone",
+    "execute in minecraft:overworld run setblock 3998 301 3 create:encased_fan",
+    "execute in minecraft:overworld run setblock 4000 301 4 create:depot",
+    "execute in minecraft:overworld run fill 4004 301 -1 4005 303 0 create:fluid_tank",
+    "execute in minecraft:overworld run setblock 4004 301 1 create:steam_engine",
+    "execute in minecraft:overworld run setblock 3996 301 -4 create:deployer",
+    "execute in minecraft:overworld run setblock 4004 301 -4 create:mechanical_saw",
+    "execute in minecraft:overworld run tp @p 3991.5 305 -8.5 facing 4000 301 0"
+   ],
+   "wait": 45,
+   "caption": "Shaft power from a water wheel into a press, a mixer over a blaze burner, a millstone and a steam engine on a tank: the Brass Age chapter's first factory, placed with commands for the shot."
+  },
+  {
+   "name": "ladder-industrial",
+   "title": "Milestone 2, Industrial Revolution",
+   "commands": [
+    "execute in minecraft:overworld run tp @p 4051 306 -9",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 4054 300 -6 4066 300 6 immersiveengineering:treated_wood_horizontal",
+    "execute in minecraft:overworld run fill 4055 301 -5 4057 303 -3 immersiveengineering:cokebrick",
+    "execute in minecraft:overworld run fill 4059 301 -5 4061 303 -3 immersiveengineering:blastbrick",
+    "execute in minecraft:overworld run fill 4063 301 -5 4064 302 -4 immersiveengineering:alloybrick",
+    "execute in minecraft:overworld run fill 4055 301 2 4057 303 4 immersiveengineering:light_engineering",
+    "execute in minecraft:overworld run fill 4063 301 2 4065 301 4 immersiveengineering:heavy_engineering",
+    "execute in minecraft:overworld run fill 4060 301 1 4060 304 1 immersiveengineering:steel_scaffolding_standard",
+    "execute in minecraft:overworld run setblock 4060 301 -1 powah:energizing_orb",
+    "execute in minecraft:overworld run setblock 4059 301 0 powah:energizing_rod_basic",
+    "execute in minecraft:overworld run setblock 4061 301 0 powah:energizing_rod_basic",
+    "execute in minecraft:overworld run setblock 4062 301 0 powah:solar_panel_basic",
+    "execute in minecraft:overworld run setblock 4058 301 0 powah:thermo_generator_basic",
+    "execute in minecraft:overworld run tp @p 4051.5 305 -8.5 facing 4060 301 0"
+   ],
+   "wait": 45,
+   "caption": "Coke oven, blast furnace and alloy kiln bricks (the IE multiblocks before the hammer forms them) with Powah's energizing orb and starter generators."
+  },
+  {
+   "name": "ladder-mekanism",
+   "title": "Milestone 3, Mekanism ore processing",
+   "commands": [
+    "execute in minecraft:overworld run tp @p 4111 306 -9",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 4114 300 -6 4126 300 6 mekanism:steel_casing",
+    "execute in minecraft:overworld run setblock 4116 301 -3 mekanism:enrichment_chamber",
+    "execute in minecraft:overworld run setblock 4118 301 -3 mekanism:crusher",
+    "execute in minecraft:overworld run setblock 4120 301 -3 mekanism:metallurgic_infuser",
+    "execute in minecraft:overworld run setblock 4122 301 -3 mekanism:purification_chamber",
+    "execute in minecraft:overworld run setblock 4124 301 -3 mekanism:chemical_injection_chamber",
+    "execute in minecraft:overworld run fill 4116 301 -1 4124 301 -1 mekanism:basic_universal_cable",
+    "execute in minecraft:overworld run setblock 4116 301 2 mekanism:basic_energy_cube",
+    "execute in minecraft:overworld run setblock 4118 301 2 mekanism:elite_energy_cube",
+    "execute in minecraft:overworld run setblock 4120 301 2 mekanism:ultimate_energy_cube",
+    "execute in minecraft:overworld run setblock 4122 301 2 mekanismgenerators:heat_generator",
+    "execute in minecraft:overworld run setblock 4124 301 2 mekanismgenerators:gas_burning_generator",
+    "execute in minecraft:overworld run tp @p 4111.5 305 -8.5 facing 4120 301 0"
+   ],
+   "wait": 45,
+   "caption": "From 2x to 4x ore: enrichment, crushing, infusing, purification and injection chambers, with the energy-cube tiers behind them."
+  },
+  {
+   "name": "ladder-ae2",
+   "title": "Milestone 4, Digital Storage",
+   "commands": [
+    "execute in minecraft:overworld run tp @p 4171 306 -9",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 4174 300 -6 4186 300 6 ae2:smooth_sky_stone_block",
+    "execute in minecraft:overworld run fill 4179 301 -1 4179 303 -1 ae2:controller",
+    "execute in minecraft:overworld run fill 4181 301 -3 4183 302 -3 ae2:drive",
+    "execute in minecraft:overworld run fill 4175 301 1 4176 302 2 ae2:crafting_unit",
+    "execute in minecraft:overworld run setblock 4176 302 2 ae2:crafting_accelerator",
+    "execute in minecraft:overworld run setblock 4175 301 2 ae2:crafting_accelerator",
+    "execute in minecraft:overworld run setblock 4182 301 2 ae2:molecular_assembler",
+    "execute in minecraft:overworld run setblock 4183 301 2 ae2:pattern_provider",
+    "execute in minecraft:overworld run setblock 4184 301 2 ae2:molecular_assembler",
+    "execute in minecraft:overworld run setblock 4177 301 -3 ae2:dense_energy_cell",
+    "execute in minecraft:overworld run fill 4183 301 -1 4184 302 0 ae2:fluix_block",
+    "execute in minecraft:overworld run fill 4175 301 -5 4185 301 -5 ae2:quartz_glass",
+    "execute in minecraft:overworld run tp @p 4171.5 305 -8.5 facing 4180 301 0"
+   ],
+   "wait": 45,
+   "caption": "An ME controller, a bank of drives, a crafting CPU and assemblers on sky stone: the end of chest sorting."
+  },
+  {
+   "name": "ladder-arcane",
+   "title": "Milestone 5, Arcane Studies",
+   "commands": [
+    "execute in minecraft:overworld run tp @p 4231 306 -9",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 4234 300 -6 4246 300 6 ars_nouveau:sourcestone",
+    "execute in minecraft:overworld run setblock 4240 301 0 ars_nouveau:arcane_core",
+    "execute in minecraft:overworld run setblock 4240 303 0 ars_nouveau:enchanting_apparatus",
+    "execute in minecraft:overworld run setblock 4243 301 0 ars_nouveau:arcane_pedestal",
+    "execute in minecraft:overworld run setblock 4237 301 0 ars_nouveau:arcane_pedestal",
+    "execute in minecraft:overworld run setblock 4240 301 3 ars_nouveau:arcane_pedestal",
+    "execute in minecraft:overworld run setblock 4240 301 -3 ars_nouveau:arcane_pedestal",
+    "execute in minecraft:overworld run setblock 4236 301 -4 ars_nouveau:imbuement_chamber",
+    "execute in minecraft:overworld run setblock 4237 301 -4 ars_nouveau:source_jar",
+    "execute in minecraft:overworld run setblock 4238 301 -4 ars_nouveau:volcanic_sourcelink",
+    "execute in minecraft:overworld run setblock 4244 301 -4 ars_nouveau:ritual_brazier",
+    "execute in minecraft:overworld run fill 4243 300 3 4245 300 5 malum:tainted_rock_bricks",
+    "execute in minecraft:overworld run setblock 4244 301 4 malum:spirit_altar",
+    "execute in minecraft:overworld run setblock 4245 301 3 malum:runewood_totem_base",
+    "execute in minecraft:overworld run fill 4235 300 3 4237 300 5 occultism:otherstone_bricks",
+    "execute in minecraft:overworld run setblock 4236 301 4 occultism:golden_sacrificial_bowl",
+    "execute in minecraft:overworld run setblock 4235 301 4 occultism:sacrificial_bowl",
+    "execute in minecraft:overworld run setblock 4237 301 4 occultism:sacrificial_bowl",
+    "execute in minecraft:overworld run setblock 4236 301 5 occultism:sacrificial_bowl",
+    "execute in minecraft:overworld run setblock 4236 301 3 occultism:sacrificial_bowl",
+    "execute in minecraft:overworld run tp @p 4231.5 305 -8.5 facing 4240 301 0"
+   ],
+   "wait": 45,
+   "caption": "Ars Nouveau's enchanting apparatus on its pedestals, Malum's spirit altar and an Occultism summoning bowl ring: the three magic paths side by side."
+  },
+  {
+   "name": "ladder-space",
+   "title": "Milestone 6, Space Race: first rocket",
+   "commands": [
+    "execute in minecraft:overworld run tp @p 4291 306 -9",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 4294 300 -6 4306 300 6 ad_astra:steel_plating",
+    "execute in minecraft:overworld run setblock 4300 301 0 ad_astra:launch_pad",
+    "execute in minecraft:overworld run setblock 4296 301 -3 ad_astra:nasa_workbench",
+    "execute in minecraft:overworld run setblock 4296 301 0 ad_astra:fuel_refinery",
+    "execute in minecraft:overworld run setblock 4296 301 3 ad_astra:oxygen_loader",
+    "execute in minecraft:overworld run setblock 4304 301 -3 ad_astra:oxygen_distributor",
+    "execute in minecraft:overworld run fill 4303 301 2 4305 301 4 ad_astra:solar_panel",
+    "execute in minecraft:overworld run summon ad_astra:tier_1_rocket 4300.5 300.6 0.5",
+    "execute in minecraft:overworld run tp @p 4291.5 305 -8.5 facing 4300 301 0"
+   ],
+   "wait": 45,
+   "caption": "A tier 1 rocket on its launch pad with the NASA workbench, fuel refinery and oxygen loader: the step from Mekanism to the Moon."
+  },
+  {
+   "name": "ribbits",
+   "title": "A Ribbit village",
+   "locate": "ribbits:ribbit_village",
+   "commands": [
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~22 ~-28 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "Ribbits frog village in a swamp: a second trading partner for the Homestead and Numismatics economy."
+  },
+  {
+   "name": "nullscape",
+   "title": "The outer End with Nullscape",
+   "commands": [
+    "execute in minecraft:the_end run tp @p 1400 200 0",
+    "sleep 35",
+    "execute in minecraft:the_end run tp @p 1400 140 0 facing 1450 70 40"
+   ],
+   "wait": 50,
+   "caption": "Past the dragon: Nullscape turns the outer End into floating islands, spires and void canyons for the Ascension chapter."
+  },
+  {
+   "name": "create-arise",
+   "title": "Create: Structures Arise",
+   "locate": "create_structures_arise:createlosttrainstation",
+   "commands": [
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~22 ~-28 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "A lost train station from Create: Structures Arise, an early Brass Age find."
+  },
+  {
+   "name": "dungeons-arise",
+   "title": "When Dungeons Arise",
+   "locate": "dungeons_arise:bandit_towers",
+   "commands": [
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-70 ~45 ~-70 facing ~ ~10 ~"
+   ],
+   "wait": 45,
+   "caption": "Bandit Towers from When Dungeons Arise, a Dungeon Delving target."
+  },
+  {
+   "name": "cataclysm",
+   "title": "Cataclysm: Frosted Prison",
+   "locate": "cataclysm:frosted_prison",
+   "commands": [
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-40 ~30 ~-40 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "L_Ender's Cataclysm Frosted Prison (the Ignis-adjacent ice boss lair), part of the Boss Bounty table."
+  },
+  {
+   "name": "twilight",
+   "title": "The Twilight Forest",
+   "locate": "twilightforest:twilight_forest@twilightforest:naga_courtyard",
+   "commands": [
+    "execute in twilightforest:twilight_forest run tp @p {x} 200 {z}",
+    "sleep 25",
+    "execute in twilightforest:twilight_forest positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~25 ~-30 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "The Naga Courtyard, first rung of the Twilight Forest boss ladder."
+  },
+  {
+   "name": "aether",
+   "title": "The Aether",
+   "commands": [
+    "execute in aether:the_aether run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in aether:the_aether positioned {x} 0 {z} positioned over world_surface run tp @p ~-24 ~10 ~-24 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "A Silver Dungeon in the Aether, the Valkyrie Queen's temple and the Skyward chapter's middle boss.",
+   "locate": "aether:the_aether@aether:silver_dungeon"
+  },
+  {
+   "name": "bumblezone",
+   "title": "The Bumblezone",
+   "commands": [
+    "execute in the_bumblezone:the_bumblezone run tp @p 0 120 0 45 10"
+   ],
+   "wait": 45,
+   "caption": "Inside the Bumblezone hive dimension."
+  },
+  {
+   "name": "moon",
+   "title": "Ad Astra: the Moon",
+   "locate": "ad_astra:moon@ad_astra:lunarian_village",
+   "commands": [
+    "execute in ad_astra:moon run tp @p {x} 200 {z}",
+    "sleep 25",
+    "execute in ad_astra:moon positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~25 ~-30 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "A Lunarian village on the Moon, the first stop of the Space Race."
+  },
+  {
+   "name": "questbook",
+   "title": "The questbook",
+   "commands": [
+    "execute in minecraft:overworld run tp @p 0 120 0 0 30",
+    "execute as @p run ftbquests open_book"
+   ],
+   "wait": 20,
+   "caption": "The FTB Quests book the whole pack is built around."
+  }
+ ]
+}
