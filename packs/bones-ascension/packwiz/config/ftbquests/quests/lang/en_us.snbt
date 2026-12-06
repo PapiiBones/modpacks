@@ -447,6 +447,8 @@
 	quest.665EC9196C375F94.title: "Warp Logistics"
 	quest.66F97C7BE479262D.quest_desc: ["Mixer + basin + heat makes alloys. Next stop: brass."]
 	quest.66F97C7BE479262D.title: "Mix It Up"
+	quest.68112B8BACA61EED.quest_desc: ["The &eMechanical Chisel&r turns Rechiseled from a hand tool into a factory step. Pick a pattern, feed it a belt of stone or planks, and every block comes out carved.", "Pair it with a Mechanical Saw and a Depot and a whole build's worth of decor makes itself."]
+	quest.68112B8BACA61EED.title: "Chisel on a Belt"
 	quest.682DBC3C8931A6C4.quest_desc: ["An ME Drive holds 10 storage cells. Start with 4k cells, then upgrade.", "Each cell holds up to 63 item types."]
 	quest.682DBC3C8931A6C4.title: "Drives and Cells"
 	quest.6878CB3388365818.quest_desc: ["In this pack the Metallurgic Infuser takes steel plates instead of iron ingots, so Mekanism starts after the steel age.", "Infusing makes more steel, and steel casings unlock every other Mekanism machine."]
@@ -467,6 +469,8 @@
 	quest.69EBF27AE3D7E4C6.title: "The Leviathan"
 	quest.69ECF5A959FA8DE5.quest_desc: ["Guards the Ruined Citadel in the End (Void Eye). Its gravity attacks pull you off edges, so fight in the middle."]
 	quest.69ECF5A959FA8DE5.title: "The Ender Guardian"
+	quest.6A4905B0D292DD18.quest_desc: ["Wild &6coffee&r and &cbell peppers&r grow in jungles, and wild &fcotton&r in forests. Bring seeds home and plant a row of each.", "Brew a cup of coffee and stack some pancakes: a proper breakfast before a long day at the press."]
+	quest.6A4905B0D292DD18.title: "First Brew"
 	quest.6A59B2A744804909.quest_desc: ["Create's Display Link can show a computer's output on Display Boards and Nixie Tubes.", "Computers can also read Create stress gauges and stock links. Build a status board for your factory."]
 	quest.6A59B2A744804909.title: "Create Displays"
 	quest.6A7417CA05310A4B.quest_desc: ["Someone built &ctemples&r on Mars long before you landed. Explore one."]
@@ -539,6 +543,8 @@
 	quest.79276F09ED03CFF1.title: "Grind It Down"
 	quest.797979949C0DF7C9.quest_desc: ["Venus has &6Pygro villages&r: piglin-like locals who trade, as long as you don't start anything."]
 	quest.797979949C0DF7C9.title: "Neighbours on Venus"
+	quest.7A1F70315C305F5B.quest_desc: ["One frigate is a raid. A fleet is a career. Board the two biggest ships still at sea: a &6Unicorn Galleon&r and a &cCorsair Corvette&r.", "Galleons sail warm oceans; corvettes hunt farther out. Bring a spyglass and a boat full of blocks."]
+	quest.7A1F70315C305F5B.title: "Admiral of the Fleet"
 	quest.7A9D89E41A72F83D.quest_desc: ["64k cells hold a whole base. Add fluid cells so tanks of lava, diesel and sulfuric acid live on the network too."]
 	quest.7A9D89E41A72F83D.title: "64k Storage"
 	quest.7B3F462B7FF93407.quest_desc: ["Universal cables carry FE from your Industrial Revolution grid into Mekanism. An energy cube buffers it."]

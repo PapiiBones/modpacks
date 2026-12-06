@@ -1379,6 +1379,44 @@
 			y: -4.0d
 		}
 		{
+			dependencies: ["4D4A99301AD5F578"]
+			icon: {
+				count: 1
+				id: "minecraft:spyglass"
+			}
+			id: "7A1F70315C305F5B"
+			optional: true
+			rewards: [
+				{
+					id: "7238A9E6C57B401E"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+				{
+					id: "39AD2FE71D5E42EE"
+					item: {
+						count: 1
+						id: "minecraft:heart_of_the_sea"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "325E88812CF2E54C"
+					structure: "dungeons_arise_seven_seas:unicorn_galleon"
+					type: "structure"
+				}
+				{
+					id: "35AECDB6FBF3FDA8"
+					structure: "dungeons_arise_seven_seas:corsair_corvette"
+					type: "structure"
+				}
+			]
+			x: 6.0d
+			y: -8.0d
+		}
+		{
 			dependencies: ["6ECC58FCBA436763"]
 			icon: {
 				count: 1

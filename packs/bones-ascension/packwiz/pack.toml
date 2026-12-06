@@ -1,12 +1,12 @@
 name = "Bones Ascension"
 author = "PapiiBones"
-version = "0.41.0"
+version = "0.42.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d5150026d71a0d790e1f260eaa7430b506e77c73ed9c6ee8352fe917f6571c35"
+hash = "5105ef88d37b579f4cfcbcfd77d7428566ffb6d12739b1a85463c337d90d63a4"
 
 [versions]
 minecraft = "1.21.1"

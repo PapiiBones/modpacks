@@ -22,7 +22,7 @@ hash = "f66b245a6859ffdb2aa3748a1d102e9ec041c685c9ff75c4096488d8d5a3d489"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
-hash = "36184886aa12b6e7db837b59eaeabebb9fa38e1aca37aa639b990d1827d34763"
+hash = "ee088202ef0c9833b4d095cbb338183b421c4688425927f14a5a0fe93f29ff19"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/digital_storage.snbt"
@@ -30,7 +30,7 @@ hash = "2796d4ee0e85dedecb98f222a9523d664efd5ec7aae1476a435877dd7a58b86b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "152f8c8bf55a645d9dbb13f188030431ef79140c280413b0408a2f2261c16bc0"
+hash = "7596158082f25eec245f01ce1c042b816b0b62b8fb35a208e896349a6f893aa4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -38,7 +38,7 @@ hash = "fb125dbf3b3f8e764a43b1429f38119f099900a51487684b1f41df5839602cef"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
-hash = "205695d6d21560222ac85ee89f4b700d6de4749b89602a448c64ca9c00cb99dd"
+hash = "13918f097868da8caad57aef721058811449a0c549a956cd714b10734a06d586"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
@@ -66,7 +66,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "97d1284212323714958c0a89c55f93d7f9891c0267832b64391adf13f9116a6c"
+hash = "3b30da8fdf0c83cd5bcc4d5335bd5634238b2ee30619492090be9e95b718a173"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -276,8 +276,13 @@ hash = "648d82b580044079758632ea47cabe034f8f210b5577680ef06e55f68c1b002e"
 metafile = true
 
 [[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "d4ff15b6214b36c425890f700ce91b17344d8a325e70c4b284fa48d5a078c358"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
-hash = "ccba4f9f43283efe25c1e1573388c8480c7b7806c0e820caed99cd53d7d73f4e"
+hash = "8a1eead0206388932072df7c89c8ca29ed32fb9319426f590b5c6594f1afcb79"
 metafile = true
 
 [[files]]
@@ -362,7 +367,7 @@ metafile = true
 
 [[files]]
 file = "mods/cooking-for-blockheads.pw.toml"
-hash = "f1a0a516a22c7aab31777ce2b8cd6d7f26496a74ba659003b732a11a5276c2c5"
+hash = "29aab48570f3027d66b9288d2f1a8bd02618f194e37b8a1ae46ad66f6201bf2b"
 metafile = true
 
 [[files]]
@@ -1026,6 +1031,11 @@ hash = "b245457151f650d7e0c99a9f505fd8cf87da0163c17b5ce73ddbcbed3b77e76c"
 metafile = true
 
 [[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "6b85412c4bcea9678b2a5bf607c40a05008f3731ebc3fb2bb48777b02adb721a"
+metafile = true
+
+[[files]]
 file = "mods/patchouli.pw.toml"
 hash = "a08116862b57c8ff9b9e1b0223aac8e794f9b36a466babad5e5da146bc87c681"
 metafile = true
@@ -1071,6 +1081,11 @@ hash = "43f878f938210d8f0a3206d7f8cbaec99f1439178e8823835a2328c950287dfb"
 metafile = true
 
 [[files]]
+file = "mods/rechiseled-create.pw.toml"
+hash = "e0cd7b36e33cf75d22bdc43bf8feee541430f85ed82775722f64c11a2cb057fd"
+metafile = true
+
+[[files]]
 file = "mods/rechiseled.pw.toml"
 hash = "383f9ca09e6b703d286ec9e55ecda75e778ef6ca07e6a83dc67c41eb3089a948"
 metafile = true
@@ -1103,6 +1118,11 @@ metafile = true
 [[files]]
 file = "mods/rpl.pw.toml"
 hash = "a71846fe0b3dfb8001f01f2ad0cb276e4a6ec16d2978d15a0086b9b4d927a1f0"
+metafile = true
+
+[[files]]
+file = "mods/rustic-delight.pw.toml"
+hash = "319215efc4a166ab72b896ab951e24a760f1976deb7ba67c7a54dbd5fdea426b"
 metafile = true
 
 [[files]]
@@ -1196,6 +1216,11 @@ hash = "fb6f4e319b31b103b80b9793c5c3cf4248da9d8335d49cb920d15667638c8085"
 metafile = true
 
 [[files]]
+file = "mods/subtle-effects.pw.toml"
+hash = "88530f8ab0456fe01fdb5350e7b8edd82ab07bd0996ae252fb937cf973c182a9"
+metafile = true
+
+[[files]]
 file = "mods/super-factory-manager.pw.toml"
 hash = "387c496396a5c1267a15c9e4336f66ac412f97027d9cd4b7553ca9433f51d6be"
 metafile = true
@@ -1272,7 +1297,7 @@ metafile = true
 
 [[files]]
 file = "mods/waystones.pw.toml"
-hash = "df7143f3a68f087f67404d29897996b257cc9321cc5747a989b8fda3a94fee7d"
+hash = "277d897524f47c4d4a3aef0a59136f991ddd1a72e6df45f3862baeb9a7dd65d6"
 metafile = true
 
 [[files]]

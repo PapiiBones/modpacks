@@ -319,10 +319,18 @@
   "requires": {},
   "incompatible": {}
  },
- "balm": {
-  "filename": "balm-neoforge-1.21.1-21.0.67.jar",
+ "badoptimizations": {
+  "filename": "BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
   "provides": {
-   "balm": "21.0.67",
+   "badoptimizations": "3.0.1"
+  },
+  "requires": {},
+  "incompatible": {}
+ },
+ "balm": {
+  "filename": "balm-neoforge-1.21.1-21.0.68.jar",
+  "provides": {
+   "balm": "21.0.68",
    "kuma_api": "21.0.8"
   },
   "requires": {},
@@ -476,9 +484,9 @@
   "incompatible": {}
  },
  "cooking-for-blockheads": {
-  "filename": "cookingforblockheads-neoforge-1.21.1-21.1.25.jar",
+  "filename": "cookingforblockheads-neoforge-1.21.1-21.1.26.jar",
   "provides": {
-   "cookingforblockheads": "21.1.25"
+   "cookingforblockheads": "21.1.26"
   },
   "requires": {
    "balm": "BOTH"
@@ -1765,6 +1773,14 @@
   "requires": {},
   "incompatible": {}
  },
+ "particle-rain": {
+  "filename": "particlerain-4.0.4+1.21.1-neoforge.jar",
+  "provides": {
+   "particlerain": "4.0.4"
+  },
+  "requires": {},
+  "incompatible": {}
+ },
  "patchouli": {
   "filename": "Patchouli-1.21.1-93-NEOFORGE.jar",
   "provides": {
@@ -1855,6 +1871,18 @@
   },
   "incompatible": {}
  },
+ "rechiseled-create": {
+  "filename": "rechiseledcreate-1.1.1-neoforge-mc1.21.jar",
+  "provides": {
+   "rechiseledcreate": "1.1.1"
+  },
+  "requires": {
+   "create": "BOTH",
+   "rechiseled": "BOTH",
+   "supermartijn642corelib": "BOTH"
+  },
+  "incompatible": {}
+ },
  "reeses-sodium-options": {
   "filename": "reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
   "provides": {
@@ -1908,6 +1936,16 @@
    "ritchiesprojectilelib": "2.1.2"
   },
   "requires": {},
+  "incompatible": {}
+ },
+ "rustic-delight": {
+  "filename": "rusticdelight-neoforge-1.21-1.7.1.jar",
+  "provides": {
+   "rusticdelight": "1.7.1"
+  },
+  "requires": {
+   "farmersdelight": "BOTH"
+  },
   "incompatible": {}
  },
  "sable": {
@@ -2095,6 +2133,16 @@
   "requires": {},
   "incompatible": {}
  },
+ "subtle-effects": {
+  "filename": "SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+  "provides": {
+   "subtle_effects": "1.15.3"
+  },
+  "requires": {
+   "fzzy_config": "CLIENT"
+  },
+  "incompatible": {}
+ },
  "super-factory-manager": {
   "filename": "Super Factory Manager (SFM)-MC1.21.1-4.34.0.jar",
   "provides": {
@@ -2236,9 +2284,9 @@
   "incompatible": {}
  },
  "waystones": {
-  "filename": "waystones-neoforge-1.21.1-21.1.47.jar",
+  "filename": "waystones-neoforge-1.21.1-21.1.48.jar",
   "provides": {
-   "waystones": "21.1.47"
+   "waystones": "21.1.48"
   },
   "requires": {
    "balm": "BOTH"

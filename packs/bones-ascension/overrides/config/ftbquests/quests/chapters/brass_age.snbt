@@ -43,6 +43,39 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["4375047C0D6297DD"]
+			icon: {
+				count: 1
+				id: "rechiseledcreate:mechanical_chisel"
+			}
+			id: "68112B8BACA61EED"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "7FEA06F19B44AA21"
+					item: {
+						count: 1
+						id: "create:andesite_casing"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "64645AEDFD096CEC"
+					item: {
+						count: 1
+						id: "rechiseledcreate:mechanical_chisel"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
 			dependencies: ["4898ADC8AE7CBDB9"]
 			id: "79028A715CCA311C"
 			rewards: [

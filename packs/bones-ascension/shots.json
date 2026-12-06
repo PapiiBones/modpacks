@@ -22,10 +22,21 @@
    "caption": "The same spot from 45 blocks up."
   },
   {
+   "name": "rain",
+   "title": "New in 0.42.0: weather you can see",
+   "commands": [
+    "weather rain 1200",
+    "execute at @p positioned over world_surface run tp @p ~ ~4 ~ 135 4"
+   ],
+   "wait": 40,
+   "caption": "Particle Rain draws rain as falling particles with mist, and Subtle Effects adds small ambient touches. The same spawn spot as shot 2, in a storm."
+  },
+  {
    "name": "ctov",
    "title": "New in 0.41.0: an overhauled village",
    "locate": "#ctov:village",
    "commands": [
+    "weather clear",
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 25",
     "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~22 ~-30 facing ~ ~ ~"

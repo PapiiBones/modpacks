@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.41.0",
+  "version": "0.42.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1808,6 +1808,41 @@
       "side": "both",
       "category": "performance",
       "why": "Packet Fixer: raises packet and NBT size limits so a 247-mod pack doesn't hit 'packet too big' disconnects on big inventories, backpacks and quest syncs",
+      "chapter": "core"
+    },
+    {
+      "slug": "rustic-delight",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Farmer's Delight add-on: wild coffee, cotton and bell peppers, pancakes and coffee drinks; new Homestead crops no other food mod has",
+      "chapter": "homestead"
+    },
+    {
+      "slug": "rechiseled-create",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Mechanical Chisel: automates Rechiseled variants on a Create line, tying the decor mod into the Brass Age",
+      "chapter": "brass-age"
+    },
+    {
+      "slug": "subtle-effects",
+      "side": "both",
+      "category": "ui",
+      "why": "Small ambient particles (fireflies, sparks, steam, dust) that make the world feel alive; uses fzzy-config already in the pack",
+      "chapter": "core"
+    },
+    {
+      "slug": "particle-rain",
+      "side": "client",
+      "category": "ui",
+      "why": "Particle rain, snow and sandstorms with fog; weather you can see",
+      "chapter": "core"
+    },
+    {
+      "slug": "badoptimizations",
+      "side": "client",
+      "category": "performance",
+      "why": "Caches lightmap and sky colour and skips idle debug renderers; free FPS without replacing the renderer",
       "chapter": "core"
     }
   ]

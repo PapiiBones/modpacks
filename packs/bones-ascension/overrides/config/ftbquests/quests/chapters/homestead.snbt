@@ -337,6 +337,62 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["45D2A7AC438F9D17"]
+			icon: {
+				count: 1
+				id: "rusticdelight:coffee"
+			}
+			id: "6A4905B0D292DD18"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "13273B419AEC9A67"
+					item: {
+						count: 1
+						id: "rusticdelight:coffee_pancake"
+					}
+					type: "item"
+				}
+				{
+					id: "7550307FE1149F63"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "53710C7F4497F2DA"
+					item: {
+						count: 1
+						id: "rusticdelight:coffee"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "28746DA15CDF34E4"
+					item: {
+						count: 1
+						id: "rusticdelight:cotton_boll"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "0B7EADD5B073310D"
+					item: {
+						count: 1
+						id: "rusticdelight:bell_pepper_red"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
 			dependencies: ["45D2A7AC438F9D17", "3029E594B2C3E54F", "6F2E5487D4AB732F"]
 			icon: {
 				count: 1
