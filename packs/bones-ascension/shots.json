@@ -35,15 +35,15 @@
   },
   {
    "name": "seven-seas",
-   "title": "New in 0.41.0: a ship from Seven Seas",
-   "locate": "dungeons_arise_seven_seas:victory_frigate",
+   "title": "Seven Seas: a ship at sea",
+   "locate": "dungeons_arise_seven_seas:unicorn_galleon",
    "commands": [
-    "execute in minecraft:overworld run tp @p {x} 120 {z}",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {x} 92 {z} run tp @p ~-36 ~ ~-36 facing {x} 68 {z}"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-38 ~24 ~-38 facing ~ ~ ~"
    ],
    "wait": 45,
-   "caption": "When Dungeons Arise: Seven Seas, a Victory Frigate at sea. Ships are a new Dungeon Delving target with loot below deck."
+   "caption": "When Dungeons Arise: Seven Seas, a Unicorn Galleon under sail. Ships are a Dungeon Delving target with loot below deck."
   },
   {
    "name": "ladder-brass",
@@ -207,6 +207,7 @@
    "name": "nullscape",
    "title": "The outer End with Nullscape",
    "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
     "execute in minecraft:the_end run tp @p 1400 200 0",
     "sleep 35",
     "execute in minecraft:the_end run tp @p 1400 140 0 facing 1450 70 40"
@@ -219,6 +220,7 @@
    "title": "Create: Structures Arise",
    "locate": "create_structures_arise:createlosttrainstation",
    "commands": [
+    "effect clear @p minecraft:night_vision",
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 25",
     "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~22 ~-28 facing ~ ~ ~"

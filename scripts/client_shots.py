@@ -132,6 +132,15 @@ def grab(display, path):
     raw.unlink()
 
 
+def same_screen(a, b, limit=0.02):
+    """True when two shots are nearly identical (normalized RMSE below limit): the client hadn't redrawn yet."""
+    if not (a and b and a.exists() and b.exists()):
+        return False
+    r = subprocess.run(["compare", "-metric", "RMSE", str(a), str(b), "null:"], capture_output=True, text=True)
+    m = re.search(r"\(([\d.e+-]+)\)", r.stderr)
+    return bool(m) and float(m.group(1)) < limit
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("pack", nargs="?", default="bones-ascension")
@@ -224,7 +233,7 @@ def main():
     cli = Proc(cmd, ROOT / "build", env=env, log=ROOT / "build" / "client_shots-client.log")
     index = [f"# {pack['name']} {pack['version']}: screenshot tour\n",
              f"Taken {datetime.date.today().isoformat()} by `scripts/client_shots.py` (software rendering, 1280x720, render distance 5).\n"]
-    n = 0
+    n, prev = 0, None
     try:
         # loading screen while mods initialise
         time.sleep(90)
@@ -265,6 +274,17 @@ def main():
             n += 1
             fn = f"{n:02d}-{s['name']}.jpg"
             grab(disp, out / fn)
+            # a long teleport can leave the old view on screen; retake once before saving a duplicate
+            if same_screen(prev, out / fn):
+                print(f"  {fn} matches the previous shot; waiting 30 s and retaking")
+                time.sleep(30)
+                grab(disp, out / fn)
+                if same_screen(prev, out / fn):
+                    print(f"  {fn} still matches the previous shot; dropped")
+                    (out / fn).unlink()
+                    n -= 1
+                    continue
+            prev = out / fn
             index.append(f"\n## {n:02d}. {s['title']}\n![{s['name']}]({fn})\n\n{s.get('caption', '')}\n")
             print(f"  shot {fn}")
     finally:
