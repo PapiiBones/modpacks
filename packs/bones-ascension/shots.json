@@ -59,19 +59,6 @@
    "settle": false
   },
   {
-   "name": "valkyrie-ship",
-   "title": "New in 0.43.0: a Valkyrie Ship in the Aether",
-   "locate": "aether:the_aether@explore_ruins_aether:valkyrie_ship",
-   "commands": [
-    "weather clear",
-    "execute in aether:the_aether run tp @p {x} 200 {z}",
-    "sleep 30",
-    "execute in aether:the_aether positioned {x} 0 {z} positioned over world_surface run tp @p ~-22 ~12 ~-22 facing ~ ~ ~"
-   ],
-   "wait": 45,
-   "caption": "Explore Ruins Aether: a Valkyrie Ship moored on a sky island, one of seven new ruins between the Skyward dungeons. Step aboard for the 'Ruins in the Clouds' quest."
-  },
-  {
    "name": "ctov",
    "title": "New in 0.41.0: an overhauled village",
    "locate": "#ctov:village",
@@ -326,6 +313,18 @@
    "wait": 45,
    "caption": "A Silver Dungeon in the Aether, the Valkyrie Queen's temple and the Skyward chapter's middle boss.",
    "locate": "aether:the_aether@aether:silver_dungeon"
+  },
+  {
+   "name": "valkyrie-ship",
+   "title": "New in 0.43.0: a Valkyrie Ship in the Aether",
+   "locate": "aether:the_aether@explore_ruins_aether:valkyrie_ship",
+   "commands": [
+    "execute in aether:the_aether run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in aether:the_aether positioned {x} 0 {z} positioned over world_surface run tp @p ~-22 ~12 ~-22 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "Explore Ruins Aether: a Valkyrie Ship moored on a sky island, one of seven new ruins between the Skyward dungeons. Step aboard for the 'Ruins in the Clouds' quest."
   },
   {
    "name": "bumblezone",
