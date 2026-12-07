@@ -13,7 +13,7 @@ already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
    client in a virtual display (Mesa llvmpipe, no GPU needed), joined to it.
 4. Walks packs/<pack>/shots.json: each stop runs server console commands
    (tp, time...) then waits and grabs the screen. A stop with "locate":
-   "[dim@]structure" uses the nearest one (all are located before the client
+   "[dim@]structure" (or "[dim@]biome:id") uses the nearest one (all are located before the client
    joins, because /locate can stall the server past the client's keep-alive);
    {x} and {z} in its commands become its position. "sleep N" as a command waits N seconds (chunk generation).
 5. Saves <out>/NN-name.jpg and <out>/index.md (caption per shot).
@@ -132,13 +132,41 @@ def grab(display, path):
     raw.unlink()
 
 
-def same_screen(a, b, limit=0.02):
-    """True when two shots are nearly identical (normalized RMSE below limit): the client hadn't redrawn yet."""
+def rmse(a, b):
+    """Normalized RMSE between two images (0 = identical), or None if either is missing."""
     if not (a and b and a.exists() and b.exists()):
-        return False
+        return None
     r = subprocess.run(["compare", "-metric", "RMSE", str(a), str(b), "null:"], capture_output=True, text=True)
     m = re.search(r"\(([\d.e+-]+)\)", r.stderr)
-    return bool(m) and float(m.group(1)) < limit
+    return float(m.group(1)) if m else None
+
+
+def same_screen(a, b, limit=0.02):
+    """True when two shots are nearly identical (normalized RMSE below limit): the client hadn't redrawn yet."""
+    d = rmse(a, b)
+    return d is not None and d < limit
+
+
+SETTLE_LIMIT, SETTLE_GAP = 0.08, 15
+
+
+def settle(display, path, tries=3):
+    """Regrab until two grabs SETTLE_GAP s apart differ by less than SETTLE_LIMIT.
+
+    A big change between grabs means chunks were still arriving (a half-drawn ship hull). Keeps the last grab.
+    Returns the list of measured differences.
+    """
+    diffs = []
+    for _ in range(tries):
+        time.sleep(SETTLE_GAP)
+        nxt = path.with_name(path.stem + "-next.jpg")
+        grab(display, nxt)
+        d = rmse(path, nxt)
+        nxt.replace(path)
+        diffs.append(d)
+        if d is None or d < SETTLE_LIMIT:
+            break
+    return diffs
 
 
 def main():
@@ -210,7 +238,9 @@ def main():
         if loc := sh.get("locate"):
             dim, sid = loc.split("@") if "@" in loc else ("minecraft:overworld", loc)
             mark = len(srv.lines)
-            srv.send(f"execute in {dim} run locate structure {sid}")
+            kind = "biome" if sid.startswith("biome:") else "structure"
+            sid = sid.removeprefix("biome:")
+            srv.send(f"execute in {dim} run locate {kind} {sid}")
             m = srv.wait_for(r"nearest .+? is at \[(-?\d+), [~\d-]+, (-?\d+)\]|Could not find|[Nn]o structure", 600, mark)
             if m and m.group(1) is not None:
                 where[sh["name"]] = (int(m.group(1)), int(m.group(2)))
@@ -274,6 +304,11 @@ def main():
             n += 1
             fn = f"{n:02d}-{s['name']}.jpg"
             grab(disp, out / fn)
+            # structure stops: chunks may still be arriving, so wait until two grabs agree
+            if loc or s.get("settle"):
+                diffs = settle(disp, out / fn)
+                if len(diffs) > 1:
+                    print(f"  {fn} was still drawing (diff {', '.join(f'{d:.3f}' for d in diffs if d is not None)}); kept the settled grab")
             # a long teleport can leave the old view on screen; retake once before saving a duplicate
             if same_screen(prev, out / fn):
                 print(f"  {fn} matches the previous shot; waiting 30 s and retaking")

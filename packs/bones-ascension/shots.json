@@ -1,5 +1,5 @@
 {
- "_comment": "Screenshot tour for scripts/client_shots.py. Each stop runs its server console commands (@p = the tour player, in spectator), waits, then grabs the screen. 'locate' finds the nearest structure first and fills {x} {z}. Put new-this-version stops near the top so a short run still shows them.",
+ "_comment": "Screenshot tour for scripts/client_shots.py. Each stop runs its server console commands (@p = the tour player, in spectator), waits, then grabs the screen. 'locate' finds the nearest structure first and fills {x} {z}. Stops with a locate (or settle: true) are regrabbed until two grabs 15 s apart agree, so half-drawn structures are not saved. Put new-this-version stops near the top so a short run still shows them.",
  "shots": [
   {
    "name": "spawn",
@@ -30,6 +30,31 @@
    ],
    "wait": 40,
    "caption": "Particle Rain draws rain as falling particles with mist, and Subtle Effects adds small ambient touches. The same spawn spot as shot 2, in a storm."
+  },
+  {
+   "name": "sandstorm",
+   "title": "New in 0.43.0: a desert sandstorm",
+   "locate": "biome:minecraft:desert",
+   "commands": [
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 25",
+    "weather rain 1200",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~ ~3 ~ 90 4"
+   ],
+   "wait": 40,
+   "caption": "Particle Rain turns rain over a desert into a sandstorm: blowing sand instead of raindrops. The nearest desert to spawn."
+  },
+  {
+   "name": "snow",
+   "title": "New in 0.43.0: snowfall in the taiga",
+   "locate": "biome:minecraft:snowy_taiga",
+   "commands": [
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~ ~3 ~ 90 4"
+   ],
+   "wait": 40,
+   "caption": "The same storm over a snowy taiga: Particle Rain's slow, drifting snow."
   },
   {
    "name": "ctov",
