@@ -52,6 +52,8 @@
 	quest.06ECAF5CB9616A4F.title: "Next Stop"
 	quest.078F8C0BAB30FA2A.quest_desc: ["Powah's Energizing Orb uses FE to craft energized steel and crystals for its generator tiers."]
 	quest.078F8C0BAB30FA2A.title: "Energizing Orb"
+	quest.08605F9C49D4F36A.quest_desc: ["Dungeon gear doesn't have to stay a trophy. &7Aether Treasure Reforging&r adds upgrade templates to the dungeon reward chests.", "Smelt spare Valkyrie gear into a Valkyrum Ingot, then combine it with a Valkyrie Upgrade template at a smithing table to make your armour stronger."]
+	quest.08605F9C49D4F36A.title: "Reforged in the Sky"
 	quest.09D6BDA32B0523CE.quest_desc: ["Forbidden & Arcanus hides &dArcane Crystal&r ore deep underground, near bedrock. It is the base of every ritual in the mod.", "Grind some into dust; you will need a lot of it."]
 	quest.09D6BDA32B0523CE.title: "Forbidden Knowledge"
 	quest.0A05561E1E85D668.quest_desc: ["Macaw's Bridges: rope, log, rail and stone bridges with railings. Lay them in a line and the railings join up."]
@@ -137,6 +139,8 @@
 	quest.1DE5666A403EDEC7.title: "The Gatekeeper"
 	quest.1FB259B970A688B5.quest_desc: ["Ocean's Delight turns squid, cod, pufferfish and even guardians into proper meals in the Cooking Pot and on the Cutting Board.", "Fry up some squid rings, then roll a fugu with rice. The Aquaculture fishing trip finally pays off at the dinner table."]
 	quest.1FB259B970A688B5.title: "Catch of the Day"
+	quest.205631A177A14759.quest_desc: ["A Moa is fast, but it has no armour of its own. &7Aether: Protect Your Moa&r adds six tiers of Moa armour, from leather to gravitite.", "Craft zanite Moa armour and put it on your mount."]
+	quest.205631A177A14759.title: "Barded Bird"
 	quest.2186B9E58C4C8EB5.quest_desc: ["The storm queen of the Sea Sanctuary (Storm Eye). Lightning follows her; don't fight in full metal on open water."]
 	quest.2186B9E58C4C8EB5.title: "Scylla"
 	quest.21B1AFB181F0F770.quest_desc: ["Skyroot tools double the drops of Aether wood and dirt, holystone tools sometimes drop ambrosium, and zanite tools get faster as they wear down.", "Mine your first zanite gemstone."]
@@ -165,6 +169,8 @@
 	quest.2645E5B4C43D5D66.title: "Shape Anything"
 	quest.270A3DFD2E1AC7A2.quest_desc: ["The Moon hides &7dungeons&r below its craters, guarded by Lunarians gone wrong. Find one and step inside."]
 	quest.270A3DFD2E1AC7A2.title: "Under the Regolith"
+	quest.27201B043B858CBB.quest_desc: ["&7CC:C Bridge&r lets a computer talk to Create. A Source Block sends text from Lua to any Display Link target, and a Target Block reads Create's display sources back into the computer.", "Craft a Source Block and drive a Create display board from a script.", "Bonus: the Animatronic is a puppet you pose from Lua. Your base needs a mascot."]
+	quest.27201B043B858CBB.title: "Scripted Signage"
 	quest.273194639F2EAC06.quest_desc: ["Friends & Foes hides a &cCitadel&r of red nether brick in the Nether. Its master, the Wildfire, circles behind four fire shields.", "Break the shields with ranged hits, then go for the crown."]
 	quest.273194639F2EAC06.title: "Where There's Smoke"
 	quest.27A651FF14278718.quest_desc: ["Hold the &eUltimine&r key (default &e`&r) while chopping to fell a whole tree.", "It costs hunger per block, so keep food on you."]
@@ -368,6 +374,8 @@
 	quest.5643509F4CE2DC8A.title: "Rocket Fuel"
 	quest.5777ACBD2309984C.quest_desc: ["The Purification Chamber burns oxygen to make three clumps per ore. Clumps go Crusher, then Enrichment Chamber.", "Get oxygen from an Electrolytic Separator fed with water."]
 	quest.5777ACBD2309984C.title: "3x: Purification"
+	quest.579CAD8664D2222E.quest_desc: ["Between the dungeons, the islands hide smaller ruins: Valkyrie Ships, a Valkyrie Library, Moa Nests, Sky Lakes and Holy Shrines.", "Find a &7Valkyrie Ship&r and step aboard. Its chests hold zanite gear and, with luck, a Moa egg."]
+	quest.579CAD8664D2222E.title: "Ruins in the Clouds"
 	quest.57A380A079C3EBCE.quest_desc: ["A Charger turns certus into charged certus. Drop charged certus, redstone and nether quartz in water to make fluix.", "Crank the charger by hand, or feed it FE from your Industrial Revolution grid."]
 	quest.57A380A079C3EBCE.title: "Charged and Fluix"
 	quest.57E14A66D8E2256D.quest_desc: ["Some chests are &cMimics&r. Kill one for a guaranteed Artifact."]
@@ -491,6 +499,8 @@
 	quest.6C06504DDE29C911.title: "The Otherside"
 	quest.6C0EC84324494D76.quest_desc: ["Deorum is gold refined by ritual. It makes Deorum tools, the Clibano furnace and the higher Forge tiers."]
 	quest.6C0EC84324494D76.title: "Gold of the Gods"
+	quest.6D30A56FBB309937.quest_desc: ["&7Mekanism Ad Astra Ores&r seeds the planets with Mekanism ores: osmium, uranium, lead and fluorite set in moon, Mars, Venus and Mercury stone.", "Mine osmium on the Moon. A Moon base can feed your Mekanism factory without a trip home."]
+	quest.6D30A56FBB309937.title: "Lunar Osmium"
 	quest.6D456FC9CA5B57D1.quest_desc: ["A floating fist of blackstone guards a Nether arena. Hit its glowing eye when it opens, and break line of sight when it charges a laser."]
 	quest.6D456FC9CA5B57D1.title: "The Nether Gauntlet"
 	quest.6E39ADBDDE7DD094.quest_desc: ["Ars Delight cooks Source Berries and Ars fruit in the Farmer's Delight cooking pot. Some dishes restore mana."]

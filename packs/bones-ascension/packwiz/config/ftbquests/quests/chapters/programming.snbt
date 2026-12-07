@@ -678,5 +678,43 @@
 			x: 8.0d
 			y: -6.0d
 		}
+		{
+			dependencies: ["6A59B2A744804909"]
+			id: "27201B043B858CBB"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "04811A1DAA46543F"
+					item: {
+						count: 1
+						id: "computercraft:disk"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "37D81A2CBB10C526"
+					item: {
+						count: 1
+						id: "cccbridge:source_block"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "42DA7ECAF6953F28"
+					item: {
+						count: 1
+						id: "cccbridge:target_block"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
 	]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.42.0",
+  "version": "0.43.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1844,6 +1844,41 @@
       "category": "performance",
       "why": "Caches lightmap and sky colour and skips idle debug renderers; free FPS without replacing the renderer",
       "chapter": "core"
+    },
+    {
+      "slug": "aether-protect-your-moa",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Official Aether Team add-on: six tiers of Moa armour (leather to gravitite) so your mount survives the sky",
+      "chapter": "skyward"
+    },
+    {
+      "slug": "aether-treasure-reforging",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Official Aether Team add-on: dungeon smithing templates reforge Valkyrie, Neptune and Phoenix gear into stronger tiers",
+      "chapter": "skyward"
+    },
+    {
+      "slug": "explore-ruins-aether",
+      "side": "both",
+      "category": "world",
+      "why": "Seven Aether surface structures (Valkyrie Ship, Library, Hellfire Dungeon, Moa Nest...) to explore between the dungeons",
+      "chapter": "skyward"
+    },
+    {
+      "slug": "cccbridge",
+      "side": "both",
+      "category": "tech",
+      "why": "CC:C Bridge: computers write Create display boards and scroll values, plus the Animatronic for scripted shows",
+      "chapter": "programming"
+    },
+    {
+      "slug": "mekanism-ad-astra-ores",
+      "side": "both",
+      "category": "world",
+      "why": "Osmium, uranium, lead and fluorite ores on Ad Astra planets, so a Moon base can feed Mekanism",
+      "chapter": "space-race"
     }
   ]
 }

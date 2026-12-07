@@ -1,12 +1,12 @@
 name = "amendments"
-filename = "amendments-1.21-2.3.4-neoforge.jar"
+filename = "amendments-1.21-2.3.5-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6iTJugQR/versions/7Co35kkH/amendments-1.21-2.3.4-neoforge.jar"
+url = "https://cdn.modrinth.com/data/6iTJugQR/versions/X7o83aAg/amendments-1.21-2.3.5-neoforge.jar"
 hash-format = "sha512"
-hash = "35af28f52f9ca344b4080fbd3b70921e2ddceb9c658892b651399d98a381aa96c09fd11c781082351d15baf4265e0cabecaea6e773faba3f8027d78f806d0d03"
+hash = "5184cc1b958223444f9aa9950c57a42ccbdb435d4bfb1bc1e98edfc882b56766f9463ebfbe68cbd98c643469ac376576b7b6532a03759719ee8f97979af8121b"
 
 [update.modrinth]
 mod-id = "6iTJugQR"
-version = "7Co35kkH"
+version = "X7o83aAg"

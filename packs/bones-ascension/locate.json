@@ -15,7 +15,7 @@
   "deeperdarker:otherside": ["deeperdarker:ancient_temple"],
   "eternal_starlight:starlight": ["eternal_starlight:golem_forge", "eternal_starlight:cursed_garden"],
   "twilightforest:twilight_forest": ["twilightforest:naga_courtyard", "twilightforest:lich_tower", "twilightforest:labyrinth", "twilightforest:hydra_lair", "twilightforest:knight_stronghold", "twilightforest:dark_tower", "twilightforest:aurora_palace"],
-  "aether:the_aether": ["aether:bronze_dungeon", "aether:silver_dungeon", "aether:gold_dungeon", "deep_aether:brass_dungeon"],
+  "aether:the_aether": ["aether:bronze_dungeon", "aether:silver_dungeon", "aether:gold_dungeon", "deep_aether:brass_dungeon", "explore_ruins_aether:valkyrie_ship", "explore_ruins_aether:moa_nest"],
   "ad_astra:moon": ["ad_astra:moon_dungeon", "ad_astra:lunarian_village"],
   "ad_astra:mars": ["ad_astra:mars_temple"],
   "ad_astra:venus": ["ad_astra:venus_bullet", "ad_astra:pygro_village"],

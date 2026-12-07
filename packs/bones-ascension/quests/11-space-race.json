@@ -70,6 +70,10 @@
     {"key": "pygro-village", "title": "Neighbours on Venus", "x": 8, "y": -5, "deps": ["venus"], "optional": true,
      "desc": ["Venus has &6Pygro villages&r: piglin-like locals who trade, as long as you don't start anything."],
      "tasks": [{"structure": "ad_astra:pygro_village"}],
-     "rewards": [{"table": "boss-bounty"}]}
+     "rewards": [{"table": "boss-bounty"}]},
+    {"key": "moon-ores", "title": "Lunar Osmium", "x": 2, "y": -4, "deps": ["moon"], "optional": true,
+     "desc": ["&7Mekanism Ad Astra Ores&r seeds the planets with Mekanism ores: osmium, uranium, lead and fluorite set in moon, Mars, Venus and Mercury stone.", "Mine osmium on the Moon. A Moon base can feed your Mekanism factory without a trip home."],
+     "tasks": [{"checkmark": true}],
+     "rewards": [{"item": "mekanism:raw_osmium", "count": 16}]}
   ]
 }

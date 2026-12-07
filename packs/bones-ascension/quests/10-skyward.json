@@ -62,6 +62,18 @@
     {"key": "sky-captain", "title": "Sky Captain", "x": 4, "y": -4, "deps": ["portal", "brass-age:airship"], "optional": true,
      "desc": ["Fly your Create airship above the Aether's clouds. An altitude sensor reading empty air means you have reached the very top of the sky."],
      "tasks": [{"advancement": "simulated:can_we_get_much_higher"}],
-     "rewards": [{"table": "major-bounty"}]}
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "moa-armor", "title": "Barded Bird", "x": 2, "y": 4, "deps": ["moa"], "optional": true,
+     "desc": ["A Moa is fast, but it has no armour of its own. &7Aether: Protect Your Moa&r adds six tiers of Moa armour, from leather to gravitite.", "Craft zanite Moa armour and put it on your mount."],
+     "tasks": [{"item": "aether_protect_your_moa:zanite_moa_armor"}],
+     "rewards": [{"item": "aether:zanite_gemstone", "count": 8}]},
+    {"key": "ruins", "title": "Ruins in the Clouds", "x": 0, "y": -2, "deps": ["portal"], "optional": true,
+     "desc": ["Between the dungeons, the islands hide smaller ruins: Valkyrie Ships, a Valkyrie Library, Moa Nests, Sky Lakes and Holy Shrines.", "Find a &7Valkyrie Ship&r and step aboard. Its chests hold zanite gear and, with luck, a Moa egg."],
+     "tasks": [{"structure": "explore_ruins_aether:valkyrie_ship"}],
+     "rewards": [{"table": "boss-bounty"}]},
+    {"key": "reforged", "title": "Reforged in the Sky", "x": 10, "y": -2, "deps": ["valkyrie-queen"], "optional": true,
+     "desc": ["Dungeon gear doesn't have to stay a trophy. &7Aether Treasure Reforging&r adds upgrade templates to the dungeon reward chests.", "Smelt spare Valkyrie gear into a Valkyrum Ingot, then combine it with a Valkyrie Upgrade template at a smithing table to make your armour stronger."],
+     "tasks": [{"item": "aether_treasure_reforging:valkyrum_ingot"}],
+     "rewards": [{"xp": 300}]}
   ]
 }

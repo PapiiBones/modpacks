@@ -441,5 +441,80 @@
 			x: 4.0d
 			y: -4.0d
 		}
+		{
+			dependencies: ["33ECC1433BE50B15"]
+			id: "205631A177A14759"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "2EA022F782DE3818"
+					item: {
+						count: 1
+						id: "aether:zanite_gemstone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "41642A04CE2C5D77"
+					item: {
+						count: 1
+						id: "aether_protect_your_moa:zanite_moa_armor"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["331BEEC212DA2B24"]
+			id: "579CAD8664D2222E"
+			optional: true
+			rewards: [
+				{
+					id: "4E3EEF8609810D8A"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7C76701612EC359A"
+					structure: "explore_ruins_aether:valkyrie_ship"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["73B549D8DB328E29"]
+			id: "08605F9C49D4F36A"
+			optional: true
+			rewards: [
+				{
+					id: "7EFD53497F10692B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "31167AFEC7A82230"
+					item: {
+						count: 1
+						id: "aether_treasure_reforging:valkyrum_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
 	]
 }

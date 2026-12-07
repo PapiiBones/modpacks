@@ -489,5 +489,29 @@
 			x: 8.0d
 			y: -5.0d
 		}
+		{
+			dependencies: ["5959D4D9B926F112"]
+			id: "6D30A56FBB309937"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "1B1F8CA89C264B84"
+					item: {
+						count: 1
+						id: "mekanism:raw_osmium"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "52223CC15ED6CAC5"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: -4.0d
+		}
 	]
 }

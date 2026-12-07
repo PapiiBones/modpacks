@@ -57,6 +57,19 @@
    "caption": "The same storm over a snowy taiga: Particle Rain's slow, drifting snow."
   },
   {
+   "name": "valkyrie-ship",
+   "title": "New in 0.43.0: a Valkyrie Ship in the Aether",
+   "locate": "aether:the_aether@explore_ruins_aether:valkyrie_ship",
+   "commands": [
+    "weather clear",
+    "execute in aether:the_aether run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in aether:the_aether positioned {x} 0 {z} positioned over world_surface run tp @p ~-22 ~12 ~-22 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "Explore Ruins Aether: a Valkyrie Ship moored on a sky island, one of seven new ruins between the Skyward dungeons. Step aboard for the 'Ruins in the Clouds' quest."
+  },
+  {
    "name": "ctov",
    "title": "New in 0.41.0: an overhauled village",
    "locate": "#ctov:village",

@@ -1,12 +1,12 @@
 name = "Ars 'n Spells"
-filename = "ars_n_spells-3.4.3.jar"
+filename = "ars_n_spells-3.4.5.jar"
 side = "both"
 
 [download]
 mode = "metadata:curseforge"
 hash-format = "sha1"
-hash = "540b166576e47c5995e52b1389471846eecf881d"
+hash = "d11957e862798c47b41fb0cee175bf3e4ef57676"
 
 [update.curseforge]
-file-id = 9847936
+file-id = 10096056
 project-id = 1447914

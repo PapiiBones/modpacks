@@ -82,6 +82,10 @@
     {"key": "controller", "title": "Game On", "x": 8, "y": -6, "deps": ["peripherals", "brass-age:logistics"], "optional": true,
      "desc": ["A Tweaked Linked Controller drives Create contraptions with a real gamepad, and its buttons and sticks can be read from Lua.", "Steer a train, a drill rig or a crane from the comfort of a lectern."],
      "tasks": [{"item": "create_tweaked_controllers:tweaked_linked_controller"}],
-     "rewards": [{"item": "create:brass_ingot", "count": 16}]}
+     "rewards": [{"item": "create:brass_ingot", "count": 16}]},
+    {"key": "cccbridge", "title": "Scripted Signage", "x": 10, "y": -2, "deps": ["display"], "optional": true,
+     "desc": ["&7CC:C Bridge&r lets a computer talk to Create. A Source Block sends text from Lua to any Display Link target, and a Target Block reads Create's display sources back into the computer.", "Craft a Source Block and drive a Create display board from a script.", "Bonus: the Animatronic is a puppet you pose from Lua. Your base needs a mascot."],
+     "tasks": [{"item": "cccbridge:source_block"}, {"item": "cccbridge:target_block"}],
+     "rewards": [{"item": "computercraft:disk", "count": 2}]}
   ]
 }

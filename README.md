@@ -6,13 +6,13 @@ Our own Minecraft modpacks, played through Prism Launcher.
 
 | Pack | MC | Loader | Idea |
 |---|---|---|---|
-| [Bones Ascension](packs/bones-ascension/pack.json) | 1.21.1 | NeoForge 21.1.265 | FTB-style tech + magic + exploration with a questbook, 252 mods (plan: [docs](docs/bones-ascension-progression.md), rules: [mission](docs/mission.md)) |
+| [Bones Ascension](packs/bones-ascension/pack.json) | 1.21.1 | NeoForge 21.1.265 | FTB-style tech + magic + exploration with a questbook, 257 mods (plan: [docs](docs/bones-ascension-progression.md), rules: [mission](docs/mission.md)) |
 
 ## Play it in Prism Launcher
 
 1. Download [`packs/bones-ascension/prism/Bones-Ascension.zip`](packs/bones-ascension/prism/Bones-Ascension.zip).
 2. In Prism: **Add Instance > Import**, pick the zip.
-3. Launch. Before every launch Prism runs packwiz-installer, which syncs the mods to the latest `main`. The first launch downloads all 252 mods. The FTB mods come through the CurseForge API, so packwiz-installer may ask you to confirm them.
+3. Launch. Before every launch Prism runs packwiz-installer, which syncs the mods to the latest `main`. The first launch downloads all 257 mods. The FTB mods come through the CurseForge API, so packwiz-installer may ask you to confirm them.
 
 **The pack URL must be public.** packwiz-installer cannot log in to GitHub, and this repo is private, so step 3 gets a 404 until one of these is done:
 - make this repo public, or

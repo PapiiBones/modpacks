@@ -77,6 +77,27 @@
   "requires": {},
   "incompatible": {}
  },
+ "aether-protect-your-moa": {
+  "filename": "aether_protect_your_moa-1.21.1-1.0.0-neoforge.jar",
+  "provides": {
+   "aether_protect_your_moa": "1.0.0",
+   "nitrogen_internals": "1.1.22"
+  },
+  "requires": {
+   "aether": "BOTH"
+  },
+  "incompatible": {}
+ },
+ "aether-treasure-reforging": {
+  "filename": "aether_treasure_reforging-1.21.1-1.0.1-neoforge.jar",
+  "provides": {
+   "aether_treasure_reforging": "1.0.1"
+  },
+  "requires": {
+   "aether": "BOTH"
+  },
+  "incompatible": {}
+ },
  "aileron": {
   "filename": "aileron-1.21.1-neoforge-1.1.4.jar",
   "provides": {
@@ -114,9 +135,9 @@
   "incompatible": {}
  },
  "amendments": {
-  "filename": "amendments-1.21-2.3.4-neoforge.jar",
+  "filename": "amendments-1.21-2.3.5-neoforge.jar",
   "provides": {
-   "amendments": "1.21-2.3.4"
+   "amendments": "1.21-2.3.5"
   },
   "requires": {
    "moonlight": "BOTH"
@@ -227,9 +248,9 @@
   "incompatible": {}
  },
  "ars-n-spells": {
-  "filename": "ars_n_spells-3.4.3.jar",
+  "filename": "ars_n_spells-3.4.5.jar",
   "provides": {
-   "ars_n_spells": "3.4.3"
+   "ars_n_spells": "3.4.5"
   },
   "requires": {
    "ars_nouveau": "BOTH"
@@ -419,6 +440,17 @@
    "computercraft": "1.122.0"
   },
   "requires": {},
+  "incompatible": {}
+ },
+ "cccbridge": {
+  "filename": "cccbridge-mc1.21.1-v1.7.3-neoforge.jar",
+  "provides": {
+   "cccbridge": "1.7.3"
+  },
+  "requires": {
+   "computercraft": "BOTH",
+   "create": "BOTH"
+  },
   "incompatible": {}
  },
  "cerbons-api": {
@@ -959,6 +991,14 @@
   "requires": {},
   "incompatible": {}
  },
+ "explore-ruins-aether": {
+  "filename": "explore_ruins_aether-1.0.0-neoforge-1.21.1.jar",
+  "provides": {
+   "explore_ruins_aether": "1.0.0"
+  },
+  "requires": {},
+  "incompatible": {}
+ },
  "explorers-compass": {
   "filename": "ExplorersCompass-1.21.1-3.4.0-neoforge.jar",
   "provides": {
@@ -1160,9 +1200,9 @@
   "incompatible": {}
  },
  "fusion-connected-textures": {
-  "filename": "fusion-1.3.16-neoforge-mc1.21.1.jar",
+  "filename": "fusion-1.3.17-neoforge-mc1.21.1.jar",
   "provides": {
-   "fusion": "1.3.16"
+   "fusion": "1.3.17"
   },
   "requires": {},
   "incompatible": {}
@@ -1557,6 +1597,16 @@
    "jaopca": "[,5.0.1.2]",
    "laserio": "[,1.9.9]"
   }
+ },
+ "mekanism-ad-astra-ores": {
+  "filename": "mekanism-ad-astra-ores-neoforge-1.21.1-1.1.0.jar",
+  "provides": {
+   "mekanismaaa": "1.1.0"
+  },
+  "requires": {
+   "mekanism": "BOTH"
+  },
+  "incompatible": {}
  },
  "mekanism-additions": {
   "filename": "MekanismAdditions-1.21.1-10.7.19.85.jar",

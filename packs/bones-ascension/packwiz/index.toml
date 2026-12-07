@@ -50,15 +50,15 @@ hash = "d40df7267059bdcc889081566c994bdfcc84f22a36096998d1102a1cbcb1eb27"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/programming.snbt"
-hash = "091f807c6673e87f1a777fd98a31d71e84460baa39ddc1ea809979a4e143af08"
+hash = "91f54dc758ff94e00b5b477a79070dcef94b5df049d242c9199f900113dd2d31"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skyward.snbt"
-hash = "00e5f424ac24b47e11882e06b19e95dddf267cc20474772cc2e1b577bcd86545"
+hash = "158abd96d98a09565be5744ad13f8260ff3dadc0abf0d060ce46a10ab0b61fea"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/space_race.snbt"
-hash = "db32af5c2dbfb230cb403aac76288e376107d771a8b7650f10d4f1c2ae96bb2c"
+hash = "b2f6ca7abce9ff31d8c3fbb4de7a444b6448beb2cf3a6471c18f893dc0b59535"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -66,7 +66,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "3b30da8fdf0c83cd5bcc4d5335bd5634238b2ee30619492090be9e95b718a173"
+hash = "33fe00d6658b1021256bb883f3de77a033b3c39a33431552dcb31365c56bf488"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -151,6 +151,16 @@ hash = "1354e0c290cd901c85cdefa479ca63c873d42422e69757f88d6c0c85e74e5ca3"
 metafile = true
 
 [[files]]
+file = "mods/aether-protect-your-moa.pw.toml"
+hash = "54251b9c7def7d9bac4fce536f6754a0284ae60dbe9e59551ac741980fc701ed"
+metafile = true
+
+[[files]]
+file = "mods/aether-treasure-reforging.pw.toml"
+hash = "939411772b8c8cbf6eb8e90df1e15adc6c094dc3c23310ad402c49f91419e841"
+metafile = true
+
+[[files]]
 file = "mods/aether.pw.toml"
 hash = "3a073dbb528e4dd1162298e3e6195dc21ecbb7d60b1d5614bada72283920ad1a"
 metafile = true
@@ -177,7 +187,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "fc1cb52b4d8c8faa9d5e2e694b48b1afafe6c33375b318e07aa3b866dd55c967"
+hash = "2a4e8898a921e34dd7c7e62c41466de1cf6976f0331cf8f5ace78a6dbd6e6e81"
 metafile = true
 
 [[files]]
@@ -232,7 +242,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-n-spells.pw.toml"
-hash = "5e73e108f23d10276ca19ec6e3f5b8a2cb387782164ece8c62704273bb834829"
+hash = "84e177f5c0006b4650cb3b7e46a5b2e2b25bf739d4f9d8a25ddfca5bfd916665"
 metafile = true
 
 [[files]]
@@ -328,6 +338,11 @@ metafile = true
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "cb6cb7b3f30a6e31d238d745ad99d15dfce1e0ff8f178b556d94fc389220b636"
+metafile = true
+
+[[files]]
+file = "mods/cccbridge.pw.toml"
+hash = "6cff59a23ed82874fa54e06a06e2a3868260628e3b19a814d0ad7c0c36fd6812"
 metafile = true
 
 [[files]]
@@ -601,6 +616,11 @@ hash = "51e5792fad585e49e0954a654a9100fdfd1ef39c469f9df6653c82de2cce68ea"
 metafile = true
 
 [[files]]
+file = "mods/explore-ruins-aether.pw.toml"
+hash = "19a19d4e5d0c2c638dccef4040445500e2f7984162667b64b078b72924d8df3d"
+metafile = true
+
+[[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "78143ab9986aa326465847c2f55a12f53887dc914ed219e28cd8796d4f44c54a"
 metafile = true
@@ -702,7 +722,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "5059c2c4cf01c6abc4ffda0c4f927402145f79f2b42c4f26705e1ba75d22203f"
+hash = "5c3f9da4f47799b237c35f8bea52a7bca51c969f2f9c180715581e52060a37e4"
 metafile = true
 
 [[files]]
@@ -908,6 +928,11 @@ metafile = true
 [[files]]
 file = "mods/mega.pw.toml"
 hash = "86fa557db8ffb440473a53ee0f013a6f72cc0aa0801343f23b7e7a194d773cfc"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-ad-astra-ores.pw.toml"
+hash = "716817bc9cd5248a06265c7b65d8a4eec335c431d117422994b157a34163491b"
 metafile = true
 
 [[files]]
