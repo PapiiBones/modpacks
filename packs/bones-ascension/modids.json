@@ -1124,9 +1124,9 @@
   "incompatible": {}
  },
  "ftb-library": {
-  "filename": "ftb-library-neoforge-2101.1.40.jar",
+  "filename": "ftb-library-neoforge-2101.1.41.jar",
   "provides": {
-   "ftblibrary": "2101.1.40"
+   "ftblibrary": "2101.1.41"
   },
   "requires": {
    "architectury": "BOTH"

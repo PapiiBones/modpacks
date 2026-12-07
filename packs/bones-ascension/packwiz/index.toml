@@ -687,7 +687,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-library.pw.toml"
-hash = "20149a469198acec6018f2795fc4230f462460d3a42ca74ff92f4a7b7b2dda2d"
+hash = "b96cfa77c32e2ff237593b6c5f557557b9a449ab409d64a63bcec7921439325a"
 metafile = true
 
 [[files]]
