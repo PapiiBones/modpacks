@@ -169,6 +169,16 @@ def settle(display, path, tries=3):
     return diffs
 
 
+def alive(srv, timeout=60):
+    """True if the server console still answers a command (its main thread is not hung)."""
+    mark = len(srv.lines)
+    try:
+        srv.send("list")
+    except BrokenPipeError:
+        return False
+    return srv.wait_for(r"players online", timeout, mark) is not None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("pack", nargs="?", default="bones-ascension")
@@ -287,6 +297,13 @@ def main():
                 if s["name"] not in where:
                     continue
                 x, z = where[s["name"]]
+            if loc:
+                # load the target chunk before the teleport: a first entry into a dimension fires advancement
+                # rewards whose loot modifiers (Aether gloves) read block entities at the player, and an unloaded
+                # chunk there hangs the server thread until the watchdog kills it (2026-12-07)
+                dim = loc.split("@")[0] if "@" in loc else "minecraft:overworld"
+                srv.send(f"execute in {dim} run forceload add {x} {z}")
+                time.sleep(20)
             for c in s.get("commands", []) if ok else []:
                 if loc:
                     c = c.replace("{x}", str(x)).replace("{z}", str(z))
@@ -298,6 +315,12 @@ def main():
             if not ok:
                 continue
             time.sleep(s.get("wait", 40))
+            if loc:
+                srv.send(f"execute in {dim} run forceload remove {x} {z}")
+            # a hung server thread leaves the client on a stale frame, then on "Connection Lost"
+            if not alive(srv):
+                print(f"server stopped answering at {s['name']}; tour stopped")
+                break
             if cli.p.poll() is not None or any(f"{PLAYER} lost connection" in l for l in srv.lines[mark:]):
                 print(f"client disconnected or exited at {s['name']}; tour stopped")
                 break
@@ -305,7 +328,7 @@ def main():
             fn = f"{n:02d}-{s['name']}.jpg"
             grab(disp, out / fn)
             # structure stops: chunks may still be arriving, so wait until two grabs agree
-            if loc or s.get("settle"):
+            if s.get("settle", bool(loc)):
                 diffs = settle(disp, out / fn)
                 if len(diffs) > 1:
                     print(f"  {fn} was still drawing (diff {', '.join(f'{d:.3f}' for d in diffs if d is not None)}); kept the settled grab")

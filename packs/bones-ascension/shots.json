@@ -1,5 +1,5 @@
 {
- "_comment": "Screenshot tour for scripts/client_shots.py. Each stop runs its server console commands (@p = the tour player, in spectator), waits, then grabs the screen. 'locate' finds the nearest structure first and fills {x} {z}. Stops with a locate (or settle: true) are regrabbed until two grabs 15 s apart agree, so half-drawn structures are not saved. Put new-this-version stops near the top so a short run still shows them.",
+ "_comment": "Screenshot tour for scripts/client_shots.py. Each stop runs its server console commands (@p = the tour player, in spectator), waits, then grabs the screen. 'locate' finds the nearest structure first and fills {x} {z}. Stops with a locate (unless settle: false, or any stop with settle: true) are regrabbed until two grabs 15 s apart agree, so half-drawn structures are not saved. Put new-this-version stops near the top so a short run still shows them. Located stops get their target chunk force-loaded before the teleport.",
  "shots": [
   {
    "name": "spawn",
@@ -42,7 +42,8 @@
     "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~ ~3 ~ 90 4"
    ],
    "wait": 40,
-   "caption": "Particle Rain turns rain over a desert into a sandstorm: blowing sand instead of raindrops. The nearest desert to spawn."
+   "caption": "Particle Rain turns rain over a desert into a sandstorm: blowing sand instead of raindrops. The nearest desert to spawn.",
+   "settle": false
   },
   {
    "name": "snow",
@@ -54,7 +55,8 @@
     "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~ ~3 ~ 90 4"
    ],
    "wait": 40,
-   "caption": "The same storm over a snowy taiga: Particle Rain's slow, drifting snow."
+   "caption": "The same storm over a snowy taiga: Particle Rain's slow, drifting snow.",
+   "settle": false
   },
   {
    "name": "valkyrie-ship",
