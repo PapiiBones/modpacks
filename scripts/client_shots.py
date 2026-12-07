@@ -224,7 +224,7 @@ def main():
     kv = dict(l.split("=", 1) for l in props.read_text().splitlines() if "=" in l and not l.startswith("#"))
     kv.update({"online-mode": "false", "view-distance": "5", "simulation-distance": "4", "spawn-protection": "0",
                "level-seed": str(pack.get("screenshot_seed", "bones-ascension")), "max-tick-time": "300000",
-               "enforce-secure-profile": "false"})
+               "enforce-secure-profile": "false", "broadcast-console-to-ops": "false"})
     props.write_text("".join(f"{k}={v}\n" for k, v in kv.items()))
     # both JVMs share one box: each JVM uses ~3 GB on top of its heap (seen: 6 GB heap -> 7.6 GB RSS), so keep the heaps at 4 + 4 GB (3 GB ran out generating the End) on a 16 GB box so the kernel doesn't kill one
     (server / "user_jvm_args.txt").write_text("-Xms1G\n-Xmx4G\n-XX:ReservedCodeCacheSize=160m\n")
