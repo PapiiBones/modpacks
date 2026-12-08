@@ -679,5 +679,29 @@
 			x: 14.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["4A6EC07F3B3D9F83"]
+			id: "2F5F45945D8FE8BD"
+			rewards: [
+				{
+					id: "315EF7359ADB701B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "607397A41B6F7927"
+					item: {
+						count: 1
+						id: "appliedcreate:brass_pattern_provider"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
 	]
 }

@@ -235,6 +235,14 @@
     {"key": "bz-essence", "title": "Unstoppable Anger", "x": 10, "y": 10, "deps": ["bz-sanctum"], "optional": true,
      "desc": ["Win the red Sanctum's trial and claim the &cEssence of Raging&r: every kill of a highlighted mob makes you stronger.", "The other five Sanctums hold their own Essences. Collect them all if you're brave."],
      "tasks": [{"advancement": "the_bumblezone:essence/essence_raging"}],
-     "rewards": [{"table": "major-bounty"}]}
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "whale-watching", "title": "Whale Watching", "x": 0, "y": 4, "deps": ["compass"], "optional": true,
+     "desc": ["Look up between Y 180 and 240. &6Sky Whale Ship&r puts giant whales in the overworld sky: a whale carrying a town, a whale ship and a lighthouse whale. Climb aboard one; the chests use vanilla loot."],
+     "tasks": [{"structure": "sky_whale_ship:whale"}],
+     "rewards": [{"xp": 150}]},
+    {"key": "whale-arena", "title": "Arena in the Sky", "x": 0, "y": 6, "deps": ["whale-watching"], "optional": true,
+     "desc": ["The &6arena whale&r carries an evoker and an illusioner. Win the fight and the evoker's Totem of Undying is yours."],
+     "tasks": [{"structure": "sky_whale_ship:whalearena"}],
+     "rewards": [{"table": "boss-bounty"}]}
   ]
 }

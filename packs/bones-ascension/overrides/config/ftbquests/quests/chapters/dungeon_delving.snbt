@@ -1577,5 +1577,47 @@
 			x: 10.0d
 			y: 10.0d
 		}
+		{
+			dependencies: ["2B60B38DB100D7C7"]
+			id: "6EA420014F9DF12B"
+			optional: true
+			rewards: [
+				{
+					id: "69A342198D7B025B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "6B7BC09E6D58C0C9"
+					structure: "sky_whale_ship:whale"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6EA420014F9DF12B"]
+			id: "6893677909CF5CB0"
+			optional: true
+			rewards: [
+				{
+					id: "0FD9C2F679B55B9D"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "785A6C931FB220A1"
+					structure: "sky_whale_ship:whalearena"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
 	]
 }

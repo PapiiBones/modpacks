@@ -5,6 +5,7 @@
   "minecraft:overworld": [
     "cataclysm:ancient_factory", "cataclysm:cursed_pyramid", "cataclysm:frosted_prison", "cataclysm:sunken_city", "cataclysm:acropolis",
     "bosses_of_mass_destruction:lich_tower", "bosses_of_mass_destruction:void_blossom",
+    "sky_whale_ship:whale", "sky_whale_ship:whaleship", "sky_whale_ship:whalelight", "sky_whale_ship:whalearena",
     "mowziesmobs:wrought_chamber", "mowziesmobs:frostmaw_spawn", "mowziesmobs:umvuthana_grove",
     "aquamirae:pirate_ship", "ribbits:ribbit_village",
     "dungeons_arise_seven_seas:victory_frigate", "dungeons_arise_seven_seas:unicorn_galleon",

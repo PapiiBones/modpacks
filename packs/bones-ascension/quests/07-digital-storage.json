@@ -74,6 +74,10 @@
     {"key": "bulk", "title": "One Item, Forever", "x": 14, "y": 2, "deps": ["mega"], "optional": true,
      "desc": ["A Bulk Cell holds a single item type with no limit. Partition it to cobblestone, ores or anything you farm."],
      "tasks": [{"item": "megacells:bulk_item_cell"}],
-     "rewards": [{"item": "megacells:bulk_cell_component"}]}
+     "rewards": [{"item": "megacells:bulk_cell_component"}]},
+    {"key": "applied-create", "title": "Crafters on the Network", "x": 12, "y": -2, "deps": ["autocraft"],
+     "desc": ["&6Applied Create&r lets AE2 drive Create. A &6Brass Pattern Provider&r pushes autocrafting patterns into a Mechanical Crafter grid, the ME Gearbox and Stress P2P tunnels carry rotation through the network, and stress cells store it."],
+     "tasks": [{"item": "appliedcreate:brass_pattern_provider"}],
+     "rewards": [{"xp": 200}]}
   ]
 }

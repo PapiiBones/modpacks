@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.43.0",
+  "version": "0.44.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1879,6 +1879,55 @@
       "category": "world",
       "why": "Osmium, uranium, lead and fluorite ores on Ad Astra planets, so a Moon base can feed Mekanism",
       "chapter": "space-race"
+    },
+    {
+      "slug": "stellarview",
+      "side": "client",
+      "category": "world",
+      "why": "Stellar View: a 3D galaxy night sky with real star colours and meteor showers; the Space Race opener is looking up",
+      "chapter": "space-race"
+    },
+    {
+      "slug": "exposure",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Exposure: film cameras, a lightroom and photo frames; base for Exposure: Space",
+      "chapter": "space-race"
+    },
+    {
+      "slug": "exposure-space",
+      "side": "both",
+      "category": "progression",
+      "why": "Exposure: Space: photograph 455 real cosmic objects through telescopic lenses and study them in a powered Photo Analyzer, a stargazing ladder before the first rocket",
+      "chapter": "space-race"
+    },
+    {
+      "slug": "applied-create",
+      "side": "both",
+      "category": "storage",
+      "why": "Applied Create: AE2 pattern providers that drive Mechanical Crafters, a Stress P2P tunnel, ME Gearbox and stress storage cells",
+      "chapter": "digital-storage"
+    },
+    {
+      "slug": "mekanism-curios",
+      "side": "both",
+      "category": "tech",
+      "why": "Mekanism Curios: Curios slots and keybinds for the Portable QIO Dashboard and Portable Teleporter",
+      "chapter": "mekanism"
+    },
+    {
+      "slug": "sky-whale-ship",
+      "side": "both",
+      "category": "world",
+      "why": "Sky Whale Ship: giant flying whales (a town, a ship, a lighthouse and an arena) at Y 180-240 over the overworld",
+      "chapter": "dungeon-delving"
+    },
+    {
+      "slug": "nyctophobia",
+      "side": "both",
+      "category": "world",
+      "why": "Nyctophobia: seven dark, foggy biomes (Haunted Forest, Marshlands, Burnt Forest...); its surface wither skeletons are removed by the bones-worldgen datapack to keep the Wither gate",
+      "chapter": "getting-started"
     }
   ]
 }

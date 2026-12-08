@@ -849,5 +849,32 @@
 			x: 4.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["44EDA0B3D23C2B21"]
+			id: "264F9AD173742BC6"
+			rewards: [
+				{
+					id: "78BD8AE477FC57DB"
+					item: {
+						count: 1
+						id: "mekanism:portable_teleporter"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3D11C82AC2FA2925"
+					item: {
+						count: 1
+						id: "mekanism:portable_qio_dashboard"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
 	]
 }

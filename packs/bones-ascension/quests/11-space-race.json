@@ -74,6 +74,22 @@
     {"key": "moon-ores", "title": "Lunar Osmium", "x": 2, "y": -4, "deps": ["moon"], "optional": true,
      "desc": ["&7Mekanism Ad Astra Ores&r seeds the planets with Mekanism ores: osmium, uranium, lead and fluorite set in moon, Mars, Venus and Mercury stone.", "Mine osmium on the Moon. A Moon base can feed your Mekanism factory without a trip home."],
      "tasks": [{"checkmark": true}],
-     "rewards": [{"item": "mekanism:raw_osmium", "count": 16}]}
+     "rewards": [{"item": "mekanism:raw_osmium", "count": 16}]},
+    {"key": "stargazer", "title": "Look Up", "x": -4, "y": 0,
+     "desc": ["Before you build a rocket, look at where it's going. &6Stellar View&r draws a 3D galaxy over a clear night sky: the Milky Way, Andromeda, real star colours and meteor showers.", "Craft a camera (&6Exposure&r) and take the sky's picture."],
+     "tasks": [{"item": "exposure:camera"}],
+     "rewards": [{"item": "exposure:color_film", "count": 2}]},
+    {"key": "first-light", "title": "First Light", "x": -4, "y": -2, "deps": ["stargazer"],
+     "desc": ["&6Exposure: Space&r turns the camera into a telescope. Fit a &6Space Filter&r and a telescopic lens, wait for night, and photograph a real cosmic object."],
+     "tasks": [{"advancement": "exposure_space:first_object"}],
+     "rewards": [{"xp": 100}]},
+    {"key": "photo-analyzer", "title": "The Photo Analyzer", "x": -2, "y": -2, "deps": ["first-light"],
+     "desc": ["The &6Photo Analyzer&r studies your prints and logs each object in the catalog. It runs on FE, so hook it to your Power Grid."],
+     "tasks": [{"item": "exposure_space:analyzer"}],
+     "rewards": [{"xp": 150}]},
+    {"key": "half-catalog", "title": "Half the Sky", "x": -2, "y": -4, "deps": ["photo-analyzer"], "optional": true,
+     "desc": ["455 objects are out there. Catalog half of them. Aurora storms, meteor showers and deep-sky nights (the &6Night Analyzer&r forecasts them) show the rare ones."],
+     "tasks": [{"advancement": "exposure_space:halfway_catalog"}],
+     "rewards": [{"table": "major-bounty"}]}
   ]
 }

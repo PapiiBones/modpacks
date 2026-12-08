@@ -513,5 +513,100 @@
 			x: 2.0d
 			y: -4.0d
 		}
+		{
+			dependencies: [ ]
+			id: "6E9C7DBA78AE6F06"
+			rewards: [
+				{
+					count: 2
+					id: "399D63E4FA655F8C"
+					item: {
+						count: 1
+						id: "exposure:color_film"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1C6EE4C9C509360E"
+					item: {
+						count: 1
+						id: "exposure:camera"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6E9C7DBA78AE6F06"]
+			id: "2BA05E9AD2260538"
+			rewards: [
+				{
+					id: "2AEEFA3BA1C1D037"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "exposure_space:first_object"
+					criterion: ""
+					id: "29EEB4901B79BA59"
+					type: "advancement"
+				}
+			]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2BA05E9AD2260538"]
+			id: "13D2E691E33C17E4"
+			rewards: [
+				{
+					id: "4394D84ECE85B271"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "0F1C49B65305B501"
+					item: {
+						count: 1
+						id: "exposure_space:analyzer"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["13D2E691E33C17E4"]
+			id: "2396BB6407FE78E3"
+			optional: true
+			rewards: [
+				{
+					id: "317065CB5438D7EE"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "exposure_space:halfway_catalog"
+					criterion: ""
+					id: "6AC3AFE64C63AFFF"
+					type: "advancement"
+				}
+			]
+			x: -2.0d
+			y: -4.0d
+		}
 	]
 }

@@ -26,11 +26,11 @@ hash = "ee088202ef0c9833b4d095cbb338183b421c4688425927f14a5a0fe93f29ff19"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/digital_storage.snbt"
-hash = "2796d4ee0e85dedecb98f222a9523d664efd5ec7aae1476a435877dd7a58b86b"
+hash = "db21023d1a4a9d857c7231202dd0236b9108dd7b8d3477f652dcc0ebb97803cf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "7596158082f25eec245f01ce1c042b816b0b62b8fb35a208e896349a6f893aa4"
+hash = "36c50e80dca15f30c310361e581b224d2f699ddcf0249c24f1be2cd660a60fb9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -46,7 +46,7 @@ hash = "74b640ecd5c24679d86e55388a4e4c4858f083596ebcd84654843a068504560b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "d40df7267059bdcc889081566c994bdfcc84f22a36096998d1102a1cbcb1eb27"
+hash = "2182e7c0e5748224cc1131afd40f6366fcbe0f5037898582b4633d74b4201623"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/programming.snbt"
@@ -58,7 +58,7 @@ hash = "158abd96d98a09565be5744ad13f8260ff3dadc0abf0d060ce46a10ab0b61fea"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/space_race.snbt"
-hash = "b2f6ca7abce9ff31d8c3fbb4de7a444b6448beb2cf3a6471c18f893dc0b59535"
+hash = "506bf8facd38f946c17e3cd6c9084fee761e246d167619a0118cedb67ab11ff1"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -66,7 +66,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "33fe00d6658b1021256bb883f3de77a033b3c39a33431552dcb31365c56bf488"
+hash = "05e05d20c543c96b5f60262130c66b698e867861a9908f62d0876a87f3f572d6"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -79,6 +79,10 @@ hash = "6586164b9061a0b6572d7e0a356f682ae6a4be3bae452cab4ee3958708956e76"
 [[files]]
 file = "config/ftbultimine-server.snbt"
 hash = "654f2e6ced26c731414407dfe1e664162f444b764761d943b8a4b5857404707b"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bones/neoforge/biome_modifier/nyctophobia_no_wither_skeletons.json"
+hash = "6c82411e04d635e0e65b648d06174d1df0935047368bd36483a78d2b93f3925f"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bosses_of_mass_destruction/worldgen/structure_set/lich_tower.json"
@@ -193,6 +197,11 @@ metafile = true
 [[files]]
 file = "mods/appleskin.pw.toml"
 hash = "340f4253f72b0356d4f9eebb9960ba420ebd0e1ddf3ffb11169c52530dc4cdb7"
+metafile = true
+
+[[files]]
+file = "mods/applied-create.pw.toml"
+hash = "851dbbacec7d64154a16b02ac3035a0ac3fa84b756c32f9aa78577bea210c5f3"
 metafile = true
 
 [[files]]
@@ -631,6 +640,16 @@ hash = "f756a4f1ca1b96ad5d50b48c00e3eced384274db3b5e111d27251ec7a6201f5f"
 metafile = true
 
 [[files]]
+file = "mods/exposure-space.pw.toml"
+hash = "5090218788b04cb81b493732f5b4c90621a92510d4675adbef966556d0936411"
+metafile = true
+
+[[files]]
+file = "mods/exposure.pw.toml"
+hash = "fe0311996b02a3eb5744adedcff9c3513bdf9b90927430dc8537c09bfdf6a513"
+metafile = true
+
+[[files]]
 file = "mods/extended-ae.pw.toml"
 hash = "ee1b234e389d4decb5a1ae568c55b047bb85d9882e81dce902cf6159f9143fed"
 metafile = true
@@ -662,7 +681,7 @@ metafile = true
 
 [[files]]
 file = "mods/fragmentum.pw.toml"
-hash = "fd22c4340cb3b3bda94855284a1b3e9f66588f100cfda7a8f37be50119f4fb2c"
+hash = "d5fc88a5c763c8766bf2a90da613c498362e6c59eadcc6774c8fefeeadaf5436"
 metafile = true
 
 [[files]]
@@ -677,7 +696,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-chunks.pw.toml"
-hash = "2619146b0c07abf0aa7d9171efed3cd7797d4ffa092a06c4383ed697044afeeb"
+hash = "16e25cda40da0971a4d57e3e059bcb4b9d163a69f5fcca236244f04e6d87246e"
 metafile = true
 
 [[files]]
@@ -692,7 +711,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-quests.pw.toml"
-hash = "4bb70012ce038912268dc2196d668c06007ea35f6629642efa5c8c3445a2ee26"
+hash = "94671e115407926febce37a6cee302e9a258f3bf7c00d87f6c6924155f11ec32"
 metafile = true
 
 [[files]]
@@ -707,12 +726,12 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-ultimine.pw.toml"
-hash = "82ad2f33b4e6ce9efd703dd42af6a83c4ff75f6ffdb9f0e56a913143eae5f858"
+hash = "4230b3f97de30a43baa884e2f78316d095997b28f27269eea36618a74a0bac75"
 metafile = true
 
 [[files]]
 file = "mods/ftb-xmod-compat.pw.toml"
-hash = "e9f5c3a544ee8b231a03067aeea2fa9e4c3c428cb436708bc73796cb29724833"
+hash = "f75d3345b0ab1d02a5ad32c75226d1fc341d5e4ed58b581f66eaff597c586b20"
 metafile = true
 
 [[files]]
@@ -941,6 +960,11 @@ hash = "298328fee4c612b3c6c6fbdd5f42d441d1403d2fb933bfd149d2d51b76e4ef25"
 metafile = true
 
 [[files]]
+file = "mods/mekanism-curios.pw.toml"
+hash = "3debf6fceed2d0b15bceaef7cef9f4223e28f8cc66345620cf57109770b7525b"
+metafile = true
+
+[[files]]
 file = "mods/mekanism-generators.pw.toml"
 hash = "889a492e508c024307f572d1d8087e8e7ceb22765a7e9c46d2d0f8905d01f234"
 metafile = true
@@ -992,7 +1016,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "d9896f8ab83c55636164982e681ff2f118d9d1e88d147dfeb6d8c8c1d19791f2"
+hash = "cd9d8f483a49d81ef736923ca21b30f5e6e29a8d0dbcc850e9eb7b925a21aaa2"
 metafile = true
 
 [[files]]
@@ -1036,8 +1060,13 @@ hash = "8d1bba0e2a8db702746612b20e72d0fac9fcf35c587d669f39bb9145e11ccb91"
 metafile = true
 
 [[files]]
+file = "mods/nyctophobia.pw.toml"
+hash = "d0c50ff7a4ff386417b6eff413a927a064aa8b45803da36c08055be50002d8ef"
+metafile = true
+
+[[files]]
 file = "mods/occultism.pw.toml"
-hash = "fc06a74c81d16b3ebc5a047507b2f2de02cf9fbe00b7c994c7e69eb3387668aa"
+hash = "83fb73a957050208b68c777e4196ce4be6701ad41f6a96f51fe3cc358d7fd45e"
 metafile = true
 
 [[files]]
@@ -1176,6 +1205,11 @@ hash = "e71f53ec4bb180ae0fd9f890f68d18791832be876b04f16c2b47380c185aae06"
 metafile = true
 
 [[files]]
+file = "mods/sky-whale-ship.pw.toml"
+hash = "e39ef2e593fe7a762954d5abbdf6b19f4302cf6b046a291819024a8c130cba9d"
+metafile = true
+
+[[files]]
 file = "mods/sliceanddice.pw.toml"
 hash = "44a30f4b733b5875dc6ddb6c3ab0c1cb788287555732bd50e9f51e4d949fb504"
 metafile = true
@@ -1233,6 +1267,11 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "79cd57ccfda56544daae2d18125b795c4f84f0d81a818d2f3df2a5fd44623d33"
+metafile = true
+
+[[files]]
+file = "mods/stellarview.pw.toml"
+hash = "8ce2d43474a8a74a4a0c204dba37e68260ce469ea151172cc18c91d7329d0993"
 metafile = true
 
 [[files]]

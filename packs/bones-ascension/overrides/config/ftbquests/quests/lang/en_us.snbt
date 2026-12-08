@@ -83,6 +83,8 @@
 	quest.1297F92233CB6BA5.title: "Heart of the Deep"
 	quest.13B3DFAC31233332.quest_desc: ["Open a Lootr chest in any structure."]
 	quest.13B3DFAC31233332.title: "Finders Keepers"
+	quest.13D2E691E33C17E4.quest_desc: ["The &6Photo Analyzer&r studies your prints and logs each object in the catalog. It runs on FE, so hook it to your Power Grid."]
+	quest.13D2E691E33C17E4.title: "The Photo Analyzer"
 	quest.13E00C2EEA5C623F.quest_desc: ["Applied Mekanistics stores gases, slurries and infuse types in your ME network, so the ore line can autocraft."]
 	quest.13E00C2EEA5C623F.title: "Chemicals in AE2"
 	quest.14512FA042260696.quest_desc: ["A Wireless Access Point plus the Universal Terminal gives you the network anywhere in range.", "The universal terminal combines crafting, pattern and requester terminals in one item."]
@@ -151,6 +153,8 @@
 	quest.224C93D92F146C5F.title: "Industrial Turbine"
 	quest.232E4C603A20F70B.quest_desc: ["Iron's Spells 'n Spellbooks: scrolls from dungeon loot can be inscribed into a spell book here.", "Arcane Essence comes from disenchanting and from wizard loot."]
 	quest.232E4C603A20F70B.title: "Scribe's Desk"
+	quest.2396BB6407FE78E3.quest_desc: ["455 objects are out there. Catalog half of them. Aurora storms, meteor showers and deep-sky nights (the &6Night Analyzer&r forecasts them) show the rare ones."]
+	quest.2396BB6407FE78E3.title: "Half the Sky"
 	quest.246959CB5E77DBE9.quest_desc: ["Create Aeronautics turns any glued Create build into a physics contraption that can move and fly.", "Get a Physics Assembler, the heart of every flying build, then place and power a Propeller to feel the thrust."]
 	quest.246959CB5E77DBE9.title: "Up, Up and Away"
 	quest.246C20E9E59596D3.quest_desc: ["The Chemical Injection Chamber uses hydrogen chloride to make four shards per ore.", "Shards go into the Purification Chamber and follow the 3x line."]
@@ -167,6 +171,8 @@
 	quest.263675F44BCCC4BB.title: "Age of Steel"
 	quest.2645E5B4C43D5D66.quest_desc: ["FramedBlocks copy the look of any block you right-click into them: slopes, panels, doors and more.", "Use them where a roof or wall needs an odd angle."]
 	quest.2645E5B4C43D5D66.title: "Shape Anything"
+	quest.264F9AD173742BC6.quest_desc: ["Build a &6Portable QIO Dashboard&r. With &6Mekanism Curios&r it gets its own Curios slot and a key to open your QIO grid anywhere, and the Portable Teleporter gets a slot and a quick-teleport key too."]
+	quest.264F9AD173742BC6.title: "Pocket Network"
 	quest.270A3DFD2E1AC7A2.quest_desc: ["The Moon hides &7dungeons&r below its craters, guarded by Lunarians gone wrong. Find one and step inside."]
 	quest.270A3DFD2E1AC7A2.title: "Under the Regolith"
 	quest.27201B043B858CBB.quest_desc: ["&7CC:C Bridge&r lets a computer talk to Create. A Source Block sends text from Lua to any Display Link target, and a Target Block reads Create's display sources back into the computer.", "Craft a Source Block and drive a Create display board from a script.", "Bonus: the Animatronic is a puppet you pose from Lua. Your base needs a mascot."]
@@ -191,6 +197,8 @@
 	quest.2A623993B284E687.title: "Porch Life"
 	quest.2B60B38DB100D7C7.quest_desc: ["Terralith adds nearly 100 biomes. Nature's Compass finds any of them; pair it with the Explorer's Compass for structures."]
 	quest.2B60B38DB100D7C7.title: "Biome Hunter"
+	quest.2BA05E9AD2260538.quest_desc: ["&6Exposure: Space&r turns the camera into a telescope. Fit a &6Space Filter&r and a telescopic lens, wait for night, and photograph a real cosmic object."]
+	quest.2BA05E9AD2260538.title: "First Light"
 	quest.2BC9D0C3982549B9.quest_desc: ["Eternal Starlight: build its portal and step into a world of permanent night, meteor showers and new biomes."]
 	quest.2BC9D0C3982549B9.title: "Under Strange Stars"
 	quest.2BD9B64699FB6275.quest_desc: ["Climb the Lich Tower and break the Twilight Lich's shields. It drops a scepter and unlocks the swamp and snowy forest.", "Not the same Lich as the one from Bosses of Mass Destruction."]
@@ -207,6 +215,8 @@
 	quest.2E4134A530E1CB07.title: "Matter from Nothing"
 	quest.2F0107E2902D04D0.quest_desc: ["Deep Aether's stratus armor is the top tier of sky gear. Craft a full set from stratus ingots."]
 	quest.2F0107E2902D04D0.title: "Cover Me in Sunshine"
+	quest.2F5F45945D8FE8BD.quest_desc: ["&6Applied Create&r lets AE2 drive Create. A &6Brass Pattern Provider&r pushes autocrafting patterns into a Mechanical Crafter grid, the ME Gearbox and Stress P2P tunnels carry rotation through the network, and stress cells store it."]
+	quest.2F5F45945D8FE8BD.title: "Crafters on the Network"
 	quest.2F906CAAD04BB56C.quest_desc: ["An obsidian monolith waits on an End island. It walls you in and teleports you, so pack ender pearls and slow falling."]
 	quest.2F906CAAD04BB56C.title: "The Obsidilith"
 	quest.2F924AB1960B693D.quest_desc: ["Arcane Core on the floor, Apparatus on top, Arcane Pedestals around it. Most Ars gear is made here."]
@@ -463,6 +473,8 @@
 	quest.6878CB3388365818.title: "Gate to Mekanism"
 	quest.688F4C081C4EECCD.quest_desc: ["Taverns from Dungeons and Taverns sit along roads and in villages. The barkeep trades maps and the notice board hands out a quest.", "A good first stop before you go after real dungeons."]
 	quest.688F4C081C4EECCD.title: "Last Orders"
+	quest.6893677909CF5CB0.quest_desc: ["The &6arena whale&r carries an evoker and an illusioner. Win the fight and the evoker's Totem of Undying is yours."]
+	quest.6893677909CF5CB0.title: "Arena in the Sky"
 	quest.68B8825895AAB96B.quest_desc: ["Build a 2x2 pool of water ringed with flowers and grass, then throw a diamond in. Lightning opens the portal.", "The Twilight Forest is a ladder: each boss unlocks the next biome. The magic map shows where the bosses live."]
 	quest.68B8825895AAB96B.title: "Into the Twilight"
 	quest.68FD4FB3ED767561.quest_desc: ["Every Mekanism machine starts as a steel casing: steel ingots, osmium and glass.", "Infuse redstone into iron for Infused Alloy, and into osmium for basic control circuits."]
@@ -509,6 +521,10 @@
 	quest.6E765D7E33CB4483.title: "Let the Light In"
 	quest.6E86874C19C83224.quest_desc: ["The Arcane Anvil combines scrolls into your Iron's spellbook and applies upgrade orbs to armour."]
 	quest.6E86874C19C83224.title: "Arcane Anvil"
+	quest.6E9C7DBA78AE6F06.quest_desc: ["Before you build a rocket, look at where it's going. &6Stellar View&r draws a 3D galaxy over a clear night sky: the Milky Way, Andromeda, real star colours and meteor showers.", "Craft a camera (&6Exposure&r) and take the sky's picture."]
+	quest.6E9C7DBA78AE6F06.title: "Look Up"
+	quest.6EA420014F9DF12B.quest_desc: ["Look up between Y 180 and 240. &6Sky Whale Ship&r puts giant whales in the overworld sky: a whale carrying a town, a whale ship and a lighthouse whale. Climb aboard one; the chests use vanilla loot."]
+	quest.6EA420014F9DF12B.title: "Whale Watching"
 	quest.6EB23A777A9C78DE.quest_desc: ["Track, station, controls and a casing to glue it all to. Steam 'n' Rails adds more track types and conductors."]
 	quest.6EB23A777A9C78DE.title: "All Aboard"
 	quest.6ECC58FCBA436763.quest_desc: ["Every dungeon, mineshaft, temple and fortress is rebuilt by YUNG's, Structory and When Dungeons Arise.", "", "Chests are &eLootr&r chests: every player gets their own loot, so nobody on the team has to race for it."]

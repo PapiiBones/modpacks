@@ -22,6 +22,45 @@
    "caption": "The same spot from 45 blocks up."
   },
   {
+   "name": "night-sky",
+   "title": "New in 0.44.0: the galaxy at night",
+   "commands": [
+    "time set 18000",
+    "weather clear",
+    "execute at @p positioned over world_surface run tp @p ~ ~2 ~ 135 -35"
+   ],
+   "wait": 40,
+   "caption": "Stellar View replaces the night sky with a 3D galaxy: the Milky Way band, real star colours and distant galaxies. Exposure: Space players photograph these objects through a telescopic lens.",
+   "settle": true
+  },
+  {
+   "name": "sky-whale",
+   "title": "New in 0.44.0: a whale in the sky",
+   "locate": "sky_whale_ship:whale",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 260 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 235 {z} run tp @p ~-45 ~ ~-45 facing {x} 205 {z}"
+   ],
+   "wait": 45,
+   "caption": "Sky Whale Ship: a giant whale carrying a town, floating at Y 180-240 over the overworld. The Dungeon Delving quest 'Whale Watching' sends players aboard."
+  },
+  {
+   "name": "haunted-forest",
+   "title": "New in 0.44.0: a Nyctophobia haunted forest",
+   "locate": "biome:nyctophobia:haunted_forest",
+   "commands": [
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~ ~3 ~ 90 4"
+   ],
+   "wait": 40,
+   "caption": "Nyctophobia's Haunted Forest: dark trees and its own fog that fades in at the biome edge. The pack's bones-worldgen datapack removes the wither skeletons two of its biomes spawned, so Wither skulls still come from the Nether.",
+   "settle": false
+  },
+  {
    "name": "rain",
    "title": "New in 0.42.0: weather you can see",
    "commands": [

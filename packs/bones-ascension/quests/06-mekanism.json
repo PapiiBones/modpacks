@@ -94,6 +94,10 @@
     {"key": "turrets", "title": "Perimeter Defense", "x": 4, "y": 2, "deps": ["cables"], "optional": true,
      "desc": ["Mekanism Turrets fire lasers powered from your grid. Set them to hit hostile mobs only and your base stays safe through any night or raid.", "An Electric Fence is a cheaper way to keep mobs off your farms."],
      "tasks": [{"item": "mekanism_turrets:basic_laser_turret"}],
-     "rewards": [{"item": "mekanism:basic_energy_cube", "count": 1}, {"xp": 300}]}
+     "rewards": [{"item": "mekanism:basic_energy_cube", "count": 1}, {"xp": 300}]},
+    {"key": "pocket-qio", "title": "Pocket Network", "x": 12, "y": -2, "deps": ["teleporter"],
+     "desc": ["Build a &6Portable QIO Dashboard&r. With &6Mekanism Curios&r it gets its own Curios slot and a key to open your QIO grid anywhere, and the Portable Teleporter gets a slot and a quick-teleport key too."],
+     "tasks": [{"item": "mekanism:portable_qio_dashboard"}],
+     "rewards": [{"item": "mekanism:portable_teleporter"}]}
   ]
 }
