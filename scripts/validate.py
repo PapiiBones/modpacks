@@ -86,12 +86,43 @@ def check_format(pack_dir):
             errs.append(f"{name}: not in house format (json.dumps indent={indent}, ensure_ascii=False, trailing newline)")
     return errs
 
+# NeoForge 21.1 biome modifier codecs: a wrong field name crashes world load ("No key ... in MapLike").
+BIOME_MODIFIER_KEYS = {
+    "neoforge:none": set(),
+    "neoforge:add_features": {"biomes", "features", "step"},
+    "neoforge:remove_features": {"biomes", "features", "steps"},
+    "neoforge:add_spawns": {"biomes", "spawners"},
+    "neoforge:remove_spawns": {"biomes", "entity_types"},
+    "neoforge:add_spawn_costs": {"biomes", "entity_types", "spawn_cost"},
+    "neoforge:remove_spawn_costs": {"biomes", "entity_types"},
+    "neoforge:add_carvers": {"biomes", "carvers", "step"},
+    "neoforge:remove_carvers": {"biomes", "carvers", "steps"},
+}
+BIOME_MODIFIER_OPTIONAL = {"steps"}
+
+
+def check_biome_modifiers(pack_dir):
+    errs = []
+    for f in sorted((pack_dir / "overrides").glob("**/data/*/neoforge/biome_modifier/*.json")):
+        d = json.loads(f.read_text())
+        want = BIOME_MODIFIER_KEYS.get(d.get("type"))
+        if want is None:
+            continue  # a mod's own modifier type; can't check it here
+        got = set(d) - {"type"}
+        rel = f.relative_to(pack_dir)
+        if got - want:
+            errs.append(f"{rel}: unknown field(s) {sorted(got - want)} for {d['type']} (expects {sorted(want)})")
+        if want - BIOME_MODIFIER_OPTIONAL - got:
+            errs.append(f"{rel}: missing field(s) {sorted(want - BIOME_MODIFIER_OPTIONAL - got)} for {d['type']}")
+    return errs
+
 bad = 0
 for p in sorted(pathlib.Path("packs").glob("*/pack.json")):
     pack, errs = check(p)
     errs += check_locate(p.parent)
     errs += check_layout(p.parent)
     errs += check_format(p.parent)
+    errs += check_biome_modifiers(p.parent)
     status = "FAIL" if errs else "ok"
     print(f"{status}  {p.parent.name}  ({pack.get('minecraft')}, {pack.get('loader')}, {len(pack.get('mods', []))} mods)")
     for e in errs:
