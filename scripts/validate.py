@@ -70,11 +70,28 @@ def check_locate(pack_dir):
     print(f"      locate.json: {n} structures in {sum(1 for k in json.loads(loc.read_text()) if not k.startswith('_'))} dimensions")
     return errs
 
+# Files rewritten by scripts keep a fixed indent; a reformat (e.g. json.dumps with the default
+# indent) rewrites every line and buries the real change in the diff.
+HOUSE_INDENT = {"pack.json": 2, "shots.json": 1}
+
+
+def check_format(pack_dir):
+    errs = []
+    for name, indent in HOUSE_INDENT.items():
+        f = pack_dir / name
+        if not f.exists():
+            continue
+        text = f.read_text()
+        if json.dumps(json.loads(text), indent=indent, ensure_ascii=False) + "\n" != text:
+            errs.append(f"{name}: not in house format (json.dumps indent={indent}, ensure_ascii=False, trailing newline)")
+    return errs
+
 bad = 0
 for p in sorted(pathlib.Path("packs").glob("*/pack.json")):
     pack, errs = check(p)
     errs += check_locate(p.parent)
     errs += check_layout(p.parent)
+    errs += check_format(p.parent)
     status = "FAIL" if errs else "ok"
     print(f"{status}  {p.parent.name}  ({pack.get('minecraft')}, {pack.get('loader')}, {len(pack.get('mods', []))} mods)")
     for e in errs:
