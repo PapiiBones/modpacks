@@ -44,21 +44,6 @@
    "settle": true
   },
   {
-   "name": "sky-village",
-   "title": "New in 0.45.0: a Create village in the clouds",
-   "locate": "create_sky_village:skyvillage",
-   "commands": [
-    "time set 1500",
-    "weather clear",
-    "execute in minecraft:overworld run tp @p {x} 260 {z}",
-    "sleep 30",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~12 ~-30 facing ~ ~-4 ~"
-   ],
-   "wait": 45,
-   "caption": "Create: Sky Village floats brass-and-propeller towns at Y 150-250 over the overworld. The Skyward quest 'Village in the Clouds' sends players here.",
-   "settle": true
-  },
-  {
    "name": "floating-islands",
    "title": "New in 0.45.0: islands adrift",
    "locate": "floating_islands:steampunk_island",
@@ -67,11 +52,10 @@
     "weather clear",
     "execute in minecraft:overworld run tp @p {x} 260 {z}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~12 ~-30 facing ~ ~-4 ~"
+    "execute in minecraft:overworld positioned {x} 190 {z} run tp @p ~-55 ~15 ~-55 facing {x} 175 {z}"
    ],
    "wait": 45,
-   "caption": "Ember's Floating Islands: the Steampunk Island, one of 17 islands (cherry shrines, witch huts, pillager camps) hanging over the overworld.",
-   "settle": true
+   "caption": "Ember's Floating Islands: the Steampunk Island (centre, with its crane) and a flower island below, two of 17 islands hanging over the overworld."
   },
   {
    "name": "sky-whale",
