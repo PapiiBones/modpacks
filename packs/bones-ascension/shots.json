@@ -44,6 +44,36 @@
    "settle": true
   },
   {
+   "name": "sky-village",
+   "title": "New in 0.45.0: a Create village in the clouds",
+   "locate": "create_sky_village:skyvillage",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 260 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~12 ~-30 facing ~ ~-4 ~"
+   ],
+   "wait": 45,
+   "caption": "Create: Sky Village floats brass-and-propeller towns at Y 150-250 over the overworld. The Skyward quest 'Village in the Clouds' sends players here.",
+   "settle": true
+  },
+  {
+   "name": "floating-islands",
+   "title": "New in 0.45.0: islands adrift",
+   "locate": "floating_islands:steampunk_island",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 260 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~12 ~-30 facing ~ ~-4 ~"
+   ],
+   "wait": 45,
+   "caption": "Ember's Floating Islands: the Steampunk Island, one of 17 islands (cherry shrines, witch huts, pillager camps) hanging over the overworld.",
+   "settle": true
+  },
+  {
    "name": "sky-whale",
    "title": "New in 0.44.0: a whale in the sky",
    "locate": "sky_whale_ship:whale",
@@ -385,6 +415,18 @@
    ],
    "wait": 45,
    "caption": "A Lunarian village on the Moon, the first stop of the Space Race."
+  },
+  {
+   "name": "aerial-hell",
+   "title": "New in 0.45.0: Aerial Hell",
+   "locate": "aerialhell:aerial_hell@aerialhell:lunatic_temple",
+   "commands": [
+    "execute in aerialhell:aerial_hell run tp @p {x} 220 {z}",
+    "sleep 30",
+    "execute in aerialhell:aerial_hell positioned {x} 160 {z} run tp @p ~-50 ~25 ~-50 facing {x} 160 {z}"
+   ],
+   "wait": 45,
+   "caption": "Aerial Hell, the sky above the Aether: the Lunatic Temple, home of the Lunar Priest, the first of its four bosses. Reached through a Stellar Portal; Skyward's late ladder."
   },
   {
    "name": "questbook",

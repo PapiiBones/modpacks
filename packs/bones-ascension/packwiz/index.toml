@@ -50,15 +50,15 @@ hash = "2182e7c0e5748224cc1131afd40f6366fcbe0f5037898582b4633d74b4201623"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/programming.snbt"
-hash = "91f54dc758ff94e00b5b477a79070dcef94b5df049d242c9199f900113dd2d31"
+hash = "22163a961a45f1637010c761bd373a0bbbc3d643962e7672704626a4916cc518"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skyward.snbt"
-hash = "158abd96d98a09565be5744ad13f8260ff3dadc0abf0d060ce46a10ab0b61fea"
+hash = "ca3438caf40a4f8f1e087aaa8abbe6d00c33131d627e596f1acd513a586ad148"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/space_race.snbt"
-hash = "506bf8facd38f946c17e3cd6c9084fee761e246d167619a0118cedb67ab11ff1"
+hash = "d4d007d9f49ddb9c641b36f493e73c7d38f8f174e494214eff619b20fc7d5bad"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -66,7 +66,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "05e05d20c543c96b5f60262130c66b698e867861a9908f62d0876a87f3f572d6"
+hash = "07f8ed5a4dc5705026d98f5b6fbcd6a88691950a3cf58c9bc1051ecaaca051e9"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -152,6 +152,11 @@ metafile = true
 [[files]]
 file = "mods/ae2.pw.toml"
 hash = "1354e0c290cd901c85cdefa479ca63c873d42422e69757f88d6c0c85e74e5ca3"
+metafile = true
+
+[[files]]
+file = "mods/aerial-hell.pw.toml"
+hash = "d74bc6ec25a9304d2ba341d3bf7138083cd49c284166f590333d5e04bb6960b1"
 metafile = true
 
 [[files]]
@@ -251,7 +256,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-n-spells.pw.toml"
-hash = "84e177f5c0006b4650cb3b7e46a5b2e2b25bf739d4f9d8a25ddfca5bfd916665"
+hash = "2db15d866a1aec0d92851b995dafe4bec7f431f7adbb683e58bdf976b38e6a00"
 metafile = true
 
 [[files]]
@@ -317,6 +322,11 @@ metafile = true
 [[files]]
 file = "mods/better-combat.pw.toml"
 hash = "d6b8809bbe8e0b61c6d0eb7159245b3ff152c9f1a5bb898da8231beba32d7adb"
+metafile = true
+
+[[files]]
+file = "mods/boss-checklist.pw.toml"
+hash = "4295c4b5dafe06f37ff50a35f9c48a5568e1bc9101d31216d328897b46343c22"
 metafile = true
 
 [[files]]
@@ -510,6 +520,21 @@ hash = "09e75459ce7da81a6b735d18fa1f2ca1e72893ec8e54338a94b366c0f3ed8115"
 metafile = true
 
 [[files]]
+file = "mods/create-rockets.pw.toml"
+hash = "fbb1a501752a2dc105b2201779666ac1018fa9384528d842959f573138a3eb59"
+metafile = true
+
+[[files]]
+file = "mods/create-schematic-compute.pw.toml"
+hash = "e376e9b8d7c444473673890de184138842d418582ba43dd5844a8d42ecddeaaf"
+metafile = true
+
+[[files]]
+file = "mods/create-sky-village.pw.toml"
+hash = "04ea5636dfa5cdc82a035cf5a336ac1e8798ec8e4f930ba4224e3ca0ab151854"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails-1.21.1.pw.toml"
 hash = "6b2ebe31763f35ff6bc108e686d85b148a0bb50fea3835f2cf7ba5bdc89577cf"
 metafile = true
@@ -587,6 +612,11 @@ metafile = true
 [[files]]
 file = "mods/easy-villagers.pw.toml"
 hash = "43750b208767a6eb12549026f2a00b834a7a4f262da5d606788d5acaa971b442"
+metafile = true
+
+[[files]]
+file = "mods/embers-floating-islands.pw.toml"
+hash = "6536bcc4344dd0be463895507367da8132ea0678dbc0ce55a5cad0b3195aeb63"
 metafile = true
 
 [[files]]
@@ -1011,7 +1041,7 @@ metafile = true
 
 [[files]]
 file = "mods/modonomicon.pw.toml"
-hash = "9b85be05c619928def05ab352fc164dce934fa5078052ce98aab8604635d61e1"
+hash = "3f0cc27229e649730a2536178dcadbc802aeaf0c697722601ed4548e1eb238f6"
 metafile = true
 
 [[files]]
@@ -1236,12 +1266,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "028554619ecbbdcbd64f1f49156fbb06508e62619e36a729985a07a457017647"
+hash = "f3578493e82f5711bf21d4547d1ed6ff179d8fbfccdeaf032ef1b570fee61412"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "46f10bd98fd9883f7bf8ed7e1787083309543d7bcf828dbe73ed438a02b8a89e"
+hash = "4002b1061b0ad0c150f564a3ced48ffff58135de183a9ae571ad42aa05493375"
 metafile = true
 
 [[files]]
@@ -1256,7 +1286,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "f2d99dc6839f2ec16f2131aa090b1f7fa3f31e69602e24df0f13d8128a5bba0b"
+hash = "46ee6fa52d83865e16bc8a39f65e5466fcdaa39226962c36df39617d2fcfd0e0"
 metafile = true
 
 [[files]]
@@ -1296,7 +1326,7 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "2a0278f336e9810f2daccdb1c1e59d04501a177521a95a9dc47c49e1b75ec9c6"
+hash = "7542b2a02515964835eb5e4c42d1b49e04d2624c96710709dc1f688895314c29"
 metafile = true
 
 [[files]]

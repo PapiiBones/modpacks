@@ -86,6 +86,14 @@
     {"key": "cccbridge", "title": "Scripted Signage", "x": 10, "y": -2, "deps": ["display"], "optional": true,
      "desc": ["&7CC:C Bridge&r lets a computer talk to Create. A Source Block sends text from Lua to any Display Link target, and a Target Block reads Create's display sources back into the computer.", "Craft a Source Block and drive a Create display board from a script.", "Bonus: the Animatronic is a puppet you pose from Lua. Your base needs a mascot."],
      "tasks": [{"item": "cccbridge:source_block"}, {"item": "cccbridge:target_block"}],
-     "rewards": [{"item": "computercraft:disk", "count": 2}]}
+     "rewards": [{"item": "computercraft:disk", "count": 2}]},
+    {"key": "blueprint", "title": "Programming Without Code", "x": 2, "y": -4, "deps": ["computer"], "optional": true,
+     "desc": ["Not every engineer wants Lua. &7Create: Schematic Compute&r programs machines by wiring nodes on a blueprint.", "Build a &7Program Computer&r."],
+     "tasks": [{"item": "create_schematic_compute:program_computer"}],
+     "rewards": [{"xp": 200}]},
+    {"key": "radar", "title": "Holographic Radar", "x": 4, "y": -4, "deps": ["blueprint"], "optional": true,
+     "desc": ["A Schematic Compute &7Radar&r draws everything around it as a 3D hologram. Feed it to a Holographic Monitor for a control room worth showing off."],
+     "tasks": [{"item": "create_schematic_compute:radar"}],
+     "rewards": [{"xp": 300}]}
   ]
 }

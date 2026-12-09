@@ -90,6 +90,10 @@
     {"key": "half-catalog", "title": "Half the Sky", "x": -2, "y": -4, "deps": ["photo-analyzer"], "optional": true,
      "desc": ["455 objects are out there. Catalog half of them. Aurora storms, meteor showers and deep-sky nights (the &6Night Analyzer&r forecasts them) show the rare ones."],
      "tasks": [{"advancement": "exposure_space:halfway_catalog"}],
-     "rewards": [{"table": "major-bounty"}]}
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "raptor", "title": "Engines of Ascent", "x": -2, "y": 0, "optional": true,
+     "desc": ["Before Ad Astra's rockets, build your own. &7Create Rockets&r adds a Raptor 3 and a Saturn V F1 engine for Aeronautics contraptions.", "Fuel one through its thruster menu and throttle it with redstone. Stand clear of the plume."],
+     "tasks": [{"item": "create_rockets:raptor_3"}],
+     "rewards": [{"xp": 300}]}
   ]
 }

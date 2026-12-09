@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.44.0",
+  "version": "0.45.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -1928,6 +1928,48 @@
       "category": "world",
       "why": "Nyctophobia: seven dark, foggy biomes (Haunted Forest, Marshlands, Burnt Forest...); its surface wither skeletons are removed by the bones-worldgen datapack to keep the Wither gate",
       "chapter": "getting-started"
+    },
+    {
+      "slug": "aerial-hell",
+      "side": "both",
+      "category": "world",
+      "why": "Aerial Hell: a second sky dimension through a Stellar Portal, with four boss dungeons (Mud Cycle Mage, Lunar Priest, Lilith, Chained God) as Skyward's late ladder",
+      "chapter": "skyward"
+    },
+    {
+      "slug": "create-sky-village",
+      "side": "both",
+      "category": "world",
+      "why": "Create: Sky Village: two brass-and-propeller villages floating at Y 150-250 in the overworld, a Skyward landmark built from Create blocks",
+      "chapter": "skyward"
+    },
+    {
+      "slug": "embers-floating-islands",
+      "side": "server",
+      "category": "world",
+      "why": "Ember's Floating Islands: 17 floating-island structures (paradise, steampunk, tower, amethyst, pillager camp) for the overworld sky; server-only data",
+      "chapter": "skyward"
+    },
+    {
+      "slug": "create-schematic-compute",
+      "side": "both",
+      "category": "tech",
+      "why": "Create: Schematic Compute: node-graph visual programming with a holographic monitor and 3D radar, the no-Lua on-ramp to the Programming chapter",
+      "chapter": "programming"
+    },
+    {
+      "slug": "create-rockets",
+      "side": "both",
+      "category": "tech",
+      "why": "Create Rockets: Raptor 3 and Saturn V F1 engines for Aeronautics contraptions, so players fly a buildable rocket before Ad Astra's",
+      "chapter": "space-race"
+    },
+    {
+      "slug": "boss-checklist",
+      "side": "client",
+      "category": "ui",
+      "why": "Boss Checklist: an in-game boss roster with models, drops and kill state; 50 of its bosses come from pack mods, the Ascension 'slay the roster' tracker",
+      "chapter": "ascension"
     }
   ]
 }

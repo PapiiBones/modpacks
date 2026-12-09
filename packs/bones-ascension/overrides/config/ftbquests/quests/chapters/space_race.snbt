@@ -608,5 +608,30 @@
 			x: -2.0d
 			y: -4.0d
 		}
+		{
+			dependencies: [ ]
+			id: "63C539F5FF514F55"
+			optional: true
+			rewards: [
+				{
+					id: "672440D470D5B30B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "472B86493F56ACF0"
+					item: {
+						count: 1
+						id: "create_rockets:raptor_3"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
 	]
 }

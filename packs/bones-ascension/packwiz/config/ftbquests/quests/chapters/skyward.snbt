@@ -516,5 +516,110 @@
 			x: 10.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["331BEEC212DA2B24"]
+			id: "257B11B5ECD76C7A"
+			optional: true
+			rewards: [
+				{
+					id: "117A766B89E83113"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "55549201105B569D"
+					structure: "create_sky_village:skyvillage"
+					type: "structure"
+				}
+			]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["331BEEC212DA2B24"]
+			id: "58D01FF41F9BCA4F"
+			optional: true
+			rewards: [
+				{
+					id: "1A662B97A7129C65"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "44D575499728DCBA"
+					structure: "floating_islands:steampunk_island"
+					type: "structure"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2F0107E2902D04D0"]
+			id: "4BDA6B41982A566D"
+			rewards: [
+				{
+					id: "09302F902E753C1E"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					dimension: "aerialhell:aerial_hell"
+					id: "3CF2078DB4DEB379"
+					type: "dimension"
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4BDA6B41982A566D"]
+			id: "7560D71EAAD9D599"
+			rewards: [
+				{
+					id: "4922278F4BE801F9"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aerialhell:story/kill_lunatic_boss"
+					criterion: ""
+					id: "6DA4ECEC1F882FA1"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7560D71EAAD9D599"]
+			id: "00238A326FB813B6"
+			optional: true
+			rewards: [
+				{
+					id: "6C1F3DE27C6DB660"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aerialhell:story/kill_golden_nether_boss"
+					criterion: ""
+					id: "7C60992F312ACF16"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 2.0d
+		}
 	]
 }

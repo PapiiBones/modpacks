@@ -716,5 +716,55 @@
 			x: 10.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["62D4E22862F0F6AD"]
+			id: "18D30C9163D781F1"
+			optional: true
+			rewards: [
+				{
+					id: "237178E7B02E05D9"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "401706A2E015AC54"
+					item: {
+						count: 1
+						id: "create_schematic_compute:program_computer"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["18D30C9163D781F1"]
+			id: "19531317E028DF3B"
+			optional: true
+			rewards: [
+				{
+					id: "5FAD59032D047DBE"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1FF75E491649DC49"
+					item: {
+						count: 1
+						id: "create_schematic_compute:radar"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -4.0d
+		}
 	]
 }

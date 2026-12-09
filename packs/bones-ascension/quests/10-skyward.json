@@ -74,6 +74,26 @@
     {"key": "reforged", "title": "Reforged in the Sky", "x": 10, "y": -2, "deps": ["valkyrie-queen"], "optional": true,
      "desc": ["Dungeon gear doesn't have to stay a trophy. &7Aether Treasure Reforging&r adds upgrade templates to the dungeon reward chests.", "Smelt spare Valkyrie gear into a Valkyrum Ingot, then combine it with a Valkyrie Upgrade template at a smithing table to make your armour stronger."],
      "tasks": [{"item": "aether_treasure_reforging:valkyrum_ingot"}],
-     "rewards": [{"xp": 300}]}
+     "rewards": [{"xp": 300}]},
+    {"key": "sky-village", "title": "Village in the Clouds", "x": -2, "y": -2, "deps": ["portal"], "optional": true,
+     "desc": ["You don't need a portal for every sky. &7Create: Sky Village&r floats brass-and-propeller towns at Y 150 to 250 over the overworld.", "Find a &7Sky Village&r and land on it. Bring a glider, or a Waystone home."],
+     "tasks": [{"structure": "create_sky_village:skyvillage"}],
+     "rewards": [{"table": "boss-bounty"}]},
+    {"key": "steampunk-island", "title": "Islands Adrift", "x": -2, "y": 0, "deps": ["portal"], "optional": true,
+     "desc": ["&7Ember's Floating Islands&r scatters seventeen islands across the overworld sky: cherry shrines, witch huts, pillager camps and a steampunk workshop.", "Find the &7Steampunk Island&r."],
+     "tasks": [{"structure": "floating_islands:steampunk_island"}],
+     "rewards": [{"xp": 300}]},
+    {"key": "aerial-hell", "title": "Stellar Portal", "x": 14, "y": 2, "deps": ["stratus"],
+     "desc": ["Above the Aether there is a worse sky. Mine &7Stellar Portal Frame Ore&r deep in the overworld, build the frame and light it with a Stellar Lighter.", "Step through into &7Aerial Hell&r."],
+     "tasks": [{"dimension": "aerialhell:aerial_hell"}],
+     "rewards": [{"xp": 500}]},
+    {"key": "lunar-priest", "title": "The Lunar Priest", "x": 16, "y": 2, "deps": ["aerial-hell"],
+     "desc": ["The Lunatic Temple floats among crystal forests. Its priest fights with moonlight.", "Defeat the &7Lunar Priest&r."],
+     "tasks": [{"advancement": "aerialhell:story/kill_lunatic_boss"}],
+     "rewards": [{"table": "boss-bounty"}]},
+    {"key": "chained-god", "title": "The Chained God", "x": 18, "y": 2, "deps": ["lunar-priest"], "optional": true,
+     "desc": ["Deepest of Aerial Hell's four dungeons, the Golden Nether Prison holds a god in chains. Lilith in the Shadow Catacombs is the warm-up.", "Defeat the &7Chained God&r."],
+     "tasks": [{"advancement": "aerialhell:story/kill_golden_nether_boss"}],
+     "rewards": [{"table": "major-bounty"}]}
   ]
 }

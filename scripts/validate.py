@@ -116,6 +116,28 @@ def check_biome_modifiers(pack_dir):
             errs.append(f"{rel}: missing field(s) {sorted(want - BIOME_MODIFIER_OPTIONAL - got)} for {d['type']}")
     return errs
 
+def is_relative_stop(stop):
+    """A stop whose first teleport is relative to the player (`at @p`, `tp @p ~`) lands wherever the
+    previous stop left the player, not at a fixed or located spot."""
+    for c in stop.get("commands", []):
+        if re.search(r"\btp @p\b", c):
+            return "at @p" in c or bool(re.search(r"\btp @p ~", c))
+    return False
+
+
+def check_shot_order(pack_dir):
+    """Warn when a player-relative stop follows a stop that moved the player away (a located or
+    absolute teleport): it then shoots wherever that stop ended, not spawn (2026-12-08 rain slip)."""
+    f = pack_dir / "shots.json"
+    if not f.exists():
+        return []
+    shots, warns = json.loads(f.read_text()).get("shots", []), []
+    for prev, cur in zip(shots, shots[1:]):
+        if is_relative_stop(cur) and not is_relative_stop(prev):
+            warns.append(f"shots.json: '{cur['name']}' is relative to the player but follows '{prev['name']}', "
+                         f"which moves the player away; move it above the first located or absolute stop")
+    return warns
+
 bad = 0
 for p in sorted(pathlib.Path("packs").glob("*/pack.json")):
     pack, errs = check(p)
@@ -123,6 +145,8 @@ for p in sorted(pathlib.Path("packs").glob("*/pack.json")):
     errs += check_layout(p.parent)
     errs += check_format(p.parent)
     errs += check_biome_modifiers(p.parent)
+    for w in check_shot_order(p.parent):
+        print(f"WARN {w}")
     status = "FAIL" if errs else "ok"
     print(f"{status}  {p.parent.name}  ({pack.get('minecraft')}, {pack.get('loader')}, {len(pack.get('mods', []))} mods)")
     for e in errs:

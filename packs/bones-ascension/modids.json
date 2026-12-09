@@ -66,6 +66,14 @@
   },
   "incompatible": {}
  },
+ "aerial-hell": {
+  "filename": "aerialhell-0.7.9_neoforge1.21.1.jar",
+  "provides": {
+   "aerialhell": "0.7.9"
+  },
+  "requires": {},
+  "incompatible": {}
+ },
  "aether": {
   "filename": "aether-1.21.1-1.5.10-neoforge.jar",
   "provides": {
@@ -260,9 +268,9 @@
   "incompatible": {}
  },
  "ars-n-spells": {
-  "filename": "ars_n_spells-3.4.5.jar",
+  "filename": "ars_n_spells-3.4.6.jar",
   "provides": {
-   "ars_n_spells": "3.4.5"
+   "ars_n_spells": "3.4.6"
   },
   "requires": {
    "ars_nouveau": "BOTH"
@@ -395,6 +403,14 @@
    "cloth_config": "BOTH",
    "playeranimator": "BOTH"
   },
+  "incompatible": {}
+ },
+ "boss-checklist": {
+  "filename": "boss_checklist-neoforge-5.4.0+1.21.1.jar",
+  "provides": {
+   "boss_checklist": "5.4.0"
+  },
+  "requires": {},
   "incompatible": {}
  },
  "bosses-of-mass-destruction-forge": {
@@ -794,6 +810,33 @@
   },
   "incompatible": {}
  },
+ "create-rockets": {
+  "filename": "create_rockets-0.5.jar",
+  "provides": {
+   "create_rockets": "0.5"
+  },
+  "requires": {
+   "create": "BOTH",
+   "simulated": "BOTH"
+  },
+  "incompatible": {}
+ },
+ "create-schematic-compute": {
+  "filename": "create-schematic-compute-1.2.6.2.jar",
+  "provides": {
+   "create_schematic_compute": "1.2.6.2"
+  },
+  "requires": {},
+  "incompatible": {}
+ },
+ "create-sky-village": {
+  "filename": "create_sky_village-0.0.38 NeoForge 1.21.1.jar",
+  "provides": {
+   "create_sky_village": "0.0.38"
+  },
+  "requires": {},
+  "incompatible": {}
+ },
  "create-steam-n-rails-1.21.1": {
   "filename": "railways-0.2.1+neoforge-mc1.21.1.jar",
   "provides": {
@@ -934,6 +977,14 @@
   "filename": "easy-villagers-neoforge-1.21.1-1.1.49.jar",
   "provides": {
    "easy_villagers": "1.21.1-1.1.49"
+  },
+  "requires": {},
+  "incompatible": {}
+ },
+ "embers-floating-islands": {
+  "filename": "floating_islands-1.5.3-1.21.1-neoforge.jar",
+  "provides": {
+   "floating_islands": "1.5.3-1.21.1-neoforge"
   },
   "requires": {},
   "incompatible": {}
@@ -1738,9 +1789,9 @@
   "incompatible": {}
  },
  "modonomicon": {
-  "filename": "modonomicon-1.21.1-neoforge-1.123.2.jar",
+  "filename": "modonomicon-1.21.1-neoforge-1.123.3.jar",
   "provides": {
-   "modonomicon": "1.123.2"
+   "modonomicon": "1.123.3"
   },
   "requires": {},
   "incompatible": {}
@@ -2160,9 +2211,9 @@
   "incompatible": {}
  },
  "sophisticated-backpacks": {
-  "filename": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
+  "filename": "sophisticatedbackpacks-1.21.1-3.26.25.2272.jar",
   "provides": {
-   "sophisticatedbackpacks": "3.26.23"
+   "sophisticatedbackpacks": "3.26.25"
   },
   "requires": {
    "sophisticatedcore": "BOTH"
@@ -2181,17 +2232,17 @@
   "incompatible": {}
  },
  "sophisticated-core": {
-  "filename": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
+  "filename": "sophisticatedcore-1.21.1-1.5.46.2518.jar",
   "provides": {
-   "sophisticatedcore": "1.5.44"
+   "sophisticatedcore": "1.5.46"
   },
   "requires": {},
   "incompatible": {}
  },
  "sophisticated-storage": {
-  "filename": "sophisticatedstorage-1.21.1-1.6.24.2256.jar",
+  "filename": "sophisticatedstorage-1.21.1-1.6.27.2261.jar",
   "provides": {
-   "sophisticatedstorage": "1.6.24"
+   "sophisticatedstorage": "1.6.27"
   },
   "requires": {
    "sophisticatedcore": "BOTH"
@@ -2278,9 +2329,9 @@
   "incompatible": {}
  },
  "supermartijn642s-core-lib": {
-  "filename": "supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
+  "filename": "supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
   "provides": {
-   "supermartijn642corelib": "1.1.26+b"
+   "supermartijn642corelib": "1.1.27"
   },
   "requires": {},
   "incompatible": {}

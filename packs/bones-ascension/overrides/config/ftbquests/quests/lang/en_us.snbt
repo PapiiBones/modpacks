@@ -24,6 +24,8 @@
 	chapter.786B6BAE50059F17.chapter_subtitle: ["The finale: conquer the last frontiers and power your base forever."]
 	chapter.786B6BAE50059F17.title: "Ascension"
 	file.0000000000000001.title: "Bones Ascension"
+	quest.00238A326FB813B6.quest_desc: ["Deepest of Aerial Hell's four dungeons, the Golden Nether Prison holds a god in chains. Lilith in the Shadow Catacombs is the warm-up.", "Defeat the &7Chained God&r."]
+	quest.00238A326FB813B6.title: "The Chained God"
 	quest.00FF0B59A3E1B7A6.quest_desc: ["Levitite is a block that floats by itself, so ships stay up without burners. Crystallize Levitite Blend into Levitite."]
 	quest.00FF0B59A3E1B7A6.title: "Unidentified Floating Object"
 	quest.013B8B7FEB8E4016.quest_desc: ["Soak planks in creosote to make treated wood for posts, windmills and scaffolding."]
@@ -123,10 +125,14 @@
 	quest.18851188C895C0E0.title: "Machine Shop"
 	quest.18A542FFA50BD3D9.quest_desc: ["The Gold Dungeon sits on a golden island at the edge of the Aether. The Sun Spirit has kept the Aether in eternal day.", "Fire resistance and ice accessories help. Bounce its fireballs and ice crystals back at it. When it falls, night comes back to the Aether and you can finally sleep there."]
 	quest.18A542FFA50BD3D9.title: "Extinguished"
+	quest.18D30C9163D781F1.quest_desc: ["Not every engineer wants Lua. &7Create: Schematic Compute&r programs machines by wiring nodes on a blueprint.", "Build a &7Program Computer&r."]
+	quest.18D30C9163D781F1.title: "Programming Without Code"
 	quest.18ED9160A4EB19B8.quest_desc: ["A sleeping ice beast in snowy biomes. It drops the Ice Crystal."]
 	quest.18ED9160A4EB19B8.title: "Frostmaw"
 	quest.19025F24EA904D6B.quest_desc: ["A Spell Turret casts a spell from a parchment when powered by redstone. Mob farms, block breakers, anything."]
 	quest.19025F24EA904D6B.title: "Spell Turrets"
+	quest.19531317E028DF3B.quest_desc: ["A Schematic Compute &7Radar&r draws everything around it as a 3D hologram. Feed it to a Holographic Monitor for a control room worth showing off."]
+	quest.19531317E028DF3B.title: "Holographic Radar"
 	quest.199BDEF8D81625A6.quest_desc: ["Place an Imbuement Chamber and turn amethyst into &dSource Gems&r."]
 	quest.199BDEF8D81625A6.title: "Imbuement"
 	quest.1BA926C70EDFC02D.quest_desc: ["The main island is only the start. Past 1000 blocks out, Nullscape breaks the End into floating continents, crystal spires and canyons that drop into the void.", "Glide out with the elytra, and bring Ender Pearls: the gaps are wider than they look."]
@@ -165,6 +171,8 @@
 	quest.24C1F21362F23B69.title: "Digital Miner"
 	quest.24EC16AA3257C277.quest_desc: ["The Mining Gadget is a powered laser that mines a 3x3 or bigger area. It charges in any Mekanism energy cube.", "Install size, range, silk touch and void-junk upgrades at the Modification Table."]
 	quest.24EC16AA3257C277.title: "Laser Mining"
+	quest.257B11B5ECD76C7A.quest_desc: ["You don't need a portal for every sky. &7Create: Sky Village&r floats brass-and-propeller towns at Y 150 to 250 over the overworld.", "Find a &7Sky Village&r and land on it. Bring a glider, or a Waystone home."]
+	quest.257B11B5ECD76C7A.title: "Village in the Clouds"
 	quest.25D15EFB3FF74997.quest_desc: ["Finish every Queen's Desire task, then right-click the Bee Queen for her final gift: &6Essence of the Bees&r.", "Productive Bees hives and Create honey lines make the honey-heavy tasks a lot faster."]
 	quest.25D15EFB3FF74997.title: "Journey's End"
 	quest.263675F44BCCC4BB.quest_desc: ["Steel opens the rest of this chapter: engineering blocks, wire, oil rigs and, at the end, Mekanism."]
@@ -340,6 +348,8 @@
 	quest.4B42226B6277990E.title: "Factories"
 	quest.4BD0FFA18A4E4DE6.quest_desc: ["Mekanism Turrets fire lasers powered from your grid. Set them to hit hostile mobs only and your base stays safe through any night or raid.", "An Electric Fence is a cheaper way to keep mobs off your farms."]
 	quest.4BD0FFA18A4E4DE6.title: "Perimeter Defense"
+	quest.4BDA6B41982A566D.quest_desc: ["Above the Aether there is a worse sky. Mine &7Stellar Portal Frame Ore&r deep in the overworld, build the frame and light it with a Stellar Lighter.", "Step through into &7Aerial Hell&r."]
+	quest.4BDA6B41982A566D.title: "Stellar Portal"
 	quest.4D0C1E8B929DCCD9.quest_desc: ["A thermoelectric generator between lava and ice. Hands-off power once it is set up."]
 	quest.4D0C1E8B929DCCD9.title: "Hot and Cold"
 	quest.4D4A99301AD5F578.quest_desc: ["Warships sail the open ocean now: galleons, frigates, corvettes, pirate junks and yachts.", "Board one, fight the crew and loot the hold below deck. Bring a boat and blocks to climb the hull."]
@@ -394,6 +404,8 @@
 	quest.5824A4E58E354D51.title: "Pressed Steel"
 	quest.58A41987F83AA73B.quest_desc: ["The Planting Station grows crops and saplings from seeds and power, no farmland needed. The Recycler turns junk into scrap for scrap boxes."]
 	quest.58A41987F83AA73B.title: "Machine Garden"
+	quest.58D01FF41F9BCA4F.quest_desc: ["&7Ember's Floating Islands&r scatters seventeen islands across the overworld sky: cherry shrines, witch huts, pillager camps and a steampunk workshop.", "Find the &7Steampunk Island&r."]
+	quest.58D01FF41F9BCA4F.title: "Islands Adrift"
 	quest.58DA2C3734A04023.quest_desc: ["Ad Astra rockets are built at the NASA Workbench from steel plates, engines, fins and a nose cone.", "Steel from Mekanism, Create or Ad Astra's own Compressor all unify into one ingot, so use whichever line you already run."]
 	quest.58DA2C3734A04023.title: "Rocket Science"
 	quest.590B44088A9F0B10.quest_desc: ["Crushing wheels turn one raw ore into crushed ore plus bonus nuggets. Wash it with an encased fan over water."]
@@ -449,6 +461,8 @@
 	quest.62FE7087FB73F39C.title: "MekaSuit"
 	quest.63618E96C43E482B.quest_desc: ["An Iron Farm block holds a villager and spawns iron golems inside, which drop iron and poppies into its inventory. Hook it up with a hopper or a Laser Node."]
 	quest.63618E96C43E482B.title: "Golem in a Jar"
+	quest.63C539F5FF514F55.quest_desc: ["Before Ad Astra's rockets, build your own. &7Create Rockets&r adds a Raptor 3 and a Saturn V F1 engine for Aeronautics contraptions.", "Fuel one through its thruster menu and throttle it with redstone. Stand clear of the plume."]
+	quest.63C539F5FF514F55.title: "Engines of Ascent"
 	quest.652C6B54FD9400EC.quest_desc: ["When you die, a gravestone keeps your items. Find it with the death waypoint on your minimap."]
 	quest.652C6B54FD9400EC.title: "Death Insurance"
 	quest.65803F63821132BC.quest_desc: ["Summon an &cunbound Afrit&r in the Nether and defeat it. Its essence powers the strongest rituals."]
@@ -563,6 +577,8 @@
 	quest.74DA6172315E24C0.title: "Live Wire"
 	quest.7558886BF4182863.quest_desc: ["Water wheels give steady rotation. Watch the stress units with the goggles."]
 	quest.7558886BF4182863.title: "Free Power"
+	quest.7560D71EAAD9D599.quest_desc: ["The Lunatic Temple floats among crystal forests. Its priest fights with moonlight.", "Defeat the &7Lunar Priest&r."]
+	quest.7560D71EAAD9D599.title: "The Lunar Priest"
 	quest.79028A715CCA311C.title: "Gears and Shafts"
 	quest.790FBF9BFD6DDD67.quest_desc: ["The Jet Suit is a calorite space suit with thrusters: flight in any dimension, powered from your grid."]
 	quest.790FBF9BFD6DDD67.title: "Jet Setter"
