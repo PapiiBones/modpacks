@@ -36,6 +36,8 @@ def in_range(version, spec):
     spec = spec.strip()
     if spec in ("*", ""):
         return True
+    if spec[0] not in "[(" and not spec[0].isdigit():
+        return None  # not a Maven range (">=6.0.4 <7"); NeoForge's own parse is unknown here
     if spec[0] not in "[(":
         return _vkey(version) >= _vkey(spec)
     v = _vkey(version)
@@ -61,8 +63,9 @@ def _manifest_version(z):
 
 
 def _scan_jar(data, depth=0):
-    """(provides {id: version}, requires {id: side}, incompatible {id: range}) for one jar, recursing into jar-in-jar."""
-    provides, requires, incompatible = {}, {}, {}
+    """(provides {id: version}, requires {id: side}, incompatible {id: range}, ranges {id: range}) for one jar,
+    recursing into jar-in-jar. ranges holds the versionRange of each required dependency."""
+    provides, requires, incompatible, ranges = {}, {}, {}, {}
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         names = set(z.namelist())
         for meta in ("META-INF/neoforge.mods.toml", "META-INF/mods.toml"):
@@ -86,6 +89,8 @@ def _scan_jar(data, depth=0):
                                 kind = "required" if d.get("mandatory") else "optional"
                             if kind == "required":
                                 requires[mid] = str(d.get("side", "BOTH")).upper()
+                                if d.get("versionRange"):
+                                    ranges[mid] = str(d["versionRange"])
                             elif kind == "incompatible":
                                 incompatible[mid] = str(d.get("versionRange", "*"))
                 else:
@@ -99,16 +104,19 @@ def _scan_jar(data, depth=0):
             for j in jj.get("jars", []):
                 p = j.get("path")
                 if p in names:
-                    pv, rq, ic = _scan_jar(z.read(p), depth + 1)
+                    pv, rq, ic, rg = _scan_jar(z.read(p), depth + 1)
                     for k, v in pv.items():
                         provides.setdefault(k, v)
                     for k, v in rq.items():
                         requires.setdefault(k, v)
                     for k, v in ic.items():
                         incompatible.setdefault(k, v)
+                    for k, v in rg.items():
+                        ranges.setdefault(k, v)
     for p in provides:
         requires.pop(p, None)  # self-references between a mod and its own embedded parts
-    return provides, requires, incompatible
+        ranges.pop(p, None)
+    return provides, requires, incompatible, ranges
 
 
 def jar_url(meta, mod):
@@ -127,27 +135,30 @@ def check(pack_dir, pack, lock, get):
     errors, fetched = [], 0
     for slug, meta in lock.items():
         c = cache.get(slug)
-        if c and c.get("filename") == meta["filename"]:
+        if c and c.get("filename") == meta["filename"] and "ranges" in c:
             continue
         try:
-            data = get(jar_url(meta, mods[slug]), raw=True)
-            pv, rq, ic = _scan_jar(data)
+            local = [f for f in pack_dir.parent.parent.glob(f"build/*/mods/{meta['filename']}")]
+            data = local[0].read_bytes() if local else get(jar_url(meta, mods[slug]), raw=True)
+            pv, rq, ic, rg = _scan_jar(data)
         except Exception as e:
             errors.append(f"{slug}: could not read jar for the mods.toml check ({e})")
             continue
         fetched += 1
         cache[slug] = {"filename": meta["filename"], "provides": dict(sorted(pv.items())),
-                       "requires": dict(sorted(rq.items())), "incompatible": dict(sorted(ic.items()))}
+                       "requires": dict(sorted(rq.items())), "incompatible": dict(sorted(ic.items())),
+                       "ranges": dict(sorted(rg.items()))}
     for slug in list(cache):
         if slug not in lock:
             del cache[slug]
     cache_path.write_text(json.dumps(dict(sorted(cache.items())), indent=1) + "\n")
 
     provided, versions = {}, {}
-    for slug, c in cache.items():
+    for slug, c in sorted(cache.items()):
         for p, ver in c["provides"].items():
-            provided.setdefault(p, slug)
-            versions.setdefault(p, ver)
+            # several jars can bundle one library; NeoForge loads the highest version
+            if p not in versions or (ver and "$" not in ver and _vkey(ver) > _vkey(versions[p] or "0")):
+                provided[p], versions[p] = slug, ver
     for slug, c in sorted(cache.items()):
         side = mods[slug]["side"]
         for dep, dside in c["requires"].items():
@@ -157,6 +168,19 @@ def check(pack_dir, pack, lock, get):
                 print(f"WARN {slug}: client-side dependency {dep} (from mods.toml) is not in the pack")
                 continue
             errors.append(f"{slug}: mods.toml requires mod id {dep!r}, which no jar in the pack provides")
+        # a required dependency that is present but outside the declared range (2026-12-10: Sodium Extra
+        # 0.9.6 needs Sodium 0.8.14+, the pack pinned 0.8.13, and the client refused to load)
+        for dep, rng in c.get("ranges", {}).items():
+            if dep not in provided or provided[dep] == slug or dep in IGNORE:
+                continue
+            hit = in_range(versions[dep], rng)
+            bounds = re.findall(r"[\d][\w.+-]*", rng)
+            if hit is False and any(x.startswith(versions[dep] + ".") for x in bounds):
+                hit = None  # the jar reports a shorter version than the bound ("10.7.19" vs "10.7.19.85")
+            if hit is False:
+                errors.append(f"{slug}: mods.toml requires {dep!r} {rng}, but the pack has {provided[dep]} {versions[dep]}")
+            elif hit is None:
+                print(f"WARN {slug}: requires {dep!r} {rng}; could not read {provided[dep]}'s version {versions[dep]!r}")
         for bad, rng in c["incompatible"].items():
             if bad not in provided or provided[bad] == slug:
                 continue

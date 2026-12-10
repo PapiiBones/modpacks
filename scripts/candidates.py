@@ -35,7 +35,7 @@ def cf_needs(f, provided):
     url = f"https://edge.forgecdn.net/files/{f['id'] // 1000}/{f['id'] % 1000}/{urllib.parse.quote(f['name'])}"
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
-            _, requires, _ = modtoml._scan_jar(r.read())
+            _, requires, _, _ = modtoml._scan_jar(r.read())
     except Exception as e:
         return f"? (jar not read: {type(e).__name__})"
     return ", ".join(sorted(set(requires) - provided)) or "-"

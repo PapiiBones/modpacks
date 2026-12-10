@@ -5,7 +5,8 @@
    "aces_spell_utils": "1.2.7.5-1.21.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "ad-astra": {
   "filename": "adastra-1.21.1-1.16.26-neoforge.jar",
@@ -17,7 +18,12 @@
    "resourcefulconfig": "BOTH",
    "resourcefullib": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "common_storage_lib": "[0.0.10,)",
+   "resourcefulconfig": "[3.0.0,)",
+   "resourcefullib": "[3.0.0,)"
+  }
  },
  "ad-astra-giselle-addon": {
   "filename": "Ad-Astra-Giselle-Addon-neoforge-1.21.1-8.1.jar",
@@ -29,7 +35,12 @@
    "common_storage_lib": "BOTH",
    "resourcefulconfig": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ad_astra": "[1.16.0,)",
+   "common_storage_lib": "[0.0.9,)",
+   "resourcefulconfig": "[3.0.11,)"
+  }
  },
  "advancedae": {
   "filename": "AdvancedAE-1.6.12-1.21.1.jar",
@@ -44,6 +55,10 @@
   },
   "incompatible": {
    "ae2wtlib": "(,19.1.0-alpha)"
+  },
+  "ranges": {
+   "ae2": "[19.2.16,)",
+   "geckolib": "[4.8.2,)"
   }
  },
  "advancedperipherals": {
@@ -54,7 +69,10 @@
   "requires": {
    "computercraft": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "computercraft": "[1.119.0,)"
+  }
  },
  "ae2": {
   "filename": "appliedenergistics2-19.2.20.jar",
@@ -64,7 +82,10 @@
   "requires": {
    "guideme": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "guideme": "[21.1.1,)"
+  }
  },
  "aerial-hell": {
   "filename": "aerialhell-0.7.9_neoforge1.21.1.jar",
@@ -72,7 +93,8 @@
    "aerialhell": "0.7.9"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "aether": {
   "filename": "aether-1.21.1-1.5.10-neoforge.jar",
@@ -83,7 +105,8 @@
    "nitrogen_internals": "1.1.25"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "aether-protect-your-moa": {
   "filename": "aether_protect_your_moa-1.21.1-1.0.0-neoforge.jar",
@@ -94,7 +117,10 @@
   "requires": {
    "aether": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "aether": "[1.5.1,)"
+  }
  },
  "aether-treasure-reforging": {
   "filename": "aether_treasure_reforging-1.21.1-1.0.1-neoforge.jar",
@@ -104,7 +130,10 @@
   "requires": {
    "aether": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "aether": "[1.5.1,)"
+  }
  },
  "aileron": {
   "filename": "aileron-1.21.1-neoforge-1.1.4.jar",
@@ -113,7 +142,8 @@
    "midnightlib": "1.6.9"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "akashic-tome": {
   "filename": "AkashicTome-1.8-30.jar",
@@ -121,7 +151,8 @@
    "akashictome": "1.8-30"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "almostunified": {
   "filename": "almostunified-neoforge-1.21.1-1.4.2.jar",
@@ -129,7 +160,8 @@
    "almostunified": "1.21.1-1.4.2"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "alshanexs-familiars": {
   "filename": "alshanex_familiars-1.21.1_v5.0.jar",
@@ -140,7 +172,11 @@
    "familiarslib": "BOTH",
    "irons_spellbooks": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "familiarslib": "[1.0.0,)",
+   "irons_spellbooks": "[1.21.1-3.14.0,)"
+  }
  },
  "amendments": {
   "filename": "amendments-1.21-2.3.5-neoforge.jar",
@@ -152,6 +188,9 @@
   },
   "incompatible": {
    "immersivewind": "(,0.9]"
+  },
+  "ranges": {
+   "moonlight": "[1.21.1-3.8.7,)"
   }
  },
  "appflux": {
@@ -164,7 +203,12 @@
    "glodium": "BOTH",
    "guideme": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ae2": "[19.2.2-beta,)",
+   "glodium": "[1.21-2.0-neoforge,)",
+   "guideme": "*"
+  }
  },
  "appleskin": {
   "filename": "appleskin-neoforge-mc1.21-3.0.9.jar",
@@ -172,7 +216,8 @@
    "appleskin": "3.0.9+mc1.21"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "applied-create": {
   "filename": "appliedcreate-1.21.1-1.1.8.jar",
@@ -184,7 +229,12 @@
    "create": "BOTH",
    "kotlinforforge": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ae2": "[19.0,)",
+   "create": "[6.0,)",
+   "kotlinforforge": "[5,)"
+  }
  },
  "applied-energistics-2-wireless-terminals": {
   "filename": "ae2wtlib-19.5.1.jar",
@@ -199,6 +249,9 @@
    "ae2wtlib": "(,19.1.0-alpha)",
    "extendedae": "(,1.21-1.1.4-neoforge]",
    "megacells": "(0.0.0,4.0.0-alpha]"
+  },
+  "ranges": {
+   "ae2": "[19.2.17,20.0.0)"
   }
  },
  "applied-mekanistics": {
@@ -210,7 +263,11 @@
    "ae2": "BOTH",
    "mekanism": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ae2": "[19.2.10,20.0.0)",
+   "mekanism": "[10.7.14,11-)"
+  }
  },
  "aquaculture": {
   "filename": "Aquaculture-1.21.1-2.7.22.jar",
@@ -218,7 +275,8 @@
    "aquaculture": "2.7.22"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "aquamirae": {
   "filename": "aquamirae-neoforge-1.21.1-7.2.13.jar",
@@ -229,7 +287,11 @@
    "fragmentum": "BOTH",
    "geckolib": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "fragmentum": "[5.3.0,)",
+   "geckolib": "[4.8.0,)"
+  }
  },
  "architectury-api": {
   "filename": "architectury-13.0.12-neoforge.jar",
@@ -237,7 +299,8 @@
    "architectury": "13.0.12"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "ars-additions": {
   "filename": "ars_additions-1.21.1-21.3.0.jar",
@@ -248,7 +311,11 @@
    "ars_nouveau": "BOTH",
    "curios": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ars_nouveau": "[5.0.0,)",
+   "curios": "[1.21-9.0.0,)"
+  }
  },
  "ars-controle": {
   "filename": "ars_controle-1.21.1-1.6.16.jar",
@@ -259,7 +326,11 @@
    "ars_nouveau": "BOTH",
    "curios": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ars_nouveau": "[5.13.1,)",
+   "curios": "[1.21-9.0.0,)"
+  }
  },
  "ars-elemancy": {
   "filename": "ars_elemancy-1.21.1-1.18.3.jar",
@@ -268,7 +339,8 @@
    "sauce": "0.0.29.73"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "ars-elemental": {
   "filename": "ars_elemental-1.21.1-0.7.10.4.jar",
@@ -277,7 +349,8 @@
    "sauce": "0.0.61.100"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "ars-n-spells": {
   "filename": "ars_n_spells-3.4.6.jar",
@@ -287,7 +360,10 @@
   "requires": {
    "ars_nouveau": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ars_nouveau": "[5.13,6.0)"
+  }
  },
  "ars-nouveau": {
   "filename": "ars_nouveau-1.21.1-5.14.0.jar",
@@ -301,7 +377,11 @@
    "curios": "BOTH",
    "geckolib": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "curios": "[1.19-5.0.7.1,)",
+   "geckolib": "[4.2.1,)"
+  }
  },
  "ars-ocultas": {
   "filename": "ars_ocultas-1.21.1-2.6.2.jar",
@@ -312,7 +392,11 @@
    "ars_nouveau": "BOTH",
    "occultism": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ars_nouveau": "[5.3,6)",
+   "occultism": "[1.220.4,)"
+  }
  },
  "ars-polymorphia": {
   "filename": "ars_polymorphia-1.0.4.jar",
@@ -323,7 +407,11 @@
    "ars_nouveau": "BOTH",
    "polymorph": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ars_nouveau": "[5.13.4,)",
+   "polymorph": "[1.0.7,)"
+  }
  },
  "ars-unification": {
   "filename": "ars_unification-1.2.23.jar",
@@ -333,7 +421,10 @@
   "requires": {
    "ars_nouveau": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ars_nouveau": "[5.12.1,)"
+  }
  },
  "arsdelight": {
   "filename": "arsdelight-2.2.5.jar",
@@ -345,7 +436,11 @@
    "ars_nouveau": "BOTH",
    "farmersdelight": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ars_nouveau": "[5.13.1,)",
+   "farmersdelight": "[1.3,)"
+  }
  },
  "artifacts": {
   "filename": "artifacts-neoforge-13.2.5.jar",
@@ -354,7 +449,8 @@
    "expandability": "12.0.0"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "atlas-api": {
   "filename": "atlas_api-1.21.1-1.2.0.jar",
@@ -362,7 +458,8 @@
    "atlas_api": "1.21.1-1.2.0"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "azurelib": {
   "filename": "azurelib-neo-1.21.1-3.2.11.jar",
@@ -370,7 +467,8 @@
    "azurelib": "3.2.11"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "badoptimizations": {
   "filename": "BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
@@ -378,7 +476,8 @@
    "badoptimizations": "3.0.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "balm": {
   "filename": "balm-neoforge-1.21.1-21.0.68.jar",
@@ -387,7 +486,8 @@
    "kuma_api": "21.0.8"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "better-advanced-tooltips": {
   "filename": "better-advanced-tooltips-2101.1.0-build.5.jar",
@@ -395,7 +495,8 @@
    "betteradvancedtooltips": "2101.1.0-build.5"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "better-advancements": {
   "filename": "BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar",
@@ -403,7 +504,8 @@
    "betteradvancements": "0.4.3.21"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "better-combat": {
   "filename": "bettercombat-neoforge-2.4.0+1.21.1.jar",
@@ -415,7 +517,11 @@
    "cloth_config": "BOTH",
    "playeranimator": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "cloth_config": "[15.0.0,)",
+   "playeranimator": "[1,)"
+  }
  },
  "boss-checklist": {
   "filename": "boss_checklist-neoforge-5.4.0+1.21.1.jar",
@@ -423,7 +529,8 @@
    "boss_checklist": "5.4.0"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "bosses-of-mass-destruction-forge": {
   "filename": "BOMD-NeoForge-1.21-1.3.3.jar",
@@ -435,7 +542,12 @@
    "cloth_config": "BOTH",
    "geckolib": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "cerbons_api": "[1.2.0,)",
+   "cloth_config": "[15.0.140,)",
+   "geckolib": "[4.5.8,)"
+  }
  },
  "brewin-and-chewin": {
   "filename": "BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
@@ -448,7 +560,10 @@
   "requires": {
    "farmersdelight": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "farmersdelight": "[1.3.2,)"
+  }
  },
  "building-gadgets": {
   "filename": "buildinggadgets2-21.1.1.jar",
@@ -456,7 +571,8 @@
    "buildinggadgets2": "21.1.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "caelus": {
   "filename": "caelus-neoforge-7.0.1+1.21.1.jar",
@@ -464,7 +580,8 @@
    "caelus": "7.0.1+1.21.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "carry-on": {
   "filename": "carryon-neoforge-1.21.1-2.2.6.13.jar",
@@ -472,7 +589,8 @@
    "carryon": "2.2.6"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "cc-redstone-link-bridge": {
   "filename": "ccredstonelinkbridge-neoforge-1.1.0.jar",
@@ -483,7 +601,11 @@
    "computercraft": "BOTH",
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "computercraft": "[1.117.1,)",
+   "create": "[6.0.0,)"
+  }
  },
  "cc-tweaked": {
   "filename": "cc-tweaked-1.21.1-forge-1.122.0.jar",
@@ -491,7 +613,8 @@
    "computercraft": "1.122.0"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "cccbridge": {
   "filename": "cccbridge-mc1.21.1-v1.7.3-neoforge.jar",
@@ -502,7 +625,11 @@
    "computercraft": "BOTH",
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "computercraft": "[1.119.0,)",
+   "create": "[6.0.10,7.0.0)"
+  }
  },
  "cerbons-api": {
   "filename": "CerbonsAPI-NeoForge-1.21-1.3.0.jar",
@@ -510,7 +637,8 @@
    "cerbons_api": "1.3.0"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "chunky": {
   "filename": "Chunky-NeoForge-1.4.23.jar",
@@ -518,7 +646,8 @@
    "chunky": "1.4.23"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "cloth-config": {
   "filename": "cloth-config-15.0.140-neoforge.jar",
@@ -526,7 +655,8 @@
    "cloth_config": "15.0.140"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "clumps": {
   "filename": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
@@ -534,7 +664,8 @@
    "clumps": "19.0.0.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "comforts": {
   "filename": "comforts-neoforge-9.0.5+1.21.1.jar",
@@ -543,7 +674,8 @@
    "spectrelib": "0.17.2+1.21"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "common-storage-lib": {
   "filename": "common-storage-lib-neoforge-1.21.1-0.0.10.jar",
@@ -554,7 +686,8 @@
    "common_storage_lib_resources": "0.0.10"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "controlling": {
   "filename": "Controlling-neoforge-1.21.1-19.0.7.jar",
@@ -564,7 +697,10 @@
   "requires": {
    "searchables": "CLIENT"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "searchables": "[1.0.1,)"
+  }
  },
  "cooking-for-blockheads": {
   "filename": "cookingforblockheads-neoforge-1.21.1-21.1.26.jar",
@@ -574,7 +710,10 @@
   "requires": {
    "balm": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "balm": "[21.0.39,)"
+  }
  },
  "copycats": {
   "filename": "copycats-3.0.11+mc.1.21.1-neoforge.jar",
@@ -584,7 +723,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.8,)"
+  }
  },
  "cosmetic-armor-reworked": {
   "filename": "cosmeticarmorreworked-1.21.1-v1-neoforge.jar",
@@ -592,7 +734,8 @@
    "cosmeticarmorreworked": "1.21.1-v1-neoforge"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "crafting-tweaks": {
   "filename": "craftingtweaks-neoforge-1.21.1-21.1.11.jar",
@@ -602,7 +745,10 @@
   "requires": {
    "balm": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "balm": "[21.0.48,)"
+  }
  },
  "create": {
   "filename": "create-1.21.1-6.0.10.jar",
@@ -615,7 +761,8 @@
   "incompatible": {
    "palladium": "*",
    "radium": "*"
-  }
+  },
+  "ranges": {}
  },
  "create-aeronautics": {
   "filename": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
@@ -630,7 +777,12 @@
    "flywheel": "CLIENT",
    "sable": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.10,)",
+   "flywheel": "[1.0.6,)",
+   "sable": "[2.0.0,3.0.0)"
+  }
  },
  "create-big-cannons": {
   "filename": "createbigcannons-5.11.7+mc.1.21.1.jar",
@@ -641,7 +793,11 @@
    "create": "BOTH",
    "ritchiesprojectilelib": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.7,6.1.0)",
+   "ritchiesprojectilelib": "[2.1.2,)"
+  }
  },
  "create-bitterballen": {
   "filename": "create_bitterballen+1.21.1-1.0.4.jar",
@@ -651,7 +807,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.10,6.1.0)"
+  }
  },
  "create-central-kitchen": {
   "filename": "create-central-kitchen-2.6.2b.jar",
@@ -662,7 +821,11 @@
    "create": "BOTH",
    "create_dragons_plus": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.10,)",
+   "create_dragons_plus": "[1.11.9,)"
+  }
  },
  "create-confectionery": {
   "filename": "create-confectionery1.21.1_v1.1.3b.jar",
@@ -672,7 +835,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[0,)"
+  }
  },
  "create-connected": {
   "filename": "create_connected-1.3.4-mc1.21.1.jar",
@@ -683,7 +849,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.10,)"
+  }
  },
  "create-deco": {
   "filename": "createdeco-2.1.3.jar",
@@ -693,7 +862,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.7,6.1.0)"
+  }
  },
  "create-diesel-generators": {
   "filename": "createdieselgenerators-1.21.1-1.3.16.jar",
@@ -704,7 +876,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.7,6.1.0)"
+  }
  },
  "create-dragons-plus": {
   "filename": "CreateDragonsPlus-1.11.9.jar",
@@ -715,7 +890,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.10,)"
+  }
  },
  "create-easy-stock-ticker": {
   "filename": "create_ez_stock_ticker-1.1.2.jar",
@@ -723,7 +901,8 @@
    "create_ez_stock_ticker": "1.1.2"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "create-enchantable-machinery": {
   "filename": "createenchantablemachinery-3.6.0+mc1.21.1-neoforge.jar",
@@ -733,7 +912,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.6,)"
+  }
  },
  "create-enchantment-industry": {
   "filename": "create-enchantment-industry-2.4.2.jar",
@@ -745,7 +927,11 @@
    "create": "BOTH",
    "create_dragons_plus": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.10,)",
+   "create_dragons_plus": "[1.11.1,)"
+  }
  },
  "create-ender-transmission": {
   "filename": "createendertransmission-2.1.1-1.21.1.jar",
@@ -755,7 +941,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[0.5.0.e,)"
+  }
  },
  "create-flight-control": {
   "filename": "create_flight_control-neoforge-0.8.5.jar",
@@ -767,7 +956,12 @@
    "geckolib": "BOTH",
    "sable": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.10,)",
+   "geckolib": "[4.9.3,)",
+   "sable": "[2.0.3,2.1.0)"
+  }
  },
  "create-garnished": {
   "filename": "garnished-2.1.9.2+1.21.1-neoforged.jar",
@@ -777,7 +971,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.7,)"
+  }
  },
  "create-jetpack": {
   "filename": "create_jetpack-forge-5.2.1.jar",
@@ -789,7 +986,11 @@
    "create": "BOTH",
    "kotlinforforge": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.0,)",
+   "kotlinforforge": "[5.8,)"
+  }
  },
  "create-mobile-packages": {
   "filename": "create_mobile_packages-1.21.1-0.7.8.jar",
@@ -800,7 +1001,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.7,6.1.0)"
+  }
  },
  "create-new-age": {
   "filename": "create-new-age-1.2.0+neoforge-mc1.21.1.jar",
@@ -811,7 +1015,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.9,6.1.0)"
+  }
  },
  "create-ore-excavation": {
   "filename": "createoreexcavation-1.21-1.6.8.jar",
@@ -821,7 +1028,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.7,)"
+  }
  },
  "create-power-loader": {
   "filename": "create_power_loader-2.0.5-mc1.21.1.jar",
@@ -832,7 +1042,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.0,)"
+  }
  },
  "create-railways-navigator": {
   "filename": "createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar",
@@ -843,7 +1056,11 @@
    "create": "BOTH",
    "dragonlib": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.8,)",
+   "dragonlib": "[1.21.1-beta-3.0.28,)"
+  }
  },
  "create-rockets": {
   "filename": "create_rockets-0.5.jar",
@@ -854,7 +1071,11 @@
    "create": "BOTH",
    "simulated": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.0,)",
+   "simulated": "[1.0.0,)"
+  }
  },
  "create-schematic-compute": {
   "filename": "create-schematic-compute-1.2.6.2.jar",
@@ -862,7 +1083,8 @@
    "create_schematic_compute": "1.2.6.2"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "create-sky-village": {
   "filename": "create_sky_village-0.0.38 NeoForge 1.21.1.jar",
@@ -870,7 +1092,8 @@
    "create_sky_village": "0.0.38"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "create-steam-n-rails-1.21.1": {
   "filename": "railways-0.2.1+neoforge-mc1.21.1.jar",
@@ -880,7 +1103,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.7,)"
+  }
  },
  "create-stock-bridge": {
   "filename": "createstockbridge-1.21.1-0.2.0.jar",
@@ -891,7 +1117,11 @@
    "ae2": "BOTH",
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ae2": "[19.0.0,)",
+   "create": "[6.0.0,)"
+  }
  },
  "create-structures-arise": {
   "filename": "Create-Structures-Arise-1.21.1-NeoForge-176.49.50.jar",
@@ -901,7 +1131,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.10,6.1.0)"
+  }
  },
  "create-tweaked-controllers": {
   "filename": "create_tweaked_controllers-1.21.1-1.2.7.jar",
@@ -911,7 +1144,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.0,)"
+  }
  },
  "createaddition": {
   "filename": "createaddition-1.7.2.jar",
@@ -922,7 +1158,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.7,6.1.0)"
+  }
  },
  "ct-overhaul-village": {
   "filename": "[neoforge]ctov-1.21.1-3.6.4.jar",
@@ -932,7 +1171,10 @@
   "requires": {
    "lithostitched": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "lithostitched": "[1.5,)"
+  }
  },
  "cucumber": {
   "filename": "Cucumber-1.21.1-8.0.16.jar",
@@ -940,7 +1182,8 @@
    "cucumber": "8.0.16"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "curios": {
   "filename": "curios-neoforge-9.6.1+1.21.1.jar",
@@ -948,7 +1191,8 @@
    "curios": "9.6.1+1.21.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "deep-aether": {
   "filename": "deep_aether-1.21.1-1.1.5.1.jar",
@@ -960,7 +1204,10 @@
   "requires": {
    "aether": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "aether": "[1.2.0,)"
+  }
  },
  "deeperdarker": {
   "filename": "deeperdarker-neoforge-1.21.1-1.4.1.jar",
@@ -968,7 +1215,8 @@
    "deeperdarker": "1.4.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "discerning-the-eldritch": {
   "filename": "discerning_the_eldritch-1.4.6-1.21.jar",
@@ -980,7 +1228,12 @@
    "azurelib": "BOTH",
    "irons_spellbooks": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "aces_spell_utils": "[1.1.14,)",
+   "azurelib": "[3.1.0,)",
+   "irons_spellbooks": "[1.21.1-3.14.8,)"
+  }
  },
  "dragonlib": {
   "filename": "dragonlib-3.0.29+mc1.21.1-neoforge.jar",
@@ -990,7 +1243,8 @@
    "forgeconfigapiport": "21.1.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "dungeons-and-taverns": {
   "filename": "dungeons-and-taverns-v4.4.4.jar",
@@ -998,7 +1252,8 @@
    "mr_dungeons_andtaverns": "1-v4.4.4"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "dynamic-fps": {
   "filename": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
@@ -1006,7 +1261,8 @@
    "dynamic_fps": "3.11.4"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "easy-villagers": {
   "filename": "easy-villagers-neoforge-1.21.1-1.1.49.jar",
@@ -1014,7 +1270,8 @@
    "easy_villagers": "1.21.1-1.1.49"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "embers-floating-islands": {
   "filename": "floating_islands-1.5.3-1.21.1-neoforge.jar",
@@ -1022,7 +1279,8 @@
    "floating_islands": "1.5.3-1.21.1-neoforge"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "emi": {
   "filename": "emi-1.1.24+1.21.1+neoforge.jar",
@@ -1030,7 +1288,8 @@
    "emi": "1.1.24+1.21.1+neoforge"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "emi-loot": {
   "filename": "emi_loot-0.7.10+1.21+neoforge.jar",
@@ -1041,7 +1300,11 @@
    "emi": "CLIENT",
    "fzzy_config": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "emi": "[1.0.0,)",
+   "fzzy_config": "[0.4.1,)"
+  }
  },
  "emi-ores": {
   "filename": "emi_ores-1.3+1.21.1+neoforge.jar",
@@ -1051,7 +1314,10 @@
   "requires": {
    "emi": "CLIENT"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "emi": "[1.1.20,)"
+  }
  },
  "enderite-mod": {
   "filename": "enderitemod-neoforge-1.6.3.jar",
@@ -1061,7 +1327,10 @@
   "requires": {
    "architectury": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "architectury": "[13.0.8,)"
+  }
  },
  "ends-delight": {
   "filename": "ends_delight-2.6.1+neoforge.1.21.1.jar",
@@ -1071,7 +1340,10 @@
   "requires": {
    "farmersdelight": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "farmersdelight": "[1.3.1,)"
+  }
  },
  "entityculling": {
   "filename": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
@@ -1081,7 +1353,8 @@
    "trender": "1.0.17"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "eternal-starlight": {
   "filename": "eternalstarlight-0.9.2-hotfix+1.21.1-neoforge.jar",
@@ -1089,7 +1362,8 @@
    "eternal_starlight": "0.9.2-hotfix+1.21.1-neoforge"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "evolved-mekanism": {
   "filename": "Evolved Mekanism-1.21.1-1.3.0-fix3.jar",
@@ -1097,7 +1371,8 @@
    "evolvedmekanism": "1.3.0-fix3"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "explore-ruins-aether": {
   "filename": "explore_ruins_aether-1.0.0-neoforge-1.21.1.jar",
@@ -1105,7 +1380,8 @@
    "explore_ruins_aether": "1.0.0"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "explorers-compass": {
   "filename": "ExplorersCompass-1.21.1-3.4.0-neoforge.jar",
@@ -1113,7 +1389,8 @@
    "explorerscompass": "1.21.1-3.4.0-neoforge"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "explorify": {
   "filename": "Explorify v1.6.6.mod.jar",
@@ -1121,7 +1398,8 @@
    "explorify": "1.6.6"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "exposure": {
   "filename": "exposure-neoforge-1.21.1-1.9.21.jar",
@@ -1129,7 +1407,8 @@
    "exposure": "1.9.21"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "exposure-space": {
   "filename": "exposure-space-neoforge-1.5.0.jar",
@@ -1140,7 +1419,11 @@
    "architectury": "BOTH",
    "exposure": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "architectury": "[13.0.8,)",
+   "exposure": "[1.9,)"
+  }
  },
  "extended-ae": {
   "filename": "ExtendedAE-1.21-2.2.35-neoforge.jar",
@@ -1155,6 +1438,11 @@
   },
   "incompatible": {
    "ae2wtlib": "(,19.1.0-alpha)"
+  },
+  "ranges": {
+   "ae2": "[19.2.8,)",
+   "glodium": "[1.21-2.0-neoforge,)",
+   "guideme": "*"
   }
  },
  "familiarslib": {
@@ -1163,7 +1451,8 @@
    "familiarslib": "1.21.1-2.0"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "farmers-delight": {
   "filename": "FarmersDelight-1.21.1-1.3.4.jar",
@@ -1171,7 +1460,8 @@
    "farmersdelight": "1.3.4"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "fastworkbench": {
   "filename": "FastWorkbench-1.21.1-9.1.3.jar",
@@ -1181,7 +1471,10 @@
   "requires": {
    "placebo": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "placebo": "[9.9.0,)"
+  }
  },
  "ferrite-core": {
   "filename": "ferritecore-7.0.3-neoforge.jar",
@@ -1189,7 +1482,8 @@
    "ferritecore": "7.0.3"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "forbidden-arcanus": {
   "filename": "forbidden_arcanus-2.6.1.jar",
@@ -1199,7 +1493,10 @@
   "requires": {
    "valhelsia_core": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "valhelsia_core": "[1.1.4,)"
+  }
  },
  "fragmentum": {
   "filename": "fragmentum-5.6.0+1.21.1-neoforge.jar",
@@ -1208,7 +1505,8 @@
    "yet_another_config_lib_v3": "3.6.6+1.21.1-neoforge"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "framedblocks": {
   "filename": "FramedBlocks-10.6.3.jar",
@@ -1216,7 +1514,8 @@
    "framedblocks": "10.6.3"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "friends-and-foes-forge": {
   "filename": "friendsandfoes-neoforge-5.0.6+mc1.21.1.jar",
@@ -1226,7 +1525,10 @@
   "requires": {
    "resourcefullib": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "resourcefullib": "[3.0.12,)"
+  }
  },
  "ftb-chunks": {
   "filename": "ftb-chunks-neoforge-2101.1.25.jar",
@@ -1238,7 +1540,12 @@
    "ftblibrary": "BOTH",
    "ftbteams": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "architectury": "[13.0.11,)",
+   "ftblibrary": "[2101.1.41,)",
+   "ftbteams": "[2101.1.9,)"
+  }
  },
  "ftb-essentials": {
   "filename": "ftb-essentials-neoforge-2101.1.10.jar",
@@ -1248,7 +1555,10 @@
   "requires": {
    "ftblibrary": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ftblibrary": "[2101.1.4,)"
+  }
  },
  "ftb-library": {
   "filename": "ftb-library-neoforge-2101.1.41.jar",
@@ -1258,7 +1568,10 @@
   "requires": {
    "architectury": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "architectury": "[13.0.11,)"
+  }
  },
  "ftb-quests": {
   "filename": "ftb-quests-neoforge-2101.1.41.jar",
@@ -1270,7 +1583,12 @@
    "ftblibrary": "BOTH",
    "ftbteams": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "architectury": "[13.0.11,)",
+   "ftblibrary": "[2101.1.41,)",
+   "ftbteams": "[2101.1.9,)"
+  }
  },
  "ftb-ranks": {
   "filename": "ftb-ranks-neoforge-2101.1.5.jar",
@@ -1281,7 +1599,11 @@
    "architectury": "BOTH",
    "ftblibrary": "CLIENT"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "architectury": "[13.0.6,)",
+   "ftblibrary": "[2101.1.12,)"
+  }
  },
  "ftb-teams": {
   "filename": "ftb-teams-neoforge-2101.1.12.jar",
@@ -1292,7 +1614,11 @@
    "architectury": "BOTH",
    "ftblibrary": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "architectury": "[13.0.8,)",
+   "ftblibrary": "[2101.1.37,)"
+  }
  },
  "ftb-ultimine": {
   "filename": "ftb-ultimine-neoforge-2101.1.16.jar",
@@ -1303,7 +1629,11 @@
    "architectury": "BOTH",
    "ftblibrary": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "architectury": "[13.0.11,)",
+   "ftblibrary": "[2101.1.39,)"
+  }
  },
  "ftb-xmod-compat": {
   "filename": "ftb-xmod-compat-neoforge-21.1.15.jar",
@@ -1314,7 +1644,11 @@
    "architectury": "BOTH",
    "ftblibrary": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "architectury": "[13.0.8,)",
+   "ftblibrary": "[2101.1.41,)"
+  }
  },
  "functional-storage": {
   "filename": "functionalstorage-1.21.1-1.5.8.jar",
@@ -1324,7 +1658,10 @@
   "requires": {
    "titanium": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "titanium": "[1.20.4-4,)"
+  }
  },
  "fusion-connected-textures": {
   "filename": "fusion-1.3.17-neoforge-mc1.21.1.jar",
@@ -1332,7 +1669,8 @@
    "fusion": "1.3.17"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "fzzy-config": {
   "filename": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
@@ -1342,7 +1680,10 @@
   "requires": {
    "kotlinforforge": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "kotlinforforge": "[5.3.0,)"
+  }
  },
  "geckolib": {
   "filename": "geckolib-neoforge-1.21.1-4.9.6.jar",
@@ -1352,7 +1693,8 @@
   "requires": {},
   "incompatible": {
    "geckoanimfix": "*"
-  }
+  },
+  "ranges": {}
  },
  "glodium": {
   "filename": "Glodium-1.21-2.2-neoforge.jar",
@@ -1360,7 +1702,8 @@
    "glodium": "1.21-2.2-neoforge"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "gravestone-mod": {
   "filename": "gravestone-neoforge-1.21.1-1.0.40.jar",
@@ -1368,7 +1711,8 @@
    "gravestone": "1.21.1-1.0.40"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "guideme": {
   "filename": "guideme-21.1.22.jar",
@@ -1376,7 +1720,8 @@
    "guideme": "21.1.22"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "handcrafted": {
   "filename": "handcrafted-neoforge-1.21.1-4.0.3.jar",
@@ -1386,7 +1731,10 @@
   "requires": {
    "resourcefullib": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "resourcefullib": "[3.0.0,)"
+  }
  },
  "hostile-neural-networks": {
   "filename": "HostileNeuralNetworks-1.21.1-6.6.0.jar",
@@ -1396,7 +1744,10 @@
   "requires": {
    "placebo": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "placebo": "[9.9.0,)"
+  }
  },
  "hypertube": {
   "filename": "create_hypertube-0.6.1-NEOFORGE.jar",
@@ -1406,7 +1757,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.4,6.1.0)"
+  }
  },
  "iglee-library": {
   "filename": "igleelib-1.21.1-1.2.7.jar",
@@ -1414,7 +1768,8 @@
    "igleelib": "1.21.1-1.2.7"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "immediatelyfast": {
   "filename": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -1422,7 +1777,8 @@
    "immediatelyfast": "1.6.15+1.21.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "immersive-aircraft": {
   "filename": "immersive_aircraft-neoforge-1.7.0+1.21.1.jar",
@@ -1430,7 +1786,8 @@
    "immersive_aircraft": "1.7.0+1.21.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "immersiveengineering": {
   "filename": "ImmersiveEngineering-1.21.1-12.4.2-194.jar",
@@ -1438,7 +1795,8 @@
    "immersiveengineering": "12.4.2-194"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "immersivepetroleum": {
   "filename": "ImmersivePetroleum-1.21.1-4.5.0-39.jar",
@@ -1448,7 +1806,10 @@
   "requires": {
    "immersiveengineering": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "immersiveengineering": "[1.21.1-12.4.2-194,)"
+  }
  },
  "industrial-foregoing": {
   "filename": "industrialforegoing-1.21-3.6.40.jar",
@@ -1458,7 +1819,10 @@
   "requires": {
    "titanium": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "titanium": "[3.2.8,)"
+  }
  },
  "inventory-profiles-next": {
   "filename": "InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
@@ -1468,7 +1832,10 @@
   "requires": {
    "libipn": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "libipn": "[6.6.3, 6.7)"
+  }
  },
  "iris": {
   "filename": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
@@ -1482,7 +1849,8 @@
   "requires": {},
   "incompatible": {
    "embeddium": "[0.0.1,)"
-  }
+  },
+  "ranges": {}
  },
  "irons-jewelry": {
   "filename": "irons_jewelry-1.21.1-2.0.2.jar",
@@ -1494,7 +1862,12 @@
    "curios": "BOTH",
    "irons_lib": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "atlas_api": "[1.21.1-1.1.0,1.21.1-2.0.0)",
+   "curios": "[9.0.5+1.21.0,)",
+   "irons_lib": "[1.21.1-2,1.21.1-3)"
+  }
  },
  "irons-lib": {
   "filename": "irons_lib-1.21.1-2.4.0.jar",
@@ -1506,6 +1879,9 @@
   },
   "incompatible": {
    "irons_patreon_lib": "*"
+  },
+  "ranges": {
+   "geckolib": "4.9.3"
   }
  },
  "irons-spells-n-spellbooks": {
@@ -1519,7 +1895,13 @@
    "irons_lib": "BOTH",
    "playeranimator": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "curios": "[9.0.5+1.21.0,)",
+   "geckolib": "[4.7.5.1,)",
+   "irons_lib": "[1.21.1-2,1.21.1-3)",
+   "playeranimator": "[2.0.1+1.21.1,)"
+  }
  },
  "jade": {
   "filename": "Jade-1.21.1-NeoForge-15.10.6.jar",
@@ -1527,7 +1909,8 @@
    "jade": "15.10.6+neoforge"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "jade-addons-forge": {
   "filename": "JadeAddons-1.21.1-NeoForge-6.1.2.jar",
@@ -1537,7 +1920,10 @@
   "requires": {
    "jade": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "jade": "[15.10, )"
+  }
  },
  "kotlin-for-forge": {
   "filename": "kotlinforforge-5.13.0-all.jar",
@@ -1545,7 +1931,8 @@
    "kotlinforforge": "5.13.0"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "kubejs": {
   "filename": "kubejs-neoforge-2101.7.2-build.381.jar",
@@ -1556,7 +1943,10 @@
   "requires": {
    "rhino": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "rhino": "[2101.2.7-build.81,)"
+  }
  },
  "l_enders-cataclysm": {
   "filename": "L_Ender's Cataclysm 1.21.1-3.33.jar",
@@ -1567,7 +1957,11 @@
    "curios": "BOTH",
    "lionfishapi": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "curios": "[9.2.2+1.21.1,)",
+   "lionfishapi": "3.1"
+  }
  },
  "laserio": {
   "filename": "laserio-1.9.11.jar",
@@ -1575,7 +1969,8 @@
    "laserio": "1.9.11"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "libipn": {
   "filename": "libIPN-neoforge-1.21.1-6.6.3.jar",
@@ -1583,7 +1978,8 @@
    "libipn": "6.6.3"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "lionfish-api": {
   "filename": "lionfishapi-3.1.jar",
@@ -1591,7 +1987,8 @@
    "lionfishapi": "3.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "lithium": {
   "filename": "lithium-neoforge-0.15.4+mc1.21.1.jar",
@@ -1599,7 +1996,8 @@
    "lithium": "0.15.4+mc1.21.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "lithostitched": {
   "filename": "lithostitched-1.8.1-neoforge-21.1.jar",
@@ -1608,7 +2006,8 @@
    "lithostitched": "1.8.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "lodestonelib": {
   "filename": "lodestone-1.21.1-1.8.2.jar",
@@ -1616,7 +2015,8 @@
    "lodestone": "1.8.2"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "lootr": {
   "filename": "lootr-neoforge-1.21.1-1.11.38.127.jar",
@@ -1624,7 +2024,8 @@
    "lootr": "1.21.1-1.11.38.127"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "macaws-bridges": {
   "filename": "mcw-bridges-3.1.2-mc1.21.1neoforge.jar",
@@ -1632,7 +2033,8 @@
    "mcwbridges": "3.1.2"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "macaws-doors": {
   "filename": "mcw-doors-1.1.5-mc1.21.1neoforge.jar",
@@ -1640,7 +2042,8 @@
    "mcwdoors": "1.1.5"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "macaws-fences-and-walls": {
   "filename": "mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar",
@@ -1648,7 +2051,8 @@
    "mcwfences": "1.2.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "macaws-lights-and-lamps": {
   "filename": "mcw-lights-1.1.5-mc1.21.1neoforge.jar",
@@ -1656,7 +2060,8 @@
    "mcwlights": "1.1.5"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "macaws-paths-and-pavings": {
   "filename": "mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar",
@@ -1664,7 +2069,8 @@
    "mcwpaths": "1.1.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "macaws-roofs": {
   "filename": "mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
@@ -1672,7 +2078,8 @@
    "mcwroofs": "2.3.2"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "macaws-windows": {
   "filename": "mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
@@ -1680,7 +2087,8 @@
    "mcwwindows": "2.4.2"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "malum": {
   "filename": "malum-1.21.1-1.8.2.jar",
@@ -1691,7 +2099,11 @@
    "curios": "BOTH",
    "lodestone": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "curios": "[9,)",
+   "lodestone": "[1.8.2,)"
+  }
  },
  "map-atlases-forge": {
   "filename": "map_atlases-1.21-7.0.1-neoforge.jar",
@@ -1701,7 +2113,10 @@
   "requires": {
    "moonlight": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "moonlight": "[1.21.1-3.6.10,)"
+  }
  },
  "me-placement-tool": {
   "filename": "meplacementtool-2.1.5-neoforge1.21.1.jar",
@@ -1711,7 +2126,10 @@
   "requires": {
    "ae2": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ae2": "[19.0.0,20.0.0)"
+  }
  },
  "medieval-buildings-end-edition": {
   "filename": "medieval_buildings_end_edition-1.21.1-1.0.4-neoforge.jar",
@@ -1719,7 +2137,8 @@
    "medievalend": "1.0.4"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "mega": {
   "filename": "megacells-4.11.0.jar",
@@ -1727,7 +2146,8 @@
    "megacells": "4.11.0"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "mekanism": {
   "filename": "Mekanism-1.21.1-10.7.19.85.jar",
@@ -1741,7 +2161,8 @@
    "fissionrecipe": "[,3.0.7]",
    "jaopca": "[,5.0.1.2]",
    "laserio": "[,1.9.9]"
-  }
+  },
+  "ranges": {}
  },
  "mekanism-ad-astra-ores": {
   "filename": "mekanism-ad-astra-ores-neoforge-1.21.1-1.1.0.jar",
@@ -1751,7 +2172,10 @@
   "requires": {
    "mekanism": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "mekanism": "[10.7.15.81,)"
+  }
  },
  "mekanism-additions": {
   "filename": "MekanismAdditions-1.21.1-10.7.19.85.jar",
@@ -1761,7 +2185,10 @@
   "requires": {
    "mekanism": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "mekanism": "[10.7.19]"
+  }
  },
  "mekanism-curios": {
   "filename": "mekanismcurios-1.21.1-1.2.1.jar",
@@ -1772,7 +2199,11 @@
    "curios": "BOTH",
    "mekanism": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "curios": "[9,)",
+   "mekanism": "[10,)"
+  }
  },
  "mekanism-generators": {
   "filename": "MekanismGenerators-1.21.1-10.7.19.85.jar",
@@ -1782,7 +2213,10 @@
   "requires": {
    "mekanism": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "mekanism": "[10.7.19]"
+  }
  },
  "mekanism-ponders": {
   "filename": "mekanism_ponders-1.0.4-1.21.1.jar",
@@ -1794,7 +2228,10 @@
   "requires": {
    "mekanism": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "mekanism": "[10.7.9,)"
+  }
  },
  "mekanism-tools": {
   "filename": "MekanismTools-1.21.1-10.7.19.85.jar",
@@ -1804,7 +2241,10 @@
   "requires": {
    "mekanism": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "mekanism": "[10.7.19]"
+  }
  },
  "mekanism-turrets": {
   "filename": "mekanism_turrets-2.2.2.jar",
@@ -1815,7 +2255,11 @@
    "geckolib": "BOTH",
    "mekanism": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "geckolib": "[4.8,)",
+   "mekanism": "[10.7.18,)"
+  }
  },
  "mekanism-weapons": {
   "filename": "MekanismWeapons-1.21.1-4.3.jar",
@@ -1825,7 +2269,10 @@
   "requires": {
    "mekanism": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "mekanism": "10.7.19.85"
+  }
  },
  "mekanismmoremachine": {
   "filename": "mekmm-1.21.1-1.4.2.jar",
@@ -1835,7 +2282,10 @@
   "requires": {
    "mekanism": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "mekanism": "[10.7.19,)"
+  }
  },
  "merequester": {
   "filename": "merequester-neoforge-1.21.1-1.5.1.jar",
@@ -1845,7 +2295,10 @@
   "requires": {
    "ae2": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ae2": "[19.2.13,)"
+  }
  },
  "mining-gadgets": {
   "filename": "mininggadgets-1.18.8.jar",
@@ -1853,7 +2306,8 @@
    "mininggadgets": "1.18.8"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "modernfix": {
   "filename": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
@@ -1861,7 +2315,8 @@
    "modernfix": "5.28.0+mc1.21.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "modonomicon": {
   "filename": "modonomicon-1.21.1-neoforge-1.123.3.jar",
@@ -1869,7 +2324,8 @@
    "modonomicon": "1.123.3"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "moonlight": {
   "filename": "moonlight-1.21.1-3.9.3-neoforge.jar",
@@ -1879,7 +2335,8 @@
    "sablecompanion": "1.6.0"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "mouse-tweaks": {
   "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
@@ -1887,7 +2344,8 @@
    "mousetweaks": "2.26.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "mowzies-mobs": {
   "filename": "mowziesmobs-1.21.1-1.8.2.jar",
@@ -1897,7 +2355,10 @@
   "requires": {
    "geckolib": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "geckolib": "[4.8.3,)"
+  }
  },
  "mystical-agriculture": {
   "filename": "MysticalAgriculture-1.21.1-8.0.30.jar",
@@ -1907,7 +2368,10 @@
   "requires": {
    "cucumber": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "cucumber": "[8.0.16,)"
+  }
  },
  "natures-compass": {
   "filename": "NaturesCompass-1.21.1-3.4.0-neoforge.jar",
@@ -1915,7 +2379,8 @@
    "naturescompass": "1.21.1-3.4.0-neoforge"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "nether-depths-upgrade": {
   "filename": "netherdepthsupgrade-3.3-1.21.1-NeoForge.jar",
@@ -1923,7 +2388,8 @@
    "netherdepthsupgrade": "3.3"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "not-enough-animations": {
   "filename": "notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
@@ -1933,7 +2399,8 @@
    "trender": "1.0.17"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "nullscape": {
   "filename": "Nullscape_1.21.x_v1.2.14.jar",
@@ -1941,7 +2408,8 @@
    "nullscape": "1.2.14"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "numismatics": {
   "filename": "CreateNumismatics-1.1.0+neoforge-mc1.21.1.jar",
@@ -1951,7 +2419,10 @@
   "requires": {
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.10,6.1.0)"
+  }
  },
  "nyctophobia": {
   "filename": "nyctophobia-neoforge-mc1.21.1-2.0.1.jar",
@@ -1961,7 +2432,10 @@
   "requires": {
    "terrablender": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "terrablender": "[4.1.0.8,)"
+  }
  },
  "occultism": {
   "filename": "occultism-1.21.1-neoforge-1.228.0.jar",
@@ -1974,7 +2448,13 @@
    "modonomicon": "BOTH",
    "smartbrainlib": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "curios": "[9.5.1,)",
+   "geckolib": "[4.5.5,)",
+   "modonomicon": "[1.117.2,)",
+   "smartbrainlib": "[1.14.5,)"
+  }
  },
  "oceans-delight": {
   "filename": "oceansdelight-neoforge-1.0.4-1.21.1.jar",
@@ -1982,7 +2462,8 @@
    "oceansdelight": "1.0.4"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "owo-lib": {
   "filename": "owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
@@ -1991,7 +2472,8 @@
    "owo": "0.12.15.6-beta.1+1.21"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "packet-fixer": {
   "filename": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
@@ -1999,7 +2481,8 @@
    "packetfixer": "3.3.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "particle-rain": {
   "filename": "particlerain-4.0.4+1.21.1-neoforge.jar",
@@ -2007,7 +2490,8 @@
    "particlerain": "4.0.4"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "patchouli": {
   "filename": "Patchouli-1.21.1-93-NEOFORGE.jar",
@@ -2015,7 +2499,8 @@
    "patchouli": "1.21.1-93-NEOFORGE"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "paxi": {
   "filename": "Paxi-1.21.1-NeoForge-5.1.3.jar",
@@ -2025,7 +2510,10 @@
   "requires": {
    "yungsapi": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "yungsapi": "[1.21.1-NeoForge-5.1.4,)"
+  }
  },
  "pipez": {
   "filename": "pipez-neoforge-1.21.1-1.2.31.jar",
@@ -2033,7 +2521,8 @@
    "pipez": "1.21.1-1.2.31"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "placebo": {
   "filename": "Placebo-1.21.1-9.9.4.jar",
@@ -2041,7 +2530,8 @@
    "placebo": "9.9.4"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "playeranimator": {
   "filename": "player-animation-lib-forge-2.0.4+1.21.1.jar",
@@ -2049,7 +2539,8 @@
    "playeranimator": "2.0.4+1.21.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "pneumaticcraft-repressurized": {
   "filename": "pneumaticcraft-repressurized-8.2.24+mc1.21.1.jar",
@@ -2057,7 +2548,8 @@
    "pneumaticcraft": "8.2.24"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "polymorph": {
   "filename": "polymorph-neoforge-1.1.0+1.21.1.jar",
@@ -2065,7 +2557,8 @@
    "polymorph": "1.1.0+1.21.1"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "powah": {
   "filename": "Powah-6.2.10.jar",
@@ -2076,7 +2569,11 @@
    "cloth_config": "BOTH",
    "guideme": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "cloth_config": "*",
+   "guideme": "[21.1.7,)"
+  }
  },
  "productivebees": {
   "filename": "productivebees-1.21.1-13.14.0.jar",
@@ -2085,7 +2582,8 @@
    "productivelib": "1.21.1-0.2.0"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "rechiseled": {
   "filename": "rechiseled-1.2.6-neoforge-mc1.21.jar",
@@ -2097,7 +2595,12 @@
    "supermartijn642configlib": "BOTH",
    "supermartijn642corelib": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "fusion": "[1.2.12,)",
+   "supermartijn642configlib": "[1.1.6,)",
+   "supermartijn642corelib": "[1.1.20,1.2.0)"
+  }
  },
  "rechiseled-create": {
   "filename": "rechiseledcreate-1.1.1-neoforge-mc1.21.jar",
@@ -2109,18 +2612,26 @@
    "rechiseled": "BOTH",
    "supermartijn642corelib": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": ">=6.0.4",
+   "rechiseled": ">=1.2.0",
+   "supermartijn642corelib": ">=1.1.20 <1.2.0"
+  }
  },
  "reeses-sodium-options": {
-  "filename": "reeses-sodium-options-neoforge-2.2.7+mc1.21.1.jar",
+  "filename": "reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
   "provides": {
-   "reeses_sodium_options": "2.2.7+mc1.21.1"
+   "reeses_sodium_options": "2.2.6+mc1.21.1"
   },
   "requires": {
    "sodium": "CLIENT"
   },
   "incompatible": {
    "sodiumoptionsapi": "[0,)"
+  },
+  "ranges": {
+   "sodium": "[0.8.13+mc1.21.1]"
   }
  },
  "resourceful-config": {
@@ -2129,7 +2640,8 @@
    "resourcefulconfig": "3.0.11"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "resourceful-lib": {
   "filename": "resourcefullib-neoforge-1.21-3.0.12.jar",
@@ -2137,7 +2649,8 @@
    "resourcefullib": "3.0.12"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "rhino": {
   "filename": "rhino-2101.2.7-build.85.jar",
@@ -2145,7 +2658,8 @@
    "rhino": "2101.2.7-build.85"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "ribbits": {
   "filename": "Ribbits-1.21.1-NeoForge-4.1.6.jar",
@@ -2156,7 +2670,11 @@
    "geckolib": "BOTH",
    "yungsapi": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "geckolib": "[4.7.5.1,)",
+   "yungsapi": "[1.21.1-NeoForge-5.1.5,)"
+  }
  },
  "rpl": {
   "filename": "ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
@@ -2164,7 +2682,8 @@
    "ritchiesprojectilelib": "2.1.2"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "rustic-delight": {
   "filename": "rusticdelight-neoforge-1.21-1.7.1.jar",
@@ -2174,7 +2693,10 @@
   "requires": {
    "farmersdelight": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "farmersdelight": "[1.3.1,)"
+  }
  },
  "sable": {
   "filename": "sable-neoforge-1.21.1-2.0.6.jar",
@@ -2191,7 +2713,8 @@
    "sablecompanion": "(1.6.0,)",
    "scalablelux": "*",
    "sodium": "(,0.8.12-alpha.2+mc1.21.1)"
-  }
+  },
+  "ranges": {}
  },
  "schematic-energistics": {
   "filename": "schematicenergistics-1.21.1-1.5.6.jar",
@@ -2202,7 +2725,11 @@
    "ae2": "BOTH",
    "create": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "ae2": "[19.0.24,)",
+   "create": "[6.0.0,)"
+  }
  },
  "searchables": {
   "filename": "Searchables-neoforge-1.21.1-1.0.2.jar",
@@ -2210,7 +2737,8 @@
    "searchables": "1.0.2"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "simple-backups": {
   "filename": "SimpleBackups-1.21-4.0.21.jar",
@@ -2218,7 +2746,8 @@
    "simplebackups": "1.21-4.0.21"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "simply-swords": {
   "filename": "simplyswords-neoforge-1.70.2-1.21.1.jar",
@@ -2230,7 +2759,12 @@
    "fzzy_config": "BOTH",
    "simplytooltips": "CLIENT"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "architectury": "[13.0.11,)",
+   "fzzy_config": "[0.6.6,)",
+   "simplytooltips": "[0.1,)"
+  }
  },
  "simply-tooltips": {
   "filename": "SimplyTooltips-neoforge-0.1.5.jar",
@@ -2241,7 +2775,11 @@
    "architectury": "BOTH",
    "fzzy_config": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "architectury": "[13.0.8,)",
+   "fzzy_config": "[0.6.6,)"
+  }
  },
  "sky-whale-ship": {
   "filename": "sky_whale_ship-neoforge-1.21.1.jar",
@@ -2249,7 +2787,8 @@
    "sky_whale_ship": "1.0.3"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "sliceanddice": {
   "filename": "sliceanddice-4.3.4-neoforge.jar",
@@ -2262,7 +2801,10 @@
   "requires": {
    "flywheel": "CLIENT"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "flywheel": "[1.0.0,2.0)"
+  }
  },
  "smartbrainlib": {
   "filename": "SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
@@ -2270,7 +2812,8 @@
    "smartbrainlib": "1.16.11"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "sodium": {
   "filename": "sodium-neoforge-0.8.13+mc1.21.1.jar",
@@ -2284,17 +2827,21 @@
   "requires": {},
   "incompatible": {
    "embeddium": "[0.0.1,)"
-  }
+  },
+  "ranges": {}
  },
  "sodium-extra": {
-  "filename": "sodium-extra-neoforge-0.9.6+mc1.21.1.jar",
+  "filename": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
   "provides": {
-   "sodium_extra": "0.9.6+mc1.21.1"
+   "sodium_extra": "0.9.5+mc1.21.1"
   },
   "requires": {
    "sodium": "CLIENT"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "sodium": "[0.8.13+mc1.21.1]"
+  }
  },
  "sophisticated-backpacks": {
   "filename": "sophisticatedbackpacks-1.21.1-3.26.25.2272.jar",
@@ -2304,7 +2851,10 @@
   "requires": {
    "sophisticatedcore": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "sophisticatedcore": "[1.5.45,)"
+  }
  },
  "sophisticated-backpacks-create-integration": {
   "filename": "sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar",
@@ -2315,7 +2865,11 @@
    "create": "BOTH",
    "sophisticatedbackpacks": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.7,)",
+   "sophisticatedbackpacks": "[3.26.10,)"
+  }
  },
  "sophisticated-core": {
   "filename": "sophisticatedcore-1.21.1-1.5.46.2518.jar",
@@ -2323,7 +2877,8 @@
    "sophisticatedcore": "1.5.46"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "sophisticated-storage": {
   "filename": "sophisticatedstorage-1.21.1-1.6.27.2261.jar",
@@ -2333,7 +2888,10 @@
   "requires": {
    "sophisticatedcore": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "sophisticatedcore": "[1.5.45,)"
+  }
  },
  "sophisticated-storage-create-integration": {
   "filename": "sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar",
@@ -2344,7 +2902,11 @@
    "create": "BOTH",
    "sophisticatedstorage": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.7,)",
+   "sophisticatedstorage": "[1.6.23,)"
+  }
  },
  "sophisticated-storage-in-motion": {
   "filename": "sophisticatedstorageinmotion-1.21.1-0.10.39.401.jar",
@@ -2354,7 +2916,10 @@
   "requires": {
    "sophisticatedstorage": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "sophisticatedstorage": "[1.6.23,)"
+  }
  },
  "sound-physics-remastered": {
   "filename": "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
@@ -2362,7 +2927,8 @@
    "sound_physics_remastered": "1.21.1-1.5.5"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "spark": {
   "filename": "spark-1.10.124-neoforge.jar",
@@ -2370,7 +2936,8 @@
    "spark": "1.10.124"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "stellarview": {
   "filename": "Stellar.View-1.21.1-0.5.3-NeoForge.jar",
@@ -2378,7 +2945,8 @@
    "stellarview": "0.5.3"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "structory": {
   "filename": "Structory_26.2_v1.3.7.jar",
@@ -2386,7 +2954,8 @@
    "structory": "1.3.17"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "subtle-effects": {
   "filename": "SubtleEffects-neoforge-1.21.1-1.15.3.jar",
@@ -2396,7 +2965,10 @@
   "requires": {
    "fzzy_config": "CLIENT"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "fzzy_config": "[0.7.7+1.21,)"
+  }
  },
  "super-factory-manager": {
   "filename": "Super Factory Manager (SFM)-MC1.21.1-4.34.0.jar",
@@ -2404,7 +2976,8 @@
    "sfm": "4.34.0"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "supermartijn642s-config-lib": {
   "filename": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
@@ -2412,7 +2985,8 @@
    "supermartijn642configlib": "1.1.8"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "supermartijn642s-core-lib": {
   "filename": "supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
@@ -2420,7 +2994,8 @@
    "supermartijn642corelib": "1.1.27"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "supplementaries": {
   "filename": "supplementaries-1.21.1-4.1.4-neoforge.jar",
@@ -2435,6 +3010,9 @@
   "incompatible": {
    "farmersdelight": "[0,1.3.0)",
    "sodium": "[0,0.8.12-beta.1)"
+  },
+  "ranges": {
+   "moonlight": "[1.21.1-3.8.3,]"
   }
  },
  "tectonic": {
@@ -2444,7 +3022,8 @@
    "tectonic": "3.0.28"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "terrablender": {
   "filename": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
@@ -2452,7 +3031,8 @@
    "terrablender": "4.1.0.8"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "terralith": {
   "filename": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
@@ -2462,7 +3042,10 @@
   "requires": {
    "lithostitched": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "lithostitched": "[1.7.7,)"
+  }
  },
  "the-bumblezone": {
   "filename": "the_bumblezone-7.20.2+1.21.1-neoforge.jar",
@@ -2474,7 +3057,8 @@
   "requires": {},
   "incompatible": {
    "structureessentials": "[4.5]"
-  }
+  },
+  "ranges": {}
  },
  "the-twilight-forest": {
   "filename": "twilightforest-1.21.1-4.8.3345-universal.jar",
@@ -2482,7 +3066,8 @@
    "twilightforest": "4.8.3345"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "titanium": {
   "filename": "titanium-1.21-4.0.57.jar",
@@ -2490,7 +3075,8 @@
    "titanium": "4.0.57"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "toms-peripherals": {
   "filename": "toms-peripherals-1.21-1.3.1.jar",
@@ -2500,7 +3086,10 @@
   "requires": {
    "computercraft": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "computercraft": "*"
+  }
  },
  "torchmaster": {
   "filename": "torchmaster-neoforge-1.21.1-21.1.13.jar",
@@ -2508,7 +3097,8 @@
    "torchmaster": "21.1.13"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "trashslot": {
   "filename": "trashslot-neoforge-1.21.1-21.1.11.jar",
@@ -2518,7 +3108,10 @@
   "requires": {
    "balm": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "balm": "[21.0.39,)"
+  }
  },
  "travelers-titles": {
   "filename": "TravelersTitles-1.21.1-NeoForge-5.1.3.jar",
@@ -2528,7 +3121,10 @@
   "requires": {
    "yungsapi": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "yungsapi": "[1.21.1-NeoForge-5.1.2,)"
+  }
  },
  "valhelsia-core": {
   "filename": "valhelsia_core-neoforge-1.21.1-1.1.4.jar",
@@ -2536,7 +3132,8 @@
    "valhelsia_core": "1.1.4"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "waystones": {
   "filename": "waystones-neoforge-1.21.1-21.1.48.jar",
@@ -2546,7 +3143,10 @@
   "requires": {
    "balm": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "balm": "[21.0.59,)"
+  }
  },
  "when-dungeons-arise": {
   "filename": "DungeonsArise-1.21.1-2.1.68-release.jar",
@@ -2554,7 +3154,8 @@
    "dungeons_arise": "2.1.68"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "when-dungeons-arise-seven-seas": {
   "filename": "DungeonsAriseSevenSeas-1.21.x-1.0.4-neoforge.jar",
@@ -2562,7 +3163,8 @@
    "dungeons_arise_seven_seas": "1.0.4"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "xaeros-minimap": {
   "filename": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
@@ -2571,7 +3173,8 @@
    "xaerominimap": "26.6.0"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "xaeros-world-map": {
   "filename": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
@@ -2580,7 +3183,8 @@
    "xaeroworldmap": "1.47.0"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "yungs-api": {
   "filename": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
@@ -2588,7 +3192,8 @@
    "yungsapi": "1.21.1-NeoForge-5.1.9"
   },
   "requires": {},
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {}
  },
  "yungs-better-desert-temples": {
   "filename": "YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar",
@@ -2598,7 +3203,10 @@
   "requires": {
    "yungsapi": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "yungsapi": "[1.21.1-NeoForge-5.1.4,)"
+  }
  },
  "yungs-better-dungeons": {
   "filename": "YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
@@ -2608,7 +3216,10 @@
   "requires": {
    "yungsapi": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "yungsapi": "[1.21.1-NeoForge-5.1.3,)"
+  }
  },
  "yungs-better-end-island": {
   "filename": "YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar",
@@ -2618,7 +3229,10 @@
   "requires": {
    "yungsapi": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "yungsapi": "[1.21.1-NeoForge-5.1.4,)"
+  }
  },
  "yungs-better-jungle-temples": {
   "filename": "YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
@@ -2628,7 +3242,10 @@
   "requires": {
    "yungsapi": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "yungsapi": "[1.21.1-NeoForge-5.1.3,)"
+  }
  },
  "yungs-better-mineshafts": {
   "filename": "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
@@ -2638,7 +3255,10 @@
   "requires": {
    "yungsapi": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "yungsapi": "[1.21.1-NeoForge-5.1.2,)"
+  }
  },
  "yungs-better-nether-fortresses": {
   "filename": "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
@@ -2648,7 +3268,10 @@
   "requires": {
    "yungsapi": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "yungsapi": "[1.21.1-NeoForge-5.1.4,)"
+  }
  },
  "yungs-better-ocean-monuments": {
   "filename": "YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar",
@@ -2658,7 +3281,10 @@
   "requires": {
    "yungsapi": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "yungsapi": "[1.21.1-NeoForge-5.1.3,)"
+  }
  },
  "yungs-better-strongholds": {
   "filename": "YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
@@ -2668,7 +3294,10 @@
   "requires": {
    "yungsapi": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "yungsapi": "[1.21.1-NeoForge-5.1.4,)"
+  }
  },
  "yungs-better-witch-huts": {
   "filename": "YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar",
@@ -2678,7 +3307,10 @@
   "requires": {
    "yungsapi": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "yungsapi": "[1.21.1-NeoForge-5.1.2,)"
+  }
  },
  "yungs-bridges": {
   "filename": "YungsBridges-1.21.1-NeoForge-5.1.1.jar",
@@ -2688,7 +3320,10 @@
   "requires": {
    "yungsapi": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "yungsapi": "[1.21.1-NeoForge-5.1.2,)"
+  }
  },
  "yungs-extras": {
   "filename": "YungsExtras-1.21.1-NeoForge-5.1.1.jar",
@@ -2698,6 +3333,9 @@
   "requires": {
    "yungsapi": "BOTH"
   },
-  "incompatible": {}
+  "incompatible": {},
+  "ranges": {
+   "yungsapi": "[1.21.1-NeoForge-5.1.2,)"
+  }
  }
 }

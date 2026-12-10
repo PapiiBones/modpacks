@@ -459,7 +459,7 @@
       "why": "Rendering rewrite",
       "chapter": "core",
       "pin": "mc1.21.1-0.8.13-neoforge",
-      "pin_reason": "0.8.15 (2026-12-08) declares Veil below 4.5.3 incompatible, and Sable bundles Veil 4.3.2, so it fails the dependency check. Unpin when Sable ships Veil 4.5.3+."
+      "pin_reason": "0.8.14 and 0.8.15 (2026-12-08) declare Veil below 4.3.3 / 4.5.3 incompatible, and Sable 2.0.6 bundles Veil 4.3.2. Unpin (with sodium-extra and reeses-sodium-options) when Sable ships a newer Veil."
     },
     {
       "slug": "entityculling",
@@ -925,14 +925,18 @@
       "side": "client",
       "category": "performance",
       "why": "Extra video options for Sodium",
-      "chapter": "core"
+      "chapter": "core",
+      "pin": "mc1.21.1-0.9.5+neoforge",
+      "pin_reason": "Sodium is pinned to 0.8.13 (see its pin_reason), and newer builds of this add-on require exactly Sodium 0.8.14 or 0.8.15. Unpin together with Sodium."
     },
     {
       "slug": "reeses-sodium-options",
       "side": "client",
       "category": "performance",
       "why": "Cleaner Sodium video settings screen",
-      "chapter": "core"
+      "chapter": "core",
+      "pin": "mc1.21.1-2.2.6+neoforge",
+      "pin_reason": "Sodium is pinned to 0.8.13 (see its pin_reason), and newer builds of this add-on require exactly Sodium 0.8.14 or 0.8.15. Unpin together with Sodium."
     },
     {
       "slug": "create-easy-stock-ticker",
