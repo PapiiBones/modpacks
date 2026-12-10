@@ -1,0 +1,12 @@
+name = "aerial-hell"
+filename = "aerialhell-0.7.9_neoforge1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hvaVU41U/versions/wAC5NlY6/aerialhell-0.7.9_neoforge1.21.1.jar"
+hash-format = "sha512"
+hash = "5e5d70968f6fee44919a585f13efafa50d62de3b1f28c8a52a1919e052d13fe7a1814e785f358fdf592ce356f38c090c7f2d29134aa719619bfefa1196d446a0"
+
+[update.modrinth]
+mod-id = "hvaVU41U"
+version = "wAC5NlY6"

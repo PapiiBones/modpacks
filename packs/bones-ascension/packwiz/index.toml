@@ -113,8 +113,12 @@ file = "config/paxi/datapacks/bones-worldgen/data/cataclysm/worldgen/structure_s
 hash = "e8d31370539102333c303487943d2180f33c255344736f1ac01d792956b8c9d6"
 
 [[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/medievalend/worldgen/structure_set/castles.json"
+hash = "0acbaa99128ed9e658e07995320c7ef1647ca50bfcdbcff5a5a88d199e02a822"
+
+[[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/medievalend/worldgen/structure_set/houses.json"
-hash = "db1d5dd1803d0f4c552c7899a4c58a3bbd16710464a8247f906746cd4bd1bcab"
+hash = "398d429df6712ab506dd1ea9a513d4e248bacaeae519551eb2e50649f5648dbe"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/pack.mcmeta"
