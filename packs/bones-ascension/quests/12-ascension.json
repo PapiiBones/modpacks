@@ -76,6 +76,14 @@
     {"key": "smokestack", "title": "Ride the Smoke", "x": 8, "y": -1, "deps": ["elytra"], "optional": true,
      "desc": ["With Aileron, an elytra is more than a firework glider. Smoke rising from a lit campfire lifts you when you glide through it, and new elytra enchantments help you climb and stay in the air.", "Build a line of campfires and ride the updraft back into the sky without a single rocket."],
      "tasks": [{"checkmark": "Gained height from a campfire updraft"}],
-     "rewards": [{"xp": 50}]}
+     "rewards": [{"xp": 50}]},
+    {"key": "end-castle", "title": "Castles at the Edge", "x": 10, "y": -2, "deps": ["elytra"], "optional": true,
+     "desc": ["The outer End isn't empty any more. &7Medieval Buildings End Edition&r scatters castles, pyramids, ships, houses and shrines over the End highlands. Glide out and find a castle."],
+     "tasks": [{"structure": "medievalend:castle"}],
+     "rewards": [{"table": "boss-bounty"}]},
+    {"key": "enderite", "title": "Beyond Netherite", "x": 10, "y": 2, "deps": ["dragon"], "optional": true,
+     "desc": ["&7Enderite ore&r hides inside End islands between Y 8 and 32; mine in, since it never touches air. Blast it to scrap, then combine 4 scrap with 4 diamonds for an ingot.", "The Enderite Upgrade Smithing Template turns netherite gear into enderite. It's found in End loot."],
+     "tasks": [{"item": "enderitemod:enderite_ingot"}],
+     "rewards": [{"item": "minecraft:diamond", "count": 8}]}
   ]
 }

@@ -94,6 +94,10 @@
     {"key": "radar", "title": "Holographic Radar", "x": 4, "y": -4, "deps": ["blueprint"], "optional": true,
      "desc": ["A Schematic Compute &7Radar&r draws everything around it as a 3D hologram. Feed it to a Holographic Monitor for a control room worth showing off."],
      "tasks": [{"item": "create_schematic_compute:radar"}],
-     "rewards": [{"xp": 300}]}
+     "rewards": [{"xp": 300}]},
+    {"key": "link-bridge", "title": "Wireless Redstone, Scripted", "x": 12, "y": -4, "deps": ["peripherals", "brass-age:logistics"], "optional": true,
+     "desc": ["The &7Redstone Link Bridge&r makes every Create Redstone Link frequency a ComputerCraft peripheral. Call &7getLinkSignal&r and &7sendLinkSignal&r with the two frequency items to read and drive links across your base from Lua."],
+     "tasks": [{"item": "ccredstonelinkbridge:redstone_link_bridge"}],
+     "rewards": [{"item": "create:redstone_link", "count": 4}]}
   ]
 }

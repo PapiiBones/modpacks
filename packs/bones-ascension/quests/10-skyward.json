@@ -94,6 +94,14 @@
     {"key": "chained-god", "title": "The Chained God", "x": 18, "y": 2, "deps": ["lunar-priest"], "optional": true,
      "desc": ["Deepest of Aerial Hell's four dungeons, the Golden Nether Prison holds a god in chains. Lilith in the Shadow Catacombs is the warm-up.", "Defeat the &7Chained God&r."],
      "tasks": [{"advancement": "aerialhell:story/kill_golden_nether_boss"}],
-     "rewards": [{"table": "major-bounty"}]}
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "autopilot", "title": "Hands Off the Wheel", "x": 4, "y": -6, "deps": ["sky-captain"], "optional": true,
+     "desc": ["&7Create: Flight Control&r turns airships into aircraft. An &7Altitude Hold&r keeps your ship at a set height while you walk the deck; an Attitude Hold keeps it level."],
+     "tasks": [{"item": "create_flight_control:altitude_hold"}],
+     "rewards": [{"table": "boss-bounty"}]},
+    {"key": "hud", "title": "Heads-Up", "x": 6, "y": -6, "deps": ["autopilot"], "optional": true,
+     "desc": ["A &7HUD Projector&r shows speed, heading, altitude and attitude over your view while you fly. Pair it with Create Rockets engines and you have a cockpit."],
+     "tasks": [{"item": "create_flight_control:hud_projector"}],
+     "rewards": [{"item": "create:brass_ingot", "count": 16}]}
   ]
 }

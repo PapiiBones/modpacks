@@ -876,5 +876,32 @@
 			x: 12.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["29B19A525BFAABD7"]
+			id: "019937940445D9F9"
+			rewards: [
+				{
+					id: "20A141920C65CE8E"
+					item: {
+						count: 1
+						id: "mekanism:basic_induction_cell"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 18L
+					id: "2A41F894F891B9EC"
+					item: {
+						count: 1
+						id: "mekanism:induction_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
 	]
 }

@@ -32,6 +32,8 @@
 	quest.013B8B7FEB8E4016.title: "Creosote"
 	quest.0198068DF6384199.quest_desc: ["MEGA Cells adds the Accumulation Processor and cells from 1M up to 256M bytes, plus bigger crafting storage.", "Its press is found the same way as the others, or crafted once you have one."]
 	quest.0198068DF6384199.title: "Megabytes"
+	quest.019937940445D9F9.quest_desc: ["Mekanism's multiblocks are easier with a teacher now. &7Mekanism Ponders&r adds Create-style Ponder scenes: hold &7W&r over an Induction Casing, a Dynamic Tank or a Fusion Reactor Controller to watch how it's built.", "Build an Induction Matrix: at least 3x3x3 of casing with an Induction Cell and Provider inside."]
+	quest.019937940445D9F9.title: "Matrix of Power"
 	quest.01BBDABE2402079C.quest_desc: ["With Aileron, an elytra is more than a firework glider. Smoke rising from a lit campfire lifts you when you glide through it, and new elytra enchantments help you climb and stay in the air.", "Build a line of campfires and ride the updraft back into the sky without a single rocket."]
 	quest.01BBDABE2402079C.title: "Ride the Smoke"
 	quest.01D649A8DA6DDA9B.quest_desc: ["Open 10 Lootr containers. Barrels, minecarts and pots count too."]
@@ -62,6 +64,8 @@
 	quest.0A05561E1E85D668.title: "Over the River"
 	quest.0A8392A80E03741E.quest_desc: ["The Explorer's Compass points to any structure. With Terralith, YUNG's and When Dungeons Arise there are a lot to find."]
 	quest.0A8392A80E03741E.title: "Treasure Hunter"
+	quest.0B57DF2B4CD19D7D.quest_desc: ["The &7Redstone Link Bridge&r makes every Create Redstone Link frequency a ComputerCraft peripheral. Call &7getLinkSignal&r and &7sendLinkSignal&r with the two frequency items to read and drive links across your base from Lua."]
+	quest.0B57DF2B4CD19D7D.title: "Wireless Redstone, Scripted"
 	quest.0B92EBA6DDB589CF.quest_desc: ["Under the swamp lies a maze. Its heart holds the Minoshroom and its axe.", "Its meef stroganoff cures the swamp's hunger curse."]
 	quest.0B92EBA6DDB589CF.title: "The Labyrinth"
 	quest.0C0FAB2045F7DFF5.quest_desc: ["It's true after all."]
@@ -70,10 +74,14 @@
 	quest.0DB614DA11ED1D81.title: "Dimensional Storage"
 	quest.0DF10ED09D1BC451.quest_desc: ["YUNG's Better End Island reworked the main island. Bring Eyes of Ender, fire resistance and a lot of blocks."]
 	quest.0DF10ED09D1BC451.title: "Return to the End"
+	quest.0E37D11A233B36A5.quest_desc: ["&7Applied Flux&r stores Forge Energy in ME cells, the same way AE2 stores items. One network now holds your power and your items.", "Make an &7Energy Processor&r in the Inscriber (it needs an Energy Processor Press), then craft a 1k FE cell."]
+	quest.0E37D11A233B36A5.title: "Power on the Network"
 	quest.0EE1B815670A6A41.quest_desc: ["Dissolve ore with sulfuric acid, wash the slurry in a Chemical Washer and crystallize it: five ingots per ore, the top of the line.", "Optional, but your ore will thank you."]
 	quest.0EE1B815670A6A41.title: "5x: Crystallizer"
 	quest.0F3E1944D3EF271F.quest_desc: ["A drawer full of paper maps gets messy. Craft a Map Atlas: it holds a stack of maps, fills in new ones as you walk, and shows them all stitched together.", "Add empty maps and paper to keep it growing. Each dimension gets its own atlas."]
 	quest.0F3E1944D3EF271F.title: "Atlas of the World"
+	quest.0F8D142F0510DFA1.quest_desc: ["&7Enderite ore&r hides inside End islands between Y 8 and 32; mine in, since it never touches air. Blast it to scrap, then combine 4 scrap with 4 diamonds for an ingot.", "The Enderite Upgrade Smithing Template turns netherite gear into enderite. It's found in End loot."]
+	quest.0F8D142F0510DFA1.title: "Beyond Netherite"
 	quest.10832824B2DDB34B.quest_desc: ["A Tweaked Linked Controller drives Create contraptions with a real gamepad, and its buttons and sticks can be read from Lua.", "Steer a train, a drill rig or a crane from the comfort of a lectern."]
 	quest.10832824B2DDB34B.title: "Game On"
 	quest.108D153EE5D7E167.quest_desc: ["Advanced AE's Reaction Chamber mixes items and fluids with power. It makes quantum alloy and the quantum processor."]
@@ -89,6 +97,8 @@
 	quest.13D2E691E33C17E4.title: "The Photo Analyzer"
 	quest.13E00C2EEA5C623F.quest_desc: ["Applied Mekanistics stores gases, slurries and infuse types in your ME network, so the ore line can autocraft."]
 	quest.13E00C2EEA5C623F.title: "Chemicals in AE2"
+	quest.142DE37A42CB50E8.quest_desc: ["A &7HUD Projector&r shows speed, heading, altitude and attitude over your view while you fly. Pair it with Create Rockets engines and you have a cockpit."]
+	quest.142DE37A42CB50E8.title: "Heads-Up"
 	quest.14512FA042260696.quest_desc: ["A Wireless Access Point plus the Universal Terminal gives you the network anywhere in range.", "The universal terminal combines crafting, pattern and requester terminals in one item."]
 	quest.14512FA042260696.title: "Go Wireless"
 	quest.145A7A7F1BACFB04.title: "First Spellbook"
@@ -111,6 +121,8 @@
 	quest.1585A6FCACD62FE1.title: "Champion of the Aether"
 	quest.1594CD71AE894BCA.quest_desc: ["Simply Swords adds new weapon types (katanas, greataxes, chakrams, scythes) that work with Better Combat's swing animations.", "Runic Tablets turn up in dungeon chests and add runic power to a weapon. Rare unique weapons such as Emberblade and Stormbringer drop in dungeon loot and from Boss Bounties."]
 	quest.1594CD71AE894BCA.title: "Runic Arts"
+	quest.15BDE1ED6A18C5B0.quest_desc: ["&7Create: Flight Control&r turns airships into aircraft. An &7Altitude Hold&r keeps your ship at a set height while you walk the deck; an Attitude Hold keeps it level."]
+	quest.15BDE1ED6A18C5B0.title: "Hands Off the Wheel"
 	quest.1683383CCC6C9835.quest_desc: ["Upgrade your book on the Apparatus. More glyph slots, more mana."]
 	quest.1683383CCC6C9835.title: "Mage's Spell Book"
 	quest.16C72941D25D815E.quest_desc: ["Summon the &cWilden Chimera&r with a Wilden Tribute ritual and defeat it. It drops what the Archmage book needs."]
@@ -217,6 +229,8 @@
 	quest.2C8184DB859D9815.title: "Keep It Stocked"
 	quest.2CB49D7A55E9B7B9.quest_desc: ["A pumpjack over a reservoir pumps crude oil. The Engineer's Manual has the layout."]
 	quest.2CB49D7A55E9B7B9.title: "Strike Oil"
+	quest.2D85D8DCA25E8135.quest_desc: ["&7Schematic Energistics&r: put a &7Cannon Interface&r next to a Create Schematicannon and it pulls every block for the print straight from ME storage. Big builds without filling chests first."]
+	quest.2D85D8DCA25E8135.title: "Print From Storage"
 	quest.2DFAD8DF3FD04540.quest_desc: ["The Dead King rules the Catacombs. Bring healing and fire resistance."]
 	quest.2DFAD8DF3FD04540.title: "Long Live the King"
 	quest.2E4134A530E1CB07.quest_desc: ["The Replicator copies items from UU-Matter. It is the most powerful machine in the pack, so in Bones Ascension its recipe takes an antimatter pellet from the SPS.", "Feed it a scan target and a lot of power."]
@@ -251,6 +265,8 @@
 	quest.346F5EBCFF4B7AAC.title: "Mise en Place"
 	quest.34D53C212AC3438D.quest_desc: ["Create: Garnished adds nut trees, hatchets and Create-made snacks. Crack nuts with a Crushing Wheel, then glaze them with a Spout."]
 	quest.34D53C212AC3438D.title: "Nuts About Create"
+	quest.3578102A4E5E17B0.quest_desc: ["The outer End isn't empty any more. &7Medieval Buildings End Edition&r scatters castles, pyramids, ships, houses and shrines over the End highlands. Glide out and find a castle."]
+	quest.3578102A4E5E17B0.title: "Castles at the Edge"
 	quest.35D8CEBE10614D2B.quest_desc: ["Space has no air and no warmth. A full Space Suit, with oxygen loaded into it, keeps you alive on the Moon and in orbit."]
 	quest.35D8CEBE10614D2B.title: "Dress for Vacuum"
 	quest.35E26FD350C30461.quest_desc: ["Three schools of magic live in this pack:", "", "&dArs Nouveau&r (top row): build your own spells from glyphs, powered by Source.", "&5Occultism&r (bottom row): bind spirits to do your work.", "&9Iron's Spells&r (right): the spellbooks and inks you met in Dungeon Delving.", "", "Ars 'n Spells links Ars and Iron's so mana and spell power carry across."]
@@ -290,6 +306,8 @@
 	quest.3DC65C6F6BBD660B.title: "The Ur-Ghast"
 	quest.3E6374510CE1F83D.quest_desc: ["Another 27 bricks, blast bricks this time. Iron plus coal coke becomes steel."]
 	quest.3E6374510CE1F83D.title: "Blast Furnace"
+	quest.3FA1755119FCAE80.quest_desc: ["A &7Flux Accessor&r pulls power from the network into the machine next to it, or pushes it back. Hang one off your cells and Mekanism, Create: New Age and Powah machines can all share one ME-backed battery."]
+	quest.3FA1755119FCAE80.title: "Power Where It's Needed"
 	quest.3FF02F2842C6C224.quest_desc: ["The quantum computer is a crafting CPU multiblock with huge storage and multi-threading.", "It is the chapter capstone: one machine that crafts any pattern on the network, many at a time."]
 	quest.3FF02F2842C6C224.title: "Quantum Computer"
 	quest.40AD333B82680165.quest_desc: ["Antimatter, a Quantum Computer, a live base dashboard, an Archmage's book, the Ur-Ghast's tears and a flag on Glacio. You've mastered every chapter.", "", "Three frontiers are left: the End, the Otherside below the Ancient Cities, and the starlit dimension of Eternal Starlight. Beat them, then forge the last recipe in the pack."]
@@ -579,6 +597,8 @@
 	quest.7558886BF4182863.title: "Free Power"
 	quest.7560D71EAAD9D599.quest_desc: ["The Lunatic Temple floats among crystal forests. Its priest fights with moonlight.", "Defeat the &7Lunar Priest&r."]
 	quest.7560D71EAAD9D599.title: "The Lunar Priest"
+	quest.76AE19465CA8A9AE.quest_desc: ["The &7ME Placement Tool&r places blocks, fluids and AE2 parts straight from your network. Link it to a wireless access point, pick a block and click. The cable tool lays whole cable runs."]
+	quest.76AE19465CA8A9AE.title: "Build From the Network"
 	quest.79028A715CCA311C.title: "Gears and Shafts"
 	quest.790FBF9BFD6DDD67.quest_desc: ["The Jet Suit is a calorite space suit with thrusters: flight in any dimension, powered from your grid."]
 	quest.790FBF9BFD6DDD67.title: "Jet Setter"

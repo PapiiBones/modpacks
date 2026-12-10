@@ -98,6 +98,10 @@
     {"key": "pocket-qio", "title": "Pocket Network", "x": 12, "y": -2, "deps": ["teleporter"],
      "desc": ["Build a &6Portable QIO Dashboard&r. With &6Mekanism Curios&r it gets its own Curios slot and a key to open your QIO grid anywhere, and the Portable Teleporter gets a slot and a quick-teleport key too."],
      "tasks": [{"item": "mekanism:portable_qio_dashboard"}],
-     "rewards": [{"item": "mekanism:portable_teleporter"}]}
+     "rewards": [{"item": "mekanism:portable_teleporter"}]},
+    {"key": "matrix", "title": "Matrix of Power", "x": 0, "y": 6, "deps": ["gen"],
+     "desc": ["Mekanism's multiblocks are easier with a teacher now. &7Mekanism Ponders&r adds Create-style Ponder scenes: hold &7W&r over an Induction Casing, a Dynamic Tank or a Fusion Reactor Controller to watch how it's built.", "Build an Induction Matrix: at least 3x3x3 of casing with an Induction Cell and Provider inside."],
+     "tasks": [{"item": "mekanism:induction_casing", "count": 18}],
+     "rewards": [{"item": "mekanism:basic_induction_cell"}]}
   ]
 }

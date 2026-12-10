@@ -78,6 +78,22 @@
     {"key": "applied-create", "title": "Crafters on the Network", "x": 12, "y": -2, "deps": ["autocraft"],
      "desc": ["&6Applied Create&r lets AE2 drive Create. A &6Brass Pattern Provider&r pushes autocrafting patterns into a Mechanical Crafter grid, the ME Gearbox and Stress P2P tunnels carry rotation through the network, and stress cells store it."],
      "tasks": [{"item": "appliedcreate:brass_pattern_provider"}],
-     "rewards": [{"xp": 200}]}
+     "rewards": [{"xp": 200}]},
+    {"key": "flux-cell", "title": "Power on the Network", "x": 8, "y": 4, "deps": ["big-cells"],
+     "desc": ["&7Applied Flux&r stores Forge Energy in ME cells, the same way AE2 stores items. One network now holds your power and your items.", "Make an &7Energy Processor&r in the Inscriber (it needs an Energy Processor Press), then craft a 1k FE cell."],
+     "tasks": [{"item": "appflux:fe_1k_cell"}],
+     "rewards": [{"item": "ae2:fluix_crystal", "count": 16}]},
+    {"key": "flux-accessor", "title": "Power Where It's Needed", "x": 10, "y": 4, "deps": ["flux-cell"], "optional": true,
+     "desc": ["A &7Flux Accessor&r pulls power from the network into the machine next to it, or pushes it back. Hang one off your cells and Mekanism, Create: New Age and Powah machines can all share one ME-backed battery."],
+     "tasks": [{"item": "appflux:flux_accessor"}],
+     "rewards": [{"item": "appflux:induction_card"}]},
+    {"key": "cannon-interface", "title": "Print From Storage", "x": 6, "y": -4, "deps": ["terminal", "brass-age:precision"], "optional": true,
+     "desc": ["&7Schematic Energistics&r: put a &7Cannon Interface&r next to a Create Schematicannon and it pulls every block for the print straight from ME storage. Big builds without filling chests first."],
+     "tasks": [{"item": "schematicenergistics:cannon_interface"}],
+     "rewards": [{"item": "create:schematicannon"}]},
+    {"key": "me-placer", "title": "Build From the Network", "x": 8, "y": -4, "deps": ["wireless"], "optional": true,
+     "desc": ["The &7ME Placement Tool&r places blocks, fluids and AE2 parts straight from your network. Link it to a wireless access point, pick a block and click. The cable tool lays whole cable runs."],
+     "tasks": [{"item": "meplacementtool:me_placement_tool"}],
+     "rewards": [{"item": "ae2:fluix_smart_cable", "count": 32}]}
   ]
 }

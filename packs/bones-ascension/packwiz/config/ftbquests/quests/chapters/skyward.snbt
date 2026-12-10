@@ -621,5 +621,59 @@
 			x: 18.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["3045D4B1D4DB1C01"]
+			id: "15BDE1ED6A18C5B0"
+			optional: true
+			rewards: [
+				{
+					id: "3C3A0F65F69084B2"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3C7C6CEB708E9AA8"
+					item: {
+						count: 1
+						id: "create_flight_control:altitude_hold"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["15BDE1ED6A18C5B0"]
+			id: "142DE37A42CB50E8"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "2E4170A7984FBA51"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "290B27B1268414EC"
+					item: {
+						count: 1
+						id: "create_flight_control:hud_projector"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -6.0d
+		}
 	]
 }

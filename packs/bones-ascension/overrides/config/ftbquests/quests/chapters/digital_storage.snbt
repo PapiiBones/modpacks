@@ -703,5 +703,118 @@
 			x: 12.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["7A9D89E41A72F83D"]
+			id: "0E37D11A233B36A5"
+			rewards: [
+				{
+					count: 16
+					id: "48C69704FDE2EC07"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "0207A309A5A724F7"
+					item: {
+						count: 1
+						id: "appflux:fe_1k_cell"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0E37D11A233B36A5"]
+			id: "3FA1755119FCAE80"
+			optional: true
+			rewards: [
+				{
+					id: "481FDCFA5950B2CB"
+					item: {
+						count: 1
+						id: "appflux:induction_card"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "748E2B69A5E724B3"
+					item: {
+						count: 1
+						id: "appflux:flux_accessor"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3A3C22F07D6549DA", "607B4A0B945A215D"]
+			id: "2D85D8DCA25E8135"
+			optional: true
+			rewards: [
+				{
+					id: "185CA07E7E1D0D23"
+					item: {
+						count: 1
+						id: "create:schematicannon"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "78BFAFAF8CBF0500"
+					item: {
+						count: 1
+						id: "schematicenergistics:cannon_interface"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["14512FA042260696"]
+			id: "76AE19465CA8A9AE"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "0F2D4E3833750227"
+					item: {
+						count: 1
+						id: "ae2:fluix_smart_cable"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4ECF3253AD9DF566"
+					item: {
+						count: 1
+						id: "meplacementtool:me_placement_tool"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -4.0d
+		}
 	]
 }

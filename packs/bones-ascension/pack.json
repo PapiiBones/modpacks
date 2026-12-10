@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.45.0",
+  "version": "0.46.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -457,7 +457,9 @@
       "side": "client",
       "category": "performance",
       "why": "Rendering rewrite",
-      "chapter": "core"
+      "chapter": "core",
+      "pin": "mc1.21.1-0.8.13-neoforge",
+      "pin_reason": "0.8.15 (2026-12-08) declares Veil below 4.5.3 incompatible, and Sable bundles Veil 4.3.2, so it fails the dependency check. Unpin when Sable ships Veil 4.5.3+."
     },
     {
       "slug": "entityculling",
@@ -1970,6 +1972,62 @@
       "category": "ui",
       "why": "Boss Checklist: an in-game boss roster with models, drops and kill state; 50 of its bosses come from pack mods, the Ascension 'slay the roster' tracker",
       "chapter": "ascension"
+    },
+    {
+      "slug": "appflux",
+      "side": "both",
+      "category": "tech",
+      "why": "Applied Flux: FE storage cells and energy transfer through the ME network, so the Digital Storage grid also carries power",
+      "chapter": "digital-storage"
+    },
+    {
+      "slug": "schematic-energistics",
+      "side": "both",
+      "category": "tech",
+      "why": "Schematic Energistics: a Cannon Interface lets Create's Schematicannon pull blocks straight from ME storage",
+      "chapter": "digital-storage"
+    },
+    {
+      "slug": "me-placement-tool",
+      "side": "both",
+      "category": "tech",
+      "why": "ME Placement Tool: place blocks, cables and AE2 parts directly from the ME network; Building Gadgets can't place AE2 parts",
+      "chapter": "digital-storage"
+    },
+    {
+      "slug": "mekanism-ponders",
+      "side": "both",
+      "category": "tech",
+      "why": "Mekanism Ponders: 15 Create-style Ponder scenes for Mekanism multiblocks (induction matrix, evaporation, fusion), the Mekanism chapter's tutor",
+      "chapter": "mekanism"
+    },
+    {
+      "slug": "medieval-buildings-end-edition",
+      "side": "both",
+      "category": "world",
+      "why": "Medieval Buildings End Edition: castles, pyramids, ships and shrines in the outer End, something to find between the dragon and the endgame",
+      "chapter": "ascension"
+    },
+    {
+      "slug": "enderite-mod",
+      "side": "both",
+      "category": "gameplay",
+      "why": "Enderite: an End ore and a gear tier above netherite (smithing upgrade), the Ascension gear goal",
+      "chapter": "ascension"
+    },
+    {
+      "slug": "cc-redstone-link-bridge",
+      "side": "both",
+      "category": "tech",
+      "why": "CC Redstone Link Bridge: a ComputerCraft peripheral that reads and sends any Create Redstone Link frequency",
+      "chapter": "programming"
+    },
+    {
+      "slug": "create-flight-control",
+      "side": "both",
+      "category": "tech",
+      "why": "Create: Flight Control: attitude/altitude hold, a HUD projector and mouse flight for Aeronautics ships. Needs Sable [2.0.3,2.1.0): don't bump Sable to 2.1 until it follows",
+      "chapter": "skyward"
     }
   ]
 }

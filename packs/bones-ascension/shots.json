@@ -222,10 +222,11 @@
     "execute in minecraft:overworld run setblock 4120 301 2 mekanism:ultimate_energy_cube",
     "execute in minecraft:overworld run setblock 4122 301 2 mekanismgenerators:heat_generator",
     "execute in minecraft:overworld run setblock 4124 301 2 mekanismgenerators:gas_burning_generator",
+    "execute in minecraft:overworld run fill 4119 301 4 4121 303 6 mekanism:induction_casing",
     "execute in minecraft:overworld run tp @p 4111.5 305 -8.5 facing 4120 301 0"
    ],
    "wait": 45,
-   "caption": "From 2x to 4x ore: enrichment, crushing, infusing, purification and injection chambers, with the energy-cube tiers behind them."
+   "caption": "From 2x to 4x ore: enrichment, crushing, infusing, purification and injection chambers, with the energy-cube tiers behind them. New in 0.46.0: an induction casing block at the back, the 'Matrix of Power' quest that Mekanism Ponders now teaches."
   },
   {
    "name": "ladder-ae2",
@@ -245,10 +246,13 @@
     "execute in minecraft:overworld run setblock 4177 301 -3 ae2:dense_energy_cell",
     "execute in minecraft:overworld run fill 4183 301 -1 4184 302 0 ae2:fluix_block",
     "execute in minecraft:overworld run fill 4175 301 -5 4185 301 -5 ae2:quartz_glass",
+    "execute in minecraft:overworld run setblock 4185 301 -1 appflux:flux_accessor",
+    "execute in minecraft:overworld run setblock 4178 301 4 create:schematicannon",
+    "execute in minecraft:overworld run setblock 4179 301 4 schematicenergistics:cannon_interface",
     "execute in minecraft:overworld run tp @p 4171.5 305 -8.5 facing 4180 301 0"
    ],
    "wait": 45,
-   "caption": "An ME controller, a bank of drives, a crafting CPU and assemblers on sky stone: the end of chest sorting."
+   "caption": "An ME controller, a bank of drives, a crafting CPU and assemblers on sky stone: the end of chest sorting. New in 0.46.0: an Applied Flux accessor (right) and a Schematicannon fed by a Cannon Interface (back left)."
   },
   {
    "name": "ladder-arcane",
@@ -323,6 +327,20 @@
    ],
    "wait": 50,
    "caption": "Past the dragon: Nullscape turns the outer End into floating islands, spires and void canyons for the Ascension chapter."
+  },
+  {
+   "name": "end-castle",
+   "title": "New in 0.46.0: a castle in the outer End",
+   "locate": "minecraft:the_end@medievalend:castle",
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_end run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:the_end positioned {x} 0 {z} positioned over world_surface run tp @p ~-40 ~28 ~-40 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "Medieval Buildings End Edition: castles, pyramids and ships on the End highlands. The Ascension quest 'Castles at the Edge' sends players here after the dragon.",
+   "settle": true
   },
   {
    "name": "create-arise",

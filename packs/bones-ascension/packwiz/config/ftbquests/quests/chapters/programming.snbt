@@ -766,5 +766,34 @@
 			x: 4.0d
 			y: -4.0d
 		}
+		{
+			dependencies: ["663B00C63C0AC3BB", "3BF500A946B5288F"]
+			id: "0B57DF2B4CD19D7D"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "2A085A5DDF2133F8"
+					item: {
+						count: 1
+						id: "create:redstone_link"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "77400D588365FBF2"
+					item: {
+						count: 1
+						id: "ccredstonelinkbridge:redstone_link_bridge"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.0d
+		}
 	]
 }

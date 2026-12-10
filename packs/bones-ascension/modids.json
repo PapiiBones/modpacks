@@ -154,6 +154,18 @@
    "immersivewind": "(,0.9]"
   }
  },
+ "appflux": {
+  "filename": "AppliedFlux-1.21-2.1.5-neoforge.jar",
+  "provides": {
+   "appflux": "1.21-2.1.5-neoforge"
+  },
+  "requires": {
+   "ae2": "BOTH",
+   "glodium": "BOTH",
+   "guideme": "BOTH"
+  },
+  "incompatible": {}
+ },
  "appleskin": {
   "filename": "appleskin-neoforge-mc1.21-3.0.9.jar",
   "provides": {
@@ -353,9 +365,9 @@
   "incompatible": {}
  },
  "azurelib": {
-  "filename": "azurelib-neo-1.21.1-3.2.10.jar",
+  "filename": "azurelib-neo-1.21.1-3.2.11.jar",
   "provides": {
-   "azurelib": "3.2.10"
+   "azurelib": "3.2.11"
   },
   "requires": {},
   "incompatible": {}
@@ -460,6 +472,17 @@
    "carryon": "2.2.6"
   },
   "requires": {},
+  "incompatible": {}
+ },
+ "cc-redstone-link-bridge": {
+  "filename": "ccredstonelinkbridge-neoforge-1.1.0.jar",
+  "provides": {
+   "ccredstonelinkbridge": "1.0.0"
+  },
+  "requires": {
+   "computercraft": "BOTH",
+   "create": "BOTH"
+  },
   "incompatible": {}
  },
  "cc-tweaked": {
@@ -731,6 +754,18 @@
   },
   "requires": {
    "create": "BOTH"
+  },
+  "incompatible": {}
+ },
+ "create-flight-control": {
+  "filename": "create_flight_control-neoforge-0.8.5.jar",
+  "provides": {
+   "create_flight_control": "0.8.5"
+  },
+  "requires": {
+   "create": "BOTH",
+   "geckolib": "BOTH",
+   "sable": "BOTH"
   },
   "incompatible": {}
  },
@@ -1015,6 +1050,16 @@
   },
   "requires": {
    "emi": "CLIENT"
+  },
+  "incompatible": {}
+ },
+ "enderite-mod": {
+  "filename": "enderitemod-neoforge-1.6.3.jar",
+  "provides": {
+   "enderitemod": "1.6.3"
+  },
+  "requires": {
+   "architectury": "BOTH"
   },
   "incompatible": {}
  },
@@ -1658,6 +1703,24 @@
   },
   "incompatible": {}
  },
+ "me-placement-tool": {
+  "filename": "meplacementtool-2.1.5-neoforge1.21.1.jar",
+  "provides": {
+   "meplacementtool": "2.1.5-neoforge1.21.1"
+  },
+  "requires": {
+   "ae2": "BOTH"
+  },
+  "incompatible": {}
+ },
+ "medieval-buildings-end-edition": {
+  "filename": "medieval_buildings_end_edition-1.21.1-1.0.4-neoforge.jar",
+  "provides": {
+   "medievalend": "1.0.4"
+  },
+  "requires": {},
+  "incompatible": {}
+ },
  "mega": {
   "filename": "megacells-4.11.0.jar",
   "provides": {
@@ -1715,6 +1778,18 @@
   "filename": "MekanismGenerators-1.21.1-10.7.19.85.jar",
   "provides": {
    "mekanismgenerators": "10.7.19"
+  },
+  "requires": {
+   "mekanism": "BOTH"
+  },
+  "incompatible": {}
+ },
+ "mekanism-ponders": {
+  "filename": "mekanism_ponders-1.0.4-1.21.1.jar",
+  "provides": {
+   "flywheel": "1.0.6",
+   "mekanism_ponders": "1.0.4-1.21.1",
+   "ponder": "1.0.82+mc1.21.1"
   },
   "requires": {
    "mekanism": "BOTH"
@@ -1825,9 +1900,9 @@
   "incompatible": {}
  },
  "mystical-agriculture": {
-  "filename": "MysticalAgriculture-1.21.1-8.0.29.jar",
+  "filename": "MysticalAgriculture-1.21.1-8.0.30.jar",
   "provides": {
-   "mysticalagriculture": "8.0.29"
+   "mysticalagriculture": "8.0.30"
   },
   "requires": {
    "cucumber": "BOTH"
@@ -2037,9 +2112,9 @@
   "incompatible": {}
  },
  "reeses-sodium-options": {
-  "filename": "reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
+  "filename": "reeses-sodium-options-neoforge-2.2.7+mc1.21.1.jar",
   "provides": {
-   "reeses_sodium_options": "2.2.6+mc1.21.1"
+   "reeses_sodium_options": "2.2.7+mc1.21.1"
   },
   "requires": {
    "sodium": "CLIENT"
@@ -2117,6 +2192,17 @@
    "scalablelux": "*",
    "sodium": "(,0.8.12-alpha.2+mc1.21.1)"
   }
+ },
+ "schematic-energistics": {
+  "filename": "schematicenergistics-1.21.1-1.5.6.jar",
+  "provides": {
+   "schematicenergistics": "1.5.6"
+  },
+  "requires": {
+   "ae2": "BOTH",
+   "create": "BOTH"
+  },
+  "incompatible": {}
  },
  "searchables": {
   "filename": "Searchables-neoforge-1.21.1-1.0.2.jar",
@@ -2201,9 +2287,9 @@
   }
  },
  "sodium-extra": {
-  "filename": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+  "filename": "sodium-extra-neoforge-0.9.6+mc1.21.1.jar",
   "provides": {
-   "sodium_extra": "0.9.5+mc1.21.1"
+   "sodium_extra": "0.9.6+mc1.21.1"
   },
   "requires": {
    "sodium": "CLIENT"
@@ -2271,9 +2357,9 @@
   "incompatible": {}
  },
  "sound-physics-remastered": {
-  "filename": "sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
+  "filename": "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
   "provides": {
-   "sound_physics_remastered": "1.21.1-1.5.2"
+   "sound_physics_remastered": "1.21.1-1.5.5"
   },
   "requires": {},
   "incompatible": {}

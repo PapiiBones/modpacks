@@ -480,5 +480,55 @@
 			x: 8.0d
 			y: -1.0d
 		}
+		{
+			dependencies: ["6ED664DB561424CE"]
+			id: "3578102A4E5E17B0"
+			optional: true
+			rewards: [
+				{
+					id: "28E20D2C181E1576"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "05E2EC0F363BBCE9"
+					structure: "medievalend:castle"
+					type: "structure"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["52F7FBE872B99CF5"]
+			id: "0F8D142F0510DFA1"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "119D4B84C96916CC"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5B0A7A2269BBC53B"
+					item: {
+						count: 1
+						id: "enderitemod:enderite_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
 	]
 }
