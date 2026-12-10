@@ -138,6 +138,29 @@ def check_shot_order(pack_dir):
                          f"which moves the player away; move it above the first located or absolute stop")
     return warns
 
+RENDER_DISTANCE = 5  # chunks; client_shots.py OPTIONS
+
+
+def check_camera_reach(pack_dir):
+    """Warn when a located stop's camera sits farther from its target than the client draws.
+
+    Reads the last `positioned <target> ... tp @p ~dx ~dy ~dz` command of each stop; a horizontal offset over
+    16 x render distance shows empty sky or fog (2026-12-09 Sky Village miss)."""
+    f = pack_dir / "shots.json"
+    if not f.exists():
+        return []
+    warns, limit = [], 16 * RENDER_DISTANCE
+    for s in json.loads(f.read_text()).get("shots", []):
+        for c in s.get("commands", []):
+            m = re.search(r"positioned \S+ \S+ \S+ .*?tp @p ~(-?[\d.]*) ~-?[\d.]* ~(-?[\d.]*)", c)
+            if not m:
+                continue
+            dx, dz = (float(g) if g not in ("", "-") else 0.0 for g in m.groups())
+            if (dist := (dx * dx + dz * dz) ** 0.5) > limit:
+                warns.append(f"shots.json: '{s['name']}' camera is {dist:.0f} blocks from its target, past the "
+                             f"client's {limit}-block render distance; move it closer")
+    return warns
+
 bad = 0
 for p in sorted(pathlib.Path("packs").glob("*/pack.json")):
     pack, errs = check(p)
@@ -145,7 +168,7 @@ for p in sorted(pathlib.Path("packs").glob("*/pack.json")):
     errs += check_layout(p.parent)
     errs += check_format(p.parent)
     errs += check_biome_modifiers(p.parent)
-    for w in check_shot_order(p.parent):
+    for w in check_shot_order(p.parent) + check_camera_reach(p.parent):
         print(f"WARN {w}")
     status = "FAIL" if errs else "ok"
     print(f"{status}  {p.parent.name}  ({pack.get('minecraft')}, {pack.get('loader')}, {len(pack.get('mods', []))} mods)")

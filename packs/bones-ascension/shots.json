@@ -44,6 +44,22 @@
    "settle": true
   },
   {
+   "name": "sky-village",
+   "title": "New in 0.45.0: a Create village in the clouds",
+   "locate": "create_sky_village:skyvillage",
+   "probe": 64,
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {tx} 280 {tz}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-35 ~12 ~-35 facing {tx} {ty} {tz}"
+   ],
+   "wait": 45,
+   "caption": "Create: Sky Village floats brass-and-propeller towns at Y 150-250 over the overworld. The tour now probes the village's real top before aiming the camera. The Skyward quest 'Village in the Clouds' sends players here.",
+   "settle": true
+  },
+  {
    "name": "floating-islands",
    "title": "New in 0.45.0: islands adrift",
    "locate": "floating_islands:steampunk_island",
@@ -64,12 +80,14 @@
    "commands": [
     "time set 1500",
     "weather clear",
-    "execute in minecraft:overworld run tp @p {x} 260 {z}",
+    "execute in minecraft:overworld run tp @p {tx} 280 {tz}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {x} 250 {z} run tp @p ~-110 ~ ~-110 facing {x} 205 {z}"
+    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-45 ~10 ~-45 facing {tx} {ty} {tz}"
    ],
    "wait": 45,
-   "caption": "Sky Whale Ship: a giant whale carrying a town, floating at Y 180-240 over the overworld. The Dungeon Delving quest 'Whale Watching' sends players aboard."
+   "caption": "Sky Whale Ship: a giant whale carrying a town, floating at Y 180-240 over the overworld. The Dungeon Delving quest 'Whale Watching' sends players aboard.",
+   "probe": 64,
+   "settle": true
   },
   {
    "name": "haunted-forest",
@@ -326,7 +344,7 @@
    "commands": [
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-70 ~45 ~-70 facing ~ ~10 ~"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-50 ~40 ~-50 facing ~ ~10 ~"
    ],
    "wait": 45,
    "caption": "Bandit Towers from When Dungeons Arise, a Dungeon Delving target."

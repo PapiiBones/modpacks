@@ -16,6 +16,9 @@ already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
    "[dim@]structure" (or "[dim@]biome:id") uses the nearest one (all are located before the client
    joins, because /locate can stall the server past the client's keep-alive);
    {x} and {z} in its commands become its position. "sleep N" as a command waits N seconds (chunk generation).
+   A located stop with "probe": R also finds the structure's real top before the client joins: it samples
+   the world_surface height every 8 blocks within R of {x} {z} and fills {tx} {ty} {tz} with the highest
+   column. A floating structure's /locate point is a corner at an unknown height; aim its camera at this.
 5. Saves <out>/NN-name.jpg and <out>/index.md (caption per shot).
 
 The tour is driven from the server console, so it needs no input tools; the
@@ -169,6 +172,31 @@ def settle(display, path, tries=3):
     return diffs
 
 
+def probe_top(srv, dim, x, z, r, step=8):
+    """Highest world_surface column within r blocks of (x, z) in dim, as (x, y, z), or None.
+
+    Forceloads the area, waits for generation, then drops a marker on each sampled column and reads its
+    position back from the console. Run it before the client joins (chunk generation can stall the server).
+    """
+    srv.send(f"execute in {dim} run forceload add {x - r} {z - r} {x + r} {z + r}")
+    time.sleep(45)
+    best = None
+    for dx in range(-r, r + 1, step):
+        for dz in range(-r, r + 1, step):
+            mark = len(srv.lines)
+            srv.send(f"execute in {dim} positioned {x + dx} 0 {z + dz} positioned over world_surface "
+                     "run summon minecraft:marker ~ ~ ~ {Tags:[\"bprobe\"]}")
+            srv.send(f"execute in {dim} run data get entity @e[type=minecraft:marker,tag=bprobe,limit=1] Pos")
+            m = srv.wait_for(r"entity data: \[(-?[\d.]+)d, (-?[\d.]+)d, (-?[\d.]+)d\]", 20, mark)
+            srv.send(f"execute in {dim} run kill @e[type=minecraft:marker,tag=bprobe]")
+            if m:
+                y = float(m.group(2))
+                if best is None or y > best[1]:
+                    best = (x + dx, int(y), z + dz)
+    srv.send(f"execute in {dim} run forceload remove {x - r} {z - r} {x + r} {z + r}")
+    return best
+
+
 def alive(srv, timeout=60):
     """True if the server console still answers a command (its main thread is not hung)."""
     mark = len(srv.lines)
@@ -243,7 +271,7 @@ def main():
 
     # /locate blocks the server thread, sometimes for over 30 s; with the client connected that trips
     # its keep-alive ("Timed out"). So find every structure now, before anyone joins.
-    where = {}
+    where, tops = {}, {}
     for sh in shots:
         if loc := sh.get("locate"):
             dim, sid = loc.split("@") if "@" in loc else ("minecraft:overworld", loc)
@@ -254,6 +282,14 @@ def main():
             m = srv.wait_for(r"nearest .+? is at \[(-?\d+), [~\d-]+, (-?\d+)\]|Could not find|[Nn]o structure", 600, mark)
             if m and m.group(1) is not None:
                 where[sh["name"]] = (int(m.group(1)), int(m.group(2)))
+                if r := sh.get("probe"):
+                    top = probe_top(srv, dim, *where[sh["name"]], r)
+                    if top:
+                        tops[sh["name"]] = top
+                        print(f"  {sh['name']}: top at {top[0]} {top[1]} {top[2]}")
+                    else:
+                        print(f"  {sh['name']}: probe found nothing, stop skipped")
+                        del where[sh["name"]]
             else:
                 print(f"  {sh['name']}: {sid} not found, stop skipped")
     print(f"located {len(where)} structures in {time.time() - t0:.0f} s")
@@ -307,6 +343,9 @@ def main():
             for c in s.get("commands", []) if ok else []:
                 if loc:
                     c = c.replace("{x}", str(x)).replace("{z}", str(z))
+                    if s["name"] in tops:
+                        tx, ty, tz = tops[s["name"]]
+                        c = c.replace("{tx}", str(tx)).replace("{ty}", str(ty)).replace("{tz}", str(tz))
                 if c.startswith("sleep "):
                     time.sleep(int(c.split()[1]))
                 else:
