@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "medievalend:castle",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 558271777,
+    "spacing": 16,
+    "separation": 8,
+    "type": "minecraft:random_spread"
+  }
+}

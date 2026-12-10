@@ -1,10 +1,21 @@
 {
   "structures": [
-    {"structure": "medievalend:shrine", "weight": 50},
-    {"structure": "medievalend:house", "weight": 80},
-    {"structure": "medievalend:pyramid", "weight": 40},
-    {"structure": "medievalend:castle", "weight": 60},
-    {"structure": "medievalend:ship", "weight": 10}
+    {
+      "structure": "medievalend:shrine",
+      "weight": 50
+    },
+    {
+      "structure": "medievalend:house",
+      "weight": 80
+    },
+    {
+      "structure": "medievalend:pyramid",
+      "weight": 40
+    },
+    {
+      "structure": "medievalend:ship",
+      "weight": 10
+    }
   ],
   "placement": {
     "salt": 558271623,
