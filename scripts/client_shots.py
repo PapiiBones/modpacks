@@ -18,7 +18,7 @@ already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
    {x} and {z} in its commands become its position. "sleep N" as a command waits N seconds (chunk generation).
    A located stop with "probe": R also finds the structure's real top before the client joins: it samples
    the world_surface height every 8 blocks within R of {x} {z} and fills {tx} {ty} {tz} with the most solid
-   of the 8 highest columns (4 blocks below each top are tested, so a building beats a lone pole). A floating structure's /locate point is a corner at an unknown height; aim its camera at this.
+   of the 24 highest columns that floats (air 20-40 blocks below; then solid just below, then height). A floating structure's /locate point is a corner at an unknown height; aim its camera at this.
 5. Saves <out>/NN-name.jpg and <out>/index.md (caption per shot).
 
 The tour is driven from the server console, so it needs no input tools; the
@@ -184,13 +184,18 @@ def solid_below(srv, dim, x, y, z, depths=(1, 3, 6, 10)):
     return n
 
 
-def probe_top(srv, dim, x, z, r, step=8, candidates=8):
+def floating(srv, dim, x, y, z, depths=(20, 30, 40)):
+    """How many of the blocks at y - d are air: a floating structure has open sky under it, a mountain doesn't."""
+    return len(depths) - solid_below(srv, dim, x, y, z, depths)
+
+
+def probe_top(srv, dim, x, z, r, step=8, candidates=24):
     """Top of the most solid high column within r blocks of (x, z) in dim, as (x, y, z), or None.
 
     Forceloads the area, waits for generation, then drops a marker on each sampled column and reads its
-    position back from the console. The `candidates` highest columns are then scored by how many of 4 blocks
-    below their top are solid, so a building wins over a lone pole or a single floating block (the
-    2026-12-10 Sky Village miss); ties go to the higher column. Run it before the client joins (chunk
+    position back from the console. The `candidates` highest columns are scored first by open air 20-40
+    blocks below their top (floating, not a mountain: the 2026-12-11 miss), then by how many of 4 blocks just
+    below the top are solid (a building, not a lone block: the 2026-12-10 miss), then by height. Run it before the client joins (chunk
     generation can stall the server).
     """
     srv.send(f"execute in {dim} run forceload add {x - r} {z - r} {x + r} {z + r}")
@@ -208,12 +213,12 @@ def probe_top(srv, dim, x, z, r, step=8, candidates=8):
                 cols.append((x + dx, int(float(m.group(2))), z + dz))
     best = None
     for cx, cy, cz in sorted(cols, key=lambda c: -c[1])[:candidates]:
-        score = (solid_below(srv, dim, cx, cy, cz), cy)
+        score = (floating(srv, dim, cx, cy, cz), solid_below(srv, dim, cx, cy, cz), cy)
         if best is None or score > best[0]:
             best = (score, (cx, cy, cz))
     srv.send(f"execute in {dim} run forceload remove {x - r} {z - r} {x + r} {z + r}")
     if best:
-        print(f"    probe: {len(cols)} columns, picked {best[1]} with {best[0][0]}/4 solid below")
+        print(f"    probe: {len(cols)} columns, picked {best[1]}: {best[0][0]}/3 air 20-40 below, {best[0][1]}/4 solid just below")
     return best[1] if best else None
 
 
