@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.46.0",
+  "version": "0.47.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -2032,6 +2032,62 @@
       "category": "tech",
       "why": "Create: Flight Control: attitude/altitude hold, a HUD projector and mouse flight for Aeronautics ships. Needs Sable [2.0.3,2.1.0): don't bump Sable to 2.1 until it follows",
       "chapter": "skyward"
+    },
+    {
+      "slug": "totw-modded",
+      "side": "both",
+      "category": "world",
+      "why": "Towers of the Wild: Modded: towers on the Moon, Mars, Venus, Mercury and Glacio (each with a waystone), plus Aether, End, Nether and Twilight Forest towers. A landmark and a waypoint on every planet",
+      "chapter": "space-race"
+    },
+    {
+      "slug": "create-propulsion-simulated",
+      "side": "both",
+      "category": "tech",
+      "why": "Create: Propulsion: fuelled, ion, vector and RCS thrusters, hydrazine, wings and platinum ore for Aeronautics craft, plus CC peripherals. The engine step between Create Rockets and Ad Astra. Needs Sable 2.0.x",
+      "chapter": "space-race"
+    },
+    {
+      "slug": "create-hangars",
+      "side": "both",
+      "category": "world",
+      "why": "Create: Hangars: eight overworld airship hangars whose chests hold Aeronautics starter parts. A first ship to find, not just to build",
+      "chapter": "skyward"
+    },
+    {
+      "slug": "create-aeronautics-transmission-linkage",
+      "side": "both",
+      "category": "tech",
+      "why": "Universal joints, hydraulic rods and damping bearings to link rotation and motion between Aeronautics sub-ships. Needs Sable 2.0.x",
+      "chapter": "skyward"
+    },
+    {
+      "slug": "create-radars",
+      "side": "both",
+      "category": "tech",
+      "why": "Create Radars: radar bearings, monitors and fire controllers that aim Create Big Cannons, with 7 CC peripherals. A scripted-defence goal",
+      "chapter": "programming"
+    },
+    {
+      "slug": "drive-by-wire-sable",
+      "side": "both",
+      "category": "tech",
+      "why": "Drive By Wire: a controller hub and wire that let one seat or a CC computer drive every Aeronautics control surface. The step after Tweaked Controllers. Needs Sable 2.0.x",
+      "chapter": "programming"
+    },
+    {
+      "slug": "my-nethers-delight",
+      "side": "both",
+      "category": "gameplay",
+      "why": "My Nether's Delight: Farmer's Delight for the Nether: a Nether stove, resurgent soil, bullet peppers, hoglin cuts and new meals",
+      "chapter": "homestead"
+    },
+    {
+      "slug": "betterp2p",
+      "side": "both",
+      "category": "storage",
+      "why": "Better P2P: an Advanced Memory Card with a GUI listing every P2P tunnel on the network to rename, relink and retype. The 48 h hold keeps it on 1.5.2 until 1.5.3/1.6.0 age in",
+      "chapter": "digital-storage"
     }
   ]
 }

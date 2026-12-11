@@ -427,9 +427,9 @@
   }
  },
  "arsdelight": {
-  "filename": "arsdelight-2.2.5.jar",
+  "filename": "arsdelight-2.2.6.jar",
   "provides": {
-   "arsdelight": "2.2.5",
+   "arsdelight": "2.2.6",
    "l2core": "3.0.8+16"
   },
   "requires": {
@@ -521,6 +521,21 @@
   "ranges": {
    "cloth_config": "[15.0.0,)",
    "playeranimator": "[1,)"
+  }
+ },
+ "betterp2p": {
+  "filename": "betterp2p-1.5.2.jar",
+  "provides": {
+   "betterp2p": "1.5.2"
+  },
+  "requires": {
+   "ae2": "BOTH",
+   "kotlinforforge": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "ae2": "[19.2.7,)",
+   "kotlinforforge": "[5,)"
   }
  },
  "boss-checklist": {
@@ -784,6 +799,23 @@
    "sable": "[2.0.0,3.0.0)"
   }
  },
+ "create-aeronautics-transmission-linkage": {
+  "filename": "create_aeronautics_transmission_linkage-0.2.9.jar",
+  "provides": {
+   "aeronautics_utility_objects": "0.2.9"
+  },
+  "requires": {
+   "create": "BOTH",
+   "sable": "BOTH",
+   "simulated": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.10,)",
+   "sable": "[2.0.0,)",
+   "simulated": "[1.3.0,)"
+  }
+ },
  "create-big-cannons": {
   "filename": "createbigcannons-5.11.7+mc.1.21.1.jar",
   "provides": {
@@ -976,6 +1008,15 @@
    "create": "[6.0.7,)"
   }
  },
+ "create-hangars": {
+  "filename": "create-hangars-V1.0.0.jar",
+  "provides": {
+   "mr_create_hangars": "1-V1.0.0"
+  },
+  "requires": {},
+  "incompatible": {},
+  "ranges": {}
+ },
  "create-jetpack": {
   "filename": "create_jetpack-forge-5.2.1.jar",
   "provides": {
@@ -1045,6 +1086,42 @@
   "incompatible": {},
   "ranges": {
    "create": "[6.0.0,)"
+  }
+ },
+ "create-propulsion-simulated": {
+  "filename": "createpropulsion-2.1.jar",
+  "provides": {
+   "createpropulsion": "2.1"
+  },
+  "requires": {
+   "create": "BOTH",
+   "sable": "BOTH",
+   "sablecompanion": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.6,)",
+   "sable": "[2.0.3,)",
+   "sablecompanion": "*"
+  }
+ },
+ "create-radars": {
+  "filename": "create_radar-5.1.3-1.21.1.jar",
+  "provides": {
+   "create_radar": "5.1.3-1.21.1",
+   "sablecompanion": "1.5.0"
+  },
+  "requires": {
+   "create": "BOTH",
+   "createbigcannons": "BOTH"
+  },
+  "incompatible": {
+   "cbc_firepower_components": "(,0.4.4]",
+   "cbcatfix": "(,1.1.4]"
+  },
+  "ranges": {
+   "create": "[6.0.10,6.1.0)",
+   "createbigcannons": "[5.11.2,)"
   }
  },
  "create-railways-navigator": {
@@ -1246,6 +1323,21 @@
   "incompatible": {},
   "ranges": {}
  },
+ "drive-by-wire-sable": {
+  "filename": "drivebywire-0.3.0.jar",
+  "provides": {
+   "drivebywire": "0.3.0"
+  },
+  "requires": {
+   "create": "BOTH",
+   "sable": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.9,)",
+   "sable": "[2.0.0,)"
+  }
+ },
  "dungeons-and-taverns": {
   "filename": "dungeons-and-taverns-v4.4.4.jar",
   "provides": {
@@ -1346,11 +1438,11 @@
   }
  },
  "entityculling": {
-  "filename": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
+  "filename": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
   "provides": {
-   "entityculling": "1.12.2",
-   "transition": "1.0.28",
-   "trender": "1.0.17"
+   "entityculling": "1.12.3",
+   "transition": "1.0.29",
+   "trender": "1.0.18"
   },
   "requires": {},
   "incompatible": {},
@@ -2360,6 +2452,19 @@
    "geckolib": "[4.8.3,)"
   }
  },
+ "my-nethers-delight": {
+  "filename": "MyNethersDelight-1.21.1-1.10.4.1.jar",
+  "provides": {
+   "mynethersdelight": "1.10.4.1"
+  },
+  "requires": {
+   "farmersdelight": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "farmersdelight": "[1.3.2,)"
+  }
+ },
  "mystical-agriculture": {
   "filename": "MysticalAgriculture-1.21.1-8.0.30.jar",
   "provides": {
@@ -2392,11 +2497,11 @@
   "ranges": {}
  },
  "not-enough-animations": {
-  "filename": "notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
+  "filename": "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
   "provides": {
-   "notenoughanimations": "1.12.7",
-   "transition": "1.0.28",
-   "trender": "1.0.17"
+   "notenoughanimations": "1.12.8",
+   "transition": "1.0.29",
+   "trender": "1.0.18"
   },
   "requires": {},
   "incompatible": {},
@@ -2844,16 +2949,16 @@
   }
  },
  "sophisticated-backpacks": {
-  "filename": "sophisticatedbackpacks-1.21.1-3.26.25.2272.jar",
+  "filename": "sophisticatedbackpacks-1.21.1-3.26.26.2281.jar",
   "provides": {
-   "sophisticatedbackpacks": "3.26.25"
+   "sophisticatedbackpacks": "3.26.26"
   },
   "requires": {
    "sophisticatedcore": "BOTH"
   },
   "incompatible": {},
   "ranges": {
-   "sophisticatedcore": "[1.5.45,)"
+   "sophisticatedcore": "[1.5.47,)"
   }
  },
  "sophisticated-backpacks-create-integration": {
@@ -2872,9 +2977,9 @@
   }
  },
  "sophisticated-core": {
-  "filename": "sophisticatedcore-1.21.1-1.5.46.2518.jar",
+  "filename": "sophisticatedcore-1.21.1-1.5.49.2524.jar",
   "provides": {
-   "sophisticatedcore": "1.5.46"
+   "sophisticatedcore": "1.5.49"
   },
   "requires": {},
   "incompatible": {},
@@ -3095,6 +3200,15 @@
   "filename": "torchmaster-neoforge-1.21.1-21.1.13.jar",
   "provides": {
    "torchmaster": "21.1.13"
+  },
+  "requires": {},
+  "incompatible": {},
+  "ranges": {}
+ },
+ "totw-modded": {
+  "filename": "totw_modded-neoforge-1.21-1.0.9.jar",
+  "provides": {
+   "totw_modded": "1.0.9"
   },
   "requires": {},
   "incompatible": {},

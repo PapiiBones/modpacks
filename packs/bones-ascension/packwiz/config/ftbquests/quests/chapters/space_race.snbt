@@ -633,5 +633,76 @@
 			x: -2.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["63C539F5FF514F55"]
+			id: "64081914F724F772"
+			optional: true
+			rewards: [
+				{
+					id: "58C2C8F9892A968A"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "57C15DAC5C1F30CD"
+					item: {
+						count: 1
+						id: "createpropulsion:thruster"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["64081914F724F772"]
+			id: "0F0AB70F3FD711D7"
+			optional: true
+			rewards: [
+				{
+					id: "4D31A2F7E9B7AC99"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5B192F94201C5BCC"
+					item: {
+						count: 1
+						id: "createpropulsion:vector_thruster"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5959D4D9B926F112"]
+			id: "448A1EC221F5CFC0"
+			optional: true
+			rewards: [
+				{
+					id: "0D6D2BB070B403B1"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4EB2ED255175FE62"
+					structure: "totw_modded:moon"
+					type: "structure"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
 	]
 }

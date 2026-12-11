@@ -675,5 +675,51 @@
 			x: 6.0d
 			y: -6.0d
 		}
+		{
+			dependencies: [ ]
+			id: "236CE1C2F00FD447"
+			optional: true
+			rewards: [
+				{
+					id: "456A8C71B2721304"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "671135736775B0F7"
+					structure: "igcah:plains_hangar"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3045D4B1D4DB1C01"]
+			id: "2B77614046EEB7E8"
+			optional: true
+			rewards: [
+				{
+					id: "3522EA359F870881"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3B53F133B5A4F80A"
+					item: {
+						count: 1
+						id: "aeronautics_utility_objects:brass_universal_joint"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
 	]
 }

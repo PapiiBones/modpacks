@@ -51,8 +51,17 @@ def check_locate(pack_dir):
     loc, cache = pack_dir / "locate.json", pack_dir / "modids.json"
     if not loc.exists() or not cache.exists():
         return []
-    ids = {"minecraft"} | {i for e in json.loads(cache.read_text()).values() for i in e.get("provides", {})}
-    errs, n = [], 0
+    mods = json.loads(cache.read_text())
+    ids = {"minecraft"} | {i for e in mods.values() for i in e.get("provides", {})}
+    # Datapack-style jars register structures under a namespace that is not their mod id
+    # ("_namespaces": {"igcah": "create-hangars"}); the slug must be in modids.json.
+    errs = []
+    for ns, slug in json.loads(loc.read_text()).get("_namespaces", {}).items():
+        if slug in mods:
+            ids.add(ns)
+        else:
+            errs.append(f"locate.json: _namespaces maps {ns!r} to {slug!r}, which is not in the pack")
+    n = 0
     for dim, sids in json.loads(loc.read_text()).items():
         if dim.startswith("_"):
             continue

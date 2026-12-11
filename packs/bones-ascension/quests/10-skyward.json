@@ -102,6 +102,14 @@
     {"key": "hud", "title": "Heads-Up", "x": 6, "y": -6, "deps": ["autopilot"], "optional": true,
      "desc": ["A &7HUD Projector&r shows speed, heading, altitude and attitude over your view while you fly. Pair it with Create Rockets engines and you have a cockpit."],
      "tasks": [{"item": "create_flight_control:hud_projector"}],
-     "rewards": [{"item": "create:brass_ingot", "count": 16}]}
+     "rewards": [{"item": "create:brass_ingot", "count": 16}]},
+    {"key": "hangar", "title": "Somebody's Hangar", "x": 0, "y": 2, "optional": true,
+     "desc": ["Abandoned &7Create airship hangars&r stand in plains, forests, jungles and savannas. Their chests hold Aeronautics parts: enough to start a ship before you can craft one.", "Find one on the plains."],
+     "tasks": [{"structure": "igcah:plains_hangar"}],
+     "rewards": [{"xp": 200}]},
+    {"key": "linkage", "title": "Flexible Drive", "x": 6, "y": -4, "deps": ["sky-captain"], "optional": true,
+     "desc": ["A &6Brass Universal Joint&r carries rotation across angles and between linked ships, and a &6Hydraulic Rod&r pushes and pulls between them. Folding wings, swinging cranes, towed barges."],
+     "tasks": [{"item": "aeronautics_utility_objects:brass_universal_joint"}],
+     "rewards": [{"xp": 250}]}
   ]
 }

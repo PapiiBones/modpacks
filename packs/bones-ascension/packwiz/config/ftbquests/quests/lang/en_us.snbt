@@ -78,6 +78,8 @@
 	quest.0E37D11A233B36A5.title: "Power on the Network"
 	quest.0EE1B815670A6A41.quest_desc: ["Dissolve ore with sulfuric acid, wash the slurry in a Chemical Washer and crystallize it: five ingots per ore, the top of the line.", "Optional, but your ore will thank you."]
 	quest.0EE1B815670A6A41.title: "5x: Crystallizer"
+	quest.0F0AB70F3FD711D7.quest_desc: ["A &6Vector Thruster&r swivels to steer while it pushes. Pair it with RCS thrusters and a ship can hover, strafe and turn on the spot."]
+	quest.0F0AB70F3FD711D7.title: "Vectored Flight"
 	quest.0F3E1944D3EF271F.quest_desc: ["A drawer full of paper maps gets messy. Craft a Map Atlas: it holds a stack of maps, fills in new ones as you walk, and shows them all stitched together.", "Add empty maps and paper to keep it growing. Each dimension gets its own atlas."]
 	quest.0F3E1944D3EF271F.title: "Atlas of the World"
 	quest.0F8D142F0510DFA1.quest_desc: ["&7Enderite ore&r hides inside End islands between Y 8 and 32; mine in, since it never touches air. Blast it to scrap, then combine 4 scrap with 4 diamonds for an ingot.", "The Enderite Upgrade Smithing Template turns netherite gear into enderite. It's found in End loot."]
@@ -171,6 +173,8 @@
 	quest.224C93D92F146C5F.title: "Industrial Turbine"
 	quest.232E4C603A20F70B.quest_desc: ["Iron's Spells 'n Spellbooks: scrolls from dungeon loot can be inscribed into a spell book here.", "Arcane Essence comes from disenchanting and from wizard loot."]
 	quest.232E4C603A20F70B.title: "Scribe's Desk"
+	quest.236CE1C2F00FD447.quest_desc: ["Abandoned &7Create airship hangars&r stand in plains, forests, jungles and savannas. Their chests hold Aeronautics parts: enough to start a ship before you can craft one.", "Find one on the plains."]
+	quest.236CE1C2F00FD447.title: "Somebody's Hangar"
 	quest.2396BB6407FE78E3.quest_desc: ["455 objects are out there. Catalog half of them. Aurora storms, meteor showers and deep-sky nights (the &6Night Analyzer&r forecasts them) show the rare ones."]
 	quest.2396BB6407FE78E3.title: "Half the Sky"
 	quest.246959CB5E77DBE9.quest_desc: ["Create Aeronautics turns any glued Create build into a physics contraption that can move and fly.", "Get a Physics Assembler, the heart of every flying build, then place and power a Propeller to feel the thrust."]
@@ -217,6 +221,8 @@
 	quest.2A623993B284E687.title: "Porch Life"
 	quest.2B60B38DB100D7C7.quest_desc: ["Terralith adds nearly 100 biomes. Nature's Compass finds any of them; pair it with the Explorer's Compass for structures."]
 	quest.2B60B38DB100D7C7.title: "Biome Hunter"
+	quest.2B77614046EEB7E8.quest_desc: ["A &6Brass Universal Joint&r carries rotation across angles and between linked ships, and a &6Hydraulic Rod&r pushes and pulls between them. Folding wings, swinging cranes, towed barges."]
+	quest.2B77614046EEB7E8.title: "Flexible Drive"
 	quest.2BA05E9AD2260538.quest_desc: ["&6Exposure: Space&r turns the camera into a telescope. Fit a &6Space Filter&r and a telescopic lens, wait for night, and photograph a real cosmic object."]
 	quest.2BA05E9AD2260538.title: "First Light"
 	quest.2BC9D0C3982549B9.quest_desc: ["Eternal Starlight: build its portal and step into a world of permanent night, meteor showers and new biomes."]
@@ -277,6 +283,8 @@
 	quest.35F291C8F7A8D6EA.title: "Archmage"
 	quest.3636C9C1DF1366DD.quest_desc: ["Moving house? With both hands empty, sneak and right-click a chest to pick it up with everything inside, then right-click to put it down.", "It works on small animals too. Spawners, boss altars, loot chests, graves and networked machines (Mekanism, AE2, LaserIO, Ad Astra, Occultism) can't be picked up, so nothing breaks."]
 	quest.3636C9C1DF1366DD.title: "Heavy Lifting"
+	quest.37725FACE4F930A1.quest_desc: ["A &6Controller Hub&r and &6Wire&r connect one seat, gamepad or computer to every control surface on a ship. One pilot, the whole ship."]
+	quest.37725FACE4F930A1.title: "Drive by Wire"
 	quest.3846695E749D80C9.quest_desc: ["Numismatics adds coins, a bank and vendors. Sell your factory output to other players."]
 	quest.3846695E749D80C9.title: "Coin of the Realm"
 	quest.38BB1A1950F8BC78.quest_desc: ["A pharaoh's guardian under a desert Cursed Pyramid (Desert Eye). Sandstorms blind you; fight near a wall."]
@@ -310,6 +318,8 @@
 	quest.3FA1755119FCAE80.title: "Power Where It's Needed"
 	quest.3FF02F2842C6C224.quest_desc: ["The quantum computer is a crafting CPU multiblock with huge storage and multi-threading.", "It is the chapter capstone: one machine that crafts any pattern on the network, many at a time."]
 	quest.3FF02F2842C6C224.title: "Quantum Computer"
+	quest.4066EC5E3339D855.quest_desc: ["&7Create Radars&r adds a &6Radar Bearing&r that sweeps the sky and a &6Fire Controller&r that aims Create Big Cannons at what it sees.", "Every part is also a CC peripheral: write your own targeting rules in Lua."]
+	quest.4066EC5E3339D855.title: "Fire Control"
 	quest.40AD333B82680165.quest_desc: ["Antimatter, a Quantum Computer, a live base dashboard, an Archmage's book, the Ur-Ghast's tears and a flag on Glacio. You've mastered every chapter.", "", "Three frontiers are left: the End, the Otherside below the Ancient Cities, and the starlit dimension of Eternal Starlight. Beat them, then forge the last recipe in the pack."]
 	quest.40AD333B82680165.title: "The Ascension"
 	quest.4102F541030B2F0C.quest_desc: ["Robo Bees carry Create packages from a Bee Port straight to a player. Bind a Portable Stock Ticker to your network and order from the factory wherever you are."]
@@ -332,6 +342,8 @@
 	quest.444C7C8670BACB73.title: "Cold as Ice"
 	quest.444DC04317804DE9.quest_desc: ["Fish live in the Nether lava lakes too. Craft a &6Lava Fishing Rod&r and cast it into lava.", "The catch cooks into food, and some of it makes gear: Soul Sucker boots let you walk on soul sand at full speed."]
 	quest.444DC04317804DE9.title: "Fishing in Lava"
+	quest.448A1EC221F5CFC0.quest_desc: ["&7Towers of the Wild&r built on other worlds too. Find the &6Moon Tower&r: its top holds loot and a &6Waystone&r, so your next trip is one click away.", "Mars, Venus, Mercury and Glacio each have their own."]
+	quest.448A1EC221F5CFC0.title: "A Tower on the Moon"
 	quest.44EDA0B3D23C2B21.quest_desc: ["A teleporter frame and a portable teleporter link any two bases, across dimensions."]
 	quest.44EDA0B3D23C2B21.title: "Teleporter"
 	quest.44F0C69044B9D4AA.quest_desc: ["Item pipes with colour-coded routing. Feed the ore line, and let AE2 take the output when you get there."]
@@ -410,6 +422,8 @@
 	quest.5589F8381822F0D6.title: "Like a Bossaru!"
 	quest.5643509F4CE2DC8A.quest_desc: ["The Fuel Refinery turns oil into rocket fuel. Find oil wells in the oceans, pump it with a Fluid Laser Drill (see Black Gold), or bring it from a Mekanism or Create setup.", "A Tier 1 rocket needs 3 buckets."]
 	quest.5643509F4CE2DC8A.title: "Rocket Fuel"
+	quest.56DD3BD7EC2E7101.quest_desc: ["&7My Nether's Delight&r brings Farmer's Delight to the Nether. Build a &6Nether Stove&r and cook hoglin loin over soul fire.", "Resurgent soil grows bullet peppers and Nether crops."]
+	quest.56DD3BD7EC2E7101.title: "Cooking with Fire"
 	quest.5777ACBD2309984C.quest_desc: ["The Purification Chamber burns oxygen to make three clumps per ore. Clumps go Crusher, then Enrichment Chamber.", "Get oxygen from an Electrolytic Separator fed with water."]
 	quest.5777ACBD2309984C.title: "3x: Purification"
 	quest.579CAD8664D2222E.quest_desc: ["Between the dungeons, the islands hide smaller ruins: Valkyrie Ships, a Valkyrie Library, Moa Nests, Sky Lakes and Holy Shrines.", "Find a &7Valkyrie Ship&r and step aboard. Its chests hold zanite gear and, with luck, a Moa egg."]
@@ -481,6 +495,8 @@
 	quest.63618E96C43E482B.title: "Golem in a Jar"
 	quest.63C539F5FF514F55.quest_desc: ["Before Ad Astra's rockets, build your own. &7Create Rockets&r adds a Raptor 3 and a Saturn V F1 engine for Aeronautics contraptions.", "Fuel one through its thruster menu and throttle it with redstone. Stand clear of the plume."]
 	quest.63C539F5FF514F55.title: "Engines of Ascent"
+	quest.64081914F724F772.quest_desc: ["&7Create: Propulsion&r adds real thrusters for Aeronautics craft. A fuelled &6Thruster&r burns liquid fuel; an &6Ion Thruster&r runs on FE from your Power Grid.", "Mount one on a ship and feel the push."]
+	quest.64081914F724F772.title: "Proper Thrust"
 	quest.652C6B54FD9400EC.quest_desc: ["When you die, a gravestone keeps your items. Find it with the death waypoint on your minimap."]
 	quest.652C6B54FD9400EC.title: "Death Insurance"
 	quest.65803F63821132BC.quest_desc: ["Summon an &cunbound Afrit&r in the Nether and defeat it. Its essence powers the strongest rituals."]
@@ -521,6 +537,8 @@
 	quest.69EBF27AE3D7E4C6.title: "The Leviathan"
 	quest.69ECF5A959FA8DE5.quest_desc: ["Guards the Ruined Citadel in the End (Void Eye). Its gravity attacks pull you off edges, so fight in the middle."]
 	quest.69ECF5A959FA8DE5.title: "The Ender Guardian"
+	quest.6A291CD4EEFC9590.quest_desc: ["P2P tunnels get messy. The &6Advanced Memory Card&r lists every tunnel on the network: rename, relink and change type from one screen."]
+	quest.6A291CD4EEFC9590.title: "Tunnel Vision"
 	quest.6A4905B0D292DD18.quest_desc: ["Wild &6coffee&r and &cbell peppers&r grow in jungles, and wild &fcotton&r in forests. Bring seeds home and plant a row of each.", "Brew a cup of coffee and stack some pancakes: a proper breakfast before a long day at the press."]
 	quest.6A4905B0D292DD18.title: "First Brew"
 	quest.6A59B2A744804909.quest_desc: ["Create's Display Link can show a computer's output on Display Boards and Nixie Tubes.", "Computers can also read Create stress gauges and stock links. Build a status board for your factory."]

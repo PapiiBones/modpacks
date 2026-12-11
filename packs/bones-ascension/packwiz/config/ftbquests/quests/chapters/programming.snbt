@@ -795,5 +795,64 @@
 			x: 12.0d
 			y: -4.0d
 		}
+		{
+			dependencies: ["663B00C63C0AC3BB"]
+			id: "4066EC5E3339D855"
+			optional: true
+			rewards: [
+				{
+					id: "0F9A4D58A84BF58F"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "70C6F74EDFAF6C7A"
+					item: {
+						count: 1
+						id: "create_radar:radar_bearing"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "6E2ACDB9BA657D5E"
+					item: {
+						count: 1
+						id: "create_radar:fire_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["10832824B2DDB34B"]
+			id: "37725FACE4F930A1"
+			optional: true
+			rewards: [
+				{
+					id: "5F49C4653CDE1089"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "64BED6722C637A8B"
+					item: {
+						count: 1
+						id: "drivebywire:controller_hub"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -6.0d
+		}
 	]
 }

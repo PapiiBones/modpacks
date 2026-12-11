@@ -81,6 +81,10 @@
     {"key": "lava-fishing", "title": "Fishing in Lava", "x": 12, "y": 4, "deps": ["seafood", "getting-started:nether"], "optional": true,
      "desc": ["Fish live in the Nether lava lakes too. Craft a &6Lava Fishing Rod&r and cast it into lava.", "The catch cooks into food, and some of it makes gear: Soul Sucker boots let you walk on soul sand at full speed."],
      "tasks": [{"item": "netherdepthsupgrade:lava_fishing_rod"}, {"item": "netherdepthsupgrade:obsidianfish"}],
-     "rewards": [{"item": "minecraft:magma_cream", "count": 8}, {"xp": 150}]}
+     "rewards": [{"item": "minecraft:magma_cream", "count": 8}, {"xp": 150}]},
+    {"key": "nether-kitchen", "title": "Cooking with Fire", "x": 14, "y": 4, "deps": ["lava-fishing"], "optional": true,
+     "desc": ["&7My Nether's Delight&r brings Farmer's Delight to the Nether. Build a &6Nether Stove&r and cook hoglin loin over soul fire.", "Resurgent soil grows bullet peppers and Nether crops."],
+     "tasks": [{"item": "mynethersdelight:nether_stove"}, {"item": "mynethersdelight:hoglin_loin"}],
+     "rewards": [{"xp": 200}]}
   ]
 }

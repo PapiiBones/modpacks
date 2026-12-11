@@ -98,6 +98,14 @@
     {"key": "link-bridge", "title": "Wireless Redstone, Scripted", "x": 12, "y": -4, "deps": ["peripherals", "brass-age:logistics"], "optional": true,
      "desc": ["The &7Redstone Link Bridge&r makes every Create Redstone Link frequency a ComputerCraft peripheral. Call &7getLinkSignal&r and &7sendLinkSignal&r with the two frequency items to read and drive links across your base from Lua."],
      "tasks": [{"item": "ccredstonelinkbridge:redstone_link_bridge"}],
-     "rewards": [{"item": "create:redstone_link", "count": 4}]}
+     "rewards": [{"item": "create:redstone_link", "count": 4}]},
+    {"key": "fire-control", "title": "Fire Control", "x": 2, "y": -6, "deps": ["peripherals"], "optional": true,
+     "desc": ["&7Create Radars&r adds a &6Radar Bearing&r that sweeps the sky and a &6Fire Controller&r that aims Create Big Cannons at what it sees.", "Every part is also a CC peripheral: write your own targeting rules in Lua."],
+     "tasks": [{"item": "create_radar:radar_bearing"}, {"item": "create_radar:fire_controller"}],
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "drive-by-wire", "title": "Drive by Wire", "x": 10, "y": -6, "deps": ["controller"], "optional": true,
+     "desc": ["A &6Controller Hub&r and &6Wire&r connect one seat, gamepad or computer to every control surface on a ship. One pilot, the whole ship."],
+     "tasks": [{"item": "drivebywire:controller_hub"}],
+     "rewards": [{"xp": 250}]}
   ]
 }

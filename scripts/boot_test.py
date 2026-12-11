@@ -12,7 +12,7 @@ with a small pre-generated world and waits for "Done (". It then sends "stop".
 Exit code 0 = server reached "Done"; 1 = crash, timeout or download error.
 With --boots N the server is started N times (fresh world each time) to catch
 intermittent crashes. If packs/<name>/locate.json exists (dimension -> list of
-structure ids, optional "_max_distance"), every listed structure is located with /locate on the first
+structure ids, optional "_max_distance", "_seed" and "_namespaces"), every listed structure is located with /locate on the first
 boot before "stop"; an unknown id or a structure that can't be found fails the
 test (boss arenas that never generate are invisible to a plain boot). The last log lines, any crash report, and mod-loading errors are printed.
 Needs Java 21 on PATH.

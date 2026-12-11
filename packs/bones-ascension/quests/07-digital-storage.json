@@ -94,6 +94,10 @@
     {"key": "me-placer", "title": "Build From the Network", "x": 8, "y": -4, "deps": ["wireless"], "optional": true,
      "desc": ["The &7ME Placement Tool&r places blocks, fluids and AE2 parts straight from your network. Link it to a wireless access point, pick a block and click. The cable tool lays whole cable runs."],
      "tasks": [{"item": "meplacementtool:me_placement_tool"}],
-     "rewards": [{"item": "ae2:fluix_smart_cable", "count": 32}]}
+     "rewards": [{"item": "ae2:fluix_smart_cable", "count": 32}]},
+    {"key": "p2p-manager", "title": "Tunnel Vision", "x": 6, "y": 2, "deps": ["controller"], "optional": true,
+     "desc": ["P2P tunnels get messy. The &6Advanced Memory Card&r lists every tunnel on the network: rename, relink and change type from one screen."],
+     "tasks": [{"item": "betterp2p:advanced_memory_card"}],
+     "rewards": [{"xp": 150}]}
   ]
 }

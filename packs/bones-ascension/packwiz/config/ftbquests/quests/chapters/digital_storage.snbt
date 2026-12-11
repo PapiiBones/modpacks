@@ -816,5 +816,30 @@
 			x: 8.0d
 			y: -4.0d
 		}
+		{
+			dependencies: ["39728E59A3304D90"]
+			id: "6A291CD4EEFC9590"
+			optional: true
+			rewards: [
+				{
+					id: "5306798C07928317"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "04D63D2E338271AE"
+					item: {
+						count: 1
+						id: "betterp2p:advanced_memory_card"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
 	]
 }

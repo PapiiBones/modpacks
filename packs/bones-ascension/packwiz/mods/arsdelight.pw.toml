@@ -1,12 +1,12 @@
 name = "arsdelight"
-filename = "arsdelight-2.2.5.jar"
+filename = "arsdelight-2.2.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/BwbT0OZE/versions/JtS0qjOn/arsdelight-2.2.5.jar"
+url = "https://cdn.modrinth.com/data/BwbT0OZE/versions/zKGhGTen/arsdelight-2.2.6.jar"
 hash-format = "sha512"
-hash = "9b137608443d659ae05c6e9ca278e921e8521c9dea525652628a046c0eebc844a58eeec74070db9628012de2375d331d37c78ded6753e3d6c808c39601ca71c1"
+hash = "e24c867dfce5bedfcb76bba724e8eb61594ea6a879910364195b7682ae341f32d105741fc88f44bd18fb4f89ba02eeecd37a62f207dbd2ea460217329c42ab41"
 
 [update.modrinth]
 mod-id = "BwbT0OZE"
-version = "JtS0qjOn"
+version = "zKGhGTen"

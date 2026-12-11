@@ -94,6 +94,18 @@
     {"key": "raptor", "title": "Engines of Ascent", "x": -2, "y": 0, "optional": true,
      "desc": ["Before Ad Astra's rockets, build your own. &7Create Rockets&r adds a Raptor 3 and a Saturn V F1 engine for Aeronautics contraptions.", "Fuel one through its thruster menu and throttle it with redstone. Stand clear of the plume."],
      "tasks": [{"item": "create_rockets:raptor_3"}],
-     "rewards": [{"xp": 300}]}
+     "rewards": [{"xp": 300}]},
+    {"key": "thrusters", "title": "Proper Thrust", "x": -4, "y": 2, "deps": ["raptor"], "optional": true,
+     "desc": ["&7Create: Propulsion&r adds real thrusters for Aeronautics craft. A fuelled &6Thruster&r burns liquid fuel; an &6Ion Thruster&r runs on FE from your Power Grid.", "Mount one on a ship and feel the push."],
+     "tasks": [{"item": "createpropulsion:thruster"}],
+     "rewards": [{"xp": 250}]},
+    {"key": "vectoring", "title": "Vectored Flight", "x": -2, "y": 2, "deps": ["thrusters"], "optional": true,
+     "desc": ["A &6Vector Thruster&r swivels to steer while it pushes. Pair it with RCS thrusters and a ship can hover, strafe and turn on the spot."],
+     "tasks": [{"item": "createpropulsion:vector_thruster"}],
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "moon-tower", "title": "A Tower on the Moon", "x": 2, "y": 0, "deps": ["moon"], "optional": true,
+     "desc": ["&7Towers of the Wild&r built on other worlds too. Find the &6Moon Tower&r: its top holds loot and a &6Waystone&r, so your next trip is one click away.", "Mars, Venus, Mercury and Glacio each have their own."],
+     "tasks": [{"structure": "totw_modded:moon"}],
+     "rewards": [{"table": "major-bounty"}]}
   ]
 }

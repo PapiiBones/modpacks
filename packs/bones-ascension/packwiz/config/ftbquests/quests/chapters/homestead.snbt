@@ -658,5 +658,39 @@
 			x: 12.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["444DC04317804DE9"]
+			id: "56DD3BD7EC2E7101"
+			optional: true
+			rewards: [
+				{
+					id: "354F480D2106E5D5"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "0F1A74E036D5F244"
+					item: {
+						count: 1
+						id: "mynethersdelight:nether_stove"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "2747907DF993E671"
+					item: {
+						count: 1
+						id: "mynethersdelight:hoglin_loin"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 4.0d
+		}
 	]
 }

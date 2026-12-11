@@ -44,6 +44,60 @@
    "settle": true
   },
   {
+   "name": "moon-tower",
+   "title": "New in 0.47.0: a tower on the Moon",
+   "locate": "ad_astra:moon@totw_modded:moon",
+   "commands": [
+    "execute in ad_astra:moon run tp @p {x} 200 {z}",
+    "sleep 25",
+    "execute in ad_astra:moon positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~10 ~-28 facing ~ ~10 ~"
+   ],
+   "wait": 45,
+   "caption": "Towers of the Wild: Modded puts a tower with a Waystone on the Moon, Mars, Venus, Mercury and Glacio. The Space Race quest 'A Tower on the Moon' sends players here.",
+   "settle": true
+  },
+  {
+   "name": "hangar",
+   "title": "New in 0.47.0: an abandoned airship hangar",
+   "locate": "igcah:plains_hangar",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 150 {z}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~18 ~-30 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "Create: Hangars scatters airship hangars across the overworld, with Aeronautics parts in the chests. The Skyward quest 'Somebody's Hangar' points here.",
+   "settle": true
+  },
+  {
+   "name": "flight-deck",
+   "title": "New in 0.47.0: thrusters, radar and drive-by-wire",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 4591 306 -9",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 4594 300 -6 4606 300 6 create:brass_casing",
+    "execute in minecraft:overworld run setblock 4596 301 -4 createpropulsion:thruster",
+    "execute in minecraft:overworld run setblock 4596 301 -1 createpropulsion:ion_thruster",
+    "execute in minecraft:overworld run setblock 4596 301 2 createpropulsion:vector_thruster",
+    "execute in minecraft:overworld run setblock 4596 301 5 createpropulsion:rcs_thruster",
+    "execute in minecraft:overworld run fill 4603 301 -5 4605 301 -3 createpropulsion:tempered_wing",
+    "execute in minecraft:overworld run setblock 4600 301 0 create_radar:radar_bearing",
+    "execute in minecraft:overworld run setblock 4600 302 0 create_radar:radar_plate_block",
+    "execute in minecraft:overworld run setblock 4602 301 2 create_radar:fire_controller",
+    "execute in minecraft:overworld run setblock 4602 301 4 create_radar:monitor",
+    "execute in minecraft:overworld run setblock 4599 301 4 drivebywire:controller_hub",
+    "execute in minecraft:overworld run setblock 4605 301 1 aeronautics_utility_objects:brass_universal_joint",
+    "execute in minecraft:overworld run setblock 4605 301 4 mynethersdelight:nether_stove",
+    "execute in minecraft:overworld run tp @p 4591.5 305 -8.5 facing 4600 301 0"
+   ],
+   "wait": 45,
+   "caption": "Today's machines on one deck: Create Propulsion thrusters (fuel, ion, vector, RCS) and wings, a Create Radars bearing, fire controller and monitor, a Drive By Wire controller hub, a brass universal joint and a Nether stove."
+  },
+  {
    "name": "sky-village",
    "title": "New in 0.45.0: a Create village in the clouds",
    "locate": "create_sky_village:skyvillage",
