@@ -54,7 +54,7 @@ Ember's Floating Islands: the Steampunk Island (centre, with its crane) and a fl
 ## 11. New in 0.44.0: a whale in the sky
 ![sky-whale](11-sky-whale.jpg)
 
-Sky Whale Ship: a giant whale carrying a town, floating at Y 180-240 over the overworld. The Dungeon Delving quest 'Whale Watching' sends players aboard.
+Sky Whale Ship: a giant whale carrying a town, floating at Y 180-240 over the overworld. The Dungeon Delving quest 'Whale Watching' sends players aboard. (Re-shot with the floating-aware probe: it picked the whale's back at Y 237.)
 
 ## 12. New in 0.44.0: a Nyctophobia haunted forest
 ![haunted-forest](12-haunted-forest.jpg)
