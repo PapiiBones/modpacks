@@ -17,8 +17,8 @@ already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
    joins, because /locate can stall the server past the client's keep-alive);
    {x} and {z} in its commands become its position. "sleep N" as a command waits N seconds (chunk generation).
    A located stop with "probe": R also finds the structure's real top before the client joins: it samples
-   the world_surface height every 8 blocks within R of {x} {z} and fills {tx} {ty} {tz} with the highest
-   column. A floating structure's /locate point is a corner at an unknown height; aim its camera at this.
+   the world_surface height every 8 blocks within R of {x} {z} and fills {tx} {ty} {tz} with the most solid
+   of the 8 highest columns (4 blocks below each top are tested, so a building beats a lone pole). A floating structure's /locate point is a corner at an unknown height; aim its camera at this.
 5. Saves <out>/NN-name.jpg and <out>/index.md (caption per shot).
 
 The tour is driven from the server console, so it needs no input tools; the
@@ -172,15 +172,30 @@ def settle(display, path, tries=3):
     return diffs
 
 
-def probe_top(srv, dim, x, z, r, step=8):
-    """Highest world_surface column within r blocks of (x, z) in dim, as (x, y, z), or None.
+def solid_below(srv, dim, x, y, z, depths=(1, 3, 6, 10)):
+    """How many of the blocks at y - d (for d in depths) in column (x, z) are not air."""
+    n = 0
+    for d in depths:
+        mark = len(srv.lines)
+        srv.send(f"execute in {dim} unless block {x} {y - d} {z} minecraft:air")
+        m = srv.wait_for(r"Test (passed|failed)", 10, mark)
+        if m and m.group(1) == "passed":
+            n += 1
+    return n
+
+
+def probe_top(srv, dim, x, z, r, step=8, candidates=8):
+    """Top of the most solid high column within r blocks of (x, z) in dim, as (x, y, z), or None.
 
     Forceloads the area, waits for generation, then drops a marker on each sampled column and reads its
-    position back from the console. Run it before the client joins (chunk generation can stall the server).
+    position back from the console. The `candidates` highest columns are then scored by how many of 4 blocks
+    below their top are solid, so a building wins over a lone pole or a single floating block (the
+    2026-12-10 Sky Village miss); ties go to the higher column. Run it before the client joins (chunk
+    generation can stall the server).
     """
     srv.send(f"execute in {dim} run forceload add {x - r} {z - r} {x + r} {z + r}")
     time.sleep(45)
-    best = None
+    cols = []
     for dx in range(-r, r + 1, step):
         for dz in range(-r, r + 1, step):
             mark = len(srv.lines)
@@ -190,11 +205,16 @@ def probe_top(srv, dim, x, z, r, step=8):
             m = srv.wait_for(r"entity data: \[(-?[\d.]+)d, (-?[\d.]+)d, (-?[\d.]+)d\]", 20, mark)
             srv.send(f"execute in {dim} run kill @e[type=minecraft:marker,tag=bprobe]")
             if m:
-                y = float(m.group(2))
-                if best is None or y > best[1]:
-                    best = (x + dx, int(y), z + dz)
+                cols.append((x + dx, int(float(m.group(2))), z + dz))
+    best = None
+    for cx, cy, cz in sorted(cols, key=lambda c: -c[1])[:candidates]:
+        score = (solid_below(srv, dim, cx, cy, cz), cy)
+        if best is None or score > best[0]:
+            best = (score, (cx, cy, cz))
     srv.send(f"execute in {dim} run forceload remove {x - r} {z - r} {x + r} {z + r}")
-    return best
+    if best:
+        print(f"    probe: {len(cols)} columns, picked {best[1]} with {best[0][0]}/4 solid below")
+    return best[1] if best else None
 
 
 def alive(srv, timeout=60):
