@@ -1610,17 +1610,13 @@
   "ranges": {}
  },
  "friends-and-foes-forge": {
-  "filename": "friendsandfoes-neoforge-5.0.6+mc1.21.1.jar",
+  "filename": "friendsandfoes-neoforge-5.0.7+mc1.21.1.jar",
   "provides": {
-   "friendsandfoes": "5.0.6"
+   "friendsandfoes": "5.0.7"
   },
-  "requires": {
-   "resourcefullib": "BOTH"
-  },
+  "requires": {},
   "incompatible": {},
-  "ranges": {
-   "resourcefullib": "[3.0.12,)"
-  }
+  "ranges": {}
  },
  "ftb-chunks": {
   "filename": "ftb-chunks-neoforge-2101.1.25.jar",
