@@ -29,7 +29,7 @@ version and loader that is more than DRIFT_DAYS newer. Modrinth and CurseForge
 copies can drift by months (ars-elemancy 1.17 vs 1.18.3 broke a boot); the fix
 is to switch that mod to "source": "curseforge" with its cf_id.
 
-Quarantine: a Modrinth build published less than QUARANTINE_HOURS ago is held
+Quarantine: a Modrinth or CurseForge build published less than QUARANTINE_HOURS ago is held
 back and the newest older build is locked instead ("HELD" in the output), so a
 same-day broken release never reaches players before a boot test has seen it.
 A mod whose only builds are that fresh (a brand-new addition) still locks the
@@ -93,19 +93,28 @@ QUARANTINE_HOURS = 48
 QUARANTINE = "--no-quarantine" not in sys.argv
 
 
-def pick(versions, quarantine=False):
-    """Newest release (else newest build). With quarantine, builds younger than
-    QUARANTINE_HOURS are skipped when an older one exists; returns (version, held)."""
+def _when(v):
+    """Publish time of a Modrinth version or a cfwidget file, as an aware datetime."""
     import datetime
-    rel = [v for v in versions if v["version_type"] == "release"] or versions
-    best = max(rel, key=lambda v: v["date_published"])
+    t = v.get("date_published") or v["uploaded_at"]
+    return datetime.datetime.fromisoformat(t.replace("Z", "+00:00"))
+
+
+def pick(versions, quarantine=False, now=None):
+    """Newest release (else newest build) among Modrinth versions or cfwidget files.
+    With quarantine, builds younger than QUARANTINE_HOURS are skipped when an older
+    one exists; returns (version, held)."""
+    import datetime
+    rel = [v for v in versions if v.get("version_type", v.get("type")) == "release"] or versions
+    best = max(rel, key=_when)
     if not quarantine:
         return best, None
-    cutoff = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=QUARANTINE_HOURS)).isoformat()
-    old = [v for v in rel if v["date_published"] < cutoff]
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    cutoff = now - datetime.timedelta(hours=QUARANTINE_HOURS)
+    old = [v for v in rel if _when(v) < cutoff]
     if not old or best in old:
         return best, None
-    return max(old, key=lambda v: v["date_published"]), best
+    return max(old, key=_when), best
 
 
 def modrinth(mod, mc, loader, committed=None):
@@ -177,8 +186,9 @@ def curseforge(mod, mc, loader, prev=None):
         if not fs:
             raise LookupError(f"pinned file id {pin} not found on CurseForge")
         prev = prev if prev and int(prev["file-id"]) == int(pin) else None
-    rel = [f for f in fs if f["type"] == "release"] or fs
-    f = max(rel, key=lambda f: f["uploaded_at"])
+    f, held = pick(fs, quarantine=QUARANTINE and not mod.get("pin"))
+    if held and prev and int(prev["file-id"]) == held["id"]:
+        f, held = held, None  # already shipped in the committed lock: quarantine never downgrades
     fid = f["id"]
     # cfwidget serves its file list from several caches that can lag behind each
     # other, so "newest" flips between runs. CurseForge file ids only grow: keep
@@ -207,6 +217,8 @@ def curseforge(mod, mc, loader, prev=None):
         "version": f["display"],
         "title": d.get("title"),
     }
+    if held:
+        meta["held"] = f'{held["display"]} ({held["uploaded_at"][:16].replace("T", " ")} UTC)'
     return meta, None, []
 
 

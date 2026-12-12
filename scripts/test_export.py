@@ -1,0 +1,51 @@
+"""Tests for export_packwiz.pick, the 48 h quarantine on new builds.
+
+Run: python3 -m unittest discover -s scripts -p 'test_*.py'
+"""
+import datetime, unittest
+
+from export_packwiz import pick
+
+NOW = datetime.datetime(2026, 12, 12, 16, 0, tzinfo=datetime.timezone.utc)
+
+
+def mr(name, published, kind="release"):
+    """A Modrinth version record."""
+    return {"version_number": name, "date_published": published, "version_type": kind}
+
+
+def cf(name, uploaded, kind="release"):
+    """A cfwidget file record."""
+    return {"display": name, "uploaded_at": uploaded, "type": kind}
+
+
+class Quarantine(unittest.TestCase):
+    def test_modrinth_build_under_48h_is_held(self):
+        vs = [mr("1.0", "2026-11-01T00:00:00Z"), mr("1.1", "2026-12-11T05:26:00Z")]
+        v, held = pick(vs, quarantine=True, now=NOW)
+        self.assertEqual((v["version_number"], held["version_number"]), ("1.0", "1.1"))
+
+    def test_curseforge_file_under_48h_is_held(self):
+        # 2026-12-12: Mekanism Elements 3.0.30 (uploaded 2026-12-10 22:17) slipped past the hold.
+        fs = [cf("3.0.19", "2026-10-18T10:00:00Z"), cf("3.0.30", "2026-12-10T22:17:00Z")]
+        f, held = pick(fs, quarantine=True, now=NOW)
+        self.assertEqual((f["display"], held["display"]), ("3.0.19", "3.0.30"))
+
+    def test_curseforge_file_over_48h_is_taken(self):
+        fs = [cf("3.0.19", "2026-10-18T10:00:00Z"), cf("3.0.30", "2026-12-10T15:59:00Z")]
+        f, held = pick(fs, quarantine=True, now=NOW)
+        self.assertEqual((f["display"], held), ("3.0.30", None))
+
+    def test_curseforge_beta_loses_to_release(self):
+        fs = [cf("1.0", "2026-10-01T00:00:00Z"), cf("1.1-beta", "2026-11-01T00:00:00Z", "beta")]
+        f, _ = pick(fs, now=NOW)
+        self.assertEqual(f["display"], "1.0")
+
+    def test_only_build_is_never_held(self):
+        fs = [cf("1.0", "2026-12-12T10:00:00Z")]
+        f, held = pick(fs, quarantine=True, now=NOW)
+        self.assertEqual((f["display"], held), ("1.0", None))
+
+
+if __name__ == "__main__":
+    unittest.main()
