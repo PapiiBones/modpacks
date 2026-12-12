@@ -3103,9 +3103,9 @@
   }
  },
  "sophisticated-storage-in-motion": {
-  "filename": "sophisticatedstorageinmotion-1.21.1-0.10.39.401.jar",
+  "filename": "sophisticatedstorageinmotion-1.21.1-0.10.40.413.jar",
   "provides": {
-   "sophisticatedstorageinmotion": "0.10.39"
+   "sophisticatedstorageinmotion": "0.10.40"
   },
   "requires": {
    "sophisticatedstorage": "BOTH"

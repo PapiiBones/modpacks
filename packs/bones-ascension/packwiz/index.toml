@@ -1403,7 +1403,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage-in-motion.pw.toml"
-hash = "a595e8b9a7ac168934e91bde9b4860728494cf2ad40f6b6043da1ab60b011786"
+hash = "e1481620b3cafb1d530dab5c1831526dd1e16d089f9a611c1f1484d73063ba59"
 metafile = true
 
 [[files]]

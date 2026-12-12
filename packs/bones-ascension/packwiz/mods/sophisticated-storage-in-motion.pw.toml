@@ -1,12 +1,12 @@
 name = "sophisticated-storage-in-motion"
-filename = "sophisticatedstorageinmotion-1.21.1-0.10.39.401.jar"
+filename = "sophisticatedstorageinmotion-1.21.1-0.10.40.413.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6vtFbyaJ/versions/U4AlKSkG/sophisticatedstorageinmotion-1.21.1-0.10.39.401.jar"
+url = "https://cdn.modrinth.com/data/6vtFbyaJ/versions/vlG1O0Qd/sophisticatedstorageinmotion-1.21.1-0.10.40.413.jar"
 hash-format = "sha512"
-hash = "5396f1c3897224e19f7c48e4a8e2bffb45f147b771212096f851cc448918adf425107780abca692abd53d17af2172e6a85ab934ff56e2477404a9bf38569a087"
+hash = "3c738e98bbe6c42a7a0ffcbeae3f041f368e36d0b6ab50928e7612e1952691162ed51c1278b866a68fcf8017f76e0b608fb7e03eecc09ffdbdfa82886d880d2e"
 
 [update.modrinth]
 mod-id = "6vtFbyaJ"
-version = "U4AlKSkG"
+version = "vlG1O0Qd"
