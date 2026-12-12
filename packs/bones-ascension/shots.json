@@ -98,6 +98,47 @@
    "caption": "Today's machines on one deck: Create Propulsion thrusters (fuel, ion, vector, RCS) and wings, a Create Radars bearing, fire controller and monitor, a Drive By Wire controller hub, a brass universal joint and a Nether stove."
   },
   {
+   "name": "alchemy-deck",
+   "title": "New in 0.48.0: alchemy, necromancy and chemistry",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 5205 306 -10",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 5200 300 -5 5211 300 5 minecraft:polished_deepslate",
+    "execute in minecraft:overworld run setblock 5202 301 -2 theurgy:calcination_oven",
+    "execute in minecraft:overworld run setblock 5204 301 -2 theurgy:pyromantic_brazier",
+    "execute in minecraft:overworld run setblock 5204 302 -2 theurgy:liquefaction_cauldron",
+    "execute in minecraft:overworld run setblock 5206 301 -2 goety:dark_altar",
+    "execute in minecraft:overworld run setblock 5208 301 -2 darkdoppelganger:shadow_altar",
+    "execute in minecraft:overworld run setblock 5202 301 2 mekanismelements:seawater_pump",
+    "execute in minecraft:overworld run setblock 5204 301 2 mekanismelements:radiation_irradiator",
+    "execute in minecraft:overworld run setblock 5206 301 2 morethermalevaporation:ultimate_thermal_evaporation_compact",
+    "execute in minecraft:overworld run setblock 5208 301 2 energymeter:meter",
+    "execute in minecraft:overworld run setblock 5209 301 2 energymeter:monitor",
+    "execute in minecraft:overworld run setblock 5210 300 0 mysticalagradditions:nether_star_crux",
+    "execute in minecraft:overworld run setblock 5210 301 0 mysticalagradditions:insanium_farmland",
+    "execute in minecraft:overworld run tp @p 5205.5 304.5 -7.5 facing 5205.5 301 0"
+   ],
+   "wait": 45,
+   "caption": "Today's blocks up close. Back row: a Theurgy calcination oven, a liquefaction cauldron on a pyromantic brazier, a Goety Dark Altar and the Dark Doppelganger's Shadow Altar. Front row: a Mekanism Elements seawater pump and radiation irradiator, an ultimate compact evaporation plant, and an Energy Meter with its monitor. Insanium farmland sits on a nether star crux at the right."
+  },
+  {
+   "name": "space-station",
+   "title": "New in 0.48.0: a ruined station over the End",
+   "locate": "minecraft:the_end@legendary_monsters:space_station",
+   "probe": 48,
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_end run tp @p {tx} 200 {tz}",
+    "sleep 30",
+    "execute in minecraft:the_end positioned {tx} {ty} {tz} run tp @p ~-35 ~20 ~-35 facing {tx} {ty} {tz}"
+   ],
+   "wait": 45,
+   "caption": "Legendary Monsters' Space Station on the End highlands, home of the Annihilation Pursuer. The Ascension quest 'A Station in the Void' sends players here after the dragon.",
+   "settle": true
+  },
+  {
    "name": "sky-village",
    "title": "Fixed in 0.48.0: a Create village in the clouds",
    "locate": "create_sky_village:skyvillage",
