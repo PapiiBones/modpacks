@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Validate every packs/*/pack.json. Usage: python3 scripts/validate.py"""
-import json, pathlib, sys
+import re, json, pathlib, sys
 
 REQUIRED = {"name", "version", "minecraft", "loader", "mods"}
 LOADERS = {"fabric", "forge", "neoforge", "quilt"}
@@ -26,14 +26,166 @@ def check(path):
             errs.append(f"{slug}: bad source")
         if m.get("side") not in SIDES:
             errs.append(f"{slug}: bad side {m.get('side')}")
+        if "chapters" in pack and m.get("chapter") not in pack["chapters"]:
+            errs.append(f"{slug}: chapter {m.get('chapter')!r} not in pack chapters")
+        if "categories" in pack and m.get("category") not in pack["categories"]:
+            errs.append(f"{slug}: category {m.get('category')!r} not in pack categories")
+        if not m.get("why"):
+            errs.append(f"{slug}: missing why")
     return pack, errs
+
+def check_layout(pack_dir):
+    """Two quests at the same x/y in one chapter are drawn on top of each other, so one can't be clicked."""
+    errs = []
+    for qf in sorted((pack_dir / "quests").glob("*.json")):
+        seen = {}
+        for q in json.loads(qf.read_text()).get("quests", []):
+            pos = (q.get("x"), q.get("y"))
+            if pos in seen:
+                errs.append(f"{qf.name}: quests {seen[pos]!r} and {q.get('key')!r} share position {pos}")
+            seen.setdefault(pos, q.get("key"))
+    return errs
+
+def check_locate(pack_dir):
+    """locate.json: every dimension and structure namespace must be a mod id some jar provides (modids.json)."""
+    loc, cache = pack_dir / "locate.json", pack_dir / "modids.json"
+    if not loc.exists() or not cache.exists():
+        return []
+    mods = json.loads(cache.read_text())
+    ids = {"minecraft"} | {i for e in mods.values() for i in e.get("provides", {})}
+    # Datapack-style jars register structures under a namespace that is not their mod id
+    # ("_namespaces": {"igcah": "create-hangars"}); the slug must be in modids.json.
+    errs = []
+    for ns, slug in json.loads(loc.read_text()).get("_namespaces", {}).items():
+        if slug in mods:
+            ids.add(ns)
+        else:
+            errs.append(f"locate.json: _namespaces maps {ns!r} to {slug!r}, which is not in the pack")
+    n = 0
+    for dim, sids in json.loads(loc.read_text()).items():
+        if dim.startswith("_"):
+            continue
+        for rid in [dim] + sids:
+            ns = rid.split(":")[0]
+            if ":" not in rid or ns not in ids:
+                errs.append(f"locate.json: {rid} uses namespace {ns!r}, which no jar in the pack provides")
+        n += len(sids)
+    # structure quest tasks must be listed here too, so the boot test's /locate proves they generate
+    listed = {sid for k, v in json.loads(loc.read_text()).items() if not k.startswith("_") for sid in v}
+    for qf in sorted((pack_dir / "quests").glob("*.json")):
+        for sid in re.findall(r'"structure": "([^"]+)"', qf.read_text()):
+            if sid not in listed:
+                errs.append(f"{qf.name}: structure task {sid} is not in locate.json, so no boot checks it exists")
+    print(f"      locate.json: {n} structures in {sum(1 for k in json.loads(loc.read_text()) if not k.startswith('_'))} dimensions")
+    return errs
+
+# Files rewritten by scripts keep a fixed indent; a reformat (e.g. json.dumps with the default
+# indent) rewrites every line and buries the real change in the diff.
+HOUSE_INDENT = {"pack.json": 2, "shots.json": 1}
+
+
+def check_format(pack_dir):
+    errs = []
+    for name, indent in HOUSE_INDENT.items():
+        f = pack_dir / name
+        if not f.exists():
+            continue
+        text = f.read_text()
+        if json.dumps(json.loads(text), indent=indent, ensure_ascii=False) + "\n" != text:
+            errs.append(f"{name}: not in house format (json.dumps indent={indent}, ensure_ascii=False, trailing newline)")
+    return errs
+
+# NeoForge 21.1 biome modifier codecs: a wrong field name crashes world load ("No key ... in MapLike").
+BIOME_MODIFIER_KEYS = {
+    "neoforge:none": set(),
+    "neoforge:add_features": {"biomes", "features", "step"},
+    "neoforge:remove_features": {"biomes", "features", "steps"},
+    "neoforge:add_spawns": {"biomes", "spawners"},
+    "neoforge:remove_spawns": {"biomes", "entity_types"},
+    "neoforge:add_spawn_costs": {"biomes", "entity_types", "spawn_cost"},
+    "neoforge:remove_spawn_costs": {"biomes", "entity_types"},
+    "neoforge:add_carvers": {"biomes", "carvers", "step"},
+    "neoforge:remove_carvers": {"biomes", "carvers", "steps"},
+}
+BIOME_MODIFIER_OPTIONAL = {"steps"}
+
+
+def check_biome_modifiers(pack_dir):
+    errs = []
+    for f in sorted((pack_dir / "overrides").glob("**/data/*/neoforge/biome_modifier/*.json")):
+        d = json.loads(f.read_text())
+        want = BIOME_MODIFIER_KEYS.get(d.get("type"))
+        if want is None:
+            continue  # a mod's own modifier type; can't check it here
+        got = set(d) - {"type"}
+        rel = f.relative_to(pack_dir)
+        if got - want:
+            errs.append(f"{rel}: unknown field(s) {sorted(got - want)} for {d['type']} (expects {sorted(want)})")
+        if want - BIOME_MODIFIER_OPTIONAL - got:
+            errs.append(f"{rel}: missing field(s) {sorted(want - BIOME_MODIFIER_OPTIONAL - got)} for {d['type']}")
+    return errs
+
+def is_relative_stop(stop):
+    """A stop whose first teleport is relative to the player (`at @p`, `tp @p ~`) lands wherever the
+    previous stop left the player, not at a fixed or located spot."""
+    for c in stop.get("commands", []):
+        if re.search(r"\btp @p\b", c):
+            return "at @p" in c or bool(re.search(r"\btp @p ~", c))
+    return False
+
+
+def check_shot_order(pack_dir):
+    """Warn when a player-relative stop follows a stop that moved the player away (a located or
+    absolute teleport): it then shoots wherever that stop ended, not spawn (2026-12-08 rain slip)."""
+    f = pack_dir / "shots.json"
+    if not f.exists():
+        return []
+    shots, warns = json.loads(f.read_text()).get("shots", []), []
+    for prev, cur in zip(shots, shots[1:]):
+        if is_relative_stop(cur) and not is_relative_stop(prev):
+            warns.append(f"shots.json: '{cur['name']}' is relative to the player but follows '{prev['name']}', "
+                         f"which moves the player away; move it above the first located or absolute stop")
+    return warns
+
+RENDER_DISTANCE = 5  # chunks; client_shots.py OPTIONS
+
+
+def check_camera_reach(pack_dir):
+    """Warn when a located stop's camera sits farther from its target than the client draws.
+
+    Reads the last `positioned <target> ... tp @p ~dx ~dy ~dz` command of each stop; a horizontal offset over
+    16 x render distance shows empty sky or fog (2026-12-09 Sky Village miss)."""
+    f = pack_dir / "shots.json"
+    if not f.exists():
+        return []
+    warns, limit = [], 16 * RENDER_DISTANCE
+    for s in json.loads(f.read_text()).get("shots", []):
+        for c in s.get("commands", []):
+            m = re.search(r"positioned \S+ \S+ \S+ .*?tp @p ~(-?[\d.]*) ~-?[\d.]* ~(-?[\d.]*)", c)
+            if not m:
+                continue
+            dx, dz = (float(g) if g not in ("", "-") else 0.0 for g in m.groups())
+            if (dist := (dx * dx + dz * dz) ** 0.5) > limit:
+                warns.append(f"shots.json: '{s['name']}' camera is {dist:.0f} blocks from its target, past the "
+                             f"client's {limit}-block render distance; move it closer")
+    return warns
 
 bad = 0
 for p in sorted(pathlib.Path("packs").glob("*/pack.json")):
     pack, errs = check(p)
+    errs += check_locate(p.parent)
+    errs += check_layout(p.parent)
+    errs += check_format(p.parent)
+    errs += check_biome_modifiers(p.parent)
+    for w in check_shot_order(p.parent) + check_camera_reach(p.parent):
+        print(f"WARN {w}")
     status = "FAIL" if errs else "ok"
     print(f"{status}  {p.parent.name}  ({pack.get('minecraft')}, {pack.get('loader')}, {len(pack.get('mods', []))} mods)")
     for e in errs:
         print(f"      - {e}")
     bad += bool(errs)
+# a daily doc whose boot test never ran still says BOOT_RESULTS; warn (not fail) so the next run fills it in
+for d in sorted(pathlib.Path("docs").glob("ideas-*.md")):
+    if "BOOT_RESULTS" in d.read_text().splitlines():
+        print(f"WARN {d}: boot results never filled in (run scripts/boot_test.py and replace BOOT_RESULTS)")
 sys.exit(1 if bad else 0)

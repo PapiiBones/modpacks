@@ -1,0 +1,12 @@
+name = "Mekanism Elements"
+filename = "MekanismElements-1.21.1-3.0.19-NeoForge.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "c9647915b2d9157332d20332829bd817125bff5a"
+
+[update.curseforge]
+file-id = 9246836
+project-id = 1103224

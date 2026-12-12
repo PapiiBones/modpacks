@@ -1,0 +1,15 @@
+# Bones Ascension defaults for FTB Ultimine (shipped by packwiz; edit packs/bones-ascension/overrides/).
+# Server admins can override per world in <world>/serverconfig/ftbultimine-server.snbt.
+{
+	costs_limits: {
+		# Vein-mine with a tool only, so felling trees and veins still needs an axe or pickaxe.
+		require_tool: true
+		max_blocks: 64
+		# 1.5x the default hunger cost per block: Ultimine is strong early on.
+		exhaustion_per_block: 30.0d
+	}
+	misc: {
+		# Stop just before a tool breaks instead of destroying it mid-vein.
+		prevent_tool_break: 1
+	}
+}

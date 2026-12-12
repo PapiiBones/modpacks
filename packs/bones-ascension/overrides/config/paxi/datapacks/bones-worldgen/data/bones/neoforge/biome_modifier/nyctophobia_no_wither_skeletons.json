@@ -1,0 +1,5 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": ["nyctophobia:eroded_haunted_forest", "nyctophobia:burnt_forest"],
+  "entity_types": "minecraft:wither_skeleton"
+}

@@ -1,0 +1,599 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ascension"
+	group: ""
+	icon: {
+		count: 1
+		id: "minecraft:dragon_egg"
+	}
+	id: "786B6BAE50059F17"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3265BFBA5A298FBA", "3FF02F2842C6C224", "034B70CA9DA1FDE1", "35F291C8F7A8D6EA", "3DC65C6F6BBD660B", "18A542FFA50BD3D9", "4EAC78F487141BF3"]
+			icon: {
+				count: 1
+				id: "minecraft:dragon_egg"
+			}
+			id: "40AD333B82680165"
+			rewards: [
+				{
+					id: "2910EF6F44CA73FA"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "27F25BF72076E4E9"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["40AD333B82680165"]
+			id: "41478B6016BC1A47"
+			rewards: [
+				{
+					id: "0E5AF812AA1E41AF"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:wither"
+					id: "1C5D15C54C0DDCB7"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["40AD333B82680165"]
+			id: "0DF10ED09D1BC451"
+			rewards: [
+				{
+					count: 16
+					id: "325159687709E5DD"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					id: "18C7642D50B822DD"
+					type: "dimension"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0DF10ED09D1BC451"]
+			id: "52F7FBE872B99CF5"
+			rewards: [
+				{
+					id: "37FEF19B828C4412"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					entity: "minecraft:ender_dragon"
+					id: "655FE9A878519E7E"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["52F7FBE872B99CF5"]
+			id: "6ED664DB561424CE"
+			rewards: [
+				{
+					count: 32
+					id: "50388F25CCC77143"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "0B33912FA7BB6A10"
+					item: {
+						count: 1
+						id: "minecraft:elytra"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["52F7FBE872B99CF5"]
+			id: "61BC25F3F49AF81F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7D9DE51D6750DD8D"
+					item: {
+						count: 1
+						id: "ends_delight:chorus_fruit_pie"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "611FB9E9DA1C412D"
+					item: {
+						count: 1
+						id: "ends_delight:dragon_meat_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6ED664DB561424CE"]
+			id: "1BA926C70EDFC02D"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6B982E45520522FE"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6B7751F12D1F8B1F"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["40AD333B82680165"]
+			id: "6C06504DDE29C911"
+			rewards: [
+				{
+					id: "58DF5A4E01C05A88"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "deeperdarker:main/enter_otherside"
+					criterion: ""
+					id: "16150D8FAE190D0E"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6C06504DDE29C911"]
+			id: "6AB0386BBC15A0A8"
+			rewards: [
+				{
+					id: "35D6AD1A86C478BD"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "deeperdarker:main/kill_warden"
+					criterion: ""
+					id: "36C7D38060BE203A"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6AB0386BBC15A0A8"]
+			id: "1297F92233CB6BA5"
+			rewards: [
+				{
+					count: 2
+					id: "74F9D5A17DA0EEEC"
+					item: {
+						count: 1
+						id: "deeperdarker:soul_crystal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5DF2768D12D55EFB"
+					item: {
+						count: 1
+						id: "deeperdarker:heart_of_the_deep"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["40AD333B82680165"]
+			id: "2BC9D0C3982549B9"
+			rewards: [
+				{
+					id: "24A589B62A9333D9"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "eternal_starlight:enter_starlight"
+					criterion: ""
+					id: "5BF9F1B5077C0DC0"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2BC9D0C3982549B9"]
+			id: "1DE5666A403EDEC7"
+			rewards: [
+				{
+					id: "637FD9683EB245A0"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "eternal_starlight:the_gatekeeper"
+					id: "10F70058104099CE"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1DE5666A403EDEC7"]
+			id: "6F776AC1A22018D5"
+			rewards: [
+				{
+					id: "6673B7815ED7A3F2"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "eternal_starlight:starlight_golem"
+					id: "5F8302C0352D535F"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1DE5666A403EDEC7"]
+			id: "157ADA4F6DCE2FC5"
+			rewards: [
+				{
+					id: "4CEF17BA0A29005D"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "eternal_starlight:lunar_monstrosity"
+					id: "60A835C4A3DE98FF"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6F776AC1A22018D5", "157ADA4F6DCE2FC5"]
+			id: "0445D151E4BEA270"
+			rewards: [
+				{
+					id: "10D2C9936A2B2FFB"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "63719954FC5019ED"
+					item: {
+						count: 1
+						id: "eternal_starlight:starlit_diamond"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["41478B6016BC1A47", "2186B9E58C4C8EB5", "2F906CAAD04BB56C", "69ECF5A959FA8DE5", "293D0238E359C98F"]
+			id: "44F78C8E8181EB37"
+			rewards: [
+				{
+					id: "12ADFBE5A0CF125E"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+				{
+					id: "155DC0DE7C42B8C3"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "7F0D05582A513F74"
+					item: {
+						count: 1
+						id: "cataclysm:ignitium_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "0E3627B3338EB101"
+					item: {
+						count: 1
+						id: "cataclysm:cursium_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3AC744AA12D51EFA"
+					item: {
+						count: 1
+						id: "cataclysm:void_core"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["52F7FBE872B99CF5", "6ED664DB561424CE", "1297F92233CB6BA5", "0445D151E4BEA270", "44F78C8E8181EB37"]
+			icon: {
+				count: 1
+				id: "mekanism:creative_energy_cube"
+			}
+			id: "146F53FA6E603DEF"
+			rewards: [
+				{
+					count: 2
+					id: "41BEACD20EBBE495"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+					type: "item"
+				}
+				{
+					id: "7CC185171FEB5C0F"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+				{
+					id: "5061E4983908BAB9"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+				{
+					id: "50DC3963B0364B57"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "hexagon"
+			size: 2.5d
+			tasks: [
+				{
+					count: 1L
+					id: "26E480D3A41B14EF"
+					item: {
+						count: 1
+						id: "mekanism:creative_energy_cube"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ED664DB561424CE"]
+			id: "01BBDABE2402079C"
+			optional: true
+			rewards: [
+				{
+					id: "6D72380CEE9FF299"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "34ECA3983903EDE8"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6ED664DB561424CE"]
+			id: "3578102A4E5E17B0"
+			optional: true
+			rewards: [
+				{
+					id: "28E20D2C181E1576"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "05E2EC0F363BBCE9"
+					structure: "medievalend:castle"
+					type: "structure"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["52F7FBE872B99CF5"]
+			id: "0F8D142F0510DFA1"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "119D4B84C96916CC"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5B0A7A2269BBC53B"
+					item: {
+						count: 1
+						id: "enderitemod:enderite_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6ED664DB561424CE"]
+			id: "62F952DFB2A459EE"
+			optional: true
+			rewards: [
+				{
+					id: "5CD5F3E8E0D50CC6"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "183EA8785D1B6043"
+					structure: "legendary_monsters:space_station"
+					type: "structure"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["52F7FBE872B99CF5", "41478B6016BC1A47"]
+			id: "37A795F47E5F5127"
+			optional: true
+			rewards: [
+				{
+					id: "32F1EDBBA4F46F03"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "darkdoppelganger:kill"
+					criterion: ""
+					id: "5FB25A05AFBB976E"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["52F7FBE872B99CF5", "5ADFF3CB34664860"]
+			id: "72C8ECC3B1036146"
+			optional: true
+			rewards: [
+				{
+					id: "67E45289A40AAE1B"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "goety:goety/kill_a_apostle"
+					criterion: ""
+					id: "7D934B3ABB6F23C1"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+	]
+}

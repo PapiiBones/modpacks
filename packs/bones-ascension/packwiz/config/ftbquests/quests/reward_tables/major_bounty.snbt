@@ -1,0 +1,137 @@
+{
+	empty_weight: 0.0d
+	hide_tooltip: false
+	icon: {
+		count: 1
+		id: "minecraft:nether_star"
+	}
+	id: "17DD0025C23F5979"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 2
+			id: "3D16033725771747"
+			item: {
+				count: 1
+				id: "minecraft:diamond_block"
+			}
+			type: "item"
+			weight: 12.0d
+		}
+		{
+			count: 2
+			id: "5EACCDF0D54FE0CB"
+			item: {
+				count: 1
+				id: "numismatics:crown"
+			}
+			type: "item"
+			weight: 12.0d
+		}
+		{
+			id: "7110E37798ED5CC3"
+			item: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			type: "item"
+			weight: 10.0d
+		}
+		{
+			count: 64
+			id: "4519B9EA78D4C3D6"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			type: "item"
+			weight: 10.0d
+		}
+		{
+			count: 24
+			id: "141199B2C8765C52"
+			item: {
+				count: 1
+				id: "mysticalagriculture:prosperity_shard"
+			}
+			type: "item"
+			weight: 8.0d
+		}
+		{
+			count: 2
+			id: "08141737B0FCB3EC"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+			type: "item"
+			weight: 6.0d
+		}
+		{
+			count: 2
+			id: "12F5F914FEB3F468"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			type: "item"
+			weight: 6.0d
+		}
+		{
+			id: "533B45882FF84CE4"
+			item: {
+				count: 1
+				id: "minecraft:heavy_core"
+			}
+			type: "item"
+			weight: 4.0d
+		}
+		{
+			id: "3068B465335FB8AE"
+			item: {
+				count: 1
+				id: "minecraft:netherite_upgrade_smithing_template"
+			}
+			type: "item"
+			weight: 4.0d
+		}
+		{
+			id: "6FE23004E8231838"
+			item: {
+				count: 1
+				id: "numismatics:sun"
+			}
+			type: "item"
+			weight: 2.0d
+		}
+		{
+			id: "0200AF62F05F61AE"
+			item: {
+				count: 1
+				id: "simplyswords:emberblade"
+			}
+			type: "item"
+			weight: 2.0d
+		}
+		{
+			id: "50B83A7C7394DDCA"
+			item: {
+				count: 1
+				id: "simplyswords:stormbringer"
+			}
+			type: "item"
+			weight: 2.0d
+		}
+		{
+			id: "030CEDE2B02BF176"
+			item: {
+				count: 1
+				id: "simplyswords:frostfall"
+			}
+			type: "item"
+			weight: 2.0d
+		}
+	]
+	use_title: true
+}

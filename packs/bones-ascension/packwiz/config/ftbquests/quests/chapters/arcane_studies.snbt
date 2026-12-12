@@ -1,0 +1,959 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "arcane_studies"
+	group: ""
+	icon: {
+		count: 1
+		id: "ars_nouveau:novice_spell_book"
+	}
+	id: "2D4F47188292042E"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3315B74B38DAD001"]
+			icon: {
+				count: 1
+				id: "ars_nouveau:source_gem"
+			}
+			id: "35E26FD350C30461"
+			rewards: [
+				{
+					count: 4
+					id: "644545744505EFBE"
+					item: {
+						count: 1
+						id: "ars_nouveau:sourceberry_bush"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "36804DEE255085B6"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35E26FD350C30461"]
+			id: "7C40619B32F0ECF0"
+			rewards: [
+				{
+					count: 4
+					id: "3A16B777C126E5B0"
+					item: {
+						count: 1
+						id: "ars_nouveau:blank_parchment"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "ars_nouveau:novice_spell_book"
+					criterion: ""
+					id: "7F024436BA06681C"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7C40619B32F0ECF0"]
+			id: "199BDEF8D81625A6"
+			rewards: [
+				{
+					id: "6076EB1E9E2DBBDF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "ars_nouveau:imbuement_chamber"
+					criterion: ""
+					id: "5741C4000162C823"
+					type: "advancement"
+				}
+				{
+					count: 16L
+					id: "72D8826E078A4198"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["199BDEF8D81625A6"]
+			id: "70586AD5F1F45C5E"
+			rewards: [
+				{
+					count: 32
+					id: "6BB3B3C2947ED629"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1037FECBD7BD21E0"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_jar"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "351AFFEF487009E7"
+					item: {
+						count: 1
+						id: "ars_nouveau:agronomic_sourcelink"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["199BDEF8D81625A6"]
+			id: "2F924AB1960B693D"
+			rewards: [
+				{
+					count: 4
+					id: "01D87DCBCE266320"
+					item: {
+						count: 1
+						id: "ars_nouveau:arcane_pedestal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "2CC4F72E6743D1F3"
+					item: {
+						count: 1
+						id: "ars_nouveau:enchanting_apparatus"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1C02E72F5A7F9D99"
+					item: {
+						count: 1
+						id: "ars_nouveau:arcane_core"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["70586AD5F1F45C5E", "2F924AB1960B693D"]
+			id: "1683383CCC6C9835"
+			rewards: [
+				{
+					id: "02857C0925456B7A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 1L
+					id: "520A7CE33130337B"
+					item: {
+						count: 1
+						id: "ars_nouveau:apprentice_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2F924AB1960B693D"]
+			id: "5A30D49502985CD5"
+			rewards: [
+				{
+					id: "22910B5CCC151C6E"
+					item: {
+						count: 1
+						id: "ars_nouveau:dominion_wand"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5427B7EB92F5DB71"
+					item: {
+						count: 1
+						id: "ars_nouveau:starbuncle_charm"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A30D49502985CD5"]
+			id: "4697383B6AA0F56F"
+			optional: true
+			rewards: [
+				{
+					id: "25BD8945230BA478"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "ars_nouveau:familiar"
+					criterion: ""
+					id: "4CD55F28E3068476"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1683383CCC6C9835"]
+			id: "19025F24EA904D6B"
+			rewards: [
+				{
+					count: 2
+					id: "1CDC26DB18F2C755"
+					item: {
+						count: 1
+						id: "ars_nouveau:spell_parchment"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "ars_nouveau:basic_spell_turret"
+					criterion: ""
+					id: "0E9D022A24CB71AF"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["19025F24EA904D6B"]
+			id: "665EC9196C375F94"
+			optional: true
+			rewards: [
+				{
+					id: "346D37F9E653DD54"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "ars_nouveau:warp_scroll"
+					criterion: ""
+					id: "3F55E5985A153B16"
+					type: "advancement"
+				}
+				{
+					count: 1L
+					id: "605196E450041AEA"
+					item: {
+						count: 1
+						id: "ars_controle:scroll_holder"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1683383CCC6C9835"]
+			id: "16C72941D25D815E"
+			rewards: [
+				{
+					count: 4
+					id: "7A1913904097C1E8"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "35D9E1D85644F6A1"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					entity: "ars_nouveau:wilden_boss"
+					id: "3F52478BE66A3CC4"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["16C72941D25D815E"]
+			id: "35F291C8F7A8D6EA"
+			rewards: [
+				{
+					id: "04E92F3E5E2FA01D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "07DC26D27665F2F6"
+					item: {
+						count: 1
+						id: "ars_nouveau:archmage_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["199BDEF8D81625A6"]
+			icon: {
+				count: 1
+				id: "arsdelight:source_berry_cookie"
+			}
+			id: "6E39ADBDDE7DD094"
+			optional: true
+			rewards: [
+				{
+					id: "1257A85AE42AA0E6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "46D1A7AB2FEE1A48"
+					item: {
+						count: 1
+						id: "arsdelight:source_berry_cookie"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35E26FD350C30461"]
+			icon: {
+				count: 1
+				id: "occultism:spirit_attuned_gem"
+			}
+			id: "53B609683AE8FDE7"
+			rewards: [
+				{
+					count: 4
+					id: "24B5BA3264EAAEB5"
+					item: {
+						count: 1
+						id: "occultism:datura_seeds"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3E882C4E40BF6CB9"
+					item: {
+						count: 1
+						id: "occultism:spirit_attuned_gem"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["53B609683AE8FDE7"]
+			id: "69071F3CCD3370DB"
+			rewards: [
+				{
+					count: 4
+					id: "15CF1D56E86E3A0D"
+					item: {
+						count: 1
+						id: "occultism:sacrificial_bowl"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4AA90EAD7361AA06"
+					item: {
+						count: 1
+						id: "occultism:chalk_white"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "293944518065E8C4"
+					item: {
+						count: 1
+						id: "occultism:golden_sacrificial_bowl"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["69071F3CCD3370DB"]
+			id: "71141BFD7698F41E"
+			rewards: [
+				{
+					id: "0A5FC65E949D24EF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "occultism:occultism/summon_foliot_crusher"
+					criterion: ""
+					id: "24FAEF91E1E07713"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["71141BFD7698F41E"]
+			id: "0DB614DA11ED1D81"
+			rewards: [
+				{
+					id: "5D2B6E546F005C64"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "occultism:occultism/craft_storage_controller_base"
+					criterion: ""
+					id: "6411D9100E17EDF0"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["71141BFD7698F41E"]
+			id: "064F22D95384DEA4"
+			optional: true
+			rewards: [
+				{
+					id: "6923281D59F5B53D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "occultism:occultism/craft_familiar_ring"
+					criterion: ""
+					id: "0A4AFB6ACDCFD13F"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0DB614DA11ED1D81"]
+			id: "65803F63821132BC"
+			rewards: [
+				{
+					count: 4
+					id: "28E506B73B2016C3"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "occultism:occultism/summon_unbound_afrit"
+					criterion: ""
+					id: "331D5CCCBCFEFFEC"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["145A7A7F1BACFB04"]
+			id: "6E86874C19C83224"
+			rewards: [
+				{
+					count: 16
+					id: "56B5C5A879F70FEC"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "irons_spellbooks:irons_spellbooks/make_arcane_anvil"
+					criterion: ""
+					id: "0CC1BA94A79EE0F0"
+					type: "advancement"
+				}
+				{
+					count: 1L
+					id: "1FE55C3DE17A8D13"
+					item: {
+						count: 1
+						id: "irons_spellbooks:upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6E86874C19C83224"]
+			id: "5BA85FD9B98F5D48"
+			rewards: [
+				{
+					id: "0510C707154BA415"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					advancement: "irons_spellbooks:irons_spellbooks/ink_legendary"
+					criterion: ""
+					id: "38C5D1A5D34506BB"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1683383CCC6C9835", "6E86874C19C83224"]
+			id: "1165B279E8392DFF"
+			rewards: [
+				{
+					id: "7EAAD90E6F6B7DEE"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "ars_n_spells:craft_spell_loom"
+					criterion: ""
+					id: "6D201378B6D0D85A"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1165B279E8392DFF", "35F291C8F7A8D6EA", "65803F63821132BC", "5BA85FD9B98F5D48"]
+			icon: {
+				count: 1
+				id: "ars_nouveau:archmage_spell_book"
+			}
+			id: "3ADDB2ACF145F215"
+			rewards: [
+				{
+					id: "0AE684CBFFC88894"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					id: "4635C489A31A7F18"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "ars_n_spells:first_cross_cast"
+					criterion: ""
+					id: "51FB21BA7867E73F"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["53B609683AE8FDE7"]
+			id: "54BB5CE86C0FF5CC"
+			optional: true
+			rewards: [
+				{
+					id: "604268A79B7AE4DC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "2E5FA388512385DA"
+					item: {
+						count: 1
+						id: "malum:crude_scythe"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "2FAD587F99E6C946"
+					item: {
+						count: 1
+						id: "malum:encyclopedia_arcana"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["54BB5CE86C0FF5CC"]
+			id: "45C5EC22BADF7CA0"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "40227D6C55212463"
+					item: {
+						count: 1
+						id: "malum:spirit_jar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "138E7E254C12897D"
+					item: {
+						count: 1
+						id: "malum:spirit_altar"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7AEFAC95DB59ABB4"
+					item: {
+						count: 1
+						id: "malum:arcane_spirit"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["45C5EC22BADF7CA0"]
+			id: "542ED1B2A56A8C8E"
+			optional: true
+			rewards: [
+				{
+					id: "567739EE7C42F98A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "34D37BF138131E7B"
+					item: {
+						count: 1
+						id: "malum:soul_stained_steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "117CE08A7B5339CB"
+					item: {
+						count: 1
+						id: "malum:hallowed_gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["35E26FD350C30461"]
+			id: "09D6BDA32B0523CE"
+			rewards: [
+				{
+					id: "651E4E4A3EA01698"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2622A161046654FE"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:arcane_crystal"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3A58C17A9467336D"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:arcane_crystal_dust"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["09D6BDA32B0523CE"]
+			id: "6280E06EC3223AE4"
+			rewards: [
+				{
+					count: 8
+					id: "782498E344170812"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:arcane_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "2D9FE65AC2D5183C"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 1L
+					id: "6DE4D53859FE3294"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:hephaestus_forge"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6AAE764D9FC7C1FA"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:darkstone_pedestal"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6280E06EC3223AE4"]
+			id: "6C0EC84324494D76"
+			rewards: [
+				{
+					id: "2779FBD814E4B3E4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1F023AC4BB6B369D"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:deorum_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["35E26FD350C30461"]
+			id: "5EC98D3FEE23B007"
+			rewards: [
+				{
+					id: "38F245C51975028C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7169FA3F4E1583E9"
+					item: {
+						count: 1
+						id: "theurgy:divination_rod_t1"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["5EC98D3FEE23B007"]
+			id: "6A0A18EC142AD35F"
+			rewards: [
+				{
+					id: "123BC4EED4C75F0F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3E76B25933AFA016"
+					item: {
+						count: 1
+						id: "theurgy:calcination_oven"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1C23D31430ACDB62"
+					item: {
+						count: 1
+						id: "theurgy:liquefaction_cauldron"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4697383B6AA0F56F"]
+			id: "5ADFF3CB34664860"
+			optional: true
+			rewards: [
+				{
+					id: "0011B42B440B1CB9"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "2C3E7335754AAA7B"
+					item: {
+						count: 1
+						id: "goety:dark_altar"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "17CF058EB41762F9"
+					item: {
+						count: 1
+						id: "goety:dark_wand"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 4.0d
+		}
+	]
+}

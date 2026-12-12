@@ -1,0 +1,725 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "skyward"
+	group: ""
+	icon: {
+		count: 1
+		id: "aether:aether_portal_frame"
+	}
+	id: "41B48B722295A63C"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["60520DD9C1F7AE75"]
+			id: "331BEEC212DA2B24"
+			rewards: [
+				{
+					count: 8
+					id: "0AEF8432856A6033"
+					item: {
+						count: 1
+						id: "minecraft:glowstone"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "77B1929312D0E8D4"
+					item: {
+						count: 1
+						id: "minecraft:feather"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "aether:enter_aether"
+					criterion: ""
+					id: "2CDE96205F4FDC9D"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["331BEEC212DA2B24"]
+			id: "21B1AFB181F0F770"
+			rewards: [
+				{
+					count: 16
+					id: "3E88F95C470A10E9"
+					item: {
+						count: 1
+						id: "aether:ambrosium_shard"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aether:zanite"
+					criterion: ""
+					id: "50509C67225F53D2"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21B1AFB181F0F770"]
+			id: "2234CEF7ED507D4E"
+			rewards: [
+				{
+					count: 32
+					id: "55F87E80828A1FAD"
+					item: {
+						count: 1
+						id: "aether:ambrosium_shard"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aether:craft_altar"
+					criterion: ""
+					id: "75797E0143D43B0A"
+					type: "advancement"
+				}
+				{
+					advancement: "aether:enchanted_gravitite"
+					criterion: ""
+					id: "763034D0382878F1"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2234CEF7ED507D4E"]
+			id: "444C7C8670BACB73"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "096C7B804DE5C147"
+					item: {
+						count: 1
+						id: "aether:icestone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aether:ice_accessory"
+					criterion: ""
+					id: "42540A57A2117B52"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["21B1AFB181F0F770"]
+			id: "33ECC1433BE50B15"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "60C0DACE1AAF1E2A"
+					item: {
+						count: 1
+						id: "aether:aechor_petal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aether:incubate_moa"
+					criterion: ""
+					id: "11FBC308D6BE3761"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2234CEF7ED507D4E"]
+			id: "5589F8381822F0D6"
+			rewards: [
+				{
+					count: 4
+					id: "19E1062CA1B84818"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "3CABBE9502B9513A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "0FDCF32BDFE74D75"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aether:bronze_dungeon"
+					criterion: ""
+					id: "0B88772857DE720F"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5589F8381822F0D6"]
+			id: "73B549D8DB328E29"
+			rewards: [
+				{
+					count: 6
+					id: "7B1813EA0F149381"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "1AC8D0A205FC8188"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "054A907039620153"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aether:silver_dungeon"
+					criterion: ""
+					id: "58A5DD6E20C41A47"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5589F8381822F0D6"]
+			id: "5262E77D00CA70E7"
+			rewards: [
+				{
+					count: 6
+					id: "27F3BC9EF5BA4AEA"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "04AA23E22CCB92D9"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "4D90D0157EFB814D"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "deep_aether:brass_dungeon"
+					criterion: ""
+					id: "05ACDC802553277A"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["73B549D8DB328E29"]
+			id: "18A542FFA50BD3D9"
+			rewards: [
+				{
+					count: 2
+					id: "61466CF825117999"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+				{
+					id: "2E5FB9DAFA2E2986"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "1C0831801570A219"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "aether:gold_dungeon"
+					criterion: ""
+					id: "3E7666AAEE69A1CB"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18A542FFA50BD3D9"]
+			id: "7E0A87C64725E92E"
+			optional: true
+			rewards: [
+				{
+					id: "2174C221754A4FE5"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "aether:phoenix_armor"
+					criterion: ""
+					id: "7F812E49019940F7"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["18A542FFA50BD3D9"]
+			id: "03D4239A4FB936F0"
+			rewards: [
+				{
+					count: 4
+					id: "17E4991F66E5391D"
+					item: {
+						count: 1
+						id: "aether:enchanted_gravitite"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aether:gravitite_armor"
+					criterion: ""
+					id: "1EF99F10E4764DD7"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["03D4239A4FB936F0", "5262E77D00CA70E7"]
+			id: "2F0107E2902D04D0"
+			optional: true
+			rewards: [
+				{
+					id: "2823A53CB18F49DC"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "deep_aether:stratus_armor"
+					criterion: ""
+					id: "5ABCADADA0AF23C4"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["331BEEC212DA2B24"]
+			id: "60B6038A61D85BCC"
+			optional: true
+			rewards: [
+				{
+					id: "12FC9619A753E857"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					advancement: "deep_aether:explore_aether"
+					criterion: ""
+					id: "58461DD880831E8D"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["18A542FFA50BD3D9", "5262E77D00CA70E7"]
+			id: "1585A6FCACD62FE1"
+			optional: true
+			rewards: [
+				{
+					id: "3A0D416CDCB218A7"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+					type: "item"
+				}
+				{
+					id: "6469A6F784E8F93B"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "deep_aether:aether_champion"
+					criterion: ""
+					id: "2305C1ADF95C3D56"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["331BEEC212DA2B24", "3B448274F677B8FD"]
+			id: "3045D4B1D4DB1C01"
+			optional: true
+			rewards: [
+				{
+					id: "65868F4849E6595A"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "simulated:can_we_get_much_higher"
+					criterion: ""
+					id: "12954E5F87229022"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["33ECC1433BE50B15"]
+			id: "205631A177A14759"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "2EA022F782DE3818"
+					item: {
+						count: 1
+						id: "aether:zanite_gemstone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "41642A04CE2C5D77"
+					item: {
+						count: 1
+						id: "aether_protect_your_moa:zanite_moa_armor"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["331BEEC212DA2B24"]
+			id: "579CAD8664D2222E"
+			optional: true
+			rewards: [
+				{
+					id: "4E3EEF8609810D8A"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7C76701612EC359A"
+					structure: "explore_ruins_aether:valkyrie_ship"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["73B549D8DB328E29"]
+			id: "08605F9C49D4F36A"
+			optional: true
+			rewards: [
+				{
+					id: "7EFD53497F10692B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "31167AFEC7A82230"
+					item: {
+						count: 1
+						id: "aether_treasure_reforging:valkyrum_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["331BEEC212DA2B24"]
+			id: "257B11B5ECD76C7A"
+			optional: true
+			rewards: [
+				{
+					id: "117A766B89E83113"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "55549201105B569D"
+					structure: "create_sky_village:skyvillage"
+					type: "structure"
+				}
+			]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["331BEEC212DA2B24"]
+			id: "58D01FF41F9BCA4F"
+			optional: true
+			rewards: [
+				{
+					id: "1A662B97A7129C65"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "44D575499728DCBA"
+					structure: "floating_islands:steampunk_island"
+					type: "structure"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2F0107E2902D04D0"]
+			id: "4BDA6B41982A566D"
+			rewards: [
+				{
+					id: "09302F902E753C1E"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					dimension: "aerialhell:aerial_hell"
+					id: "3CF2078DB4DEB379"
+					type: "dimension"
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4BDA6B41982A566D"]
+			id: "7560D71EAAD9D599"
+			rewards: [
+				{
+					id: "4922278F4BE801F9"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aerialhell:story/kill_lunatic_boss"
+					criterion: ""
+					id: "6DA4ECEC1F882FA1"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7560D71EAAD9D599"]
+			id: "00238A326FB813B6"
+			optional: true
+			rewards: [
+				{
+					id: "6C1F3DE27C6DB660"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aerialhell:story/kill_golden_nether_boss"
+					criterion: ""
+					id: "7C60992F312ACF16"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3045D4B1D4DB1C01"]
+			id: "15BDE1ED6A18C5B0"
+			optional: true
+			rewards: [
+				{
+					id: "3C3A0F65F69084B2"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3C7C6CEB708E9AA8"
+					item: {
+						count: 1
+						id: "create_flight_control:altitude_hold"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["15BDE1ED6A18C5B0"]
+			id: "142DE37A42CB50E8"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "2E4170A7984FBA51"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "290B27B1268414EC"
+					item: {
+						count: 1
+						id: "create_flight_control:hud_projector"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [ ]
+			id: "236CE1C2F00FD447"
+			optional: true
+			rewards: [
+				{
+					id: "456A8C71B2721304"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "671135736775B0F7"
+					structure: "igcah:plains_hangar"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3045D4B1D4DB1C01"]
+			id: "2B77614046EEB7E8"
+			optional: true
+			rewards: [
+				{
+					id: "3522EA359F870881"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3B53F133B5A4F80A"
+					item: {
+						count: 1
+						id: "aeronautics_utility_objects:brass_universal_joint"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+	]
+}
