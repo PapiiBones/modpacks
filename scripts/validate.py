@@ -170,22 +170,47 @@ def check_camera_reach(pack_dir):
                              f"client's {limit}-block render distance; move it closer")
     return warns
 
-bad = 0
-for p in sorted(pathlib.Path("packs").glob("*/pack.json")):
-    pack, errs = check(p)
-    errs += check_locate(p.parent)
-    errs += check_layout(p.parent)
-    errs += check_format(p.parent)
-    errs += check_biome_modifiers(p.parent)
-    for w in check_shot_order(p.parent) + check_camera_reach(p.parent):
-        print(f"WARN {w}")
-    status = "FAIL" if errs else "ok"
-    print(f"{status}  {p.parent.name}  ({pack.get('minecraft')}, {pack.get('loader')}, {len(pack.get('mods', []))} mods)")
-    for e in errs:
-        print(f"      - {e}")
-    bad += bool(errs)
-# a daily doc whose boot test never ran still says BOOT_RESULTS; warn (not fail) so the next run fills it in
-for d in sorted(pathlib.Path("docs").glob("ideas-*.md")):
-    if "BOOT_RESULTS" in d.read_text().splitlines():
-        print(f"WARN {d}: boot results never filled in (run scripts/boot_test.py and replace BOOT_RESULTS)")
-sys.exit(1 if bad else 0)
+MAX_MODS, MAX_JAR_MB = 350, 40
+
+
+def check_size(pack, modids):
+    """Pack size cap (docs/mission.md, 2026-12-12): at most MAX_MODS mods, and a jar over MAX_JAR_MB
+    needs a "size_reason" in pack.json. Sizes come from modids.json (written by export_packwiz.py);
+    a jar without a recorded size is skipped until the next export fills it in."""
+    errs = []
+    mods = pack.get("mods", [])
+    if len(mods) > MAX_MODS:
+        errs.append(f"{len(mods)} mods is over the {MAX_MODS}-mod cap; replace a mod instead of adding one")
+    for m in mods:
+        size = modids.get(m["slug"], {}).get("size")
+        if size and size > MAX_JAR_MB * 1024 * 1024 and not m.get("size_reason"):
+            errs.append(f"{m['slug']}: jar is {size / 1048576:.0f} MB, over {MAX_JAR_MB} MB; add a size_reason")
+    return errs
+
+
+def main():
+    bad = 0
+    for p in sorted(pathlib.Path("packs").glob("*/pack.json")):
+        pack, errs = check(p)
+        errs += check_locate(p.parent)
+        errs += check_layout(p.parent)
+        ids = p.parent / "modids.json"
+        errs += check_size(pack, json.loads(ids.read_text()) if ids.exists() else {})
+        errs += check_format(p.parent)
+        errs += check_biome_modifiers(p.parent)
+        for w in check_shot_order(p.parent) + check_camera_reach(p.parent):
+            print(f"WARN {w}")
+        status = "FAIL" if errs else "ok"
+        print(f"{status}  {p.parent.name}  ({pack.get('minecraft')}, {pack.get('loader')}, {len(pack.get('mods', []))} mods)")
+        for e in errs:
+            print(f"      - {e}")
+        bad += bool(errs)
+    # a daily doc whose boot test never ran still says BOOT_RESULTS; warn (not fail) so the next run fills it in
+    for d in sorted(pathlib.Path("docs").glob("ideas-*.md")):
+        if "BOOT_RESULTS" in d.read_text().splitlines():
+            print(f"WARN {d}: boot results never filled in (run scripts/boot_test.py and replace BOOT_RESULTS)")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
