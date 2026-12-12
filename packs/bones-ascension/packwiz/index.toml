@@ -9,16 +9,20 @@ file = "config/carryon-common.toml"
 hash = "161762157838606038818e64f3e4d6ffbb596262706dd5ed1949666f7465977b"
 
 [[files]]
+file = "config/create_sky_village-common.toml"
+hash = "b0d08efb5a3d599f8bbea39afddf168154b4be9310ff91797e89c6e9c3680a79"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arcane_studies.snbt"
-hash = "91f34b387974df3d1b8d68a1ddc2c92df9341aff7c9781b21f75368eaed95c20"
+hash = "7b4f88579fdd144f813eae858acceb72ccdd014f6faf3f299f34c0d6fc910d91"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "af432eff718b797dc37c92d1ec14f355f37c8f6db65822764f095fe25225988c"
+hash = "610e5ddccf2973bd97d0a54207d90b49259a5c3d84e5e00d775b867342ba86b8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
@@ -42,11 +46,11 @@ hash = "9a8b915ea20a6a94a8f985fe4b8d25a8c0b61fbefc5812b5f2c7d564ba957a72"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
-hash = "74b640ecd5c24679d86e55388a4e4c4858f083596ebcd84654843a068504560b"
+hash = "139c5ee6ff4c8dd75f7c772278e780b23afb8e5f56b3087db9fa520722453dfa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "398c14726f53035af39b61e50ff16e8ee0635a0cf064f8b0a780d4d2bd14ed56"
+hash = "ea3d9b27b5b51a95429c5fd84c4109887e5332394d13eb30875231988a4f2142"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/programming.snbt"
@@ -66,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a2202b423a98efa8fdfdf6f5415a4ef1d649af7d3387dd7e4524788d1ee8bad1"
+hash = "f0158a52d6d5872822aa240fad43a860b2e8f24d2c7dd56095f184e547887bff"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -204,7 +208,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "2a4e8898a921e34dd7c7e62c41466de1cf6976f0331cf8f5ace78a6dbd6e6e81"
+hash = "51d0d4d0a6821e4a6881a495bab0de19264b6d782622a44523931bd5e85e063e"
 metafile = true
 
 [[files]]
@@ -269,7 +273,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-n-spells.pw.toml"
-hash = "2db15d866a1aec0d92851b995dafe4bec7f431f7adbb683e58bdf976b38e6a00"
+hash = "a600cd953bf8b431a18995105556049c250a68be8e5b8a566b0ee49a64d9cd67"
 metafile = true
 
 [[files]]
@@ -339,7 +343,7 @@ metafile = true
 
 [[files]]
 file = "mods/betterp2p.pw.toml"
-hash = "4726ec70e0366e9d04723aaadd36b1de99208802fbbd53b3932d4c9da41c7a9e"
+hash = "802239cbae4c8a4ced54b8db7a2ae033c8e720bb43a668e54881297e3fd88e3d"
 metafile = true
 
 [[files]]
@@ -628,6 +632,11 @@ hash = "4a4b48812c5e1787723c6282f379a0168eecbf93ecba8c5b2cb2b38044cb6186"
 metafile = true
 
 [[files]]
+file = "mods/dark-doppelganger.pw.toml"
+hash = "9626828e1254faf90d339ac73a172da4a69eafafd097a1938b50436e19fc9e19"
+metafile = true
+
+[[files]]
 file = "mods/deep-aether.pw.toml"
 hash = "21572fefed74274dbda3737564463d385be33007396e8e0203d30686da4be834"
 metafile = true
@@ -695,6 +704,11 @@ metafile = true
 [[files]]
 file = "mods/ends-delight.pw.toml"
 hash = "b194fb3fa67258d8c1f2d741e8db54cdbf86e2011e4b7615de11a672d7506628"
+metafile = true
+
+[[files]]
+file = "mods/energymeter.pw.toml"
+hash = "eba28abedd32a94653e624a801c9eaa684cdc2c27453af33d8eb790f2715509f"
 metafile = true
 
 [[files]]
@@ -848,6 +862,11 @@ hash = "bc1aa3825c0cd4caede9e004735b8807cd685fd56e2461095f46640610991596"
 metafile = true
 
 [[files]]
+file = "mods/goety.pw.toml"
+hash = "ce1398136fe81e093fb26d4ba0c59de722e0e5459a72faf743e4922847324134"
+metafile = true
+
+[[files]]
 file = "mods/gravestone-mod.pw.toml"
 hash = "41799ed6caff4daa9e8af871b7005036d5ca1c2c1f193e6d56cca36bb8d4be47"
 metafile = true
@@ -958,6 +977,11 @@ hash = "5ae27451c2da0e55af0704ae9a7675d238dbef862572fadbf0432a06b2f5ad4c"
 metafile = true
 
 [[files]]
+file = "mods/legendary-monsters.pw.toml"
+hash = "e0272d995adcb7a795103f6051f388b597d63da33157ea6d912a837ba60e87ac"
+metafile = true
+
+[[files]]
 file = "mods/libipn.pw.toml"
 hash = "e9761f89a50bd190a56ed1e7de93ef3fd2c1d2817b74130d564e32fa39f33c57"
 metafile = true
@@ -1063,6 +1087,11 @@ hash = "3debf6fceed2d0b15bceaef7cef9f4223e28f8cc66345620cf57109770b7525b"
 metafile = true
 
 [[files]]
+file = "mods/mekanism-elements.pw.toml"
+hash = "31e165612195a206d4f0cde9ef684e4cb8947afe79505ac14f8e3700c3347129"
+metafile = true
+
+[[files]]
 file = "mods/mekanism-generators.pw.toml"
 hash = "889a492e508c024307f572d1d8087e8e7ceb22765a7e9c46d2d0f8905d01f234"
 metafile = true
@@ -1119,7 +1148,12 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "cd9d8f483a49d81ef736923ca21b30f5e6e29a8d0dbcc850e9eb7b925a21aaa2"
+hash = "461e3b71fab789ffe7d4f88e83289f688c37113988d69d38a75a9d4834f454ce"
+metafile = true
+
+[[files]]
+file = "mods/morethermalevaporation.pw.toml"
+hash = "c1ed9ff8eb62aea95a79efe3238a97143604969fc7aa187da1b6e5a7d1c14c76"
 metafile = true
 
 [[files]]
@@ -1135,6 +1169,11 @@ metafile = true
 [[files]]
 file = "mods/my-nethers-delight.pw.toml"
 hash = "bc847d74bc0558314b4ee2297dbf2fb95dab28e714b46b4fa5743b3b2124fb00"
+metafile = true
+
+[[files]]
+file = "mods/mystical-agradditions.pw.toml"
+hash = "57aea0f0e630b19a31934112edc68478db2c2d167a3897fe17fb953f490e6268"
 metafile = true
 
 [[files]]
@@ -1414,7 +1453,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "d811084b69beba09f531f15a892333f05c43bd9bc729225fbcc5e5b7f1bc0fd1"
+hash = "ab595a9786b16e264b7ef6822be55ef29b6e95ba116d3c5f7c50d9ab948dc622"
 metafile = true
 
 [[files]]
@@ -1440,6 +1479,11 @@ metafile = true
 [[files]]
 file = "mods/the-twilight-forest.pw.toml"
 hash = "60cf58fd7dd58d7bfe5bf323d53739217bc1d7f870c6d9c55bf788b9198d97b5"
+metafile = true
+
+[[files]]
+file = "mods/theurgy.pw.toml"
+hash = "e8439832a525ffb21411f50350ee02f5487cf2d8de71a117c1c479ae7545b2fa"
 metafile = true
 
 [[files]]

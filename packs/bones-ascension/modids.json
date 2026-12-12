@@ -179,9 +179,9 @@
   }
  },
  "amendments": {
-  "filename": "amendments-1.21-2.3.5-neoforge.jar",
+  "filename": "amendments-1.21-2.3.6-neoforge.jar",
   "provides": {
-   "amendments": "1.21-2.3.5"
+   "amendments": "1.21-2.3.6"
   },
   "requires": {
    "moonlight": "BOTH"
@@ -353,9 +353,9 @@
   "ranges": {}
  },
  "ars-n-spells": {
-  "filename": "ars_n_spells-3.4.6.jar",
+  "filename": "ars_n_spells-3.4.7.jar",
   "provides": {
-   "ars_n_spells": "3.4.6"
+   "ars_n_spells": "3.4.7"
   },
   "requires": {
    "ars_nouveau": "BOTH"
@@ -524,9 +524,9 @@
   }
  },
  "betterp2p": {
-  "filename": "betterp2p-1.5.2.jar",
+  "filename": "betterp2p-1.5.3.jar",
   "provides": {
-   "betterp2p": "1.5.2"
+   "betterp2p": "1.5.3"
   },
   "requires": {
    "ae2": "BOTH",
@@ -1271,6 +1271,23 @@
   "incompatible": {},
   "ranges": {}
  },
+ "dark-doppelganger": {
+  "filename": "darkdoppelganger-4.6.0-1.21.1.jar",
+  "provides": {
+   "darkdoppelganger": "4.6.0-1.21.1"
+  },
+  "requires": {
+   "geckolib": "BOTH",
+   "irons_spellbooks": "BOTH",
+   "playeranimator": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "geckolib": "[4.7.5.1,)",
+   "irons_spellbooks": "[1.21.1-3.15.0,)",
+   "playeranimator": "[2.0.1+1.21.1,)"
+  }
+ },
  "deep-aether": {
   "filename": "deep_aether-1.21.1-1.1.5.1.jar",
   "provides": {
@@ -1436,6 +1453,15 @@
   "ranges": {
    "farmersdelight": "[1.3.1,)"
   }
+ },
+ "energymeter": {
+  "filename": "energymeter-neoforge-1.21.1-0.6.0.jar",
+  "provides": {
+   "energymeter": "1.21.1-0.6.0"
+  },
+  "requires": {},
+  "incompatible": {},
+  "ranges": {}
  },
  "entityculling": {
   "filename": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
@@ -1793,6 +1819,19 @@
   "incompatible": {},
   "ranges": {}
  },
+ "goety": {
+  "filename": "goety-3.2.3.jar",
+  "provides": {
+   "goety": "3.2.3"
+  },
+  "requires": {
+   "curios": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "curios": "[9.5.1,)"
+  }
+ },
  "gravestone-mod": {
   "filename": "gravestone-neoforge-1.21.1-1.0.40.jar",
   "provides": {
@@ -2060,6 +2099,15 @@
   "incompatible": {},
   "ranges": {}
  },
+ "legendary-monsters": {
+  "filename": "legendary_monsters-2.2.4 MC 1.21.1.jar",
+  "provides": {
+   "legendary_monsters": "1.21.1"
+  },
+  "requires": {},
+  "incompatible": {},
+  "ranges": {}
+ },
  "libipn": {
   "filename": "libIPN-neoforge-1.21.1-6.6.3.jar",
   "provides": {
@@ -2293,6 +2341,23 @@
    "mekanism": "[10,)"
   }
  },
+ "mekanism-elements": {
+  "filename": "MekanismElements-1.21.1-3.0.19-NeoForge.jar",
+  "provides": {
+   "mekanismelements": "3.0.19"
+  },
+  "requires": {
+   "mekanism": "BOTH",
+   "mekanismgenerators": "BOTH",
+   "patchouli": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "mekanism": "10.7.19.85",
+   "mekanismgenerators": "10.7.19.85",
+   "patchouli": "[1.21.1-93-NEOFORGE,)"
+  }
+ },
  "mekanism-generators": {
   "filename": "MekanismGenerators-1.21.1-10.7.19.85.jar",
   "provides": {
@@ -2416,15 +2481,28 @@
   "ranges": {}
  },
  "moonlight": {
-  "filename": "moonlight-1.21.1-3.9.3-neoforge.jar",
+  "filename": "moonlight-1.21.1-3.9.4-neoforge.jar",
   "provides": {
    "codecui": "1.21.1-1.4.13",
-   "moonlight": "1.21.1-3.9.3",
+   "moonlight": "1.21.1-3.9.4",
    "sablecompanion": "1.6.0"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {}
+ },
+ "morethermalevaporation": {
+  "filename": "morethermalevaporation-3.2.2-1.21.1.jar",
+  "provides": {
+   "morethermalevaporation": "3.2.2-1.21.1"
+  },
+  "requires": {
+   "mekanism": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "mekanism": "[10.7.17,]"
+  }
  },
  "mouse-tweaks": {
   "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
@@ -2459,6 +2537,21 @@
   "incompatible": {},
   "ranges": {
    "farmersdelight": "[1.3.2,)"
+  }
+ },
+ "mystical-agradditions": {
+  "filename": "MysticalAgradditions-1.21.1-8.0.16.jar",
+  "provides": {
+   "mysticalagradditions": "8.0.16"
+  },
+  "requires": {
+   "cucumber": "BOTH",
+   "mysticalagriculture": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "cucumber": "[8.0.0,)",
+   "mysticalagriculture": "[8.0.0,)"
   }
  },
  "mystical-agriculture": {
@@ -3099,11 +3192,11 @@
   "ranges": {}
  },
  "supplementaries": {
-  "filename": "supplementaries-1.21.1-4.1.4-neoforge.jar",
+  "filename": "supplementaries-1.21.1-4.1.5-neoforge.jar",
   "provides": {
    "mixinsquared": "0.3.9",
    "sablecompanion": "1.6.0",
-   "supplementaries": "1.21.1-4.1.4"
+   "supplementaries": "1.21.1-4.1.5"
   },
   "requires": {
    "moonlight": "BOTH"
@@ -3113,7 +3206,7 @@
    "sodium": "[0,0.8.12-beta.1)"
   },
   "ranges": {
-   "moonlight": "[1.21.1-3.8.3,]"
+   "moonlight": "[1.21.1-3.9.0,]"
   }
  },
  "tectonic": {
@@ -3169,6 +3262,21 @@
   "requires": {},
   "incompatible": {},
   "ranges": {}
+ },
+ "theurgy": {
+  "filename": "theurgy-1.21.1-neoforge-1.80.1.jar",
+  "provides": {
+   "theurgy": "1.80.1"
+  },
+  "requires": {
+   "geckolib": "BOTH",
+   "modonomicon": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "geckolib": "[4.5.5,)",
+   "modonomicon": "[1.105.0,)"
+  }
  },
  "titanium": {
   "filename": "titanium-1.21-4.0.57.jar",

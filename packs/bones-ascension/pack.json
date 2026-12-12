@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.47.0",
+  "version": "0.48.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -2088,6 +2088,68 @@
       "category": "storage",
       "why": "Better P2P: an Advanced Memory Card with a GUI listing every P2P tunnel on the network to rename, relink and retype. The 48 h hold keeps it on 1.5.2 until 1.5.3/1.6.0 age in",
       "chapter": "digital-storage"
+    },
+    {
+      "slug": "mekanism-elements",
+      "side": "both",
+      "category": "tech",
+      "source": "curseforge",
+      "cf_id": 1103224,
+      "chapter": "mekanism",
+      "why": "Mekanism Elements: a chemistry tier on Mekanism's own machines (seawater pump, air compressor, radiation irradiator, neutron source pellets, refined californium). Its mixins target Mekanism 10.7.19.85, so bump both together",
+      "pin": 9246836,
+      "pin_reason": "3.0.30 (2026-12-10) was under 48 h old on 2026-12-12 and the exporter's hold does not cover CurseForge files. 3.0.19 targets Mekanism 10.7.19.85, the pack's build. Unpin after 2026-12-13."
+    },
+    {
+      "slug": "morethermalevaporation",
+      "side": "both",
+      "category": "tech",
+      "source": "curseforge",
+      "cf_id": 1406469,
+      "chapter": "mekanism",
+      "why": "More Thermal Evaporation: basic to ultimate (and Evolved Mekanism) evaporation plant tiers, compact one-block plants and an in-place upgrade item, speeding the brine/lithium step toward fusion and the SPS"
+    },
+    {
+      "slug": "theurgy",
+      "side": "both",
+      "category": "magic",
+      "chapter": "arcane-studies",
+      "why": "Theurgy (by the Occultism author): alchemical ore processing into sulfur, salt and mercury, divination rods that find ores, and reformation pedestals that transmute one ore into another. Uses Modonomicon, already in pack"
+    },
+    {
+      "slug": "goety",
+      "side": "both",
+      "category": "magic",
+      "chapter": "arcane-studies",
+      "why": "Goety: necromancy with a Dark Altar ritual system, focus wands, undead servants and lichdom, crypts and keeps in the overworld, and the Apostle boss at the End's Final Terminal"
+    },
+    {
+      "slug": "legendary-monsters",
+      "side": "both",
+      "category": "world",
+      "chapter": "ascension",
+      "why": "Legendary Monsters: boss arenas in every dimension, three in the End (Space Station with the Annihilation Pursuer, Shulker Tower, Ancient Tower Remains) for the Ascension endgame"
+    },
+    {
+      "slug": "dark-doppelganger",
+      "side": "both",
+      "category": "world",
+      "chapter": "ascension",
+      "why": "Dark Doppelganger: a craftable End-only boss (Shadow Altar + Shadow Orb from a nether star) that copies your gear and Iron's spells; drops Curios rings and two spells"
+    },
+    {
+      "slug": "mystical-agradditions",
+      "side": "both",
+      "category": "tech",
+      "chapter": "industrial-revolution",
+      "why": "Mystical Agradditions: Mystical Agriculture's official endgame, tier 6 Insanium and cruxes that grow nether star and dragon egg crops"
+    },
+    {
+      "slug": "energymeter",
+      "side": "both",
+      "category": "tech",
+      "chapter": "industrial-revolution",
+      "why": "Energy Meter: an in-line FE meter, limiter and switch with a wall monitor and a CC: Tweaked peripheral, so power between IE, Powah, Create and Mekanism becomes visible"
     }
   ]
 }

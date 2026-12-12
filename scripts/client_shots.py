@@ -19,6 +19,8 @@ already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
    A located stop with "probe": R also finds the structure's real top before the client joins: it samples
    the world_surface height every 8 blocks within R of {x} {z} and fills {tx} {ty} {tz} with the most solid
    of the 24 highest columns that floats (air 20-40 blocks below; then solid just below, then height). A floating structure's /locate point is a corner at an unknown height; aim its camera at this.
+   "probe_offset": [dx, dz] moves the probe's centre from the /locate point (a structure placed from its
+   corner, like Sky Village, has its middle half the template away).
 5. Saves <out>/NN-name.jpg and <out>/index.md (caption per shot).
 
 The tour is driven from the server console, so it needs no input tools; the
@@ -172,21 +174,33 @@ def settle(display, path, tries=3):
     return diffs
 
 
-def solid_below(srv, dim, x, y, z, depths=(1, 3, 6, 10)):
-    """How many of the blocks at y - d (for d in depths) in column (x, z) are not air."""
-    n = 0
-    for d in depths:
-        mark = len(srv.lines)
-        srv.send(f"execute in {dim} unless block {x} {y - d} {z} minecraft:air")
-        m = srv.wait_for(r"Test (passed|failed)", 10, mark)
-        if m and m.group(1) == "passed":
-            n += 1
-    return n
+def solid_below(srv, dim, x, y, z):
+    """True if the block at (x, y, z) in dim is not air (asks the server console)."""
+    mark = len(srv.lines)
+    srv.send(f"execute in {dim} unless block {x} {y} {z} minecraft:air")
+    m = srv.wait_for(r"Test (passed|failed)", 10, mark)
+    return bool(m and m.group(1) == "passed")
 
 
-def floating(srv, dim, x, y, z, depths=(20, 30, 40)):
-    """How many of the blocks at y - d are air: a floating structure has open sky under it, a mountain doesn't."""
-    return len(depths) - solid_below(srv, dim, x, y, z, depths)
+NEAR, FAR = (1, 3, 6, 10), (20, 30, 40)
+
+
+def column_score(is_solid, x, y, z):
+    """(floats, solid just below, height) for the column topped at (x, y, z); higher is a better camera target.
+
+    solid: how many of the 4 blocks 1-10 below the top are solid (a building, not a stray block).
+    floats: how many of the 3 blocks 20-40 below are air (a floating structure, not a mountain), counted
+    only when the top is a structure (2+ solid just below): a lone block in the sky is not a target.
+    """
+    solid = sum(is_solid(x, y - d, z) for d in NEAR)
+    floats = sum(not is_solid(x, y - d, z) for d in FAR) if solid >= 2 else 0
+    return floats, solid, y
+
+
+def pick_top(cols, is_solid, candidates=24):
+    """The best camera target among the `candidates` highest (x, y, z) columns, or None (see column_score)."""
+    top = sorted(cols, key=lambda c: -c[1])[:candidates]
+    return max(top, key=lambda c: column_score(is_solid, *c), default=None)
 
 
 def probe_top(srv, dim, x, z, r, step=8, candidates=24):
@@ -194,8 +208,9 @@ def probe_top(srv, dim, x, z, r, step=8, candidates=24):
 
     Forceloads the area, waits for generation, then drops a marker on each sampled column and reads its
     position back from the console. The `candidates` highest columns are scored first by open air 20-40
-    blocks below their top (floating, not a mountain: the 2026-12-11 miss), then by how many of 4 blocks just
-    below the top are solid (a building, not a lone block: the 2026-12-10 miss), then by height. Run it before the client joins (chunk
+    blocks below their top (floating, not a mountain: the 2026-12-11 miss; a lone block never counts as
+    floating), then by how many of 4 blocks just below the top are solid (a building, not a lone block: the
+    2026-12-10 miss), then by height. The scoring is pick_top/column_score, tested in test_probe.py. Run it before the client joins (chunk
     generation can stall the server).
     """
     srv.send(f"execute in {dim} run forceload add {x - r} {z - r} {x + r} {z + r}")
@@ -211,15 +226,12 @@ def probe_top(srv, dim, x, z, r, step=8, candidates=24):
             srv.send(f"execute in {dim} run kill @e[type=minecraft:marker,tag=bprobe]")
             if m:
                 cols.append((x + dx, int(float(m.group(2))), z + dz))
-    best = None
-    for cx, cy, cz in sorted(cols, key=lambda c: -c[1])[:candidates]:
-        score = (floating(srv, dim, cx, cy, cz), solid_below(srv, dim, cx, cy, cz), cy)
-        if best is None or score > best[0]:
-            best = (score, (cx, cy, cz))
+    best = pick_top(cols, lambda bx, by, bz: solid_below(srv, dim, bx, by, bz), candidates)
     srv.send(f"execute in {dim} run forceload remove {x - r} {z - r} {x + r} {z + r}")
     if best:
-        print(f"    probe: {len(cols)} columns, picked {best[1]}: {best[0][0]}/3 air 20-40 below, {best[0][1]}/4 solid just below")
-    return best[1] if best else None
+        floats, solid, _ = column_score(lambda bx, by, bz: solid_below(srv, dim, bx, by, bz), *best)
+        print(f"    probe: {len(cols)} columns, picked {best}: {floats}/3 air 20-40 below, {solid}/4 solid just below")
+    return best
 
 
 def alive(srv, timeout=60):
@@ -308,7 +320,9 @@ def main():
             if m and m.group(1) is not None:
                 where[sh["name"]] = (int(m.group(1)), int(m.group(2)))
                 if r := sh.get("probe"):
-                    top = probe_top(srv, dim, *where[sh["name"]], r)
+                    px, pz = where[sh["name"]]
+                    ox, oz = sh.get("probe_offset", (0, 0))
+                    top = probe_top(srv, dim, px + ox, pz + oz, r)
                     if top:
                         tops[sh["name"]] = top
                         print(f"  {sh['name']}: top at {top[0]} {top[1]} {top[2]}")

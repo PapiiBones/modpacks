@@ -135,6 +135,8 @@
 	quest.1788EDCA135514E2.title: "Town Square"
 	quest.17BAB8FAFE02EF3A.quest_desc: ["Building Gadgets run on FE. The Building Gadget places rows and walls of blocks from your inventory, and the Exchanger swaps whole surfaces in one click.", "The Copy-Paste Gadget saves a build and pastes it somewhere else. Charge it first."]
 	quest.17BAB8FAFE02EF3A.title: "Copy That"
+	quest.17D46F954C8CD0C2.quest_desc: ["You have power from Immersive Engineering, Powah, Create and Mekanism, and no idea how much is flowing. Put an &7Energy Meter&r in a cable line: it shows FE/t, can cap the rate, and works as a redstone switch.", "A CC: Tweaked computer can read it as a peripheral."]
+	quest.17D46F954C8CD0C2.title: "Read the Meter"
 	quest.18851188C895C0E0.quest_desc: ["Mekanism More Machine adds a CNC line: the Stamper, Lathe and Rolling Mill turn ingots into plates, rods and wire without Create or IE.", "Every new machine also has basic to ultimate factory tiers, so upgrade them the same way as your enrichment chambers."]
 	quest.18851188C895C0E0.title: "Machine Shop"
 	quest.18A542FFA50BD3D9.quest_desc: ["The Gold Dungeon sits on a golden island at the edge of the Aether. The Sun Spirit has kept the Aether in eternal day.", "Fire resistance and ice accessories help. Bounce its fireballs and ice crystals back at it. When it falls, night comes back to the Aether and you can finally sleep there."]
@@ -151,6 +153,8 @@
 	quest.199BDEF8D81625A6.title: "Imbuement"
 	quest.1BA926C70EDFC02D.quest_desc: ["The main island is only the start. Past 1000 blocks out, Nullscape breaks the End into floating continents, crystal spires and canyons that drop into the void.", "Glide out with the elytra, and bring Ender Pearls: the gaps are wider than they look."]
 	quest.1BA926C70EDFC02D.title: "Beyond the Islands"
+	quest.1C76A4D9F9A81425.quest_desc: ["Irradiate the right elements to make a neutron source pellet, the first step toward refined californium."]
+	quest.1C76A4D9F9A81425.title: "Neutron Source"
 	quest.1CE509012619E915.quest_desc: ["Rocket fuel starts as oil. Ad Astra oil wells dot the oceans, and with the Giselle addon an Industrial Foregoing &eFluid Laser Drill&r can mine oil from any spot.", "Fill a bucket, then feed the Fuel Refinery."]
 	quest.1CE509012619E915.title: "Black Gold"
 	quest.1D33CE1E16324C2C.quest_desc: ["Flawless budding quartz grows certus forever. Growth accelerators speed it up a lot."]
@@ -271,6 +275,8 @@
 	quest.346F5EBCFF4B7AAC.title: "Mise en Place"
 	quest.34D53C212AC3438D.quest_desc: ["Create: Garnished adds nut trees, hatchets and Create-made snacks. Crack nuts with a Crushing Wheel, then glaze them with a Spout."]
 	quest.34D53C212AC3438D.title: "Nuts About Create"
+	quest.350500DE7B623DE2.quest_desc: ["&7Mystical Agriculture&r grows resources as crops. Inferium essence drops from mobs and from inferium crops; it is the first rung of a five-tier ladder."]
+	quest.350500DE7B623DE2.title: "Growing Resources"
 	quest.3578102A4E5E17B0.quest_desc: ["The outer End isn't empty any more. &7Medieval Buildings End Edition&r scatters castles, pyramids, ships, houses and shrines over the End highlands. Glide out and find a castle."]
 	quest.3578102A4E5E17B0.title: "Castles at the Edge"
 	quest.35D8CEBE10614D2B.quest_desc: ["Space has no air and no warmth. A full Space Suit, with oxygen loaded into it, keeps you alive on the Moon and in orbit."]
@@ -285,6 +291,8 @@
 	quest.3636C9C1DF1366DD.title: "Heavy Lifting"
 	quest.37725FACE4F930A1.quest_desc: ["A &6Controller Hub&r and &6Wire&r connect one seat, gamepad or computer to every control surface on a ship. One pilot, the whole ship."]
 	quest.37725FACE4F930A1.title: "Drive by Wire"
+	quest.37A795F47E5F5127.quest_desc: ["Build a &7Shadow Altar&r and a &7Shadow Orb&r (a nether star, echo shard, dragon's breath and ghast tear). The altar only wakes in the End.", "The Dark Doppelganger copies your armour, weapons and Iron's spells. Win, and its ring and two new spells are yours."]
+	quest.37A795F47E5F5127.title: "Face Yourself"
 	quest.3846695E749D80C9.quest_desc: ["Numismatics adds coins, a bank and vendors. Sell your factory output to other players."]
 	quest.3846695E749D80C9.title: "Coin of the Realm"
 	quest.38BB1A1950F8BC78.quest_desc: ["A pharaoh's guardian under a desert Cursed Pyramid (Desert Eye). Sandstorms blind you; fight near a wall."]
@@ -350,6 +358,8 @@
 	quest.44F0C69044B9D4AA.title: "Logistical Transporters"
 	quest.44F78C8E8181EB37.quest_desc: ["Scylla, the Obsidilith, the Ender Guardian, the Snow Queen and the Wither. Every great boss of the overworld, the Twilight Forest and the Nether is down.", "Collect the Ignitium and Cursium they guard: the final recipe needs both."]
 	quest.44F78C8E8181EB37.title: "Hall of Champions"
+	quest.45884D34DB5E0C76.quest_desc: ["&7Mekanism Elements&r adds a chemistry tier on Mekanism's own machines. The seawater pump pulls sea water that splits into salts, iodine and rare elements."]
+	quest.45884D34DB5E0C76.title: "Chemistry from the Sea"
 	quest.45C5EC22BADF7CA0.quest_desc: ["The Spirit Altar infuses items with the spirits you collect. Runewood is your first spirit wood."]
 	quest.45C5EC22BADF7CA0.title: "Spirit Infusion"
 	quest.45D2A7AC438F9D17.quest_desc: ["Cooking for Blockheads turns a room into one big recipe book. Place a Cooking Table next to counters, a fridge, a sink and an oven.", "The table shows every Farmer's Delight meal you can make from what the kitchen holds, and crafts it in one click."]
@@ -454,6 +464,8 @@
 	quest.5A76F2BBA50771DA.title: "Redstone Relay"
 	quest.5ABAEAB9AEA1E77E.quest_desc: ["Ink, paper and a focus make a scroll of your choice. Higher inks give higher spell levels."]
 	quest.5ABAEAB9AEA1E77E.title: "Forge Your Own Scrolls"
+	quest.5ADFF3CB34664860.quest_desc: ["&7Goety&r is necromancy: a Dark Altar powers rituals, focus wands cast with souls, and undead servants fight for you. Go far enough and you can become a lich.", "Crypts and dark manors in the overworld hold the first pages. Build the altar and the wand."]
+	quest.5ADFF3CB34664860.title: "The Dark Arts"
 	quest.5BA85FD9B98F5D48.quest_desc: ["Brew inks up to Legendary in the Alchemist Cauldron to inscribe the strongest scrolls."]
 	quest.5BA85FD9B98F5D48.title: "Legendary Ink"
 	quest.5BE2B5EB7598863B.quest_desc: ["Handcrafted adds tables, chairs, couches, shelves, counters and more. Right-click a chair, bench or couch to sit.", "Put a sheet or cushion on furniture to change its color."]
@@ -468,6 +480,8 @@
 	quest.5E1A0C725D4503AE.title: "A Breath of Fresh Air"
 	quest.5E58BA919E75A7B8.quest_desc: ["A turtle is a computer that moves. Craft one with a diamond pickaxe to make a mining turtle.", "Fuel it with coal (`refuel`), then run `excavate 8` and watch it dig an 8 by 8 shaft for you."]
 	quest.5E58BA919E75A7B8.title: "Turtle Power"
+	quest.5EC98D3FEE23B007.quest_desc: ["&7Theurgy&r is alchemy from the author of Occultism. Its divination rod is tuned to one block and points to the nearest one.", "Look for sal ammoniac ore first: every Theurgy machine needs it."]
+	quest.5EC98D3FEE23B007.title: "Rods that Find Ore"
 	quest.5FA984A78D47B4DD.quest_desc: ["Throw an ender pearl at a &ebee nest or beehive&r and you fall into &eThe Bumblezone&r: a whole dimension of honeycomb, sugar water and very protective bees.", "Don't mine the brood blocks or pick up honey in front of the bees unless you want the Wrath of the Hive. To leave, fly or fall below the bottom of the world."]
 	quest.5FA984A78D47B4DD.title: "Into the Hive"
 	quest.60520DD9C1F7AE75.quest_desc: ["Fortresses here are rebuilt by YUNG's Better Nether Fortresses. Bring blaze rods home: Create needs them for the Blaze Burner."]
@@ -489,6 +503,8 @@
 	quest.62C72A91021E0139.title: "Spent Fuel"
 	quest.62D4E22862F0F6AD.quest_desc: ["CC: Tweaked adds computers you program in Lua. Craft one, right-click it and type `help`.", "Try `edit hello` to write your first program, then run it by typing `hello`."]
 	quest.62D4E22862F0F6AD.title: "Hello, World"
+	quest.62F952DFB2A459EE.quest_desc: ["&7Legendary Monsters&r built a ruined space station over the End highlands. The Annihilation Pursuer guards it. Find it, and bring your best gear."]
+	quest.62F952DFB2A459EE.title: "A Station in the Void"
 	quest.62FE7087FB73F39C.quest_desc: ["Powered armour with module slots: jetpack, gravitational modulation, radiation shielding and more.", "Modules install in the Modification Station."]
 	quest.62FE7087FB73F39C.title: "MekaSuit"
 	quest.63618E96C43E482B.quest_desc: ["An Iron Farm block holds a villager and spawns iron golems inside, which drop iron and poppies into its inventory. Hook it up with a hopper or a Laser Node."]
@@ -537,6 +553,8 @@
 	quest.69EBF27AE3D7E4C6.title: "The Leviathan"
 	quest.69ECF5A959FA8DE5.quest_desc: ["Guards the Ruined Citadel in the End (Void Eye). Its gravity attacks pull you off edges, so fight in the middle."]
 	quest.69ECF5A959FA8DE5.title: "The Ender Guardian"
+	quest.6A0A18EC142AD35F.quest_desc: ["Theurgy splits matter into three principles. The calcination oven burns items into &7alchemical salt&r, and the liquefaction cauldron draws out &7alchemical sulfur&r.", "Later, reformation pedestals rebuild that sulfur into a different ore, which turns iron you have into the gold you need."]
+	quest.6A0A18EC142AD35F.title: "Sulfur, Salt and Mercury"
 	quest.6A291CD4EEFC9590.quest_desc: ["P2P tunnels get messy. The &6Advanced Memory Card&r lists every tunnel on the network: rename, relink and change type from one screen."]
 	quest.6A291CD4EEFC9590.title: "Tunnel Vision"
 	quest.6A4905B0D292DD18.quest_desc: ["Wild &6coffee&r and &cbell peppers&r grow in jungles, and wild &fcotton&r in forests. Bring seeds home and plant a row of each.", "Brew a cup of coffee and stack some pancakes: a proper breakfast before a long day at the press."]
@@ -597,6 +615,8 @@
 	quest.70D13782EDD9C88D.title: "Clear the Halls"
 	quest.71141BFD7698F41E.quest_desc: ["Summon a Foliot crusher. It doubles ores for you, and needs no power."]
 	quest.71141BFD7698F41E.title: "Bind a Foliot"
+	quest.72C8ECC3B1036146.quest_desc: ["Goety's Final Terminal stands on the outer End islands. Summon and defeat the &7Apostle&r, a fire-and-thunder caster with a second phase."]
+	quest.72C8ECC3B1036146.title: "The Apostle"
 	quest.7340B4676347B9E4.quest_desc: ["Activate waystones in villages to teleport between them. Craft your own for home."]
 	quest.7340B4676347B9E4.title: "Waypoints"
 	quest.73659E6F89753352.quest_desc: ["Create Crafts & Additions links Create to FE: alternators make power from rotation, electric motors make rotation from power."]
@@ -607,6 +627,8 @@
 	quest.73CD051743875090.title: "Acid Rain"
 	quest.7416EE2CDA6B6189.quest_desc: ["Sophisticated Storage barrels and chests upgrade in place. Functional Storage drawers hold one item type in bulk."]
 	quest.7416EE2CDA6B6189.title: "Somewhere to Put It"
+	quest.7457F3095C0EF744.quest_desc: ["Brine and lithium are slow. &7More Thermal Evaporation&r adds advanced, elite and ultimate evaporation plants (and Evolved Mekanism tiers), plus a one-block compact plant and an item that upgrades a built tower in place."]
+	quest.7457F3095C0EF744.title: "Taller Towers"
 	quest.7470789CEC3E682D.quest_desc: ["Create Enchantment Industry drains XP into a fluid and pours it into enchantments. Use a deployer to kill mobs into a drain for automatic XP."]
 	quest.7470789CEC3E682D.title: "Liquid Experience"
 	quest.74DA6172315E24C0.quest_desc: ["Copper wire coils, LV connectors and a capacitor: your first power network. Mind the transfer limits."]
@@ -631,6 +653,8 @@
 	quest.7B3F462B7FF93407.title: "Universal Cables"
 	quest.7B9B7DC16DB594B3.quest_desc: ["The masked chief of the Umvuthana village in savannas."]
 	quest.7B9B7DC16DB594B3.title: "Umvuthi, the Sunbird"
+	quest.7C36EA9D5528FD62.quest_desc: ["&7Mystical Agradditions&r adds a sixth tier above supremium. Insanium essence makes insanium farmland, and cruxes under seeds grow nether star and dragon egg crops."]
+	quest.7C36EA9D5528FD62.title: "Tier Six: Insanium"
 	quest.7C40619B32F0ECF0.quest_desc: ["Craft a Novice Spell Book. Open the Worn Notebook for the Ars guide."]
 	quest.7C40619B32F0ECF0.title: "Novice Spell Book"
 	quest.7C529681FB7DB9D8.quest_desc: ["A Bulk Cell holds a single item type with no limit. Partition it to cobblestone, ores or anything you farm."]

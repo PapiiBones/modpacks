@@ -99,7 +99,7 @@
   },
   {
    "name": "sky-village",
-   "title": "New in 0.45.0: a Create village in the clouds",
+   "title": "Fixed in 0.48.0: a Create village in the clouds",
    "locate": "create_sky_village:skyvillage",
    "probe": 64,
    "commands": [
@@ -110,8 +110,12 @@
     "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-35 ~12 ~-35 facing {tx} {ty} {tz}"
    ],
    "wait": 45,
-   "caption": "Create: Sky Village floats brass-and-propeller towns at Y 150-250 over the overworld. The tour now probes the village's real top before aiming the camera. The Skyward quest 'Village in the Clouds' sends players here.",
-   "settle": true
+   "caption": "Create: Sky Village floats a brass-and-propeller town over the overworld. Since 0.48.0 it generates 50 blocks lower (Y 100-200) so its 95-block-tall template no longer runs past the build limit. The Skyward quest 'Village in the Clouds' sends players here.",
+   "settle": true,
+   "probe_offset": [
+    79,
+    94
+   ]
   },
   {
    "name": "floating-islands",

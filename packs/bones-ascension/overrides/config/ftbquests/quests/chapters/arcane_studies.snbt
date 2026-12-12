@@ -864,5 +864,96 @@
 			x: 6.0d
 			y: 9.0d
 		}
+		{
+			dependencies: ["35E26FD350C30461"]
+			id: "5EC98D3FEE23B007"
+			rewards: [
+				{
+					id: "38F245C51975028C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7169FA3F4E1583E9"
+					item: {
+						count: 1
+						id: "theurgy:divination_rod_t1"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["5EC98D3FEE23B007"]
+			id: "6A0A18EC142AD35F"
+			rewards: [
+				{
+					id: "123BC4EED4C75F0F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3E76B25933AFA016"
+					item: {
+						count: 1
+						id: "theurgy:calcination_oven"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1C23D31430ACDB62"
+					item: {
+						count: 1
+						id: "theurgy:liquefaction_cauldron"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4697383B6AA0F56F"]
+			id: "5ADFF3CB34664860"
+			optional: true
+			rewards: [
+				{
+					id: "0011B42B440B1CB9"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "2C3E7335754AAA7B"
+					item: {
+						count: 1
+						id: "goety:dark_altar"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "17CF058EB41762F9"
+					item: {
+						count: 1
+						id: "goety:dark_wand"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 4.0d
+		}
 	]
 }

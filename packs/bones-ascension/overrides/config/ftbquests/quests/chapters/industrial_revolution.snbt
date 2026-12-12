@@ -758,5 +758,78 @@
 			x: 12.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["6AE5DD1D9997F6B4"]
+			id: "350500DE7B623DE2"
+			rewards: [
+				{
+					id: "6624BB2F7A7E9E77"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "6451A63928B99414"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["350500DE7B623DE2"]
+			id: "7C36EA9D5528FD62"
+			optional: true
+			rewards: [
+				{
+					id: "2718BB49A4D56BB8"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7D0A4D87798F61F6"
+					item: {
+						count: 1
+						id: "mysticalagradditions:insanium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4A96EEF953E52531"]
+			id: "17D46F954C8CD0C2"
+			rewards: [
+				{
+					id: "48C30F663A5876BC"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "0EEEB46177A9B76C"
+					item: {
+						count: 1
+						id: "energymeter:meter"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
 	]
 }

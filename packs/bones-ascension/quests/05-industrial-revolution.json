@@ -88,6 +88,18 @@
     {"key": "gadgets", "title": "Copy That", "x": 12, "y": -2, "deps": ["powah"], "optional": true,
      "desc": ["Building Gadgets run on FE. The Building Gadget places rows and walls of blocks from your inventory, and the Exchanger swaps whole surfaces in one click.", "The Copy-Paste Gadget saves a build and pastes it somewhere else. Charge it first."],
      "tasks": [{"item": "buildinggadgets2:gadget_building"}, {"item": "buildinggadgets2:gadget_copy_paste"}],
-     "rewards": [{"item": "buildinggadgets2:template", "count": 4}]}
+     "rewards": [{"item": "buildinggadgets2:template", "count": 4}]},
+    {"key": "essence", "title": "Growing Resources", "x": 0, "y": 4, "deps": ["engineer"],
+     "desc": ["&7Mystical Agriculture&r grows resources as crops. Inferium essence drops from mobs and from inferium crops; it is the first rung of a five-tier ladder."],
+     "tasks": [{"item": "mysticalagriculture:inferium_essence", "count": 16}],
+     "rewards": [{"xp": 100}]},
+    {"key": "insanium", "title": "Tier Six: Insanium", "x": 2, "y": 4, "deps": ["essence"], "optional": true,
+     "desc": ["&7Mystical Agradditions&r adds a sixth tier above supremium. Insanium essence makes insanium farmland, and cruxes under seeds grow nether star and dragon egg crops."],
+     "tasks": [{"item": "mysticalagradditions:insanium_essence"}],
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "energy-meter", "title": "Read the Meter", "x": 8, "y": 4, "deps": ["dynamo"],
+     "desc": ["You have power from Immersive Engineering, Powah, Create and Mekanism, and no idea how much is flowing. Put an &7Energy Meter&r in a cable line: it shows FE/t, can cap the rate, and works as a redstone switch.", "A CC: Tweaked computer can read it as a peripheral."],
+     "tasks": [{"item": "energymeter:meter"}],
+     "rewards": [{"xp": 150}]}
   ]
 }

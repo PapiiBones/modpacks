@@ -84,6 +84,18 @@
     {"key": "enderite", "title": "Beyond Netherite", "x": 10, "y": 2, "deps": ["dragon"], "optional": true,
      "desc": ["&7Enderite ore&r hides inside End islands between Y 8 and 32; mine in, since it never touches air. Blast it to scrap, then combine 4 scrap with 4 diamonds for an ingot.", "The Enderite Upgrade Smithing Template turns netherite gear into enderite. It's found in End loot."],
      "tasks": [{"item": "enderitemod:enderite_ingot"}],
-     "rewards": [{"item": "minecraft:diamond", "count": 8}]}
+     "rewards": [{"item": "minecraft:diamond", "count": 8}]},
+    {"key": "space-station", "title": "A Station in the Void", "x": 12, "y": -2, "deps": ["elytra"], "optional": true,
+     "desc": ["&7Legendary Monsters&r built a ruined space station over the End highlands. The Annihilation Pursuer guards it. Find it, and bring your best gear."],
+     "tasks": [{"structure": "legendary_monsters:space_station"}],
+     "rewards": [{"table": "boss-bounty"}]},
+    {"key": "doppelganger", "title": "Face Yourself", "x": 8, "y": -5, "deps": ["dragon", "wither"], "optional": true,
+     "desc": ["Build a &7Shadow Altar&r and a &7Shadow Orb&r (a nether star, echo shard, dragon's breath and ghast tear). The altar only wakes in the End.", "The Dark Doppelganger copies your armour, weapons and Iron's spells. Win, and its ring and two new spells are yours."],
+     "tasks": [{"advancement": "darkdoppelganger:kill"}],
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "apostle", "title": "The Apostle", "x": 12, "y": 2, "deps": ["dragon", "arcane-studies:dark-altar"], "optional": true,
+     "desc": ["Goety's Final Terminal stands on the outer End islands. Summon and defeat the &7Apostle&r, a fire-and-thunder caster with a second phase."],
+     "tasks": [{"advancement": "goety:goety/kill_a_apostle"}],
+     "rewards": [{"table": "major-bounty"}]}
   ]
 }

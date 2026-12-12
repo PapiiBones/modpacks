@@ -1,0 +1,63 @@
+"""Tests for the structure probe's column choice (client_shots.pick_top).
+
+Run: python3 -m unittest discover -s scripts -p 'test_*.py'
+
+Each test builds a fake world as a set of solid (x, y, z) blocks, so the probe's
+scoring can be checked without a server or a 40-minute tour.
+"""
+import unittest
+
+from client_shots import pick_top
+
+
+def world(*parts):
+    """Union of block sets; a fake world's is_solid is membership."""
+    solid = set().union(*parts)
+    return lambda x, y, z: (x, y, z) in solid
+
+
+def mountain(x, z, top):
+    """A solid column from bedrock (y 0) up to top."""
+    return {(x, y, z) for y in range(0, top + 1)}
+
+
+def floating_building(x, z, top, depth=12):
+    """A solid slab of `depth` blocks hanging in the sky, open air under it."""
+    return {(x, y, z) for y in range(top - depth + 1, top + 1)}
+
+
+def lone_block(x, z, y):
+    return {(x, y, z)}
+
+
+class PickTop(unittest.TestCase):
+    def test_floating_building_beats_a_taller_mountain(self):
+        # The 2026-12-11 miss: the probe aimed Sky Village at a mountain top at Y 143.
+        cols = [(0, 160, 0), (8, 140, 0)]
+        is_solid = world(mountain(0, 0, 160), floating_building(8, 0, 140))
+        self.assertEqual(pick_top(cols, is_solid), (8, 140, 0))
+
+    def test_solid_building_beats_a_higher_lone_block(self):
+        # The 2026-12-10 miss: a single stray block won because it was highest.
+        cols = [(0, 200, 0), (8, 150, 0)]
+        is_solid = world(lone_block(0, 0, 200), floating_building(8, 0, 150))
+        self.assertEqual(pick_top(cols, is_solid), (8, 150, 0))
+
+    def test_lone_floating_block_loses_to_a_mountain(self):
+        # The 2026-12-11 re-shoot: a lone floating block (1/4 solid) won only because it "floats".
+        # A stray block is not a structure, so a mountain is the better camera target.
+        cols = [(0, 249, 0), (8, 143, 0)]
+        is_solid = world(lone_block(0, 0, 249), mountain(8, 0, 143))
+        self.assertEqual(pick_top(cols, is_solid), (8, 143, 0))
+
+    def test_only_the_highest_candidates_are_scored(self):
+        cols = [(0, 100, 0), (8, 90, 0), (16, 80, 0)]
+        is_solid = world(mountain(0, 0, 100), mountain(8, 0, 90), floating_building(16, 0, 80))
+        self.assertEqual(pick_top(cols, is_solid, candidates=2), (0, 100, 0))
+
+    def test_no_columns_gives_none(self):
+        self.assertIsNone(pick_top([], world()))
+
+
+if __name__ == "__main__":
+    unittest.main()

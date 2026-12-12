@@ -102,6 +102,18 @@
     {"key": "matrix", "title": "Matrix of Power", "x": 0, "y": 6, "deps": ["gen"],
      "desc": ["Mekanism's multiblocks are easier with a teacher now. &7Mekanism Ponders&r adds Create-style Ponder scenes: hold &7W&r over an Induction Casing, a Dynamic Tank or a Fusion Reactor Controller to watch how it's built.", "Build an Induction Matrix: at least 3x3x3 of casing with an Induction Cell and Provider inside."],
      "tasks": [{"item": "mekanism:induction_casing", "count": 18}],
-     "rewards": [{"item": "mekanism:basic_induction_cell"}]}
+     "rewards": [{"item": "mekanism:basic_induction_cell"}]},
+    {"key": "tall-towers", "title": "Taller Towers", "x": 0, "y": -2, "deps": ["casing"], "optional": true,
+     "desc": ["Brine and lithium are slow. &7More Thermal Evaporation&r adds advanced, elite and ultimate evaporation plants (and Evolved Mekanism tiers), plus a one-block compact plant and an item that upgrades a built tower in place."],
+     "tasks": [{"item": "morethermalevaporation:elite_thermal_evaporation_controller"}],
+     "rewards": [{"xp": 200}]},
+    {"key": "seawater", "title": "Chemistry from the Sea", "x": 2, "y": 6, "deps": ["gen"], "optional": true,
+     "desc": ["&7Mekanism Elements&r adds a chemistry tier on Mekanism's own machines. The seawater pump pulls sea water that splits into salts, iodine and rare elements."],
+     "tasks": [{"item": "mekanismelements:seawater_pump"}],
+     "rewards": [{"xp": 200}]},
+    {"key": "neutron-source", "title": "Neutron Source", "x": 6, "y": 6, "deps": ["waste", "seawater"], "optional": true,
+     "desc": ["Irradiate the right elements to make a neutron source pellet, the first step toward refined californium."],
+     "tasks": [{"item": "mekanismelements:pellet_neutron_source"}],
+     "rewards": [{"table": "major-bounty"}]}
   ]
 }

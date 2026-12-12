@@ -122,6 +122,18 @@
     {"key": "deorum", "title": "Gold of the Gods", "x": 6, "y": 9, "deps": ["hephaestus"],
      "desc": ["Deorum is gold refined by ritual. It makes Deorum tools, the Clibano furnace and the higher Forge tiers."],
      "tasks": [{"item": "forbidden_arcanus:deorum_ingot", "count": 4}],
-     "rewards": [{"levels": 5}]}
+     "rewards": [{"levels": 5}]},
+    {"key": "divination", "title": "Rods that Find Ore", "x": 2, "y": 11, "deps": ["arcane"],
+     "desc": ["&7Theurgy&r is alchemy from the author of Occultism. Its divination rod is tuned to one block and points to the nearest one.", "Look for sal ammoniac ore first: every Theurgy machine needs it."],
+     "tasks": [{"item": "theurgy:divination_rod_t1"}],
+     "rewards": [{"xp": 100}]},
+    {"key": "three-principles", "title": "Sulfur, Salt and Mercury", "x": 4, "y": 11, "deps": ["divination"],
+     "desc": ["Theurgy splits matter into three principles. The calcination oven burns items into &7alchemical salt&r, and the liquefaction cauldron draws out &7alchemical sulfur&r.", "Later, reformation pedestals rebuild that sulfur into a different ore, which turns iron you have into the gold you need."],
+     "tasks": [{"item": "theurgy:calcination_oven"}, {"item": "theurgy:liquefaction_cauldron"}],
+     "rewards": [{"xp": 200}]},
+    {"key": "dark-altar", "title": "The Dark Arts", "x": 14, "y": 4, "deps": ["familiar"], "optional": true,
+     "desc": ["&7Goety&r is necromancy: a Dark Altar powers rituals, focus wands cast with souls, and undead servants fight for you. Go far enough and you can become a lich.", "Crypts and dark manors in the overworld hold the first pages. Build the altar and the wand."],
+     "tasks": [{"item": "goety:dark_altar"}, {"item": "goety:dark_wand"}],
+     "rewards": [{"xp": 300}]}
   ]
 }

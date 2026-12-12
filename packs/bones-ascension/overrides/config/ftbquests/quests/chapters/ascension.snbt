@@ -530,5 +530,70 @@
 			x: 10.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["6ED664DB561424CE"]
+			id: "62F952DFB2A459EE"
+			optional: true
+			rewards: [
+				{
+					id: "5CD5F3E8E0D50CC6"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "183EA8785D1B6043"
+					structure: "legendary_monsters:space_station"
+					type: "structure"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["52F7FBE872B99CF5", "41478B6016BC1A47"]
+			id: "37A795F47E5F5127"
+			optional: true
+			rewards: [
+				{
+					id: "32F1EDBBA4F46F03"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "darkdoppelganger:kill"
+					criterion: ""
+					id: "5FB25A05AFBB976E"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["52F7FBE872B99CF5", "5ADFF3CB34664860"]
+			id: "72C8ECC3B1036146"
+			optional: true
+			rewards: [
+				{
+					id: "67E45289A40AAE1B"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "goety:goety/kill_a_apostle"
+					criterion: ""
+					id: "7D934B3ABB6F23C1"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
 	]
 }

@@ -903,5 +903,80 @@
 			x: 0.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["68FD4FB3ED767561"]
+			id: "7457F3095C0EF744"
+			optional: true
+			rewards: [
+				{
+					id: "43F2267F269F2C9F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "31AF177356769026"
+					item: {
+						count: 1
+						id: "morethermalevaporation:elite_thermal_evaporation_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["29B19A525BFAABD7"]
+			id: "45884D34DB5E0C76"
+			optional: true
+			rewards: [
+				{
+					id: "14402A9C72F2481C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5283971CD95FB614"
+					item: {
+						count: 1
+						id: "mekanismelements:seawater_pump"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["62C72A91021E0139", "45884D34DB5E0C76"]
+			id: "1C76A4D9F9A81425"
+			optional: true
+			rewards: [
+				{
+					id: "4001F2BAB0C1FCDA"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "0F56B6E30BC45A04"
+					item: {
+						count: 1
+						id: "mekanismelements:pellet_neutron_source"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
 	]
 }
