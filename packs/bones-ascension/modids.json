@@ -3327,9 +3327,9 @@
   "size": 1882482
  },
  "sophisticated-storage": {
-  "filename": "sophisticatedstorage-1.21.1-1.6.27.2261.jar",
+  "filename": "sophisticatedstorage-1.21.1-1.6.28.2278.jar",
   "provides": {
-   "sophisticatedstorage": "1.6.27"
+   "sophisticatedstorage": "1.6.28"
   },
   "requires": {
    "sophisticatedcore": "BOTH"
@@ -3338,7 +3338,7 @@
   "ranges": {
    "sophisticatedcore": "[1.5.45,)"
   },
-  "size": 2118811
+  "size": 2118901
  },
  "sophisticated-storage-create-integration": {
   "filename": "sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar",

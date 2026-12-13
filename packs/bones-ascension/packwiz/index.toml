@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "5919887e862935626562b6dd9a0fa54ece179263a012bb4c54f55897313ca567"
+hash = "1a14fbfd7f7d1bfb3bfecddcdab38e14bc5a685c8679c58b6bd360aa56bd01f8"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -1408,7 +1408,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "46ee6fa52d83865e16bc8a39f65e5466fcdaa39226962c36df39617d2fcfd0e0"
+hash = "f1c4900be5ab59b711104f472f7d7c53bd55a9acda5bb060b63319f470c1661a"
 metafile = true
 
 [[files]]

@@ -275,7 +275,7 @@
 	quest.307D1B8989C1F352.title: "Meka-Weapons"
 	quest.30AE231E1A2AF172.quest_desc: ["A pocket computer is a computer in your hand. Add a wireless modem and you can control the base from anywhere in range."]
 	quest.30AE231E1A2AF172.title: "Pocket Computer"
-	quest.312B17B7F3FCDCE4.quest_desc: ["The capstone of the End boss ring: the Ender Dragon, the Obsidilith, the Ender Guardian, the Space Station's bosses, your Dark Doppelganger and the Apostle.", "Finish every one of them, then claim your title."]
+	quest.312B17B7F3FCDCE4.quest_desc: ["The capstone of the End boss ring: the Ender Dragon, the Obsidilith, the Ender Guardian, the Space Station's bosses, your Dark Doppelganger and the Apostle.", "Finish every one of them, then claim your reward."]
 	quest.312B17B7F3FCDCE4.quest_subtitle: "Every throne in the void is empty."
 	quest.312B17B7F3FCDCE4.title: "End Conqueror"
 	quest.3166A48D6D1B68B5.quest_desc: ["Hostile Neural Networks trains data models on the mobs you kill, then simulates them for loot.", "Put a blank data model in a Deep Learner, then run it in a Simulation Chamber and a Loot Fabricator."]
@@ -339,7 +339,7 @@
 	quest.3C3E5C2B80EF2DCA.title: "Put Down Roots"
 	quest.3DC65C6F6BBD660B.quest_desc: ["At the top of the Dark Tower, carminite reactors guard a giant ghast. Find the tower keys on the way up.", "Its trophy finishes the main Twilight ladder in this book."]
 	quest.3DC65C6F6BBD660B.title: "The Ur-Ghast"
-	quest.3DE6DFB2EEFFA8C4.quest_desc: ["Ars Elemental adds a focus for each element. Wearing one boosts every spell of that school and makes you immune to its harm.", "The Mark of Mastery is the elemental archmage's badge: it shows you have mastered every focus."]
+	quest.3DE6DFB2EEFFA8C4.quest_desc: ["Ars Elemental adds a focus for each element. Wearing one boosts every spell of that school and makes you immune to its harm.", "Collect the other foci (water, earth, air) to cover every school."]
 	quest.3DE6DFB2EEFFA8C4.title: "An Elemental Focus"
 	quest.3E6374510CE1F83D.quest_desc: ["Another 27 bricks, blast bricks this time. Iron plus coal coke becomes steel."]
 	quest.3E6374510CE1F83D.title: "Blast Furnace"
