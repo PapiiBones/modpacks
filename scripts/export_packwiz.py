@@ -245,10 +245,15 @@ def drift(mod, meta, mc, loader):
 
 
 def stage_dir(out):
-    """A fresh copy of out/ beside it to write into, so readers of out/ never see a half-written pack."""
+    """A fresh copy of out/ beside it to write into, so a crash mid-export leaves out/ as it was.
+    (A reader that holds file paths across the swap can still mix old and new files: don't export
+    while boot_test.py or client_shots.py runs.)"""
     stage = out.with_name(f".{out.name}.staging")
     if stage.exists():  # left behind by a crashed run
         shutil.rmtree(stage)
+    old = out.with_name(f".{out.name}.old")
+    if not out.exists() and old.is_dir():  # killed between swap_in's two renames
+        old.rename(out)
     if out.is_dir():
         shutil.copytree(out, stage)
     else:
@@ -276,7 +281,7 @@ def main():
     pack = json.loads((pack_dir / "pack.json").read_text())
     mc, loader = pack["minecraft"], pack["loader"]
     live = pack_dir / "packwiz"
-    out = stage_dir(live)  # written here, swapped in at the end; a crash leaves live/ as it was
+    out = stage_dir(live)  # written here, swapped in at the end
     mods_dir = out / "mods"
     mods_dir.mkdir(parents=True, exist_ok=True)
     # overrides: rebuild quests, then mirror overrides/ (everything but mods/ and the toml roots)

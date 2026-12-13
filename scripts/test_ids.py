@@ -37,6 +37,12 @@ class ItemIds(unittest.TestCase):
         self.assertNotIn("m:forge", found)
         self.assertIn("m:forge_tier_1", found)
 
+    def test_block_lang_key_with_a_blockstate_is_an_item(self):
+        # a block item with no item model (built-in renderer) is still an item
+        found = items({"assets/m/lang/en_us.json": json.dumps({"block.m.tank": "Tank"}),
+                       "assets/m/blockstates/tank.json": "{}"})
+        self.assertIn("m:tank", found)
+
     def test_item_lang_key_is_an_item(self):
         self.assertIn("m:dust", items({"assets/m/lang/en_us.json": json.dumps({"item.m.dust": "Dust"})}))
 

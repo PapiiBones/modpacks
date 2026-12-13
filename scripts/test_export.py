@@ -52,7 +52,9 @@ class Staging(unittest.TestCase):
     .pw.toml mid-read. The exporter now writes into a staged copy and swaps it in."""
 
     def setUp(self):
-        self.tmp = pathlib.Path(tempfile.mkdtemp())
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.tmp = pathlib.Path(tmp.name)
         self.out = self.tmp / "packwiz"
         (self.out / "mods").mkdir(parents=True)
         (self.out / "mods" / "a.pw.toml").write_text("old")
@@ -76,6 +78,13 @@ class Staging(unittest.TestCase):
         (crashed / "mods" / "junk.pw.toml").write_text("half")
         stage = stage_dir(self.out)
         self.assertFalse((stage / "mods" / "junk.pw.toml").exists())
+
+    def test_pack_moved_aside_by_a_crashed_swap_is_restored(self):
+        # killed between the two renames in swap_in: packwiz/ is gone, .packwiz.old holds the last pack
+        self.out.rename(self.tmp / ".packwiz.old")
+        stage = stage_dir(self.out)
+        self.assertEqual((stage / "mods" / "a.pw.toml").read_text(), "old")
+        self.assertTrue((self.out / "mods" / "a.pw.toml").exists())
 
 
 if __name__ == "__main__":

@@ -49,7 +49,7 @@ def mod_url(entry):
 def missing_quest_ids(pack_dir, mods):
     """Modded item, entity and advancement ids used in quests/*.json that no server-side jar defines (tables/ included).
 
-    Items: an item model or an item. lang key (a block. key alone does not count). Entities: an entity. lang key.
+    Items: an item model, an item. lang key, or a block. key with a blockstate of the same id. Entities: an entity. lang key.
     Advancements: a data/<ns>/advancement(s)/<path>.json file. minecraft: ids are skipped.
     Returns a list of "kind id" strings.
     """
@@ -182,6 +182,11 @@ def unknown_item(line):
     return m[1] if m else None
 
 
+def quest_item_failures(unknown, quest_ids):
+    """The questbook ids among the console's Unknown item ids (datapacks and scripts log their own), sorted."""
+    return sorted(set(unknown) & set(quest_ids))
+
+
 def boot_once(work, a, pack):
     for crash in (work / "crash-reports").glob("*.txt") if (work / "crash-reports").exists() else []:
         crash.unlink()
@@ -245,9 +250,9 @@ def boot_once(work, a, pack):
             print(f"  quests: {l}")
         if notable:
             print(f"  ({len(notable)} ERROR/Exception lines logged; see {work}/logs/latest.log)")
-        if unknown:
+        if bad := quest_item_failures(unknown, quest_item_ids(ROOT / "packs" / a.pack)):
             print("QUEST ID FAIL (the live item registry says Unknown item; /give with each questbook id):\n  "
-                  + "\n  ".join(sorted(unknown)))
+                  + "\n  ".join(bad))
             return 1
         print(f"  items: all {len(quest_item_ids(ROOT / 'packs' / a.pack))} questbook item ids are registered")
         return kubejs_check(work) or quest_resave_check(work, a.pack) or locate_report(locate, found, locate_max(a))

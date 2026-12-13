@@ -136,7 +136,7 @@
      "tasks": [{"item": "goety:dark_altar"}, {"item": "goety:dark_wand"}],
      "rewards": [{"xp": 300}]},
     {"key": "elemental-focus", "title": "An Elemental Focus", "x": 16, "y": -2, "deps": ["archmage"], "optional": true,
-     "desc": ["Ars Elemental adds a focus for each element. Wearing one boosts every spell of that school and makes you immune to its harm.", "The Mark of Mastery is the elemental archmage's badge: it shows you have mastered every focus."],
+     "desc": ["Ars Elemental adds a focus for each element. Wearing one boosts every spell of that school and makes you immune to its harm.", "Collect the other foci (water, earth, air) to cover every school."],
      "tasks": [{"item": "ars_elemental:fire_focus"}],
      "rewards": [{"table": "major-bounty"}]}
   ]
