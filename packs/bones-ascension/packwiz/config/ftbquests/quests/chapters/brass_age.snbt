@@ -848,5 +848,160 @@
 			x: 8.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["6EB23A777A9C78DE"]
+			id: "174D0D5BF8089BDF"
+			optional: true
+			rewards: [
+				{
+					id: "0B283A86EE020139"
+					item: {
+						count: 1
+						id: "railways:conductor_whistle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "46EB5F814CF7448E"
+					item: {
+						count: 1
+						id: "railways:track_create_andesite_wide"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "063A13565CEADA04"
+					item: {
+						count: 1
+						id: "railways:semaphore"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["607B4A0B945A215D"]
+			id: "1C6F74F54C8A6A2B"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "7A53C9794F188478"
+					item: {
+						count: 1
+						id: "create_hypertube:hypertube"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "1F81C9441AFB77F9"
+					item: {
+						count: 1
+						id: "create_hypertube:hypertube"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "00AE5D6B24F8BB27"
+					item: {
+						count: 1
+						id: "create_hypertube:hypertube_entrance"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["42939F244DDE64FD"]
+			id: "42D0C7F572505DA3"
+			optional: true
+			rewards: [
+				{
+					id: "2C44CDC6822230E9"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "673764ABF4A4D517"
+					item: {
+						count: 1
+						id: "copycats:copycat_block"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2ACB0608DE6354F8"
+					item: {
+						count: 1
+						id: "copycats:copycat_slab"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["607B4A0B945A215D"]
+			id: "5A3CD6D139BE5C58"
+			rewards: [
+				{
+					count: 16
+					id: "4385A4CA418D2F1C"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3664154239A9857E"
+					item: {
+						count: 1
+						id: "createoreexcavation:vein_finder"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1387AC2DBDDC1A8A"
+					item: {
+						count: 1
+						id: "createoreexcavation:drilling_machine"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3CC708F1B8E52A17"
+					item: {
+						count: 1
+						id: "createoreexcavation:drill"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 2.0d
+		}
 	]
 }

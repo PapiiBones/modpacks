@@ -595,5 +595,40 @@
 			x: 12.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["52F7FBE872B99CF5", "2F906CAAD04BB56C", "69ECF5A959FA8DE5", "62F952DFB2A459EE", "37A795F47E5F5127", "72C8ECC3B1036146"]
+			id: "312B17B7F3FCDCE4"
+			optional: true
+			rewards: [
+				{
+					id: "02672BB2A37B42E6"
+					item: {
+						count: 1
+						id: "minecraft:dragon_egg"
+					}
+					type: "item"
+				}
+				{
+					id: "3840ACCEC36B06FA"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+				{
+					id: "2090893A8969DCAB"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "388033A47FB52864"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
 	]
 }

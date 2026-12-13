@@ -234,8 +234,10 @@ def probe_top(srv, dim, x, z, r, step=8, candidates=24):
     return best
 
 
-def alive(srv, timeout=60):
-    """True if the server console still answers a command (its main thread is not hung)."""
+def alive(srv, timeout=150):
+    """True if the server console still answers a command (its main thread is not hung).
+    Generous: a first teleport into the End stalled the server thread 70 s on 2026-12-13 and a
+    60 s limit called that a hang."""
     mark = len(srv.lines)
     try:
         srv.send("list")

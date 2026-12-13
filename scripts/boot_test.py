@@ -14,7 +14,9 @@ With --boots N the server is started N times (fresh world each time) to catch
 intermittent crashes. If packs/<name>/locate.json exists (dimension -> list of
 structure ids, optional "_max_distance", "_seed" and "_namespaces"), every listed structure is located with /locate on the first
 boot before "stop"; an unknown id or a structure that can't be found fails the
-test (boss arenas that never generate are invisible to a plain boot). The last log lines, any crash report, and mod-loading errors are printed.
+test (boss arenas that never generate are invisible to a plain boot). Every boot
+also sends "give @a <id>" for each questbook item id and fails on "Unknown item",
+which catches ids the jar scan can't (a model or lang key with no registered item). The last log lines, any crash report, and mod-loading errors are printed.
 Needs Java 21 on PATH.
 """
 import argparse, fcntl, hashlib, json, pathlib, re, shutil, subprocess, sys, time, tomllib, urllib.parse, urllib.request, zipfile
@@ -47,7 +49,7 @@ def mod_url(entry):
 def missing_quest_ids(pack_dir, mods):
     """Modded item, entity and advancement ids used in quests/*.json that no server-side jar defines (tables/ included).
 
-    Items: an item model or an item./block. lang key. Entities: an entity. lang key.
+    Items: an item model, an item. lang key, or a block. key with a blockstate of the same id. Entities: an entity. lang key.
     Advancements: a data/<ns>/advancement(s)/<path>.json file. minecraft: ids are skipped.
     Returns a list of "kind id" strings.
     """
@@ -163,6 +165,28 @@ def main():
     return 0
 
 
+def quest_item_ids(pack_dir):
+    """Every item and icon id in quests/*.json and quests/tables/*.json, minecraft: included, sorted."""
+    used = set()
+    for f in (pack_dir / "quests").rglob("*.json"):
+        used |= set(re.findall(r'"(?:item|icon)": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', f.read_text()))
+    return sorted(used)
+
+
+UNKNOWN_ITEM_RE = re.compile(r"Unknown item '([a-z0-9_.-]+:[a-z0-9_/.-]+)'")
+
+
+def unknown_item(line):
+    """The id in a console "Unknown item 'ns:id'" reply to /give, else None."""
+    m = UNKNOWN_ITEM_RE.search(line)
+    return m[1] if m else None
+
+
+def quest_item_failures(unknown, quest_ids):
+    """The questbook ids among the console's Unknown item ids (datapacks and scripts log their own), sorted."""
+    return sorted(set(unknown) & set(quest_ids))
+
+
 def boot_once(work, a, pack):
     for crash in (work / "crash-reports").glob("*.txt") if (work / "crash-reports").exists() else []:
         crash.unlink()
@@ -174,8 +198,10 @@ def boot_once(work, a, pack):
     locate = load_locate(a) if getattr(a, "locate_now", False) else []
     found, pending, loc_start = {}, set(), None
     pat = re.compile(r"(ERROR|FATAL|Exception|Missing or unsupported mandatory dependencies|Mod loading error)")
-    quest_lines = []
+    quest_lines, unknown = [], set()
     for line in proc.stdout:
+        if bad := unknown_item(line):
+            unknown.add(bad)
         tail = (tail + [line.rstrip()])[-60:]
         if "Loaded" in line and "chapter groups" in line:
             quest_lines.append(line.rstrip())
@@ -195,6 +221,10 @@ def boot_once(work, a, pack):
         if re.search(r"Done \(\d", line):
             done = True
             secs = time.time() - start
+            # Live registry check: an id with a model or lang key in its jar can still be unregistered
+            # (cookingforblockheads:fridge is only white_fridge..black_fridge). /give answers "Unknown item".
+            for iid in quest_item_ids(ROOT / "packs" / a.pack):
+                proc.stdin.write(f"give @a {iid}\n")
             if locate:
                 loc_start = time.time()
                 for dim, sid in locate:
@@ -220,6 +250,11 @@ def boot_once(work, a, pack):
             print(f"  quests: {l}")
         if notable:
             print(f"  ({len(notable)} ERROR/Exception lines logged; see {work}/logs/latest.log)")
+        if bad := quest_item_failures(unknown, quest_item_ids(ROOT / "packs" / a.pack)):
+            print("QUEST ID FAIL (the live item registry says Unknown item; /give with each questbook id):\n  "
+                  + "\n  ".join(bad))
+            return 1
+        print(f"  items: all {len(quest_item_ids(ROOT / 'packs' / a.pack))} questbook item ids are registered")
         return kubejs_check(work) or quest_resave_check(work, a.pack) or locate_report(locate, found, locate_max(a))
     print(f"BOOT FAIL  {a.pack} {pack['version']} (exit {proc.returncode})")
     print("--- notable lines ---\n" + "\n".join(notable[:40]))
