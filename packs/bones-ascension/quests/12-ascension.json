@@ -96,6 +96,10 @@
     {"key": "apostle", "title": "The Apostle", "x": 12, "y": 2, "deps": ["dragon", "arcane-studies:dark-altar"], "optional": true,
      "desc": ["Goety's Final Terminal stands on the outer End islands. Summon and defeat the &7Apostle&r, a fire-and-thunder caster with a second phase."],
      "tasks": [{"advancement": "goety:goety/kill_a_apostle"}],
-     "rewards": [{"table": "major-bounty"}]}
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "end-conqueror", "title": "End Conqueror", "subtitle": "Every throne in the void is empty.", "shape": "gear", "size": 1.5, "x": 14, "y": 0, "deps": ["dragon", "dungeon-delving:obsidilith", "dungeon-delving:ender-guardian", "space-station", "doppelganger", "apostle"], "optional": true,
+     "desc": ["The capstone of the End boss ring: the Ender Dragon, the Obsidilith, the Ender Guardian, the Space Station's bosses, your Dark Doppelganger and the Apostle.", "Finish every one of them, then claim your title."],
+     "tasks": [{"checkmark": "I have beaten every boss in the End"}],
+     "rewards": [{"item": "minecraft:dragon_egg"}, {"table": "boss-bounty"}, {"levels": 30}]}
   ]
 }

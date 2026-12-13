@@ -6,7 +6,7 @@ Usage: python3 scripts/ids.py [pack-name] [--dir WORKDIR] [--kind item|entity|ad
 
 Reads the jar cache that scripts/boot_test.py fills (build/<pack>-server/mods),
 so run the boot test once first. Ids are found the same way the boot test's
-quest check finds them (item models, lang keys, advancement JSON), so an id
+quest check finds them (item models, item. lang keys, advancement JSON), so an id
 listed here passes that check. Use it while writing quests/*.json and KubeJS
 gates, e.g.:
 
@@ -40,7 +40,9 @@ def scan_zip(z, known, depth=0):
         elif re.fullmatch(r"assets/[^/]+/lang/en_us\.json", n):
             try:
                 for k in json.loads(z.read(n)):
-                    if m := re.fullmatch(r"(?:item|block)\.([^.]+)\.([^.]+)", k):
+                    # item. keys only: a block. key names the block, and its item can have
+                    # another id (hephaestus_forge -> hephaestus_forge_tier_1).
+                    if m := re.fullmatch(r"item\.([^.]+)\.([^.]+)", k):
                         known["item"].add(f"{m[1]}:{m[2]}")
                     elif m := re.fullmatch(r"entity\.([^.]+)\.([^.]+)", k):
                         known["entity"].add(f"{m[1]}:{m[2]}")

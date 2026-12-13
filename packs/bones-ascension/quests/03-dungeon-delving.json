@@ -243,6 +243,10 @@
     {"key": "whale-arena", "title": "Arena in the Sky", "x": 0, "y": 6, "deps": ["whale-watching"], "optional": true,
      "desc": ["The &6arena whale&r carries an evoker and an illusioner. Win the fight and the evoker's Totem of Undying is yours."],
      "tasks": [{"structure": "sky_whale_ship:whalearena"}],
-     "rewards": [{"table": "boss-bounty"}]}
+     "rewards": [{"table": "boss-bounty"}]},
+    {"key": "jewelcrafting", "title": "Jewelcrafting", "x": 10, "y": -6, "deps": ["spellbook"], "optional": true,
+     "desc": ["Iron's Jewelry adds rings and necklaces cut from gems found in dungeons. Each piece adds spell power, mana or a school bonus.", "Build a Jewelcrafting Station and mix metals and gems for the bonuses your spellbook needs."],
+     "tasks": [{"item": "irons_jewelry:jewelcrafting_station"}],
+     "rewards": [{"item": "minecraft:emerald", "count": 8}]}
   ]
 }

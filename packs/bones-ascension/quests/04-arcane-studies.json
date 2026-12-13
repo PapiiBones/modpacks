@@ -117,7 +117,7 @@
      "rewards": [{"xp": 200}]},
     {"key": "hephaestus", "title": "Light the Forge", "shape": "hexagon", "x": 4, "y": 9, "deps": ["arcane-crystal"],
      "desc": ["The &6Hephaestus Forge&r is a ritual altar. Ring it with Darkstone Pedestals, place ingredients on them, and the forge crafts with essences: aureal, souls, blood and experience.", "Better enhancers raise its tier and unlock stronger rituals."],
-     "tasks": [{"item": "forbidden_arcanus:hephaestus_forge"}, {"item": "forbidden_arcanus:darkstone_pedestal", "count": 4}],
+     "tasks": [{"item": "forbidden_arcanus:hephaestus_forge_tier_1"}, {"item": "forbidden_arcanus:darkstone_pedestal", "count": 4}],
      "rewards": [{"item": "forbidden_arcanus:arcane_crystal", "count": 8}, {"xp": 300}]},
     {"key": "deorum", "title": "Gold of the Gods", "x": 6, "y": 9, "deps": ["hephaestus"],
      "desc": ["Deorum is gold refined by ritual. It makes Deorum tools, the Clibano furnace and the higher Forge tiers."],
@@ -134,6 +134,10 @@
     {"key": "dark-altar", "title": "The Dark Arts", "x": 14, "y": 4, "deps": ["familiar"], "optional": true,
      "desc": ["&7Goety&r is necromancy: a Dark Altar powers rituals, focus wands cast with souls, and undead servants fight for you. Go far enough and you can become a lich.", "Crypts and dark manors in the overworld hold the first pages. Build the altar and the wand."],
      "tasks": [{"item": "goety:dark_altar"}, {"item": "goety:dark_wand"}],
-     "rewards": [{"xp": 300}]}
+     "rewards": [{"xp": 300}]},
+    {"key": "elemental-focus", "title": "An Elemental Focus", "x": 16, "y": -2, "deps": ["archmage"], "optional": true,
+     "desc": ["Ars Elemental adds a focus for each element. Wearing one boosts every spell of that school and makes you immune to its harm.", "The Mark of Mastery is the elemental archmage's badge: it shows you have mastered every focus."],
+     "tasks": [{"item": "ars_elemental:fire_focus"}],
+     "rewards": [{"table": "major-bounty"}]}
   ]
 }

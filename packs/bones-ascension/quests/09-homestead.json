@@ -42,7 +42,7 @@
      "rewards": [{"xp": 50}]},
     {"key": "kitchen", "title": "A Proper Kitchen", "x": 8, "y": 0, "deps": ["furniture", "getting-started:cooking-pot"],
      "desc": ["Cooking for Blockheads turns a room into one big recipe book. Place a Cooking Table next to counters, a fridge, a sink and an oven.", "The table shows every Farmer's Delight meal you can make from what the kitchen holds, and crafts it in one click."],
-     "tasks": [{"item": "cookingforblockheads:cooking_table"}, {"item": "cookingforblockheads:fridge"}, {"item": "cookingforblockheads:sink"}],
+     "tasks": [{"item": "cookingforblockheads:cooking_table"}, {"item": "cookingforblockheads:white_fridge"}, {"item": "cookingforblockheads:sink"}],
      "rewards": [{"item": "cookingforblockheads:counter", "count": 4}]},
     {"key": "coffee", "title": "First Brew", "x": 8, "y": -4, "deps": ["kitchen"], "optional": true,
      "icon": "rusticdelight:coffee",
@@ -84,7 +84,7 @@
      "rewards": [{"item": "minecraft:magma_cream", "count": 8}, {"xp": 150}]},
     {"key": "nether-kitchen", "title": "Cooking with Fire", "x": 14, "y": 4, "deps": ["lava-fishing"], "optional": true,
      "desc": ["&7My Nether's Delight&r brings Farmer's Delight to the Nether. Build a &6Nether Stove&r and cook hoglin loin over soul fire.", "Resurgent soil grows bullet peppers and Nether crops."],
-     "tasks": [{"item": "mynethersdelight:nether_stove"}, {"item": "mynethersdelight:hoglin_loin"}],
+     "tasks": [{"item": "mynethersdelight:nether_bricks_stove"}, {"item": "mynethersdelight:hoglin_loin"}],
      "rewards": [{"xp": 200}]}
   ]
 }

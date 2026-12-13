@@ -1619,5 +1619,34 @@
 			x: 0.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["145A7A7F1BACFB04"]
+			id: "507741A2505854BB"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "16A0EB59FB4B3352"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "38C3B70920BB80F2"
+					item: {
+						count: 1
+						id: "irons_jewelry:jewelcrafting_station"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -6.0d
+		}
 	]
 }

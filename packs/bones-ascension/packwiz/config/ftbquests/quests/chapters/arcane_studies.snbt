@@ -823,7 +823,7 @@
 					id: "6DE4D53859FE3294"
 					item: {
 						count: 1
-						id: "forbidden_arcanus:hephaestus_forge"
+						id: "forbidden_arcanus:hephaestus_forge_tier_1"
 					}
 					type: "item"
 				}
@@ -954,6 +954,31 @@
 			]
 			x: 14.0d
 			y: 4.0d
+		}
+		{
+			dependencies: ["35F291C8F7A8D6EA"]
+			id: "3DE6DFB2EEFFA8C4"
+			optional: true
+			rewards: [
+				{
+					id: "640D8E8D56423AA1"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "23E8A0D120AB04A2"
+					item: {
+						count: 1
+						id: "ars_elemental:fire_focus"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
 		}
 	]
 }

@@ -244,6 +244,30 @@ def drift(mod, meta, mc, loader):
     return None
 
 
+def stage_dir(out):
+    """A fresh copy of out/ beside it to write into, so readers of out/ never see a half-written pack."""
+    stage = out.with_name(f".{out.name}.staging")
+    if stage.exists():  # left behind by a crashed run
+        shutil.rmtree(stage)
+    if out.is_dir():
+        shutil.copytree(out, stage)
+    else:
+        stage.mkdir(parents=True)
+    return stage
+
+
+def swap_in(stage, out):
+    """Replace out/ with stage/: two renames, so out/ is missing only for an instant."""
+    old = out.with_name(f".{out.name}.old")
+    if old.exists():
+        shutil.rmtree(old)
+    if out.exists():
+        out.rename(old)
+    stage.rename(out)
+    if old.exists():
+        shutil.rmtree(old)
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     check_drift = "--drift" in sys.argv
@@ -251,7 +275,8 @@ def main():
     pack_dir = ROOT / "packs" / name
     pack = json.loads((pack_dir / "pack.json").read_text())
     mc, loader = pack["minecraft"], pack["loader"]
-    out = pack_dir / "packwiz"
+    live = pack_dir / "packwiz"
+    out = stage_dir(live)  # written here, swapped in at the end; a crash leaves live/ as it was
     mods_dir = out / "mods"
     mods_dir.mkdir(parents=True, exist_ok=True)
     # overrides: rebuild quests, then mirror overrides/ (everything but mods/ and the toml roots)
@@ -274,7 +299,7 @@ def main():
     for old in mods_dir.glob("*.pw.toml"):
         old.unlink()
 
-    committed = committed_filenames(mods_dir)
+    committed = committed_filenames(live / "mods")
     errors, lock, ids, wanted = list(quest_errors), {}, {}, {}
     for mod in pack["mods"]:
         slug, src = mod["slug"], mod.get("source", "modrinth")
@@ -335,7 +360,7 @@ def main():
                     print(f"DRIFT {w}")
 
     if "--diff" in sys.argv:
-        old = committed_filenames(mods_dir)
+        old = committed_filenames(live / "mods")
         for slug in sorted(set(old) | set(lock)):
             new = lock.get(slug, {}).get("filename")
             if slug not in lock:
@@ -345,6 +370,7 @@ def main():
             elif old[slug] != new:
                 print(f"BUMP {slug:45} {old[slug]} -> {new}")
 
+    swap_in(out, live)
     print(f"\n{len(lock)} mods locked, minecraft {mc}" + (f", neoforge {neo}" if neo else ""))
     for e in errors:
         print(f"FAIL {e}")

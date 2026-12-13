@@ -2,9 +2,9 @@
 
 Run: python3 -m unittest discover -s scripts -p 'test_*.py'
 """
-import datetime, unittest
+import datetime, pathlib, tempfile, unittest
 
-from export_packwiz import pick
+from export_packwiz import pick, stage_dir, swap_in
 
 NOW = datetime.datetime(2026, 12, 12, 16, 0, tzinfo=datetime.timezone.utc)
 
@@ -45,6 +45,37 @@ class Quarantine(unittest.TestCase):
         fs = [cf("1.0", "2026-12-12T10:00:00Z")]
         f, held = pick(fs, quarantine=True, now=NOW)
         self.assertEqual((f["display"], held), ("1.0", None))
+
+
+class Staging(unittest.TestCase):
+    """2026-12-12: an export running while the client tour read packwiz/ deleted a
+    .pw.toml mid-read. The exporter now writes into a staged copy and swaps it in."""
+
+    def setUp(self):
+        self.tmp = pathlib.Path(tempfile.mkdtemp())
+        self.out = self.tmp / "packwiz"
+        (self.out / "mods").mkdir(parents=True)
+        (self.out / "mods" / "a.pw.toml").write_text("old")
+
+    def test_stage_is_a_copy_and_leaves_the_live_dir_alone(self):
+        stage = stage_dir(self.out)
+        self.assertEqual((stage / "mods" / "a.pw.toml").read_text(), "old")
+        (stage / "mods" / "a.pw.toml").unlink()
+        self.assertTrue((self.out / "mods" / "a.pw.toml").exists())
+
+    def test_swap_in_replaces_the_live_dir_and_cleans_up(self):
+        stage = stage_dir(self.out)
+        (stage / "mods" / "a.pw.toml").unlink()
+        (stage / "mods" / "b.pw.toml").write_text("new")
+        swap_in(stage, self.out)
+        self.assertEqual(sorted(p.name for p in (self.out / "mods").iterdir()), ["b.pw.toml"])
+        self.assertEqual(sorted(p.name for p in self.tmp.iterdir()), ["packwiz"])
+
+    def test_stale_stage_from_a_crashed_run_is_discarded(self):
+        crashed = stage_dir(self.out)
+        (crashed / "mods" / "junk.pw.toml").write_text("half")
+        stage = stage_dir(self.out)
+        self.assertFalse((stage / "mods" / "junk.pw.toml").exists())
 
 
 if __name__ == "__main__":

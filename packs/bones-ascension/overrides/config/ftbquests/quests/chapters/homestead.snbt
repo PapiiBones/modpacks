@@ -319,7 +319,7 @@
 					id: "27EB373CB97E3013"
 					item: {
 						count: 1
-						id: "cookingforblockheads:fridge"
+						id: "cookingforblockheads:white_fridge"
 					}
 					type: "item"
 				}
@@ -675,7 +675,7 @@
 					id: "0F1A74E036D5F244"
 					item: {
 						count: 1
-						id: "mynethersdelight:nether_stove"
+						id: "mynethersdelight:nether_bricks_stove"
 					}
 					type: "item"
 				}

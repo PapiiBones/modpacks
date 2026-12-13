@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.48.0",
+  "version": "0.49.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -2101,9 +2101,7 @@
       "source": "curseforge",
       "cf_id": 1103224,
       "chapter": "mekanism",
-      "why": "Mekanism Elements: a chemistry tier on Mekanism's own machines (seawater pump, air compressor, radiation irradiator, neutron source pellets, refined californium). Its mixins target Mekanism 10.7.19.85, so bump both together",
-      "pin": 9246836,
-      "pin_reason": "3.0.30 (2026-12-10) was under 48 h old on 2026-12-12 and the exporter's hold does not cover CurseForge files. 3.0.19 targets Mekanism 10.7.19.85, the pack's build. Unpin after 2026-12-13."
+      "why": "Mekanism Elements: a chemistry tier on Mekanism's own machines (seawater pump, air compressor, radiation irradiator, neutron source pellets, refined californium). Its mixins target Mekanism 10.7.19.85, so bump both together"
     },
     {
       "slug": "morethermalevaporation",

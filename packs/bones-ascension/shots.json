@@ -2,6 +2,34 @@
  "_comment": "Screenshot tour for scripts/client_shots.py. Each stop runs its server console commands (@p = the tour player, in spectator), waits, then grabs the screen. 'locate' finds the nearest structure first and fills {x} {z}. Stops with a locate (unless settle: false, or any stop with settle: true) are regrabbed until two grabs 15 s apart agree, so half-drawn structures are not saved. Put new-this-version stops near the top so a short run still shows them. Located stops get their target chunk force-loaded before the teleport.",
  "shots": [
   {
+   "name": "quest-deck",
+   "title": "Polish in 0.49.0: blocks that finally have quests",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 5307 306 -10",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 5300 300 -5 5314 300 5 minecraft:polished_deepslate",
+    "execute in minecraft:overworld run setblock 5301 301 -2 functionalstorage:oak_1",
+    "execute in minecraft:overworld run setblock 5303 301 -2 functionalstorage:storage_controller",
+    "execute in minecraft:overworld run setblock 5305 301 -2 cookingforblockheads:white_fridge",
+    "execute in minecraft:overworld run setblock 5307 301 -2 mynethersdelight:nether_stove",
+    "execute in minecraft:overworld run setblock 5309 301 -2 forbidden_arcanus:hephaestus_forge_tier_1",
+    "execute in minecraft:overworld run setblock 5311 301 -2 irons_jewelry:jewelcrafting_station",
+    "execute in minecraft:overworld run setblock 5313 301 -2 aquaculture:tackle_box",
+    "execute in minecraft:overworld run setblock 5301 301 2 industrialforegoing:machine_frame_pity",
+    "execute in minecraft:overworld run setblock 5303 301 2 industrialforegoing:fluid_extractor",
+    "execute in minecraft:overworld run setblock 5305 301 2 pneumaticcraft:air_compressor",
+    "execute in minecraft:overworld run setblock 5307 301 2 productivebees:centrifuge",
+    "execute in minecraft:overworld run setblock 5309 301 2 productivebees:advanced_oak_beehive",
+    "execute in minecraft:overworld run setblock 5311 301 2 evolvedmekanism:alloyer",
+    "execute in minecraft:overworld run setblock 5313 301 2 create_hypertube:hypertube_entrance",
+    "execute in minecraft:overworld run tp @p 5307.5 304 -6.5 facing 5307.5 301 0"
+   ],
+   "wait": 45,
+   "caption": "Blocks from today's new and fixed quests. Back row: Functional Storage drawer and controller, the Cooking for Blockheads fridge, the Nether Stove, the Hephaestus Forge and the Iron's Jewelry jewelcrafting station, then an Aquaculture tackle box. Front row: an Industrial Foregoing pity frame and fluid extractor, a PneumaticCraft air compressor, a Productive Bees centrifuge and advanced hive, an Evolved Mekanism alloyer and a hypertube entrance. The fridge, stove and forge quests were uncompletable until today."
+  },
+  {
    "name": "spawn",
    "title": "World spawn",
    "commands": [
