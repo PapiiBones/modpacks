@@ -86,6 +86,14 @@
     {"key": "carry", "title": "Heavy Lifting", "x": 8, "y": 4, "deps": ["storage"], "optional": true,
      "desc": ["Moving house? With both hands empty, sneak and right-click a chest to pick it up with everything inside, then right-click to put it down.", "It works on small animals too. Spawners, boss altars, loot chests, graves and networked machines (Mekanism, AE2, LaserIO, Ad Astra, Occultism) can't be picked up, so nothing breaks."],
      "tasks": [{"checkmark": "Carried a full chest to a new spot"}],
-     "rewards": [{"xp": 25}]}
+     "rewards": [{"xp": 25}]},
+    {"key": "drawers", "title": "Drawers", "x": 6, "y": 4, "deps": ["storage"],
+     "desc": ["Functional Storage drawers hold thousands of one item each and show the count on the front.", "A Storage Controller links every drawer within range into one inventory, so a hopper or a pipe can fill the whole wall."],
+     "tasks": [{"item": "functionalstorage:oak_1", "count": 4}, {"item": "functionalstorage:storage_controller"}],
+     "rewards": [{"item": "functionalstorage:oak_1", "count": 4}]},
+    {"key": "fishing", "title": "Gone Fishing", "x": 0, "y": -2, "deps": ["welcome"], "optional": true,
+     "desc": ["Aquaculture adds over forty fish, tiered rods, hooks, bait and lines, and Neptune's treasure in the ocean.", "An iron rod and a tackle box are enough to start. Fish fillets feed you well early on."],
+     "tasks": [{"item": "aquaculture:iron_fishing_rod"}, {"item": "aquaculture:tackle_box"}],
+     "rewards": [{"xp": 100}]}
   ]
 }

@@ -9,7 +9,7 @@
      "tasks": [{"checkmark": "I'm ready to ascend"}],
      "rewards": [{"levels": 10}]},
     {"key": "wither", "title": "Summon the Wither", "x": 2, "y": -3, "deps": ["ascend"],
-     "desc": ["Three wither skeleton skulls on soul sand. Fight it somewhere you don't mind losing.", "Keep the Nether Star: the final recipe needs one."],
+     "desc": ["Three wither skeleton skulls on soul sand. Fight it somewhere you don't mind losing.", "&6Wither's Wrath&r makes it a real fight: it gains phases, dashes, skull barrages and minions as its health drops.", "Keep the Nether Star: the final recipe needs one."],
      "tasks": [{"kill": "minecraft:wither"}],
      "rewards": [{"table": "boss-bounty"}]},
     {"key": "end", "title": "Return to the End", "x": 2, "y": 0, "deps": ["ascend"],
@@ -96,6 +96,14 @@
     {"key": "apostle", "title": "The Apostle", "x": 12, "y": 2, "deps": ["dragon", "arcane-studies:dark-altar"], "optional": true,
      "desc": ["Goety's Final Terminal stands on the outer End islands. Summon and defeat the &7Apostle&r, a fire-and-thunder caster with a second phase."],
      "tasks": [{"advancement": "goety:goety/kill_a_apostle"}],
-     "rewards": [{"table": "major-bounty"}]}
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "end-conqueror", "title": "End Conqueror", "subtitle": "Every throne in the void is empty.", "shape": "gear", "size": 1.5, "x": 14, "y": 0, "deps": ["dragon", "dungeon-delving:obsidilith", "dungeon-delving:ender-guardian", "space-station", "doppelganger", "apostle"], "optional": true,
+     "desc": ["The capstone of the End boss ring: the Ender Dragon, the Obsidilith, the Ender Guardian, the Space Station's bosses, your Dark Doppelganger and the Apostle.", "Finish every one of them, then claim your reward."],
+     "tasks": [{"checkmark": "I have beaten every boss in the End"}],
+     "rewards": [{"item": "minecraft:dragon_egg"}, {"table": "boss-bounty"}, {"levels": 30}]},
+    {"key": "end-village", "title": "Villages in the Void", "x": 8, "y": 3, "deps": ["outer-end"], "optional": true,
+     "desc": ["Endermen are not the only ones out here. &5Ender villages&r grow ender wheat and chorus fruit, and their villagers trade things you can't buy in the overworld.", "A safe place to restock between the End's boss arenas."],
+     "tasks": [{"structure": "endervillages:village_end"}],
+     "rewards": [{"xp": 200}]}
   ]
 }

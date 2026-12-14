@@ -114,6 +114,22 @@
     {"key": "neutron-source", "title": "Neutron Source", "x": 6, "y": 6, "deps": ["waste", "seawater"], "optional": true,
      "desc": ["Irradiate the right elements to make a neutron source pellet, the first step toward refined californium."],
      "tasks": [{"item": "mekanismelements:pellet_neutron_source"}],
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "osmium-tools", "title": "Better Tools", "x": 0, "y": -4, "deps": ["tools"], "optional": true,
+     "desc": ["Mekanism Tools adds armor and tools in osmium, bronze, steel, lapis, glowstone and refined obsidian.", "Refined obsidian gear is the strongest non-Mekasuit set."],
+     "tasks": [{"item": "mekanismtools:osmium_pickaxe"}],
+     "rewards": [{"item": "mekanism:ingot_osmium", "count": 16}]},
+    {"key": "additions", "title": "Glow Panels and Balloons", "x": 6, "y": -2, "deps": ["casing"], "optional": true,
+     "desc": ["Mekanism Additions brings glow panels for lighting, balloons that lift mobs, walkie-talkies and plastic blocks."],
+     "tasks": [{"item": "mekanismadditions:white_glow_panel", "count": 4}, {"item": "mekanismadditions:white_balloon"}],
+     "rewards": [{"xp": 100}]},
+    {"key": "overclocked", "title": "Beyond Ultimate", "x": 10, "y": 2, "deps": ["factory"], "optional": true,
+     "desc": ["Evolved Mekanism adds tiers past Ultimate: overclocked, quantum, dense and multiversal. Each starts with a new circuit and alloy from its Alloyer."],
+     "tasks": [{"item": "evolvedmekanism:overclocked_control_circuit"}, {"item": "evolvedmekanism:alloyer"}],
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "meka-weapons", "title": "Meka-Weapons", "x": 12, "y": 6, "deps": ["mekasuit"], "optional": true,
+     "desc": ["Mekanism Weapons adds the Meka-Tana and Meka-Bow. They take modules like the Mekasuit and drain energy instead of durability."],
+     "tasks": [{"item": "mekaweapons:meka_tana"}],
      "rewards": [{"table": "major-bounty"}]}
   ]
 }

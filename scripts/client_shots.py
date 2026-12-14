@@ -26,7 +26,7 @@ already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
 The tour is driven from the server console, so it needs no input tools; the
 player is in spectator mode so it can't die or fall mid-tour.
 """
-import argparse, datetime, fcntl, hashlib, json, os, pathlib, queue, re, shutil, subprocess, sys, threading, time, tomllib
+import signal, argparse, datetime, fcntl, hashlib, json, os, pathlib, queue, re, shutil, subprocess, sys, threading, time, tomllib
 
 from boot_test import fetch, mod_url
 
@@ -54,7 +54,8 @@ class Proc:
 
     def __init__(self, cmd, cwd, env=None, log=None):
         self.p = subprocess.Popen(cmd, cwd=cwd, env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
-                                  stderr=subprocess.STDOUT, text=True, bufsize=1, errors="replace")
+                                  stderr=subprocess.STDOUT, text=True, bufsize=1, errors="replace",
+                                  start_new_session=True)  # own process group, so stop() reaches its children
         self.lines, self.q, self.log = [], queue.Queue(), open(log, "w") if log else None
         threading.Thread(target=self._pump, daemon=True).start()
 
@@ -90,8 +91,18 @@ class Proc:
                 self.p.wait(grace)
             except Exception:
                 pass
-        if self.p.poll() is None:
-            self.p.kill()
+        # portablemc starts Minecraft as a child; killing only the wrapper left the JVM running (2026-12-14)
+        try:
+            os.killpg(self.p.pid, signal.SIGKILL)
+        except (ProcessLookupError, PermissionError):
+            pass
+        self.p.wait()
+
+
+def installs_by_default(entry):
+    """True if packwiz-installer puts this .pw.toml entry on a client without the player ticking a box."""
+    opt = entry.get("option", {})
+    return entry["side"] != "server" and (not opt.get("optional") or bool(opt.get("default")))
 
 
 def client_mods(pack_dir, mods):
@@ -99,7 +110,7 @@ def client_mods(pack_dir, mods):
     mods.mkdir(parents=True, exist_ok=True)
     for f in sorted((pack_dir / "packwiz" / "mods").glob("*.pw.toml")):
         e = tomllib.loads(f.read_text())
-        if e["side"] == "server":
+        if not installs_by_default(e):
             continue
         want.add(e["filename"])
         dest = mods / e["filename"]
@@ -234,8 +245,10 @@ def probe_top(srv, dim, x, z, r, step=8, candidates=24):
     return best
 
 
-def alive(srv, timeout=60):
-    """True if the server console still answers a command (its main thread is not hung)."""
+def alive(srv, timeout=150):
+    """True if the server console still answers a command (its main thread is not hung).
+    Generous: a first teleport into the End stalled the server thread 70 s on 2026-12-13 and a
+    60 s limit called that a hang."""
     mark = len(srv.lines)
     try:
         srv.send("list")
@@ -345,7 +358,13 @@ def main():
            "--join-server", "127.0.0.1", f"--jvm-arg=-Xms1G,-Xmx{ram}G,-XX:ReservedCodeCacheSize=160m"]
     print("starting client...")
     t1 = time.time()
-    cli = Proc(cmd, ROOT / "build", env=env, log=ROOT / "build" / "client_shots-client.log")
+    try:
+        cli = Proc(cmd, ROOT / "build", env=env, log=ROOT / "build" / "client_shots-client.log")
+    except BaseException:
+        # 2026-12-14: portablemc missing -> FileNotFoundError left the server running, holding the port
+        srv.stop("stop", 90)
+        xvfb.kill()
+        raise
     index = [f"# {pack['name']} {pack['version']}: screenshot tour\n",
              f"Taken {datetime.date.today().isoformat()} by `scripts/client_shots.py` (software rendering, 1280x720, render distance 5).\n"]
     n, prev = 0, None

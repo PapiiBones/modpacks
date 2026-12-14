@@ -59,5 +59,30 @@ class PickTop(unittest.TestCase):
         self.assertIsNone(pick_top([], world()))
 
 
+class ClientMods(unittest.TestCase):
+    def test_optional_mod_off_by_default_is_not_installed(self):
+        # 0.50.0: Distant Horizons ships off; the tour must look like a default install
+        from client_shots import installs_by_default
+        self.assertFalse(installs_by_default({"side": "client", "option": {"optional": True, "default": False}}))
+        self.assertTrue(installs_by_default({"side": "client", "option": {"optional": True, "default": True}}))
+        self.assertTrue(installs_by_default({"side": "both"}))
+        self.assertFalse(installs_by_default({"side": "server"}))
+
+
+class ProcStop(unittest.TestCase):
+    def test_stop_kills_the_whole_process_group(self):
+        # 2026-12-14: cli.stop() killed the portablemc wrapper and left its Minecraft JVM running
+        import os, pathlib, time
+        from client_shots import Proc
+        pr = Proc(["bash", "-c", "sleep 300 & echo child $!; wait"], pathlib.Path("."))
+        self.assertIsNotNone(pr.wait_for(r"child (\d+)", 10))
+        child = int(next(l for l in pr.lines if l.startswith("child")).split()[1])
+        pr.stop()
+        time.sleep(0.5)
+        stat = pathlib.Path(f"/proc/{child}/stat")
+        state = stat.read_text().split()[2] if stat.exists() else "gone"
+        self.assertIn(state, ("gone", "Z"))  # a zombie is dead, just not reaped yet
+
+
 if __name__ == "__main__":
     unittest.main()

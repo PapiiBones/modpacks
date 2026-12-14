@@ -1,12 +1,12 @@
 name = "betterp2p"
-filename = "betterp2p-1.5.3.jar"
+filename = "betterp2p-1.6.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/9DDxOvTJ/versions/fgRnFDZA/betterp2p-1.5.3.jar"
+url = "https://cdn.modrinth.com/data/9DDxOvTJ/versions/MckBFM4V/betterp2p-1.6.0.jar"
 hash-format = "sha512"
-hash = "a42f07deb3fa6477168d58eec896271773df6f1ee83be4c1d5acffc57250a68e05ca83a61725ef2af51288a1166be0971dd96b63a0de38fc9eb7cd210cb49d78"
+hash = "d0e424e3edc62b248c468d72a054da44d3ea4be14b4cce6cd38c59add0ba05c5afacc087198e7a7129d908d72c80abb285a5abfb9e83c52f9d9d6935532c7750"
 
 [update.modrinth]
 mod-id = "9DDxOvTJ"
-version = "fgRnFDZA"
+version = "MckBFM4V"
