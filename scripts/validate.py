@@ -7,6 +7,13 @@ LOADERS = {"fabric", "forge", "neoforge", "quilt"}
 SIDES = {"client", "server", "both"}
 SOURCES = {"modrinth", "curseforge"}
 
+def option_errors(m):
+    """pw_toml writes an [option] block only for "optional": true, so default/description alone would be dropped."""
+    if ("default" in m or "description" in m) and not m.get("optional"):
+        return [f'{m.get("slug")}: default/description need "optional": true']
+    return []
+
+
 def check(path):
     errs = []
     pack = json.loads(path.read_text())
@@ -32,6 +39,7 @@ def check(path):
             errs.append(f"{slug}: category {m.get('category')!r} not in pack categories")
         if not m.get("why"):
             errs.append(f"{slug}: missing why")
+        errs += option_errors(m)
     return pack, errs
 
 def check_layout(pack_dir):

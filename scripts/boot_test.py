@@ -58,7 +58,7 @@ def missing_quest_ids(pack_dir, mods):
     for f in (pack_dir / "quests").rglob("*.json"):
         t = f.read_text()
         used["item"] |= set(re.findall(r'"(?:item|icon)": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', t))
-        used["entity"] |= set(re.findall(r'"kill": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', t))
+        used["entity"] |= set(re.findall(r'"kill"\s*:\s*"([a-z0-9_.-]+:[a-z0-9_/.-]+)"', t))
         used["advancement"] |= set(re.findall(r'"advancement": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', t))
     used = {k: {i for i in v if not i.startswith("minecraft:")} for k, v in used.items()}
     if not any(used.values()):
@@ -178,7 +178,7 @@ def quest_entity_ids(pack_dir):
     """Every entity id in a "kill" task in quests/*.json, sorted."""
     used = set()
     for f in (pack_dir / "quests").rglob("*.json"):
-        used |= set(re.findall(r'"kill": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', f.read_text()))
+        used |= set(re.findall(r'"kill"\s*:\s*"([a-z0-9_.-]+:[a-z0-9_/.-]+)"', f.read_text()))
     return sorted(used)
 
 
@@ -273,16 +273,17 @@ def boot_once(work, a, pack):
             print(f"  quests: {l}")
         if notable:
             print(f"  ({len(notable)} ERROR/Exception lines logged; see {work}/logs/latest.log)")
-        if bad := quest_item_failures(unknown, quest_item_ids(ROOT / "packs" / a.pack)):
+        items, ents = quest_item_ids(ROOT / "packs" / a.pack), quest_entity_ids(ROOT / "packs" / a.pack)
+        bad_items, bad_ents = quest_item_failures(unknown, items), quest_item_failures(unknown_ents, ents)
+        if bad_items:
             print("QUEST ID FAIL (the live item registry says Unknown item; /give with each questbook id):\n  "
-                  + "\n  ".join(bad))
-            return 1
-        print(f"  items: all {len(quest_item_ids(ROOT / 'packs' / a.pack))} questbook item ids are registered")
-        ents = quest_entity_ids(ROOT / "packs" / a.pack)
-        if bad := quest_item_failures(unknown_ents, ents):
+                  + "\n  ".join(bad_items))
+        if bad_ents:
             print("QUEST ID FAIL (the live entity registry says unknown entity type; kill tasks):\n  "
-                  + "\n  ".join(bad))
+                  + "\n  ".join(bad_ents))
+        if bad_items or bad_ents:
             return 1
+        print(f"  items: all {len(items)} questbook item ids are registered")
         print(f"  entities: all {len(ents)} questbook kill-task entity ids are registered")
         return kubejs_check(work) or quest_resave_check(work, a.pack) or locate_report(locate, found, locate_max(a))
     print(f"BOOT FAIL  {a.pack} {pack['version']} (exit {proc.returncode})")

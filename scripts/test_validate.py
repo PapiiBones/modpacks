@@ -42,5 +42,14 @@ class SizeCap(unittest.TestCase):
         self.assertEqual(check_size(pack(("a", {})), {"a": {}}), [])
 
 
+class OptionFields(unittest.TestCase):
+    def test_default_or_description_without_optional_fails(self):
+        # pw_toml only writes [option] for optional mods; these would be silently dropped
+        from validate import option_errors
+        self.assertEqual(option_errors({"slug": "x", "default": False}), ["x: default/description need \"optional\": true"])
+        self.assertEqual(option_errors({"slug": "x", "optional": True, "default": False, "description": "d"}), [])
+        self.assertEqual(option_errors({"slug": "x"}), [])
+
+
 if __name__ == "__main__":
     unittest.main()

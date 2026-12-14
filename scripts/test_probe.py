@@ -59,5 +59,15 @@ class PickTop(unittest.TestCase):
         self.assertIsNone(pick_top([], world()))
 
 
+class ClientMods(unittest.TestCase):
+    def test_optional_mod_off_by_default_is_not_installed(self):
+        # 0.50.0: Distant Horizons ships off; the tour must look like a default install
+        from client_shots import installs_by_default
+        self.assertFalse(installs_by_default({"side": "client", "option": {"optional": True, "default": False}}))
+        self.assertTrue(installs_by_default({"side": "client", "option": {"optional": True, "default": True}}))
+        self.assertTrue(installs_by_default({"side": "both"}))
+        self.assertFalse(installs_by_default({"side": "server"}))
+
+
 if __name__ == "__main__":
     unittest.main()

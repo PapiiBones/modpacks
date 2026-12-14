@@ -94,12 +94,18 @@ class Proc:
             self.p.kill()
 
 
+def installs_by_default(entry):
+    """True if packwiz-installer puts this .pw.toml entry on a client without the player ticking a box."""
+    opt = entry.get("option", {})
+    return entry["side"] != "server" and (not opt.get("optional") or bool(opt.get("default")))
+
+
 def client_mods(pack_dir, mods):
     want, errors = set(), []
     mods.mkdir(parents=True, exist_ok=True)
     for f in sorted((pack_dir / "packwiz" / "mods").glob("*.pw.toml")):
         e = tomllib.loads(f.read_text())
-        if e["side"] == "server":
+        if not installs_by_default(e):
             continue
         want.add(e["filename"])
         dest = mods / e["filename"]

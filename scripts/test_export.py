@@ -87,10 +87,6 @@ class Staging(unittest.TestCase):
         self.assertTrue((self.out / "mods" / "a.pw.toml").exists())
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class PwToml(unittest.TestCase):
     META = {"title": "Distant Horizons", "filename": "dh.jar", "url": "https://x/dh.jar",
             "hash-format": "sha512", "hash": "ab", "update": "[update.modrinth]\nmod-id = \"x\"\nversion = \"y\"\n"}
@@ -111,3 +107,7 @@ class PwToml(unittest.TestCase):
         from export_packwiz import pw_toml
         body = pw_toml({"slug": "dh", "side": "client", "optional": True, "default": True}, self.META)
         self.assertIn("[option]\noptional = true\ndefault = true\n", body)
+
+
+if __name__ == "__main__":
+    unittest.main()

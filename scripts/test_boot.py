@@ -38,8 +38,8 @@ class EntityCheck(unittest.TestCase):
         d = pathlib.Path(tmp.name)
         (d / "quests").mkdir()
         (d / "quests" / "01-a.json").write_text(
-            '{"quests": [{"tasks": [{"kill": "m:boss"}, {"kill": "minecraft:skeleton", "count": 10}, {"item": "m:x"}]}]}')
-        self.assertEqual(quest_entity_ids(d), ["m:boss", "minecraft:skeleton"])
+            '{"quests": [{"tasks": [{"kill": "m:boss"}, {"kill": "minecraft:skeleton", "count": 10}, {"item": "m:x"}, {"kill":"m:tight"}, {"kill": "#m:tag"}]}]}')
+        self.assertEqual(quest_entity_ids(d), ["m:boss", "m:tight", "minecraft:skeleton"])
 
     def test_unknown_entity_line_is_parsed(self):
         # the reply to "execute if entity @e[type=<id>,limit=1]" for an id no mod registers
