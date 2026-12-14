@@ -353,7 +353,13 @@ def main():
            "--join-server", "127.0.0.1", f"--jvm-arg=-Xms1G,-Xmx{ram}G,-XX:ReservedCodeCacheSize=160m"]
     print("starting client...")
     t1 = time.time()
-    cli = Proc(cmd, ROOT / "build", env=env, log=ROOT / "build" / "client_shots-client.log")
+    try:
+        cli = Proc(cmd, ROOT / "build", env=env, log=ROOT / "build" / "client_shots-client.log")
+    except BaseException:
+        # 2026-12-14: portablemc missing -> FileNotFoundError left the server running, holding the port
+        srv.stop("stop", 90)
+        xvfb.kill()
+        raise
     index = [f"# {pack['name']} {pack['version']}: screenshot tour\n",
              f"Taken {datetime.date.today().isoformat()} by `scripts/client_shots.py` (software rendering, 1280x720, render distance 5).\n"]
     n, prev = 0, None
