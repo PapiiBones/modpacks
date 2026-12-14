@@ -244,6 +244,22 @@ def drift(mod, meta, mc, loader):
     return None
 
 
+def pw_toml(mod, meta):
+    """The .pw.toml text for one locked mod. A mod with "optional": true gets an [option]
+    block (off unless "default": true), which packwiz-installer shows as a checkbox."""
+    body = f'name = {toml_str(meta.get("title") or mod["slug"])}\nfilename = {toml_str(meta["filename"])}\nside = {toml_str(mod["side"])}\n\n[download]\n'
+    if meta["url"]:
+        body += f'url = {toml_str(meta["url"])}\n'
+    else:
+        body += 'mode = "metadata:curseforge"\n'
+    body += f'hash-format = "{meta["hash-format"]}"\nhash = "{meta["hash"]}"\n'
+    if mod.get("optional"):
+        body += f'\n[option]\noptional = true\ndefault = {"true" if mod.get("default") else "false"}\n'
+        if mod.get("description"):
+            body += f'description = {toml_str(mod["description"])}\n'
+    return body + f'\n{meta["update"]}'
+
+
 def stage_dir(out):
     """A fresh copy of out/ beside it to write into, so a crash mid-export leaves out/ as it was.
     (A reader that holds file paths across the swap can still mix old and new files: don't export
@@ -320,13 +336,7 @@ def main():
             ids[pid] = slug
             wanted[slug] = deps
         lock[slug] = meta
-        body = f'name = {toml_str(meta.get("title") or slug)}\nfilename = {toml_str(meta["filename"])}\nside = {toml_str(mod["side"])}\n\n[download]\n'
-        if meta["url"]:
-            body += f'url = {toml_str(meta["url"])}\n'
-        else:
-            body += 'mode = "metadata:curseforge"\n'
-        body += f'hash-format = "{meta["hash-format"]}"\nhash = "{meta["hash"]}"\n\n{meta["update"]}'
-        (mods_dir / f"{slug}.pw.toml").write_text(body)
+        (mods_dir / f"{slug}.pw.toml").write_text(pw_toml(mod, meta))
         if meta.get("held"):
             print(f"HELD {slug:45} {meta['version']}  (newer {meta['held']} is under {QUARANTINE_HOURS}h old)")
         else:

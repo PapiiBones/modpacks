@@ -44,6 +44,76 @@
    "settle": true
   },
   {
+   "name": "chaos-deck",
+   "title": "New in 0.50.0: Born in Chaos and the new machines",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 5507 306 -10",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 5500 300 -5 5514 300 5 minecraft:polished_blackstone",
+    "execute in minecraft:overworld run setblock 5501 301 -2 mysticalautomation:farmer",
+    "execute in minecraft:overworld run setblock 5503 301 -2 mysticalautomation:infuser",
+    "execute in minecraft:overworld run setblock 5505 301 -2 mysticalautomation:crafter",
+    "execute in minecraft:overworld run setblock 5507 301 -2 appliedpneumatics:me_pressure_interface_block",
+    "execute in minecraft:overworld run setblock 5509 301 -2 appliedpneumatics:me_temperature_interface",
+    "execute in minecraft:overworld run setblock 5511 301 -2 endervillages:end_composter",
+    "execute in minecraft:overworld run setblock 5513 301 -2 born_in_chaos_v1:dark_metal_deposit",
+    "execute in minecraft:overworld run setblock 5501 301 2 born_in_chaos_v1:infernal_evil_pumpkin",
+    "execute in minecraft:overworld run setblock 5513 301 2 born_in_chaos_v1:dark_metal_block",
+    "execute in minecraft:overworld run summon born_in_chaos_v1:lord_pumpkinhead 5504.5 301 2.5 {NoAI:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon born_in_chaos_v1:skeleton_thrasher 5507.5 301 2.5 {NoAI:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon born_in_chaos_v1:dread_hound 5510.5 301 2.5 {NoAI:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run tp @p 5507.5 305 -6.5 facing 5507.5 301 0.5"
+   ],
+   "wait": 45,
+   "caption": "Back row: Mystical Automation's farmer, infuser and crafter, Applied Pneumatics' ME pressure and temperature interfaces, an Ender Villages composter and a dark metal deposit. Front row: Born in Chaos's Lord Pumpkinhead on his felsteed, a skeleton thrasher and a dread hound (frozen for the photo), between an infernal pumpkin and a dark metal block."
+  },
+  {
+   "name": "jungle-fortress",
+   "title": "New in 0.50.0: a fortress in the jungle",
+   "locate": "repurposed_structures:fortress_jungle",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 150 {z}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~20 ~-30 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "Repurposed Structures' Jungle Fortress: a Nether fortress rebuilt in mossy stone for the jungle. The Dungeon Delving quest 'Every Biome a Fortress' sends players here.",
+   "settle": true
+  },
+  {
+   "name": "ender-village",
+   "title": "New in 0.50.0: a village in the End",
+   "locate": "minecraft:the_end@endervillages:village_end",
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_end run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:the_end positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~18 ~-28 facing ~ ~ ~"
+   ],
+   "wait": 45,
+   "caption": "Ender Villages: purpur houses, ender wheat fields and ender villagers on the End highlands. The Ascension quest 'Villages in the Void' points here.",
+   "settle": true
+  },
+  {
+   "name": "dark-tower",
+   "title": "New in 0.50.0: a Born in Chaos dark tower",
+   "locate": "born_in_chaos_v1:dark_tower_forest",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 150 {z}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-22 ~14 ~-22 facing ~ ~6 ~"
+   ],
+   "wait": 45,
+   "caption": "A Born in Chaos dark tower in a forest, one of the mod's haunted structures.",
+   "settle": true
+  },
+  {
    "name": "quest-deck",
    "title": "Polish in 0.49.0: blocks that finally have quests",
    "commands": [

@@ -980,5 +980,30 @@
 			x: 16.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["542ED1B2A56A8C8E"]
+			id: "563AA6FFEABCC1B6"
+			optional: true
+			rewards: [
+				{
+					id: "0CB14090D7676D89"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "048D396381E95D49"
+					item: {
+						count: 1
+						id: "malstone:soul_device"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 7.0d
+		}
 	]
 }

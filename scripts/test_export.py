@@ -89,3 +89,25 @@ class Staging(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PwToml(unittest.TestCase):
+    META = {"title": "Distant Horizons", "filename": "dh.jar", "url": "https://x/dh.jar",
+            "hash-format": "sha512", "hash": "ab", "update": "[update.modrinth]\nmod-id = \"x\"\nversion = \"y\"\n"}
+
+    def test_plain_mod_has_no_option_block(self):
+        from export_packwiz import pw_toml
+        body = pw_toml({"slug": "dh", "side": "client"}, self.META)
+        self.assertNotIn("[option]", body)
+
+    def test_optional_mod_is_off_by_default(self):
+        # 2026-12-12 decision: Distant Horizons ships optional and off by default.
+        from export_packwiz import pw_toml
+        body = pw_toml({"slug": "dh", "side": "client", "optional": True,
+                        "description": "Far terrain LODs"}, self.META)
+        self.assertIn('[option]\noptional = true\ndefault = false\ndescription = "Far terrain LODs"\n', body)
+
+    def test_optional_mod_can_default_on(self):
+        from export_packwiz import pw_toml
+        body = pw_toml({"slug": "dh", "side": "client", "optional": True, "default": True}, self.META)
+        self.assertIn("[option]\noptional = true\ndefault = true\n", body)

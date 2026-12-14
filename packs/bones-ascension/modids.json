@@ -255,10 +255,10 @@
   "size": 442774
  },
  "applied-energistics-2-wireless-terminals": {
-  "filename": "ae2wtlib-19.5.1.jar",
+  "filename": "ae2wtlib-19.6.0.jar",
   "provides": {
-   "ae2wtlib": "19.5.1",
-   "ae2wtlib_api": "19.5.1"
+   "ae2wtlib": "19.6.0",
+   "ae2wtlib_api": "19.6.0"
   },
   "requires": {
    "ae2": "BOTH"
@@ -271,7 +271,7 @@
   "ranges": {
    "ae2": "[19.2.17,20.0.0)"
   },
-  "size": 252091
+  "size": 254260
  },
  "applied-mekanistics": {
   "filename": "Applied-Mekanistics-1.6.3.jar",
@@ -288,6 +288,22 @@
    "mekanism": "[10.7.14,11-)"
   },
   "size": 149709
+ },
+ "applied-pneumatics": {
+  "filename": "appliedpneumatics-1.21.1-neoforge-1.0.8.jar",
+  "provides": {
+   "appliedpneumatics": "1.0.8"
+  },
+  "requires": {
+   "ae2": "BOTH",
+   "pneumaticcraft": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "ae2": "[19.2.8,)",
+   "pneumaticcraft": "[8.2.0,)"
+  },
+  "size": 446472
  },
  "aquaculture": {
   "filename": "Aquaculture-1.21.1-2.7.22.jar",
@@ -579,6 +595,16 @@
    "kotlinforforge": "[5,)"
   },
   "size": 332304
+ },
+ "borninchaos": {
+  "filename": "born_in_chaos_[Neoforge]_1.21.1_1.7.6.jar",
+  "provides": {
+   "born_in_chaos_v1": "1.7.6"
+  },
+  "requires": {},
+  "incompatible": {},
+  "ranges": {},
+  "size": 11842184
  },
  "boss-checklist": {
   "filename": "boss_checklist-neoforge-5.4.0+1.21.1.jar",
@@ -1432,6 +1458,18 @@
   },
   "size": 22181246
  },
+ "distanthorizons": {
+  "filename": "DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
+  "provides": {
+   "distanthorizons": "3.4.1"
+  },
+  "requires": {},
+  "incompatible": {
+   "ssrd": "[*,1.8.6]"
+  },
+  "ranges": {},
+  "size": 30175105
+ },
  "dragonlib": {
   "filename": "dragonlib-3.0.29+mc1.21.1-neoforge.jar",
   "provides": {
@@ -1539,6 +1577,16 @@
    "emi": "[1.1.20,)"
   },
   "size": 116663
+ },
+ "ender-villages": {
+  "filename": "endervillages-2.0-1.21.1.jar",
+  "provides": {
+   "endervillages": "2.0-1.21.1"
+  },
+  "requires": {},
+  "incompatible": {},
+  "ranges": {},
+  "size": 204804
  },
  "enderite-mod": {
   "filename": "enderitemod-neoforge-1.6.3.jar",
@@ -2408,6 +2456,16 @@
   "ranges": {},
   "size": 1261268
  },
+ "malstone": {
+  "filename": "malstone-1.0.5.0-neoforge.jar",
+  "provides": {
+   "malstone": "1.0.5.0-neoforge"
+  },
+  "requires": {},
+  "incompatible": {},
+  "ranges": {},
+  "size": 225499
+ },
  "malum": {
   "filename": "malum-1.21.1-1.8.2.jar",
   "provides": {
@@ -2683,16 +2741,16 @@
   "size": 2434122
  },
  "moonlight": {
-  "filename": "moonlight-1.21.1-3.9.4-neoforge.jar",
+  "filename": "moonlight-1.21.1-3.9.5-neoforge.jar",
   "provides": {
    "codecui": "1.21.1-1.4.13",
-   "moonlight": "1.21.1-3.9.4",
+   "moonlight": "1.21.1-3.9.5",
    "sablecompanion": "1.6.0"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
-  "size": 2394277
+  "size": 2394414
  },
  "morethermalevaporation": {
   "filename": "morethermalevaporation-3.2.2-1.21.1.jar",
@@ -2775,6 +2833,22 @@
    "cucumber": "[8.0.16,)"
   },
   "size": 2328395
+ },
+ "mystical-automation": {
+  "filename": "MysticalAutomation-1.21.1-1.0.9.jar",
+  "provides": {
+   "mysticalautomation": "1.0.9"
+  },
+  "requires": {
+   "cucumber": "BOTH",
+   "mysticalagriculture": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "cucumber": "[8.0.16,)",
+   "mysticalagriculture": "[8.0.19,)"
+  },
+  "size": 281665
  },
  "natures-compass": {
   "filename": "NaturesCompass-1.21.1-3.4.0-neoforge.jar",
@@ -3059,6 +3133,16 @@
    "sodium": "[0.8.13+mc1.21.1]"
   },
   "size": 266738
+ },
+ "repurposed-structures-forge": {
+  "filename": "repurposed_structures-7.5.22+1.21.1-neoforge.jar",
+  "provides": {
+   "repurposed_structures": "7.5.22+1.21.1-neoforge"
+  },
+  "requires": {},
+  "incompatible": {},
+  "ranges": {},
+  "size": 8246760
  },
  "resourceful-config": {
   "filename": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
@@ -3583,14 +3667,14 @@
   "size": 161205
  },
  "totw-modded": {
-  "filename": "totw_modded-neoforge-1.21-1.0.9.jar",
+  "filename": "totw_modded-neoforge-1.21-1.1.1.jar",
   "provides": {
-   "totw_modded": "1.0.9"
+   "totw_modded": "1.1.1"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
-  "size": 281334
+  "size": 281350
  },
  "trashslot": {
   "filename": "trashslot-neoforge-1.21.1-21.1.11.jar",
@@ -3663,6 +3747,16 @@
   "incompatible": {},
   "ranges": {},
   "size": 244981
+ },
+ "witherswrath": {
+  "filename": "[1.21-1.21.1]witherswrath-1.17.1.jar",
+  "provides": {
+   "witherswrath": "1.17.1"
+  },
+  "requires": {},
+  "incompatible": {},
+  "ranges": {},
+  "size": 10841585
  },
  "xaeros-minimap": {
   "filename": "xaerominimap-neoforge-1.21.1-26.6.0.jar",

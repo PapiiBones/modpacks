@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.49.0",
+  "version": "0.50.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -2155,6 +2155,65 @@
       "category": "tech",
       "chapter": "industrial-revolution",
       "why": "Energy Meter: an in-line FE meter, limiter and switch with a wall monitor and a CC: Tweaked peripheral, so power between IE, Powah, Create and Mekanism becomes visible"
+    },
+    {
+      "slug": "repurposed-structures-forge",
+      "side": "both",
+      "category": "world",
+      "chapter": "dungeon-delving",
+      "why": "Repurposed Structures: biome variants of vanilla structures (jungle and nether fortresses, icy and desert mansions, badlands and end mineshafts, 20+ village and outpost styles), so Dungeon Delving has a reason to explore every biome"
+    },
+    {
+      "slug": "borninchaos",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "dungeon-delving",
+      "why": "Born in Chaos: dark-fantasy hostile mobs (pumpkin spirits, skeleton thrashers, dread hounds), a few structures, the Lord Pumpkinhead and Missioner bosses, and dark metal gear crafted from their drops"
+    },
+    {
+      "slug": "distanthorizons",
+      "side": "client",
+      "category": "performance",
+      "chapter": "core",
+      "optional": true,
+      "default": false,
+      "description": "Distant Horizons: renders far terrain as low-detail LODs. Off by default; turn it on if you have spare RAM and GPU.",
+      "why": "Distant Horizons (optional, off by default): level-of-detail far terrain so sky islands, airships and mountains stay visible hundreds of chunks out; owner pick 2026-12-12"
+    },
+    {
+      "slug": "mystical-automation",
+      "side": "both",
+      "category": "tech",
+      "chapter": "industrial-revolution",
+      "why": "Mystical Automation: machines that plant, harvest, infuse and craft seeds for Mystical Agriculture, so the essence farm grows into an automated factory"
+    },
+    {
+      "slug": "applied-pneumatics",
+      "side": "both",
+      "category": "storage",
+      "chapter": "digital-storage",
+      "why": "Applied Pneumatics: AE2 pressure cells and an ME pressure interface, so compressed air from PneumaticCraft can be stored and moved through the ME network"
+    },
+    {
+      "slug": "witherswrath",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "ascension",
+      "why": "Wither's Wrath: a revamped Wither fight with phases, skull barrages and minions, so the vanilla gate boss in Ascension is a real fight"
+    },
+    {
+      "slug": "ender-villages",
+      "side": "both",
+      "category": "world",
+      "chapter": "ascension",
+      "why": "Ender Villages: End villages with new professions and trades, a place to restock and trade between the End boss arenas"
+    },
+    {
+      "slug": "malstone",
+      "side": "both",
+      "category": "magic",
+      "chapter": "arcane-studies",
+      "why": "Malstone: Malum add-on with new spirit items, tools and rituals, extending Malum's soul-magic line"
     }
   ]
 }

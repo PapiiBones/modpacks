@@ -630,5 +630,26 @@
 			x: 14.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["1BA926C70EDFC02D"]
+			id: "125DE22D1FDE0F03"
+			optional: true
+			rewards: [
+				{
+					id: "6FA2245C6A7D65DD"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "4956F583735647E9"
+					structure: "endervillages:village_end"
+					type: "structure"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
 	]
 }

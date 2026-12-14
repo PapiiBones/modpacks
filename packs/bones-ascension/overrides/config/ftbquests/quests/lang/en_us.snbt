@@ -26,6 +26,8 @@
 	file.0000000000000001.title: "Bones Ascension"
 	quest.00238A326FB813B6.quest_desc: ["Deepest of Aerial Hell's four dungeons, the Golden Nether Prison holds a god in chains. Lilith in the Shadow Catacombs is the warm-up.", "Defeat the &7Chained God&r."]
 	quest.00238A326FB813B6.title: "The Chained God"
+	quest.009EC3473BA54645.quest_desc: ["A headless rider on a burning felsteed. Lord Pumpkinhead summons pumpkin minions and throws pumpkin bombs, and when his horse falls he fights on.", "The quest completes on Born in Chaos's own &6Last Night&r advancement, so it counts whichever phase you finish him in."]
+	quest.009EC3473BA54645.title: "Lord Pumpkinhead"
 	quest.00FF0B59A3E1B7A6.quest_desc: ["Levitite is a block that floats by itself, so ships stay up without burners. Crystallize Levitite Blend into Levitite."]
 	quest.00FF0B59A3E1B7A6.title: "Unidentified Floating Object"
 	quest.013B8B7FEB8E4016.quest_desc: ["Soak planks in creosote to make treated wood for posts, windmills and scaffolding."]
@@ -46,6 +48,8 @@
 	quest.04065116B8523840.title: "Black Gold"
 	quest.0445D151E4BEA270.quest_desc: ["Mine Starlit Diamond in Eternal Starlight. The final recipe needs two."]
 	quest.0445D151E4BEA270.title: "Starlit Diamond"
+	quest.04995304DA7C8B51.quest_desc: ["&6Mystical Automation&r adds machines for Mystical Agriculture: a farmer that plants and harvests seed crops, an infuser, a crafter and altar automators.", "Build the Farmer and stop harvesting essence by hand."]
+	quest.04995304DA7C8B51.title: "Automated Essence"
 	quest.050D5DD18C93FAC4.quest_desc: ["Create Big Cannons casts barrels from molten metal and fires them with Create rotation. Start with a cast iron barrel on a Cannon Mount.", "Mount one on an airship for a flying fortress, or use autocannons against Aether whirlwinds and raids."]
 	quest.050D5DD18C93FAC4.title: "Heavier Artillery"
 	quest.063D215D8050D9F9.quest_desc: ["Create Diesel Generators burns any #c:diesel fuel, Immersive Petroleum's included, for heavy rotation. Pipe it into Create or an alternator."]
@@ -84,6 +88,8 @@
 	quest.0F3E1944D3EF271F.title: "Atlas of the World"
 	quest.0F8D142F0510DFA1.quest_desc: ["&7Enderite ore&r hides inside End islands between Y 8 and 32; mine in, since it never touches air. Blast it to scrap, then combine 4 scrap with 4 diamonds for an ingot.", "The Enderite Upgrade Smithing Template turns netherite gear into enderite. It's found in End loot."]
 	quest.0F8D142F0510DFA1.title: "Beyond Netherite"
+	quest.1034BAAC3C49DD1E.quest_desc: ["&6Applied Pneumatics&r lets the ME network store compressed air from PneumaticCraft: air cells hold it, and an ME Pressure Interface moves it in and out.", "Build the interface and your pneumatic machines draw from storage."]
+	quest.1034BAAC3C49DD1E.title: "Pressure on the Network"
 	quest.10832824B2DDB34B.quest_desc: ["A Tweaked Linked Controller drives Create contraptions with a real gamepad, and its buttons and sticks can be read from Lua.", "Steer a train, a drill rig or a crane from the comfort of a lectern."]
 	quest.10832824B2DDB34B.title: "Game On"
 	quest.108D153EE5D7E167.quest_desc: ["Advanced AE's Reaction Chamber mixes items and fluids with power. It makes quantum alloy and the quantum processor."]
@@ -91,6 +97,8 @@
 	quest.10F3C9DE6C944A67.title: "Huge Diesel Engine"
 	quest.1165B279E8392DFF.quest_desc: ["Ars 'n Spells: the Spell Loom transcribes Ars spells into scrolls Iron's books can carry, and back."]
 	quest.1165B279E8392DFF.title: "The Spell Loom"
+	quest.125DE22D1FDE0F03.quest_desc: ["Endermen are not the only ones out here. &5Ender villages&r grow ender wheat and chorus fruit, and their villagers trade things you can't buy in the overworld.", "A safe place to restock between the End's boss arenas."]
+	quest.125DE22D1FDE0F03.title: "Villages in the Void"
 	quest.1297F92233CB6BA5.quest_desc: ["Wardens drop the Heart of the Deep. The final recipe needs one."]
 	quest.1297F92233CB6BA5.title: "Heart of the Deep"
 	quest.13A3511894DBC07E.quest_desc: ["Aquaculture adds over forty fish, tiered rods, hooks, bait and lines, and Neptune's treasure in the ocean.", "An iron rod and a tackle box are enough to start. Fish fillets feed you well early on."]
@@ -267,6 +275,8 @@
 	quest.2F906CAAD04BB56C.title: "The Obsidilith"
 	quest.2F924AB1960B693D.quest_desc: ["Arcane Core on the floor, Apparatus on top, Arcane Pedestals around it. Most Ars gear is made here."]
 	quest.2F924AB1960B693D.title: "Enchanting Apparatus"
+	quest.3002BD9433F47726.quest_desc: ["Some nights the dead come back stranger: pumpkin spirits, dread hounds, barrel zombies and bone imps. Skeleton thrashers, fallen chaos knights and missioners drop &6piles of dark metal&r; blast them into ingots.", "Dark metal plates upgrade netherite armor on a smithing table."]
+	quest.3002BD9433F47726.title: "Born in Chaos"
 	quest.3029E594B2C3E54F.quest_desc: ["A proper bedroom: a fancy bed and a nightstand. Your respawn point never looked this good."]
 	quest.3029E594B2C3E54F.title: "Sweet Dreams"
 	quest.3045D4B1D4DB1C01.quest_desc: ["Fly your Create airship above the Aether's clouds. An altitude sensor reading empty air means you have reached the very top of the sky."]
@@ -355,7 +365,7 @@
 	quest.40AD333B82680165.title: "The Ascension"
 	quest.4102F541030B2F0C.quest_desc: ["Robo Bees carry Create packages from a Bee Port straight to a player. Bind a Portable Stock Ticker to your network and order from the factory wherever you are."]
 	quest.4102F541030B2F0C.title: "Special Delivery"
-	quest.41478B6016BC1A47.quest_desc: ["Three wither skeleton skulls on soul sand. Fight it somewhere you don't mind losing.", "Keep the Nether Star: the final recipe needs one."]
+	quest.41478B6016BC1A47.quest_desc: ["Three wither skeleton skulls on soul sand. Fight it somewhere you don't mind losing.", "&6Wither's Wrath&r makes it a real fight: it gains phases, dashes, skull barrages and minions as its health drops.", "Keep the Nether Star: the final recipe needs one."]
 	quest.41478B6016BC1A47.title: "Summon the Wither"
 	quest.41741BA9051794A4.quest_desc: ["Find Iron's Catacombs, home of the Dead King."]
 	quest.41741BA9051794A4.title: "The Catacombs"
@@ -417,6 +427,8 @@
 	quest.4BD0FFA18A4E4DE6.title: "Perimeter Defense"
 	quest.4BDA6B41982A566D.quest_desc: ["Above the Aether there is a worse sky. Mine &7Stellar Portal Frame Ore&r deep in the overworld, build the frame and light it with a Stellar Lighter.", "Step through into &7Aerial Hell&r."]
 	quest.4BDA6B41982A566D.title: "Stellar Portal"
+	quest.4CA21EB2ECA87645.quest_desc: ["&6Repurposed Structures&r rebuilds vanilla structures for every biome: birch and desert mansions, icy and badlands outposts, an End mineshaft, even a Nether ancient city.", "Start with the &2Jungle Fortress&r: a Nether fortress grown over with vines, guarded by skeletons and full of loot."]
+	quest.4CA21EB2ECA87645.title: "Every Biome a Fortress"
 	quest.4D0C1E8B929DCCD9.quest_desc: ["A thermoelectric generator between lava and ice. Hands-off power once it is set up."]
 	quest.4D0C1E8B929DCCD9.title: "Hot and Cold"
 	quest.4D4A99301AD5F578.quest_desc: ["Warships sail the open ocean now: galleons, frigates, corvettes, pirate junks and yachts.", "Board one, fight the crew and loot the hold below deck. Bring a boat and blocks to climb the hull."]
@@ -461,6 +473,8 @@
 	quest.54BB5CE86C0FF5CC.title: "Soul Hunting"
 	quest.5589F8381822F0D6.quest_desc: ["Bronze Dungeons hide inside the hills of the Aether. Watch out for the mimic chests and sentries guarding the corridors.", "The Slider is the stone block that guards the vault. Only a pickaxe hurts it, and it hits hard when it slides into you."]
 	quest.5589F8381822F0D6.title: "Like a Bossaru!"
+	quest.563AA6FFEABCC1B6.quest_desc: ["&5Malstone&r extends Malum with new trinkets and gear. The Soul Device gives each spirit you pick up a chance to count twice."]
+	quest.563AA6FFEABCC1B6.title: "Twice the Spirits"
 	quest.5643509F4CE2DC8A.quest_desc: ["The Fuel Refinery turns oil into rocket fuel. Find oil wells in the oceans, pump it with a Fluid Laser Drill (see Black Gold), or bring it from a Mekanism or Create setup.", "A Tier 1 rocket needs 3 buckets."]
 	quest.5643509F4CE2DC8A.title: "Rocket Fuel"
 	quest.56DD3BD7EC2E7101.quest_desc: ["&7My Nether's Delight&r brings Farmer's Delight to the Nether. Build a &6Nether Stove&r and cook hoglin loin over soul fire.", "Resurgent soil grows bullet peppers and Nether crops."]

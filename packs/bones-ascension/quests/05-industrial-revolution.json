@@ -120,6 +120,10 @@
     {"key": "biplane", "title": "Take Off", "x": 12, "y": 4, "deps": ["plates"], "optional": true,
      "desc": ["Immersive Aircraft are simple planes and airships you build at a crafting table. A biplane is fast and cheap to fuel.", "Fly over the map long before you have an elytra."],
      "tasks": [{"item": "immersive_aircraft:biplane"}],
-     "rewards": [{"item": "minecraft:coal_block", "count": 8}]}
+     "rewards": [{"item": "minecraft:coal_block", "count": 8}]},
+    {"key": "auto-essence", "title": "Automated Essence", "x": 2, "y": 6, "deps": ["essence"], "optional": true,
+     "desc": ["&6Mystical Automation&r adds machines for Mystical Agriculture: a farmer that plants and harvests seed crops, an infuser, a crafter and altar automators.", "Build the Farmer and stop harvesting essence by hand."],
+     "tasks": [{"item": "mysticalautomation:farmer"}],
+     "rewards": [{"xp": 150}]}
   ]
 }

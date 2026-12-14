@@ -30,5 +30,27 @@ class RegistryCheck(unittest.TestCase):
         self.assertIsNone(unknown_item("[16:30:43] [Server thread/INFO] [minecraft/MinecraftServer]: No player was found"))
 
 
+class EntityCheck(unittest.TestCase):
+    def test_quest_entity_ids_reads_kill_tasks(self):
+        from boot_test import quest_entity_ids
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        d = pathlib.Path(tmp.name)
+        (d / "quests").mkdir()
+        (d / "quests" / "01-a.json").write_text(
+            '{"quests": [{"tasks": [{"kill": "m:boss"}, {"kill": "minecraft:skeleton", "count": 10}, {"item": "m:x"}]}]}')
+        self.assertEqual(quest_entity_ids(d), ["m:boss", "minecraft:skeleton"])
+
+    def test_unknown_entity_line_is_parsed(self):
+        # the reply to "execute if entity @e[type=<id>,limit=1]" for an id no mod registers
+        from boot_test import unknown_entity
+        line = "[16:30:44] [Server thread/INFO] [minecraft/MinecraftServer]: Invalid or unknown entity type 'born_in_chaos_v1:lord_pumpkin'"
+        self.assertEqual(unknown_entity(line), "born_in_chaos_v1:lord_pumpkin")
+
+    def test_unknown_item_is_not_an_unknown_entity(self):
+        from boot_test import unknown_entity
+        self.assertIsNone(unknown_entity("[16:30:44] [Server thread/INFO] [minecraft/MinecraftServer]: Unknown item 'm:x'"))
+
+
 if __name__ == "__main__":
     unittest.main()

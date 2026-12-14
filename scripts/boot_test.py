@@ -16,6 +16,7 @@ structure ids, optional "_max_distance", "_seed" and "_namespaces"), every liste
 boot before "stop"; an unknown id or a structure that can't be found fails the
 test (boss arenas that never generate are invisible to a plain boot). Every boot
 also sends "give @a <id>" for each questbook item id and fails on "Unknown item",
+and "execute if entity @e[type=<id>,limit=1]" for each kill-task entity id (fails on an unknown type),
 which catches ids the jar scan can't (a model or lang key with no registered item). The last log lines, any crash report, and mod-loading errors are printed.
 Needs Java 21 on PATH.
 """
@@ -173,6 +174,23 @@ def quest_item_ids(pack_dir):
     return sorted(used)
 
 
+def quest_entity_ids(pack_dir):
+    """Every entity id in a "kill" task in quests/*.json, sorted."""
+    used = set()
+    for f in (pack_dir / "quests").rglob("*.json"):
+        used |= set(re.findall(r'"kill": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', f.read_text()))
+    return sorted(used)
+
+
+UNKNOWN_ENTITY_RE = re.compile(r"Invalid or unknown entity type '([a-z0-9_.-]+:[a-z0-9_/.-]+)'")
+
+
+def unknown_entity(line):
+    """The id in a console "Invalid or unknown entity type 'ns:id'" reply to an @e[type=...] selector, else None."""
+    m = UNKNOWN_ENTITY_RE.search(line)
+    return m[1] if m else None
+
+
 UNKNOWN_ITEM_RE = re.compile(r"Unknown item '([a-z0-9_.-]+:[a-z0-9_/.-]+)'")
 
 
@@ -198,10 +216,12 @@ def boot_once(work, a, pack):
     locate = load_locate(a) if getattr(a, "locate_now", False) else []
     found, pending, loc_start = {}, set(), None
     pat = re.compile(r"(ERROR|FATAL|Exception|Missing or unsupported mandatory dependencies|Mod loading error)")
-    quest_lines, unknown = [], set()
+    quest_lines, unknown, unknown_ents = [], set(), set()
     for line in proc.stdout:
         if bad := unknown_item(line):
             unknown.add(bad)
+        if bad := unknown_entity(line):
+            unknown_ents.add(bad)
         tail = (tail + [line.rstrip()])[-60:]
         if "Loaded" in line and "chapter groups" in line:
             quest_lines.append(line.rstrip())
@@ -225,6 +245,9 @@ def boot_once(work, a, pack):
             # (cookingforblockheads:fridge is only white_fridge..black_fridge). /give answers "Unknown item".
             for iid in quest_item_ids(ROOT / "packs" / a.pack):
                 proc.stdin.write(f"give @a {iid}\n")
+            # Kill tasks: the selector parser rejects an unregistered type without summoning anything.
+            for eid in quest_entity_ids(ROOT / "packs" / a.pack):
+                proc.stdin.write(f"execute if entity @e[type={eid},limit=1]\n")
             if locate:
                 loc_start = time.time()
                 for dim, sid in locate:
@@ -255,6 +278,12 @@ def boot_once(work, a, pack):
                   + "\n  ".join(bad))
             return 1
         print(f"  items: all {len(quest_item_ids(ROOT / 'packs' / a.pack))} questbook item ids are registered")
+        ents = quest_entity_ids(ROOT / "packs" / a.pack)
+        if bad := quest_item_failures(unknown_ents, ents):
+            print("QUEST ID FAIL (the live entity registry says unknown entity type; kill tasks):\n  "
+                  + "\n  ".join(bad))
+            return 1
+        print(f"  entities: all {len(ents)} questbook kill-task entity ids are registered")
         return kubejs_check(work) or quest_resave_check(work, a.pack) or locate_report(locate, found, locate_max(a))
     print(f"BOOT FAIL  {a.pack} {pack['version']} (exit {proc.returncode})")
     print("--- notable lines ---\n" + "\n".join(notable[:40]))
