@@ -26,7 +26,7 @@ already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
 The tour is driven from the server console, so it needs no input tools; the
 player is in spectator mode so it can't die or fall mid-tour.
 """
-import argparse, datetime, fcntl, hashlib, json, os, pathlib, queue, re, shutil, subprocess, sys, threading, time, tomllib
+import signal, argparse, datetime, fcntl, hashlib, json, os, pathlib, queue, re, shutil, subprocess, sys, threading, time, tomllib
 
 from boot_test import fetch, mod_url
 
@@ -54,7 +54,8 @@ class Proc:
 
     def __init__(self, cmd, cwd, env=None, log=None):
         self.p = subprocess.Popen(cmd, cwd=cwd, env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
-                                  stderr=subprocess.STDOUT, text=True, bufsize=1, errors="replace")
+                                  stderr=subprocess.STDOUT, text=True, bufsize=1, errors="replace",
+                                  start_new_session=True)  # own process group, so stop() reaches its children
         self.lines, self.q, self.log = [], queue.Queue(), open(log, "w") if log else None
         threading.Thread(target=self._pump, daemon=True).start()
 
@@ -90,8 +91,12 @@ class Proc:
                 self.p.wait(grace)
             except Exception:
                 pass
-        if self.p.poll() is None:
-            self.p.kill()
+        # portablemc starts Minecraft as a child; killing only the wrapper left the JVM running (2026-12-14)
+        try:
+            os.killpg(self.p.pid, signal.SIGKILL)
+        except (ProcessLookupError, PermissionError):
+            pass
+        self.p.wait()
 
 
 def installs_by_default(entry):
