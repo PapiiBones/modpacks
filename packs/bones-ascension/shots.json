@@ -44,6 +44,78 @@
    "settle": true
   },
   {
+   "name": "polish-deck",
+   "title": "New quests in 0.51.0: the machines and blocks behind them",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 6007 306 -10",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 6000 300 -5 6014 300 5 mcwpaths:andesite_basket_weave_paving",
+    "execute in minecraft:overworld run setblock 6001 301 -2 create_power_loader:andesite_chunk_loader",
+    "execute in minecraft:overworld run setblock 6003 301 -2 createendertransmission:item_transmitter",
+    "execute in minecraft:overworld run setblock 6005 301 -2 createstockbridge:ae_bridge",
+    "execute in minecraft:overworld run setblock 6007 301 -2 ars_additions:ender_source_jar",
+    "execute in minecraft:overworld run setblock 6009 301 -2 ars_ocultas:altar",
+    "execute in minecraft:overworld run setblock 6011 301 -2 create_confectionery:candy_cane_block",
+    "execute in minecraft:overworld run setblock 6013 301 -2 mcwlights:classic_street_lamp",
+    "execute in minecraft:overworld run setblock 6007 301 2 mcwdoors:oak_barn_door[half=lower,facing=north]",
+    "execute in minecraft:overworld run setblock 6007 302 2 mcwdoors:oak_barn_door[half=upper,facing=north]",
+    "execute in minecraft:overworld run tp @p 6007.5 305 -7.5 facing 6007.5 301 0.5"
+   ],
+   "wait": 45,
+   "caption": "Left to right: a Macaw's street lamp, a candy cane block (Create: Confectionery), the Ars Ocultas altar, an Ars Additions Ender Source Jar, the Stock Bridge AE bridge, an Ender Transmission item transmitter and Create: Power Loader's andesite chunk loader in its glass cage. Behind them stands a Macaw's oak barn door, and the floor is Macaw's andesite basket-weave paving."
+  },
+  {
+   "name": "monastery",
+   "title": "New quest in 0.51.0: a When Dungeons Arise monastery",
+   "locate": "dungeons_arise:monastery",
+   "commands": [
+    "effect clear @p minecraft:night_vision",
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {tx} 200 {tz}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-40 ~30 ~-40 facing {tx} {ty} {tz}"
+   ],
+   "wait": 45,
+   "caption": "A monastery from When Dungeons Arise, 1754 blocks from spawn on the test seed. The new Dungeon Delving quest 'When Dungeons Arise' sends players here.",
+   "settle": true,
+   "probe": 48
+  },
+  {
+   "name": "windmill",
+   "title": "New quest in 0.51.0: somebody else's windmill",
+   "locate": "create_structures_arise:windmill",
+   "commands": [
+    "effect clear @p minecraft:night_vision",
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {tx} 200 {tz}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-28 ~18 ~-28 facing {tx} {ty} {tz}"
+   ],
+   "wait": 45,
+   "caption": "A Create Structures Arise windmill, with kinetic parts in its chests. The Brass Age quest 'Somebody Else's Windmill' points here.",
+   "settle": true,
+   "probe": 32
+  },
+  {
+   "name": "dragon-skeleton",
+   "title": "New quest in 0.51.0: bones in the void",
+   "locate": "minecraft:the_end@nullscape:dragon_skeleton",
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_end run tp @p {tx} 200 {tz}",
+    "sleep 30",
+    "execute in minecraft:the_end positioned {tx} {ty} {tz} run tp @p ~-28 ~18 ~-28 facing {tx} {ty} {tz}"
+   ],
+   "wait": 45,
+   "caption": "A Nullscape dragon skeleton in the outer End. The Ascension quest 'Bones in the Void' asks players to find one.",
+   "settle": true,
+   "probe": 32
+  },
+  {
    "name": "chaos-deck",
    "title": "New in 0.50.0: Born in Chaos and the new machines",
    "commands": [

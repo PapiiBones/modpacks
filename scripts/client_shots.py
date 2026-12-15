@@ -269,6 +269,12 @@ def probe_top(srv, dim, x, z, r, step=8, candidates=24):
     return best
 
 
+def forceload_xz(x, z, top):
+    """The column to force-load before a located stop's teleport: the probe's top when it found one, since
+    the stop teleports to {tx} {tz}, else the /locate point."""
+    return (top[0], top[2]) if top else (x, z)
+
+
 def alive(srv, timeout=150):
     """True if the server console still answers a command (its main thread is not hung).
     Generous: a first teleport into the End stalled the server thread 70 s on 2026-12-13 and a
@@ -287,6 +293,8 @@ def main():
     ap.add_argument("--out", default=None)
     ap.add_argument("--only", default=None, help="comma-separated shot names to take (default: all)")
     ap.add_argument("--load-timeout", type=int, default=1500)
+    ap.add_argument("--client-ram", type=int, default=None, help="client heap in GB (default: min(4, recommended_ram_gb))")
+    ap.add_argument("--server-ram", type=int, default=4, help="server heap in GB")
     ap.add_argument("--keep", action="store_true", help="leave the server world in place for the next run")
     a = ap.parse_args()
 
@@ -329,7 +337,7 @@ def main():
                "enforce-secure-profile": "false", "broadcast-console-to-ops": "false"})
     props.write_text("".join(f"{k}={v}\n" for k, v in kv.items()))
     # both JVMs share one box: each JVM uses ~3 GB on top of its heap (seen: 6 GB heap -> 7.6 GB RSS), so keep the heaps at 4 + 4 GB (3 GB ran out generating the End) on a 16 GB box so the kernel doesn't kill one
-    (server / "user_jvm_args.txt").write_text("-Xms1G\n-Xmx4G\n-XX:ReservedCodeCacheSize=160m\n")
+    (server / "user_jvm_args.txt").write_text(f"-Xms1G\n-Xmx{a.server_ram}G\n-XX:ReservedCodeCacheSize=160m\n")
     print("starting server...")
     t0 = time.time()
     srv = Proc(["bash", "run.sh", "nogui"], server, log=ROOT / "build" / "client_shots-server.log")
@@ -376,7 +384,7 @@ def main():
                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     env = dict(os.environ, DISPLAY=disp, LIBGL_ALWAYS_SOFTWARE="1", GALLIUM_DRIVER="llvmpipe",
                LP_NUM_THREADS=str(os.cpu_count() or 4))
-    ram = min(4, pack.get("recommended_ram_gb", 6))
+    ram = a.client_ram or min(4, pack.get("recommended_ram_gb", 6))
     cmd = ["portablemc", "--main-dir", str(pmc), "start", "--mc-dir", str(client),
            f"neoforge::{pack['loader_version']}", "-u", PLAYER, "--resolution", RES,
            "--join-server", "127.0.0.1", f"--jvm-arg=-Xms1G,-Xmx{ram}G,-XX:ReservedCodeCacheSize=160m"]
@@ -420,7 +428,8 @@ def main():
                 # rewards whose loot modifiers (Aether gloves) read block entities at the player, and an unloaded
                 # chunk there hangs the server thread until the watchdog kills it (2026-12-07)
                 dim = loc.split("@")[0] if "@" in loc else "minecraft:overworld"
-                srv.send(f"execute in {dim} run forceload add {x} {z}")
+                fx, fz = forceload_xz(x, z, tops.get(s["name"]))
+                srv.send(f"execute in {dim} run forceload add {fx} {fz}")
                 time.sleep(20)
             for c in s.get("commands", []) if ok else []:
                 if loc:
@@ -437,7 +446,7 @@ def main():
                 continue
             time.sleep(s.get("wait", 40))
             if loc:
-                srv.send(f"execute in {dim} run forceload remove {x} {z}")
+                srv.send(f"execute in {dim} run forceload remove {fx} {fz}")
             # a hung server thread leaves the client on a stale frame, then on "Connection Lost"
             if not alive(srv):
                 print(f"server stopped answering at {s['name']}; tour stopped")

@@ -85,6 +85,10 @@ file = "config/ftbultimine-server.snbt"
 hash = "654f2e6ced26c731414407dfe1e664162f444b764761d943b8a4b5857404707b"
 
 [[files]]
+file = "config/modernfix-mixins.properties"
+hash = "09f6632d2a937bf24ad2ad7babdca89c9a12cd5f71870677d9347ce3b5497b5a"
+
+[[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bones/neoforge/biome_modifier/nyctophobia_no_wither_skeletons.json"
 hash = "6c82411e04d635e0e65b648d06174d1df0935047368bd36483a78d2b93f3925f"
 

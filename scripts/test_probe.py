@@ -115,5 +115,14 @@ class BlankFrame(unittest.TestCase):
         self.assertIsNone(edge_mean(pathlib.Path(tmp.name) / "missing.jpg"))
 
 
+class ForceloadTarget(unittest.TestCase):
+    def test_probed_stop_loads_the_chunk_it_teleports_to(self):
+        # 2026-12-15 review: forceload used the /locate point while the teleport used the probe's {tx} {tz},
+        # up to 48 blocks (and probe_offset) away, often in another chunk: the 2026-12-07 unloaded-chunk hang
+        from client_shots import forceload_xz
+        self.assertEqual(forceload_xz(100, 200, (179, 70, 294)), (179, 294))
+        self.assertEqual(forceload_xz(100, 200, None), (100, 200))
+
+
 if __name__ == "__main__":
     unittest.main()
