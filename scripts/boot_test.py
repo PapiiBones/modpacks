@@ -211,7 +211,8 @@ CONFIG_LOOP_MIN = 5  # a file may be corrected once per load (first boot, world 
 # Loops we know about and can't fix from the pack. Anything else fails the boot.
 KNOWN_CONFIG_LOOPS = {
     # Evolved Mekanism 1.3.0-fix3: APT energyStorage/energyPerInput use define(name, Long); TOML reads them
-    # back as Integer and the type check never passes, so the file is rewritten ~2x per second (2026-12-15).
+    # back as Integer and the type check never passes. Every load corrects it once; in ~1 of 5 starts the FileWatcher
+    # catches that write and it loops at ~2 rewrites per second (2026-12-15).
     "config/EvolvedMekanism/general.toml",
 }
 

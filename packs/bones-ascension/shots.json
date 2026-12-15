@@ -74,9 +74,9 @@
     "effect clear @p minecraft:night_vision",
     "time set 1500",
     "weather clear",
-    "execute in minecraft:overworld run tp @p {tx} 200 {tz}",
+    "execute in minecraft:overworld run tp @p {x} 220 {z}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-40 ~30 ~-40 facing {tx} {ty} {tz}"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-45 ~35 ~-45 facing ~ ~5 ~"
    ],
    "wait": 45,
    "caption": "A monastery from When Dungeons Arise, 1754 blocks from spawn on the test seed. The new Dungeon Delving quest 'When Dungeons Arise' sends players here.",
@@ -91,9 +91,9 @@
     "effect clear @p minecraft:night_vision",
     "time set 1500",
     "weather clear",
-    "execute in minecraft:overworld run tp @p {tx} 200 {tz}",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-28 ~18 ~-28 facing {tx} {ty} {tz}"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-24 ~16 ~-24 facing ~ ~6 ~"
    ],
    "wait": 45,
    "caption": "A Create Structures Arise windmill, with kinetic parts in its chests. The Brass Age quest 'Somebody Else's Windmill' points here.",
@@ -106,9 +106,9 @@
    "locate": "minecraft:the_end@nullscape:dragon_skeleton",
    "commands": [
     "effect give @p minecraft:night_vision infinite 0 true",
-    "execute in minecraft:the_end run tp @p {tx} 200 {tz}",
+    "execute in minecraft:the_end run tp @p {x} 200 {z}",
     "sleep 30",
-    "execute in minecraft:the_end positioned {tx} {ty} {tz} run tp @p ~-28 ~18 ~-28 facing {tx} {ty} {tz}"
+    "execute in minecraft:the_end positioned {x} 0 {z} positioned over world_surface run tp @p ~-22 ~20 ~-22 facing ~ ~ ~"
    ],
    "wait": 45,
    "caption": "A Nullscape dragon skeleton in the outer End. The Ascension quest 'Bones in the Void' asks players to find one.",
