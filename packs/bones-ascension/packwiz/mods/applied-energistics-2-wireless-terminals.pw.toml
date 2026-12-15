@@ -1,12 +1,12 @@
 name = "applied-energistics-2-wireless-terminals"
-filename = "ae2wtlib-19.6.0.jar"
+filename = "ae2wtlib-19.6.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/pNabrMMw/versions/HAv2wTRD/ae2wtlib-19.6.0.jar"
+url = "https://cdn.modrinth.com/data/pNabrMMw/versions/2qu7ZbnL/ae2wtlib-19.6.1.jar"
 hash-format = "sha512"
-hash = "a2b305b786f0ff6047f8a8097f1541b06626974c813a97397578111c524593b4cc04cd33b43c869597450b37bef8f73594468f42a3fdede6b756b91aad990e42"
+hash = "2157e9e2682a750153b8ca6b539a791c4b641884f66296bb82911d46e831069bc3c7bd4028500aa0b792d903068a3aa3184123d8d17e0e40c350be0e224dc7cf"
 
 [update.modrinth]
 mod-id = "pNabrMMw"
-version = "HAv2wTRD"
+version = "2qu7ZbnL"

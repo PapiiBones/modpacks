@@ -142,6 +142,18 @@
     {"key": "soul-device", "title": "Twice the Spirits", "x": 8, "y": 7, "deps": ["soul-steel"], "optional": true,
      "desc": ["&5Malstone&r extends Malum with new trinkets and gear. The Soul Device gives each spirit you pick up a chance to count twice."],
      "tasks": [{"item": "malstone:soul_device"}],
-     "rewards": [{"xp": 150}]}
+     "rewards": [{"xp": 150}]},
+    {"key": "cinder-focus", "title": "Fire and Air", "x": 18, "y": -2, "deps": ["elemental-focus"], "optional": true,
+     "desc": ["&dArs Elemancy&r fuses two Ars Elemental foci into a hybrid. Cinder joins fire and air: both schools are boosted at once.", "Craft cinder essence, then fuse it with a fire focus and an air focus on the enchanting apparatus."],
+     "tasks": [{"item": "ars_elemancy:cinder_focus"}],
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "ender-source-jar", "title": "Source, Anywhere", "x": 8, "y": -4, "deps": ["apparatus"], "optional": true,
+     "desc": ["&dArs Additions&r adds the Ender Source Jar: every jar you link shares one pool of source, wherever it is.", "Four ender pearls and four popped chorus fruit on the apparatus."],
+     "tasks": [{"item": "ars_additions:ender_source_jar"}],
+     "rewards": [{"xp": 200}]},
+    {"key": "ocultas-altar", "title": "Spirits in the Glyphs", "x": 12, "y": 3, "deps": ["apparatus", "afrit"], "optional": true,
+     "desc": ["&dArs Ocultas&r bridges Ars Nouveau and Occultism. Its altar turns a bound spirit into a spell glyph source.", "Silver, sourcestone, a drygmy shard and a mob jar around a golden sacrificial bowl."],
+     "tasks": [{"item": "ars_ocultas:altar"}],
+     "rewards": [{"xp": 300}]}
   ]
 }

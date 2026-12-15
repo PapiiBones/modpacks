@@ -104,6 +104,10 @@
     {"key": "end-village", "title": "Villages in the Void", "x": 8, "y": 3, "deps": ["outer-end"], "optional": true,
      "desc": ["Endermen are not the only ones out here. &5Ender villages&r grow ender wheat and chorus fruit, and their villagers trade things you can't buy in the overworld.", "A safe place to restock between the End's boss arenas."],
      "tasks": [{"structure": "endervillages:village_end"}],
-     "rewards": [{"xp": 200}]}
+     "rewards": [{"xp": 200}]},
+    {"key": "dragon-skeleton", "title": "Bones in the Void", "x": 10, "y": 4, "deps": ["outer-end"], "optional": true,
+     "desc": ["&5Nullscape&r reshapes the outer End: floating islands, crystal spires, and the bones of dragons that came before.", "Find a dragon skeleton."],
+     "tasks": [{"structure": "nullscape:dragon_skeleton"}],
+     "rewards": [{"xp": 300}]}
   ]
 }

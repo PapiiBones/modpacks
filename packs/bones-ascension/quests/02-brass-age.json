@@ -117,6 +117,26 @@
     {"key": "ore-veins", "title": "Deep Ore Veins", "x": 16, "y": 2, "deps": ["precision"],
      "desc": ["Create Ore Excavation hides endless ore veins under the surface. A vein finder points at them, and a drilling machine powered by rotation mines them forever.", "Finite caves, infinite veins: this is the long-term ore source for the whole pack."],
      "tasks": [{"item": "createoreexcavation:vein_finder"}, {"item": "createoreexcavation:drilling_machine"}, {"item": "createoreexcavation:drill"}],
-     "rewards": [{"item": "create:brass_ingot", "count": 16}]}
+     "rewards": [{"item": "create:brass_ingot", "count": 16}]},
+    {"key": "power-loader", "title": "Keep the Lights On", "x": 18, "y": -2, "deps": ["train"],
+     "desc": ["A factory stops the moment its chunks unload. &6Create: Power Loader&r's chunk loaders keep them running, but they need a ghast inside.", "Craft an empty andesite chunk loader (respawn anchor, glass, andesite casing, shaft), then right-click a ghast with it. Give it rotation and the loaded area lights up."],
+     "tasks": [{"item": "create_power_loader:andesite_chunk_loader"}],
+     "rewards": [{"xp": 200}]},
+    {"key": "ender-transmission", "title": "Logistics Without Belts", "x": 18, "y": 0, "deps": ["logistics"], "optional": true,
+     "desc": ["&6Create: Ender Transmission&r sends items, fluids and energy between paired transmitters, across any distance.", "The item transmitter comes off the mechanical crafter. Pair two and the far outpost is wired to the main base."],
+     "tasks": [{"item": "createendertransmission:item_transmitter"}],
+     "rewards": [{"xp": 300}]},
+    {"key": "candy-cane", "title": "Candy Canes", "x": 8, "y": 4, "deps": ["mixer"], "optional": true,
+     "desc": ["It's December. &6Create: Confectionery&r mixes sugar, a slime ball and a mundane potion over a heated basin into candy canes.", "Four per batch. You can make tools out of them, too, if you insist."],
+     "tasks": [{"item": "create_confectionery:candy_cane", "count": 4}],
+     "rewards": [{"xp": 100}]},
+    {"key": "stock-bridge", "title": "Stock Ticker, Meet ME", "x": 16, "y": -4, "deps": ["stock"], "optional": true,
+     "desc": ["&6Create: Stock Bridge&r lets a Create stock ticker see and request items stored in an &bAE2&r network, so trains and frogports can fill orders straight from the ME system.", "Build an AE Bridge next to your stock ticker and an ME cable."],
+     "tasks": [{"item": "createstockbridge:ae_bridge"}],
+     "rewards": [{"xp": 250}]},
+    {"key": "arise-ruins", "title": "Somebody Else's Windmill", "x": 2, "y": 2, "deps": ["cogs"], "optional": true,
+     "desc": ["&6Create Structures Arise&r scatters 28 Create-built ruins over the world: windmills, mine trains, lost train stations, a pillager steampunk airship.", "Their chests hold kinetic parts. Find a windmill and see how someone else did it."],
+     "tasks": [{"structure": "create_structures_arise:windmill"}],
+     "rewards": [{"xp": 150}]}
   ]
 }

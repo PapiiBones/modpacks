@@ -259,6 +259,18 @@
     {"key": "jungle-fortress", "title": "Every Biome a Fortress", "x": 0, "y": 2, "deps": ["compass"], "optional": true,
      "desc": ["&6Repurposed Structures&r rebuilds vanilla structures for every biome: birch and desert mansions, icy and badlands outposts, an End mineshaft, even a Nether ancient city.", "Start with the &2Jungle Fortress&r: a Nether fortress grown over with vines, guarded by skeletons and full of loot."],
      "tasks": [{"structure": "repurposed_structures:fortress_jungle"}],
-     "rewards": [{"xp": 200}]}
+     "rewards": [{"xp": 200}]},
+    {"key": "eldritch-rune", "title": "Forbidden Reading", "x": 12, "y": -4, "deps": ["scroll-forge"], "optional": true,
+     "desc": ["&5Discerning the Eldritch&r opens the Eldritch school of Iron's Spells: cultists, apothic keys and spells that should stay unread.", "Surround a blank rune with eldritch focus items to make the Eldritch rune."],
+     "tasks": [{"item": "discerning_the_eldritch:eldritch_rune"}],
+     "rewards": [{"xp": 300}]},
+    {"key": "arise", "title": "When Dungeons Arise", "x": 0, "y": 8, "deps": ["compass"], "optional": true,
+     "desc": ["&6When Dungeons Arise&r builds the biggest dungeons in the pack: foundries, monasteries, mining systems, a plague asylum.", "Find a monastery. Bring food, blocks and a way home."],
+     "tasks": [{"structure": "dungeons_arise:monastery"}],
+     "rewards": [{"table": "boss-bounty"}]},
+    {"key": "better-dungeon", "title": "Not Just a Spawner Room", "x": -2, "y": 0, "deps": ["delve"], "optional": true,
+     "desc": ["&6YUNG's Better Dungeons&r replaces the old cobblestone box with skeleton crypts, spider caves and zombie halls.", "Find a skeleton dungeon."],
+     "tasks": [{"structure": "betterdungeons:skeleton_dungeon"}],
+     "rewards": [{"xp": 150}]}
   ]
 }

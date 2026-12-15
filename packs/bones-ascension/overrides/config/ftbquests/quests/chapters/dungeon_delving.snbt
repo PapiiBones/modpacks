@@ -1716,5 +1716,72 @@
 			x: 0.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["5ABAEAB9AEA1E77E"]
+			id: "4EF283FD0E152D45"
+			optional: true
+			rewards: [
+				{
+					id: "21E1CFBF78D58E2B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "30EB550C4B823C42"
+					item: {
+						count: 1
+						id: "discerning_the_eldritch:eldritch_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2B60B38DB100D7C7"]
+			id: "00440758CCCEA0A2"
+			optional: true
+			rewards: [
+				{
+					id: "41B3F4AF1CBDCA3F"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "0EB63698EEBBC816"
+					structure: "dungeons_arise:monastery"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			id: "46CD5E2549E299BB"
+			optional: true
+			rewards: [
+				{
+					id: "0AAD6903BB85195D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "6A918CB9F3ADFE6D"
+					structure: "betterdungeons:skeleton_dungeon"
+					type: "structure"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
 	]
 }

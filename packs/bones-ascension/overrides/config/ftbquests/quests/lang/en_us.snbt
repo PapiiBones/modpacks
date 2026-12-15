@@ -26,8 +26,12 @@
 	file.0000000000000001.title: "Bones Ascension"
 	quest.00238A326FB813B6.quest_desc: ["Deepest of Aerial Hell's four dungeons, the Golden Nether Prison holds a god in chains. Lilith in the Shadow Catacombs is the warm-up.", "Defeat the &7Chained God&r."]
 	quest.00238A326FB813B6.title: "The Chained God"
+	quest.00440758CCCEA0A2.quest_desc: ["&6When Dungeons Arise&r builds the biggest dungeons in the pack: foundries, monasteries, mining systems, a plague asylum.", "Find a monastery. Bring food, blocks and a way home."]
+	quest.00440758CCCEA0A2.title: "When Dungeons Arise"
 	quest.009EC3473BA54645.quest_desc: ["A headless rider on a burning felsteed. Lord Pumpkinhead summons pumpkin minions and throws pumpkin bombs, and when his horse falls he fights on.", "The quest completes on Born in Chaos's own &6Last Night&r advancement, so it counts whichever phase you finish him in."]
 	quest.009EC3473BA54645.title: "Lord Pumpkinhead"
+	quest.00EDB60E671A8C2E.quest_desc: ["A factory stops the moment its chunks unload. &6Create: Power Loader&r's chunk loaders keep them running, but they need a ghast inside.", "Craft an empty andesite chunk loader (respawn anchor, glass, andesite casing, shaft), then right-click a ghast with it. Give it rotation and the loaded area lights up."]
+	quest.00EDB60E671A8C2E.title: "Keep the Lights On"
 	quest.00FF0B59A3E1B7A6.quest_desc: ["Levitite is a block that floats by itself, so ships stay up without burners. Crystallize Levitite Blend into Levitite."]
 	quest.00FF0B59A3E1B7A6.title: "Unidentified Floating Object"
 	quest.013B8B7FEB8E4016.quest_desc: ["Soak planks in creosote to make treated wood for posts, windmills and scaffolding."]
@@ -62,6 +66,8 @@
 	quest.078F8C0BAB30FA2A.title: "Energizing Orb"
 	quest.08605F9C49D4F36A.quest_desc: ["Dungeon gear doesn't have to stay a trophy. &7Aether Treasure Reforging&r adds upgrade templates to the dungeon reward chests.", "Smelt spare Valkyrie gear into a Valkyrum Ingot, then combine it with a Valkyrie Upgrade template at a smithing table to make your armour stronger."]
 	quest.08605F9C49D4F36A.title: "Reforged in the Sky"
+	quest.08DAE3E7F953BFA8.quest_desc: ["&6Create Structures Arise&r scatters 28 Create-built ruins over the world: windmills, mine trains, lost train stations, a pillager steampunk airship.", "Their chests hold kinetic parts. Find a windmill and see how someone else did it."]
+	quest.08DAE3E7F953BFA8.title: "Somebody Else's Windmill"
 	quest.09D6BDA32B0523CE.quest_desc: ["Forbidden & Arcanus hides &dArcane Crystal&r ore deep underground, near bedrock. It is the base of every ritual in the mod.", "Grind some into dust; you will need a lot of it."]
 	quest.09D6BDA32B0523CE.title: "Forbidden Knowledge"
 	quest.0A05561E1E85D668.quest_desc: ["Macaw's Bridges: rope, log, rail and stone bridges with railings. Lay them in a line and the railings join up."]
@@ -135,6 +141,8 @@
 	quest.1594CD71AE894BCA.title: "Runic Arts"
 	quest.15BDE1ED6A18C5B0.quest_desc: ["&7Create: Flight Control&r turns airships into aircraft. An &7Altitude Hold&r keeps your ship at a set height while you walk the deck; an Attitude Hold keeps it level."]
 	quest.15BDE1ED6A18C5B0.title: "Hands Off the Wheel"
+	quest.162FFE8AB548D2C6.quest_desc: ["&aMacaw's&r doors, lights and paths turn a shed into a home: barn doors, street lamps and paved paths in every wood and stone.", "Craft one of each."]
+	quest.162FFE8AB548D2C6.title: "Front Door, Lit Path"
 	quest.1683383CCC6C9835.quest_desc: ["Upgrade your book on the Apparatus. More glyph slots, more mana."]
 	quest.1683383CCC6C9835.title: "Mage's Spell Book"
 	quest.16C72941D25D815E.quest_desc: ["Summon the &cWilden Chimera&r with a Wilden Tribute ritual and defeat it. It drops what the Archmage book needs."]
@@ -359,6 +367,8 @@
 	quest.3FA1755119FCAE80.title: "Power Where It's Needed"
 	quest.3FF02F2842C6C224.quest_desc: ["The quantum computer is a crafting CPU multiblock with huge storage and multi-threading.", "It is the chapter capstone: one machine that crafts any pattern on the network, many at a time."]
 	quest.3FF02F2842C6C224.title: "Quantum Computer"
+	quest.40201F58EA9F67B2.quest_desc: ["It's December. &6Create: Confectionery&r mixes sugar, a slime ball and a mundane potion over a heated basin into candy canes.", "Four per batch. You can make tools out of them, too, if you insist."]
+	quest.40201F58EA9F67B2.title: "Candy Canes"
 	quest.4066EC5E3339D855.quest_desc: ["&7Create Radars&r adds a &6Radar Bearing&r that sweeps the sky and a &6Fire Controller&r that aims Create Big Cannons at what it sees.", "Every part is also a CC peripheral: write your own targeting rules in Lua."]
 	quest.4066EC5E3339D855.title: "Fire Control"
 	quest.40AD333B82680165.quest_desc: ["Antimatter, a Quantum Computer, a live base dashboard, an Archmage's book, the Ur-Ghast's tears and a flag on Glacio. You've mastered every chapter.", "", "Three frontiers are left: the End, the Otherside below the Ancient Cities, and the starlit dimension of Eternal Starlight. Beat them, then forge the last recipe in the pack."]
@@ -381,6 +391,8 @@
 	quest.42D0C7F572505DA3.title: "Copycats"
 	quest.4375047C0D6297DD.quest_desc: ["The mechanical press makes plates, the base of most Create Additions and New Age parts."]
 	quest.4375047C0D6297DD.title: "Under Pressure"
+	quest.43B67293327949E4.quest_desc: ["&dArs Elemancy&r fuses two Ars Elemental foci into a hybrid. Cinder joins fire and air: both schools are boosted at once.", "Craft cinder essence, then fuse it with a fire focus and an air focus on the enchanting apparatus."]
+	quest.43B67293327949E4.title: "Fire and Air"
 	quest.444C7C8670BACB73.quest_desc: ["A Freezer runs on icestone. Freeze an accessory to make ice pendants and rings that let you walk on water and lava."]
 	quest.444C7C8670BACB73.title: "Cold as Ice"
 	quest.444DC04317804DE9.quest_desc: ["Fish live in the Nether lava lakes too. Craft a &6Lava Fishing Rod&r and cast it into lava.", "The catch cooks into food, and some of it makes gear: Soul Sucker boots let you walk on soul sand at full speed."]
@@ -403,6 +415,8 @@
 	quest.45D2A7AC438F9D17.title: "A Proper Kitchen"
 	quest.4697383B6AA0F56F.quest_desc: ["Bind a familiar with a Familiar Script. It buffs your spells while summoned."]
 	quest.4697383B6AA0F56F.title: "Ars Familiar"
+	quest.46CD5E2549E299BB.quest_desc: ["&6YUNG's Better Dungeons&r replaces the old cobblestone box with skeleton crypts, spider caves and zombie halls.", "Find a skeleton dungeon."]
+	quest.46CD5E2549E299BB.title: "Not Just a Spawner Room"
 	quest.4739A958D55E5D97.quest_desc: ["The &cMaze Mother&r swims the deepest corridors of the Ice Maze. Her drops make the Abyssal armor set, the best deep-sea gear in the pack."]
 	quest.4739A958D55E5D97.title: "Mother of the Maze"
 	quest.4898ADC8AE7CBDB9.quest_desc: ["Iron nuggets (or zinc) plus andesite. This is the backbone of every Create machine.", "Press &eW&r while hovering a Create item for its Ponder scene."]
@@ -411,6 +425,8 @@
 	quest.49E4471248007E1F.title: "Ancient Origins"
 	quest.49F3EC1DA8E6A7E5.quest_desc: ["The Wildfire drops its crown. Wear it for fire immunity, or keep it as a trophy for the Hall of Champions."]
 	quest.49F3EC1DA8E6A7E5.title: "Crown of Embers"
+	quest.4A30727D0672C51D.quest_desc: ["&6Create: Stock Bridge&r lets a Create stock ticker see and request items stored in an &bAE2&r network, so trains and frogports can fill orders straight from the ME system.", "Build an AE Bridge next to your stock ticker and an ME cable."]
+	quest.4A30727D0672C51D.title: "Stock Ticker, Meet ME"
 	quest.4A44A18A5718E571.quest_desc: ["The Enrichment Chamber turns one ore into two dusts. It is also how you make enriched redstone, carbon and diamond for alloys."]
 	quest.4A44A18A5718E571.title: "2x: Enrichment"
 	quest.4A67C413161EF76D.quest_desc: ["Extended pattern providers hold 36 patterns. The Assembler Matrix is a multiblock that replaces a wall of molecular assemblers."]
@@ -437,6 +453,8 @@
 	quest.4E9E439ACFA86238.title: "Camping Out"
 	quest.4EAC78F487141BF3.quest_desc: ["A Tier 4 rocket built with calorite leaves the solar system. Glacio is a frozen world orbiting another star.", "Bones gate: the Calorite Engine needs two &eAntimatter Pellets&r from the SPS."]
 	quest.4EAC78F487141BF3.title: "Interstellar"
+	quest.4EF283FD0E152D45.quest_desc: ["&5Discerning the Eldritch&r opens the Eldritch school of Iron's Spells: cultists, apothic keys and spells that should stay unread.", "Surround a blank rune with eldritch focus items to make the Eldritch rune."]
+	quest.4EF283FD0E152D45.title: "Forbidden Reading"
 	quest.4EFEA816F2CE6D73.quest_desc: ["Fluid tanks + blaze burners + steam engines: the strongest Create power. Diesel generators come later."]
 	quest.4EFEA816F2CE6D73.title: "Full Steam"
 	quest.507741A2505854BB.quest_desc: ["Iron's Jewelry adds rings and necklaces cut from gems found in dungeons. Each piece adds spell power, mana or a school bonus.", "Build a Jewelcrafting Station and mix metals and gems for the bonuses your spellbook needs."]
@@ -491,6 +509,8 @@
 	quest.5824A4E58E354D51.title: "Pressed Steel"
 	quest.58A41987F83AA73B.quest_desc: ["The Planting Station grows crops and saplings from seeds and power, no farmland needed. The Recycler turns junk into scrap for scrap boxes."]
 	quest.58A41987F83AA73B.title: "Machine Garden"
+	quest.58C83D2EB90FE255.quest_desc: ["&dArs Additions&r adds the Ender Source Jar: every jar you link shares one pool of source, wherever it is.", "Four ender pearls and four popped chorus fruit on the apparatus."]
+	quest.58C83D2EB90FE255.title: "Source, Anywhere"
 	quest.58D01FF41F9BCA4F.quest_desc: ["&7Ember's Floating Islands&r scatters seventeen islands across the overworld sky: cherry shrines, witch huts, pillager camps and a steampunk workshop.", "Find the &7Steampunk Island&r."]
 	quest.58D01FF41F9BCA4F.title: "Islands Adrift"
 	quest.58DA2C3734A04023.quest_desc: ["Ad Astra rockets are built at the NASA Workbench from steel plates, engines, fins and a nose cone.", "Steel from Mekanism, Create or Ad Astra's own Compressor all unify into one ingot, so use whichever line you already run."]
@@ -618,6 +638,8 @@
 	quest.6AE5DD1D9997F6B4.title: "Immersive Engineering"
 	quest.6B2C7BC16554E10C.quest_desc: ["Packagers wrap items in parcels, stock links share a network and the stock ticker orders from it. Create's own storage network, years before AE2."]
 	quest.6B2C7BC16554E10C.title: "The Factory Floor"
+	quest.6B367AE058ACD957.quest_desc: ["&6Create: Ender Transmission&r sends items, fluids and energy between paired transmitters, across any distance.", "The item transmitter comes off the mechanical crafter. Pair two and the far outpost is wired to the main base."]
+	quest.6B367AE058ACD957.title: "Logistics Without Belts"
 	quest.6B6A0D3EAE3E71C3.quest_desc: ["Wireless modems let computers and turtles talk over rednet.", "Use `rednet.open` and `rednet.send` to order a turtle around from your desk."]
 	quest.6B6A0D3EAE3E71C3.title: "Rednet"
 	quest.6BB1D3A9F2EAC612.quest_desc: ["The chapter boss. The Night Lich haunts a tower in snowy biomes; its Soul Stars lead to the other Bosses of Mass Destruction.", "", "Beat it and you are ready for the Arcane Studies and the deeper bosses of the Ascension."]
@@ -664,6 +686,8 @@
 	quest.70D13782EDD9C88D.title: "Clear the Halls"
 	quest.71141BFD7698F41E.quest_desc: ["Summon a Foliot crusher. It doubles ores for you, and needs no power."]
 	quest.71141BFD7698F41E.title: "Bind a Foliot"
+	quest.71441853010AE640.quest_desc: ["&5Nullscape&r reshapes the outer End: floating islands, crystal spires, and the bones of dragons that came before.", "Find a dragon skeleton."]
+	quest.71441853010AE640.title: "Bones in the Void"
 	quest.72C8ECC3B1036146.quest_desc: ["Goety's Final Terminal stands on the outer End islands. Summon and defeat the &7Apostle&r, a fire-and-thunder caster with a second phase."]
 	quest.72C8ECC3B1036146.title: "The Apostle"
 	quest.7340B4676347B9E4.quest_desc: ["Activate waystones in villages to teleport between them. Craft your own for home."]
@@ -731,6 +755,8 @@
 	quest.7F1F249AAA4D899E.title: "The Hydra"
 	quest.7F80C6129D71024F.quest_desc: ["Giselle's addon automates the space program. The Automation NASA Workbench builds rockets from piped-in parts, and the Fuel Loader fills any nearby rocket or rover.", "Add a Rocket Sensor and a comparator to launch on a redstone signal."]
 	quest.7F80C6129D71024F.title: "Mission Control"
+	quest.7FBDB57812C852A2.quest_desc: ["&dArs Ocultas&r bridges Ars Nouveau and Occultism. Its altar turns a bound spirit into a spell glyph source.", "Silver, sourcestone, a drygmy shard and a mob jar around a golden sacrificial bowl."]
+	quest.7FBDB57812C852A2.title: "Spirits in the Glyphs"
 	quest.7FC6813F5D196354.quest_desc: ["Catch a blaze in an empty blaze burner. Feed it coal for heat, or blaze cakes for super-heating."]
 	quest.7FC6813F5D196354.title: "Captive Blaze"
 	reward_table.065B1C8B5C73E01E.title: "Boss Bounty"

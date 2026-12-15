@@ -692,5 +692,48 @@
 			x: 14.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["3C3E5C2B80EF2DCA"]
+			id: "162FFE8AB548D2C6"
+			optional: true
+			rewards: [
+				{
+					id: "3FA63B5B7F8BDFBC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3348832F060C8017"
+					item: {
+						count: 1
+						id: "mcwdoors:oak_barn_door"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "5E049CC4CD19F866"
+					item: {
+						count: 1
+						id: "mcwlights:classic_street_lamp"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "474554A90852A53B"
+					item: {
+						count: 1
+						id: "mcwpaths:andesite_basket_weave_paving"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
 	]
 }

@@ -651,5 +651,26 @@
 			x: 8.0d
 			y: 3.0d
 		}
+		{
+			dependencies: ["1BA926C70EDFC02D"]
+			id: "71441853010AE640"
+			optional: true
+			rewards: [
+				{
+					id: "57FE7778B82E0F05"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "533BDEBAF38F032C"
+					structure: "nullscape:dragon_skeleton"
+					type: "structure"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
 	]
 }

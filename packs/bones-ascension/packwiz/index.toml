@@ -18,15 +18,15 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arcane_studies.snbt"
-hash = "483e036c634ce506276839ae61781279f0ef7a778d859f8512415d55c8d5b941"
+hash = "0476850d51ada4c295bd331a3669507afd506ea379fc719d8d202e9f3df00363"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "85e3fed6f2f289dc0bd9782530d373a9088fda82db94490a1b328547268ef3d0"
+hash = "9dfc04e8d8a0b0bec7adcaa66a93c3f198d349a5e98c89e3b1d686a76629a29a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
-hash = "186a77e623aa3058141a712a5c332f4d9de072eb72d28153db3e34db3cd3eb1e"
+hash = "90c11e061c931f54c033819176b72f7bf7d47cf29c5f1a26fc24131bd3fa4d0b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/digital_storage.snbt"
@@ -34,7 +34,7 @@ hash = "e10e34b3dc63460ed0bf8396f0f1e1db716c94ce339700b2a4d62629ec1fbd5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "8f1ea822d37540d50d05e6cdd4647bd305b0099b22460d72d6ef8ccb5bb41a31"
+hash = "f06aeb14767fe84a1368ba316adf6dba98958f333461a92eb229650360cc8a0c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -42,7 +42,7 @@ hash = "43db05a41956af10863f0366e4da2b11515350050dde57a1467952af05ca9936"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
-hash = "02e0515761f20fc5890f22df56bbc646ece487b69f8c3c981bb24b17324a2976"
+hash = "a58d013a4c34ed4ae895c1047fa5509a42abff4767b3ff5a4e20869c23694c90"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "573586e88d808f137c5ccbd70f44f392b31048501ea8e26010339c9d503408dd"
+hash = "ea8a97cbe724f45a7636439f6b5eb31b7e91973d2241535de1221800e050bb55"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -228,7 +228,7 @@ metafile = true
 
 [[files]]
 file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
-hash = "6d14ffbff05cb4326008127bc06ae708883fbd2c04270c7e8b8e0ff5020806ab"
+hash = "13fb9a569b639f14d8b8bb4dde42ceabe364e491ab0c188d0d5cc4e12330d953"
 metafile = true
 
 [[files]]
@@ -278,7 +278,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-n-spells.pw.toml"
-hash = "a600cd953bf8b431a18995105556049c250a68be8e5b8a566b0ee49a64d9cd67"
+hash = "fc7afd77631e60eee842dd5307038a2f62abab46106ac3c50bb5f4ccb92ce938"
 metafile = true
 
 [[files]]
@@ -413,7 +413,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "6c6bc3ab234607c945bfc0d9ce0a5db0410566bdd8b693f1b2c95c0df6f8df73"
+hash = "143b112d4898f9e4bf2effdaff4338acb212ffdc6cd1a244a4e2068431bf980a"
 metafile = true
 
 [[files]]
@@ -1173,7 +1173,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "02a889355e5cbaeb4fd5a381c04bbb4c99c414d35dd2b7798f7084f66207bee8"
+hash = "6f88cc0eccd1736ca8bad8495e0b76104892de1e941632b8c6bc38b42b00a375"
 metafile = true
 
 [[files]]

@@ -1003,5 +1003,125 @@
 			x: 16.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["6EB23A777A9C78DE"]
+			id: "00EDB60E671A8C2E"
+			rewards: [
+				{
+					id: "6CA4E0186CCB1E03"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "22EE299C83C1D812"
+					item: {
+						count: 1
+						id: "create_power_loader:andesite_chunk_loader"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3BF500A946B5288F"]
+			id: "6B367AE058ACD957"
+			optional: true
+			rewards: [
+				{
+					id: "6A398EF9C8239229"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "76ACA93DB5A18AFF"
+					item: {
+						count: 1
+						id: "createendertransmission:item_transmitter"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66F97C7BE479262D"]
+			id: "40201F58EA9F67B2"
+			optional: true
+			rewards: [
+				{
+					id: "4218923E9BA1D935"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2FA3DC9BE87C5817"
+					item: {
+						count: 1
+						id: "create_confectionery:candy_cane"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6B2C7BC16554E10C"]
+			id: "4A30727D0672C51D"
+			optional: true
+			rewards: [
+				{
+					id: "6C85EA4891B018E2"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "6EA639BFA5EB8C65"
+					item: {
+						count: 1
+						id: "createstockbridge:ae_bridge"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["79028A715CCA311C"]
+			id: "08DAE3E7F953BFA8"
+			optional: true
+			rewards: [
+				{
+					id: "48C5362C2D538391"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "688C19CD4F9BC25A"
+					structure: "create_structures_arise:windmill"
+					type: "structure"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
 	]
 }
