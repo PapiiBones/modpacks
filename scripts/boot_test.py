@@ -205,6 +205,26 @@ def quest_item_failures(unknown, quest_ids):
     return sorted(set(unknown) & set(quest_ids))
 
 
+CONFIG_FIX_RE = re.compile(r"Configuration file \S*?/((?:server)?config/\S+) is not correct\. Correcting")
+CONFIG_LOOP_MIN = 5  # a file may be corrected once per load (first boot, world load); 5+ times means a loop
+
+# Loops we know about and can't fix from the pack. Anything else fails the boot.
+KNOWN_CONFIG_LOOPS = {
+    # Evolved Mekanism 1.3.0-fix3: APT energyStorage/energyPerInput use define(name, Long); TOML reads them
+    # back as Integer and the type check never passes, so the file is rewritten ~2x per second (2026-12-15).
+    "config/EvolvedMekanism/general.toml",
+}
+
+
+def config_loops(lines, limit=CONFIG_LOOP_MIN):
+    """{config path: corrections} for every config file "corrected" at least `limit` times in these log lines."""
+    counts = {}
+    for line in lines:
+        if m := CONFIG_FIX_RE.search(line):
+            counts[m[1]] = counts.get(m[1], 0) + 1
+    return {k: v for k, v in counts.items() if v >= limit}
+
+
 def boot_once(work, a, pack):
     for crash in (work / "crash-reports").glob("*.txt") if (work / "crash-reports").exists() else []:
         crash.unlink()
@@ -216,8 +236,10 @@ def boot_once(work, a, pack):
     locate = load_locate(a) if getattr(a, "locate_now", False) else []
     found, pending, loc_start = {}, set(), None
     pat = re.compile(r"(ERROR|FATAL|Exception|Missing or unsupported mandatory dependencies|Mod loading error)")
-    quest_lines, unknown, unknown_ents = [], set(), set()
+    quest_lines, unknown, unknown_ents, fixes = [], set(), set(), []
     for line in proc.stdout:
+        if "is not correct. Correcting" in line:
+            fixes.append(line)
         if bad := unknown_item(line):
             unknown.add(bad)
         if bad := unknown_entity(line):
@@ -282,6 +304,12 @@ def boot_once(work, a, pack):
             print("QUEST ID FAIL (the live entity registry says unknown entity type; kill tasks):\n  "
                   + "\n  ".join(bad_ents))
         if bad_items or bad_ents:
+            return 1
+        loops = config_loops(fixes)
+        for path, n in sorted(loops.items()):
+            known = path in KNOWN_CONFIG_LOOPS
+            print(f"{'  config loop (known, upstream bug)' if known else 'CONFIG LOOP FAIL'}: {path} corrected {n} times")
+        if any(p not in KNOWN_CONFIG_LOOPS for p in loops):
             return 1
         print(f"  items: all {len(items)} questbook item ids are registered")
         print(f"  entities: all {len(ents)} questbook kill-task entity ids are registered")

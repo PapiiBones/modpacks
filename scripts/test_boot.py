@@ -52,5 +52,21 @@ class EntityCheck(unittest.TestCase):
         self.assertIsNone(unknown_entity("[16:30:44] [Server thread/INFO] [minecraft/MinecraftServer]: Unknown item 'm:x'"))
 
 
+class ConfigLoop(unittest.TestCase):
+    # 2026-12-15: Evolved Mekanism's general.toml was "corrected" 2x per second forever: two Long values
+    # declared with define(), which never accepts the Integer that TOML reads back.
+    LINE = ("[16:42:00] [FileWatcher-1-thread-1/WARN] [ne.ne.fm.co.ConfigTracker/CONFIG]: Configuration file "
+            "/srv/config/EvolvedMekanism/general.toml is not correct. Correcting")
+
+    def test_a_file_corrected_again_and_again_is_a_loop(self):
+        from boot_test import config_loops
+        other = self.LINE.replace("EvolvedMekanism/general.toml", "create-common.toml")
+        self.assertEqual(config_loops([self.LINE] * 6 + [other]), {"config/EvolvedMekanism/general.toml": 6})
+
+    def test_one_correction_on_first_boot_is_normal(self):
+        from boot_test import config_loops
+        self.assertEqual(config_loops([self.LINE, "unrelated", self.LINE]), {})
+
+
 if __name__ == "__main__":
     unittest.main()
