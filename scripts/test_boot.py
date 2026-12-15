@@ -63,6 +63,11 @@ class ConfigLoop(unittest.TestCase):
         other = self.LINE.replace("EvolvedMekanism/general.toml", "create-common.toml")
         self.assertEqual(config_loops([self.LINE] * 6 + [other]), {"config/EvolvedMekanism/general.toml": 6})
 
+    def test_paths_with_spaces_and_backslashes(self):
+        from boot_test import config_loops
+        win = self.LINE.replace("/srv/config/EvolvedMekanism/general.toml", "C:\\My Packs\\config\\foo.toml")
+        self.assertEqual(config_loops([win] * 5), {"config/foo.toml": 5})
+
     def test_one_correction_on_first_boot_is_normal(self):
         from boot_test import config_loops
         self.assertEqual(config_loops([self.LINE, "unrelated", self.LINE]), {})

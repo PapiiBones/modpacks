@@ -205,7 +205,7 @@ def quest_item_failures(unknown, quest_ids):
     return sorted(set(unknown) & set(quest_ids))
 
 
-CONFIG_FIX_RE = re.compile(r"Configuration file \S*?/((?:server)?config/\S+) is not correct\. Correcting")
+CONFIG_FIX_RE = re.compile(r"Configuration file (.+?) is not correct\. Correcting")
 CONFIG_LOOP_MIN = 5  # a file may be corrected once per load (first boot, world load); 5+ times means a loop
 
 # Loops we know about and can't fix from the pack. Anything else fails the boot.
@@ -221,8 +221,20 @@ def config_loops(lines, limit=CONFIG_LOOP_MIN):
     counts = {}
     for line in lines:
         if m := CONFIG_FIX_RE.search(line):
-            counts[m[1]] = counts.get(m[1], 0) + 1
+            path = m[1].replace("\\", "/")
+            k = re.search(r"(?:^|/)((?:server)?config/.+)$", path)
+            key = k[1] if k else path
+            counts[key] = counts.get(key, 0) + 1
     return {k: v for k, v in counts.items() if v >= limit}
+
+
+def report_config_loops(fixes):
+    """Print every config loop in these log lines; True if any is not in KNOWN_CONFIG_LOOPS."""
+    loops = config_loops(fixes)
+    for path, n in sorted(loops.items()):
+        known = path in KNOWN_CONFIG_LOOPS
+        print(f"{'  config loop (known, upstream bug)' if known else 'CONFIG LOOP FAIL'}: {path} corrected {n} times")
+    return any(p not in KNOWN_CONFIG_LOOPS for p in loops)
 
 
 def boot_once(work, a, pack):
@@ -295,6 +307,7 @@ def boot_once(work, a, pack):
             print(f"  quests: {l}")
         if notable:
             print(f"  ({len(notable)} ERROR/Exception lines logged; see {work}/logs/latest.log)")
+        loop_fail = report_config_loops(fixes)
         items, ents = quest_item_ids(ROOT / "packs" / a.pack), quest_entity_ids(ROOT / "packs" / a.pack)
         bad_items, bad_ents = quest_item_failures(unknown, items), quest_item_failures(unknown_ents, ents)
         if bad_items:
@@ -303,18 +316,13 @@ def boot_once(work, a, pack):
         if bad_ents:
             print("QUEST ID FAIL (the live entity registry says unknown entity type; kill tasks):\n  "
                   + "\n  ".join(bad_ents))
-        if bad_items or bad_ents:
-            return 1
-        loops = config_loops(fixes)
-        for path, n in sorted(loops.items()):
-            known = path in KNOWN_CONFIG_LOOPS
-            print(f"{'  config loop (known, upstream bug)' if known else 'CONFIG LOOP FAIL'}: {path} corrected {n} times")
-        if any(p not in KNOWN_CONFIG_LOOPS for p in loops):
+        if bad_items or bad_ents or loop_fail:
             return 1
         print(f"  items: all {len(items)} questbook item ids are registered")
         print(f"  entities: all {len(ents)} questbook kill-task entity ids are registered")
         return kubejs_check(work) or quest_resave_check(work, a.pack) or locate_report(locate, found, locate_max(a))
     print(f"BOOT FAIL  {a.pack} {pack['version']} (exit {proc.returncode})")
+    report_config_loops(fixes)
     print("--- notable lines ---\n" + "\n".join(notable[:40]))
     print("--- last lines ---\n" + "\n".join(tail))
     for crash in sorted((work / "crash-reports").glob("*.txt")) if (work / "crash-reports").exists() else []:

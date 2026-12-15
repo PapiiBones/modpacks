@@ -165,7 +165,8 @@ def same_screen(a, b, limit=0.02):
 
 # Mean edge strength of the lower 60% of a frame (the top band holds the minimap and biome titles).
 # Measured on 12-12..12-14: a plain sky 0.0019, the 12-12 fogged snow shot 0.0004, the flattest real
-# shot (sandstorm) 0.0137. A frame below BLANK_EDGE shows nothing: chunks not drawn yet.
+# shot (sandstorm) 0.0137, night-sky stops 0.018-0.022, End/void stops 0.017-0.037.
+# A frame below BLANK_EDGE shows nothing: chunks not drawn yet.
 BLANK_EDGE = 0.005
 
 
@@ -463,10 +464,11 @@ def main():
                 if len(diffs) > 1:
                     print(f"  {fn} was still drawing (diff {', '.join(f'{d:.3f}' for d in diffs if d is not None)}); kept the settled grab")
             # an undrawn world settles too: two empty-sky frames agree (jungle fortress, 2026-12-14)
-            if s.get("settle", bool(loc)) and looks_blank(edge_mean(out / fn)):
-                print(f"  {fn} is blank (edges {edge_mean(out / fn):.4f}); waiting 45 s and retaking")
+            if s.get("settle", bool(loc)) and looks_blank(edges := edge_mean(out / fn)):
+                print(f"  {fn} is blank (edges {edges:.4f}); waiting 45 s and retaking")
                 time.sleep(45)
                 grab(disp, out / fn)
+                settle(disp, out / fn)  # the retake can catch chunks mid-stream, like any structure grab
                 if looks_blank(edge_mean(out / fn)):
                     print(f"  {fn} still blank; dropped")
                     (out / fn).unlink()
