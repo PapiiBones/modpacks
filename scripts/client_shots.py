@@ -163,6 +163,30 @@ def same_screen(a, b, limit=0.02):
     return d is not None and d < limit
 
 
+# Mean edge strength of the lower 60% of a frame (the top band holds the minimap and biome titles).
+# Measured on 12-12..12-14: a plain sky 0.0019, the 12-12 fogged snow shot 0.0004, the flattest real
+# shot (sandstorm) 0.0137. A frame below BLANK_EDGE shows nothing: chunks not drawn yet.
+BLANK_EDGE = 0.005
+
+
+def edge_mean(path):
+    """Mean edge strength of the lower 60% of an image, or None if it is missing or unreadable."""
+    if not (path and path.exists()):
+        return None
+    r = subprocess.run(["convert", str(path), "-gravity", "south", "-crop", "100%x60%+0+0", "+repage",
+                        "-resize", "640x", "-colorspace", "Gray", "-edge", "1", "-format", "%[fx:mean]", "info:"],
+                       capture_output=True, text=True)
+    try:
+        return float(r.stdout.strip())
+    except ValueError:
+        return None
+
+
+def looks_blank(edges, limit=BLANK_EDGE):
+    """True when a frame's edge_mean says nothing is drawn (empty sky, fog, an undrawn world)."""
+    return edges is not None and edges < limit
+
+
 SETTLE_LIMIT, SETTLE_GAP = 0.08, 15
 
 
@@ -429,6 +453,16 @@ def main():
                 diffs = settle(disp, out / fn)
                 if len(diffs) > 1:
                     print(f"  {fn} was still drawing (diff {', '.join(f'{d:.3f}' for d in diffs if d is not None)}); kept the settled grab")
+            # an undrawn world settles too: two empty-sky frames agree (jungle fortress, 2026-12-14)
+            if s.get("settle", bool(loc)) and looks_blank(edge_mean(out / fn)):
+                print(f"  {fn} is blank (edges {edge_mean(out / fn):.4f}); waiting 45 s and retaking")
+                time.sleep(45)
+                grab(disp, out / fn)
+                if looks_blank(edge_mean(out / fn)):
+                    print(f"  {fn} still blank; dropped")
+                    (out / fn).unlink()
+                    n -= 1
+                    continue
             # a long teleport can leave the old view on screen; retake once before saving a duplicate
             if same_screen(prev, out / fn):
                 print(f"  {fn} matches the previous shot; waiting 30 s and retaking")

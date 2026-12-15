@@ -84,5 +84,36 @@ class ProcStop(unittest.TestCase):
         self.assertIn(state, ("gone", "Z"))  # a zombie is dead, just not reaped yet
 
 
+class BlankFrame(unittest.TestCase):
+    """2026-12-14: two empty-sky frames passed the settle check and were saved as the jungle fortress."""
+
+    def test_threshold(self):
+        from client_shots import looks_blank, BLANK_EDGE
+        self.assertTrue(looks_blank(0.0019))    # a plain sky gradient
+        self.assertTrue(looks_blank(0.0004))    # 12-12 snow: fog, nothing drawn below the title
+        self.assertFalse(looks_blank(0.0137))   # 12-13 sandstorm, the flattest real shot so far
+        self.assertFalse(looks_blank(None))     # no measurement: keep the shot
+        self.assertLess(0.0019, BLANK_EDGE)
+
+    @unittest.skipUnless(__import__("shutil").which("convert"), "needs ImageMagick")
+    def test_edge_mean_of_real_frames(self):
+        import pathlib, subprocess, tempfile
+        from client_shots import edge_mean, looks_blank
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        sky = pathlib.Path(tmp.name) / "sky.jpg"
+        subprocess.run(["convert", "-size", "1280x720", "gradient:#7ba4ff-#c0d8ff", str(sky)], check=True)
+        self.assertTrue(looks_blank(edge_mean(sky)))
+        # a sky with a minimap and a title in the top band is still blank: only the lower 60% is measured
+        hud = pathlib.Path(tmp.name) / "hud.jpg"
+        subprocess.run(["convert", str(sky), "-fill", "black", "-draw", "rectangle 10,10 200,200",
+                        "-draw", "rectangle 500,220 780,260", str(hud)], check=True)
+        self.assertTrue(looks_blank(edge_mean(hud)))
+        busy = pathlib.Path(tmp.name) / "busy.jpg"
+        subprocess.run(["convert", "-size", "1280x720", "pattern:checkerboard", str(busy)], check=True)
+        self.assertFalse(looks_blank(edge_mean(busy)))
+        self.assertIsNone(edge_mean(pathlib.Path(tmp.name) / "missing.jpg"))
+
+
 if __name__ == "__main__":
     unittest.main()
