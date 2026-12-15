@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.48.0",
+  "version": "0.51.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -911,7 +911,8 @@
       "side": "both",
       "category": "world",
       "why": "Large new dimension with biomes and bosses for end-game exploration",
-      "chapter": "ascension"
+      "chapter": "ascension",
+      "size_reason": "A whole dimension (the Starlight) with its own bosses; Ascension's Starlight quest line and two locate.json arenas depend on it"
     },
     {
       "slug": "immersive-aircraft",
@@ -1208,7 +1209,8 @@
       "side": "both",
       "category": "world",
       "why": "Hard dungeons and boss fights (Ignis, the Harbinger, the Leviathan): the boss gauntlet for the Ascension finale",
-      "chapter": "ascension"
+      "chapter": "ascension",
+      "size_reason": "Cataclysm's boss arenas are the core of the Boss Bounty table; five overworld, two Nether and one End arena are quest targets"
     },
     {
       "slug": "mekanism-weapons",
@@ -1519,7 +1521,8 @@
       "side": "both",
       "category": "world",
       "why": "Deep Aether: new Aether biomes, woods, foods and a fourth boss (Eots), so the sky dimension is worth staying in after the Gold dungeon",
-      "chapter": "skyward"
+      "chapter": "skyward",
+      "size_reason": "Extends the Aether dimension with biomes and the brass dungeon that the Skyward chapter sends players to"
     },
     {
       "slug": "owo-lib",
@@ -1680,7 +1683,8 @@
       "side": "both",
       "category": "world",
       "why": "The Bumblezone: a bee dimension reached through a bee nest, with honey crystals, the Essence trials and the Cosmic Crystal boss; pairs with Productive Bees",
-      "chapter": "dungeon-delving"
+      "chapter": "dungeon-delving",
+      "size_reason": "A full dimension with its own boss sanctum; the Bumblezone quests and two locate.json structures depend on it"
     },
     {
       "slug": "emi-loot",
@@ -1940,7 +1944,8 @@
       "side": "both",
       "category": "world",
       "why": "Aerial Hell: a second sky dimension through a Stellar Portal, with four boss dungeons (Mud Cycle Mage, Lunar Priest, Lilith, Chained God) as Skyward's late ladder",
-      "chapter": "skyward"
+      "chapter": "skyward",
+      "size_reason": "A full sky dimension with two boss structures (Lunatic Temple, Golden Nether Prison) used by Skyward quests"
     },
     {
       "slug": "create-sky-village",
@@ -2096,9 +2101,7 @@
       "source": "curseforge",
       "cf_id": 1103224,
       "chapter": "mekanism",
-      "why": "Mekanism Elements: a chemistry tier on Mekanism's own machines (seawater pump, air compressor, radiation irradiator, neutron source pellets, refined californium). Its mixins target Mekanism 10.7.19.85, so bump both together",
-      "pin": 9246836,
-      "pin_reason": "3.0.30 (2026-12-10) was under 48 h old on 2026-12-12 and the exporter's hold does not cover CurseForge files. 3.0.19 targets Mekanism 10.7.19.85, the pack's build. Unpin after 2026-12-13."
+      "why": "Mekanism Elements: a chemistry tier on Mekanism's own machines (seawater pump, air compressor, radiation irradiator, neutron source pellets, refined californium). Its mixins target Mekanism 10.7.19.85, so bump both together"
     },
     {
       "slug": "morethermalevaporation",
@@ -2121,14 +2124,16 @@
       "side": "both",
       "category": "magic",
       "chapter": "arcane-studies",
-      "why": "Goety: necromancy with a Dark Altar ritual system, focus wands, undead servants and lichdom, crypts and keeps in the overworld, and the Apostle boss at the End's Final Terminal"
+      "why": "Goety: necromancy with a Dark Altar ritual system, focus wands, undead servants and lichdom, crypts and keeps in the overworld, and the Apostle boss at the End's Final Terminal",
+      "size_reason": "Necromancy branch of Arcane Studies plus the Apostle End boss; 32 structures and 400+ advancements in one jar"
     },
     {
       "slug": "legendary-monsters",
       "side": "both",
       "category": "world",
       "chapter": "ascension",
-      "why": "Legendary Monsters: boss arenas in every dimension, three in the End (Space Station with the Annihilation Pursuer, Shulker Tower, Ancient Tower Remains) for the Ascension endgame"
+      "why": "Legendary Monsters: boss arenas in every dimension, three in the End (Space Station with the Annihilation Pursuer, Shulker Tower, Ancient Tower Remains) for the Ascension endgame",
+      "size_reason": "Boss arenas in every dimension, including three End arenas for the Ascension endgame; replaces several smaller boss mods"
     },
     {
       "slug": "dark-doppelganger",
@@ -2150,6 +2155,65 @@
       "category": "tech",
       "chapter": "industrial-revolution",
       "why": "Energy Meter: an in-line FE meter, limiter and switch with a wall monitor and a CC: Tweaked peripheral, so power between IE, Powah, Create and Mekanism becomes visible"
+    },
+    {
+      "slug": "repurposed-structures-forge",
+      "side": "both",
+      "category": "world",
+      "chapter": "dungeon-delving",
+      "why": "Repurposed Structures: biome variants of vanilla structures (jungle and nether fortresses, icy and desert mansions, badlands and end mineshafts, 20+ village and outpost styles), so Dungeon Delving has a reason to explore every biome"
+    },
+    {
+      "slug": "borninchaos",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "dungeon-delving",
+      "why": "Born in Chaos: dark-fantasy hostile mobs (pumpkin spirits, skeleton thrashers, dread hounds), a few structures, the Lord Pumpkinhead and Missioner bosses, and dark metal gear crafted from their drops"
+    },
+    {
+      "slug": "distanthorizons",
+      "side": "client",
+      "category": "performance",
+      "chapter": "core",
+      "optional": true,
+      "default": false,
+      "description": "Distant Horizons: renders far terrain as low-detail LODs. Off by default; turn it on if you have spare RAM and GPU.",
+      "why": "Distant Horizons (optional, off by default): level-of-detail far terrain so sky islands, airships and mountains stay visible hundreds of chunks out; owner pick 2026-12-12"
+    },
+    {
+      "slug": "mystical-automation",
+      "side": "both",
+      "category": "tech",
+      "chapter": "industrial-revolution",
+      "why": "Mystical Automation: machines that plant, harvest, infuse and craft seeds for Mystical Agriculture, so the essence farm grows into an automated factory"
+    },
+    {
+      "slug": "applied-pneumatics",
+      "side": "both",
+      "category": "storage",
+      "chapter": "digital-storage",
+      "why": "Applied Pneumatics: AE2 pressure cells and an ME pressure interface, so compressed air from PneumaticCraft can be stored and moved through the ME network"
+    },
+    {
+      "slug": "witherswrath",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "ascension",
+      "why": "Wither's Wrath: a revamped Wither fight with phases, skull barrages and minions, so the vanilla gate boss in Ascension is a real fight"
+    },
+    {
+      "slug": "ender-villages",
+      "side": "both",
+      "category": "world",
+      "chapter": "ascension",
+      "why": "Ender Villages: End villages with new professions and trades, a place to restock and trade between the End boss arenas"
+    },
+    {
+      "slug": "malstone",
+      "side": "both",
+      "category": "magic",
+      "chapter": "arcane-studies",
+      "why": "Malstone: Malum add-on with new spirit items, tools and rituals, extending Malum's soul-magic line"
     }
   ]
 }

@@ -841,5 +841,30 @@
 			x: 6.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["39728E59A3304D90"]
+			id: "1034BAAC3C49DD1E"
+			optional: true
+			rewards: [
+				{
+					id: "3CEC88AE621EA15C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "73CDE303AB176664"
+					item: {
+						count: 1
+						id: "appliedpneumatics:me_pressure_interface_block"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
 	]
 }

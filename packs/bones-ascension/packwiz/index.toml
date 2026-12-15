@@ -18,39 +18,39 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arcane_studies.snbt"
-hash = "7b4f88579fdd144f813eae858acceb72ccdd014f6faf3f299f34c0d6fc910d91"
+hash = "0476850d51ada4c295bd331a3669507afd506ea379fc719d8d202e9f3df00363"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "610e5ddccf2973bd97d0a54207d90b49259a5c3d84e5e00d775b867342ba86b8"
+hash = "9dfc04e8d8a0b0bec7adcaa66a93c3f198d349a5e98c89e3b1d686a76629a29a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
-hash = "ee088202ef0c9833b4d095cbb338183b421c4688425927f14a5a0fe93f29ff19"
+hash = "90c11e061c931f54c033819176b72f7bf7d47cf29c5f1a26fc24131bd3fa4d0b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/digital_storage.snbt"
-hash = "7c59f359e9212ec21da91efcdae7937edee2aa78b842ade6f414bfc8068ca97f"
+hash = "e10e34b3dc63460ed0bf8396f0f1e1db716c94ce339700b2a4d62629ec1fbd5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "36c50e80dca15f30c310361e581b224d2f699ddcf0249c24f1be2cd660a60fb9"
+hash = "f06aeb14767fe84a1368ba316adf6dba98958f333461a92eb229650360cc8a0c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "fb125dbf3b3f8e764a43b1429f38119f099900a51487684b1f41df5839602cef"
+hash = "43db05a41956af10863f0366e4da2b11515350050dde57a1467952af05ca9936"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
-hash = "9a8b915ea20a6a94a8f985fe4b8d25a8c0b61fbefc5812b5f2c7d564ba957a72"
+hash = "a58d013a4c34ed4ae895c1047fa5509a42abff4767b3ff5a4e20869c23694c90"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
-hash = "139c5ee6ff4c8dd75f7c772278e780b23afb8e5f56b3087db9fa520722453dfa"
+hash = "226d226395abceb90da8d4b52f7eb55bf28991a112950a721cb20e7ae30dd835"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "ea3d9b27b5b51a95429c5fd84c4109887e5332394d13eb30875231988a4f2142"
+hash = "ab7818bdda02c13958d6d634a751cccf77ff9f7b78e1eb337f3c3ed274e1465f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/programming.snbt"
@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f0158a52d6d5872822aa240fad43a860b2e8f24d2c7dd56095f184e547887bff"
+hash = "ea8a97cbe724f45a7636439f6b5eb31b7e91973d2241535de1221800e050bb55"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -83,6 +83,10 @@ hash = "6586164b9061a0b6572d7e0a356f682ae6a4be3bae452cab4ee3958708956e76"
 [[files]]
 file = "config/ftbultimine-server.snbt"
 hash = "654f2e6ced26c731414407dfe1e664162f444b764761d943b8a4b5857404707b"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "09f6632d2a937bf24ad2ad7babdca89c9a12cd5f71870677d9347ce3b5497b5a"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bones/neoforge/biome_modifier/nyctophobia_no_wither_skeletons.json"
@@ -228,12 +232,17 @@ metafile = true
 
 [[files]]
 file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
-hash = "51e854e64b5ce97b3500e33223aa5222d473107262d1341a1e857ba57a997072"
+hash = "13fb9a569b639f14d8b8bb4dde42ceabe364e491ab0c188d0d5cc4e12330d953"
 metafile = true
 
 [[files]]
 file = "mods/applied-mekanistics.pw.toml"
 hash = "82bab6b819fb0174282615e45e4229b17106612a42aed30c547b8b020074e4d5"
+metafile = true
+
+[[files]]
+file = "mods/applied-pneumatics.pw.toml"
+hash = "28418d2585885c69ec517c693f36bdcd1a63539f49252a119640b5a5847aae15"
 metafile = true
 
 [[files]]
@@ -273,7 +282,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-n-spells.pw.toml"
-hash = "a600cd953bf8b431a18995105556049c250a68be8e5b8a566b0ee49a64d9cd67"
+hash = "fc7afd77631e60eee842dd5307038a2f62abab46106ac3c50bb5f4ccb92ce938"
 metafile = true
 
 [[files]]
@@ -343,7 +352,12 @@ metafile = true
 
 [[files]]
 file = "mods/betterp2p.pw.toml"
-hash = "802239cbae4c8a4ced54b8db7a2ae033c8e720bb43a668e54881297e3fd88e3d"
+hash = "e4984ac9ff73f5e2425619810ba4d2e52b7cee71016673cbacf401d5ac88d629"
+metafile = true
+
+[[files]]
+file = "mods/borninchaos.pw.toml"
+hash = "abe095ee5c2d675bd4cfc41847efd385948df49f1fc89dd652f019e674f331b6"
 metafile = true
 
 [[files]]
@@ -403,7 +417,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "6c6bc3ab234607c945bfc0d9ce0a5db0410566bdd8b693f1b2c95c0df6f8df73"
+hash = "143b112d4898f9e4bf2effdaff4338acb212ffdc6cd1a244a4e2068431bf980a"
 metafile = true
 
 [[files]]
@@ -652,6 +666,11 @@ hash = "3e6034fb08acefbe5471b79c99afc8304ac016606094f5f0b954836c359423e6"
 metafile = true
 
 [[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "5ab670947ec980ebae3163459c8536ad8f1cd1c2d8bc04642c6796588d1d3409"
+metafile = true
+
+[[files]]
 file = "mods/dragonlib.pw.toml"
 hash = "d74f319abc8e3738916bcc28c983bafad08afefa7f1a4f4b907d2f0c6d41923b"
 metafile = true
@@ -694,6 +713,11 @@ metafile = true
 [[files]]
 file = "mods/emi.pw.toml"
 hash = "6ca9157af21b139f1ce02660f877328a4cba442d62239fad9ee06da204ea2ced"
+metafile = true
+
+[[files]]
+file = "mods/ender-villages.pw.toml"
+hash = "0ccbec45033d99f1a00e2fa0ec669cc90e4a3d206864aaecd708115ef10ae244"
 metafile = true
 
 [[files]]
@@ -1047,6 +1071,11 @@ hash = "e3bfaa7054b59564f5c51e78940acada5d5b687836e7c18dc60541c9839cef19"
 metafile = true
 
 [[files]]
+file = "mods/malstone.pw.toml"
+hash = "7ed7f71fbce8b4707a391b961987abfcd0b07f5dd991752b716eddb20925fad8"
+metafile = true
+
+[[files]]
 file = "mods/malum.pw.toml"
 hash = "115557b78bc2a93f5919e6c0998cd2eb1a8786b9a7a509759f01463728829d71"
 metafile = true
@@ -1088,7 +1117,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism-elements.pw.toml"
-hash = "31e165612195a206d4f0cde9ef684e4cb8947afe79505ac14f8e3700c3347129"
+hash = "46f0c9a21b4e9f22294f7ae0d54d0227d72668408ce26185bf4a29e5dd7def21"
 metafile = true
 
 [[files]]
@@ -1148,7 +1177,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "461e3b71fab789ffe7d4f88e83289f688c37113988d69d38a75a9d4834f454ce"
+hash = "6f88cc0eccd1736ca8bad8495e0b76104892de1e941632b8c6bc38b42b00a375"
 metafile = true
 
 [[files]]
@@ -1179,6 +1208,11 @@ metafile = true
 [[files]]
 file = "mods/mystical-agriculture.pw.toml"
 hash = "8af4f0ba3d69f047926aaac5c2c771132c19675c5adc38274f1d89d3f73cc9bc"
+metafile = true
+
+[[files]]
+file = "mods/mystical-automation.pw.toml"
+hash = "4633c724343702ba842808d9a7a67bb6f0b0338dfe808562129389d85d42369c"
 metafile = true
 
 [[files]]
@@ -1297,6 +1331,11 @@ hash = "573d1db102a9b5105652523b3ef7f04dc44b3298d451b599adec6b55246ea0c4"
 metafile = true
 
 [[files]]
+file = "mods/repurposed-structures-forge.pw.toml"
+hash = "e794c238a5c70570ca419a3ff86bb1b5cfba25260b90d46ee22f47ea8e709ece"
+metafile = true
+
+[[files]]
 file = "mods/resourceful-config.pw.toml"
 hash = "1bc70200f2e90db257981f312e48ddcc2aede82ae0b2918efbf1a6cbc3089df6"
 metafile = true
@@ -1388,7 +1427,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "fc3c46a743e36ed9c3f07996192e612a6678006417f1218f424c90e493c20ce3"
+hash = "7b4e0f13e7f6762c8d0686b1cca5020166303f13edfd09b774c059839a0d3154"
 metafile = true
 
 [[files]]
@@ -1408,7 +1447,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "46ee6fa52d83865e16bc8a39f65e5466fcdaa39226962c36df39617d2fcfd0e0"
+hash = "f1c4900be5ab59b711104f472f7d7c53bd55a9acda5bb060b63319f470c1661a"
 metafile = true
 
 [[files]]
@@ -1453,7 +1492,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "ab595a9786b16e264b7ef6822be55ef29b6e95ba116d3c5f7c50d9ab948dc622"
+hash = "a22538968f42b26269bd2a99c9abde63429113325c3ad2da1208e0ec19f78c6e"
 metafile = true
 
 [[files]]
@@ -1503,7 +1542,7 @@ metafile = true
 
 [[files]]
 file = "mods/totw-modded.pw.toml"
-hash = "c27f6d49720a07113ff12f4fd1a00c4e5fe9e963d83f4c9acee527d6118890ad"
+hash = "4083bed37c282ff1bde79901a473ade9c619db482300a8dbb536192a28a9e4c1"
 metafile = true
 
 [[files]]
@@ -1534,6 +1573,11 @@ metafile = true
 [[files]]
 file = "mods/when-dungeons-arise.pw.toml"
 hash = "4a97e135f9a14985996cf4b68741b1c1b81ba2a527285d6cc2a8f56ff0254688"
+metafile = true
+
+[[files]]
+file = "mods/witherswrath.pw.toml"
+hash = "56af581567221cd7bc05bb6f95b462f640d0b1ef45e023d03e3ccd9fe6ead5c2"
 metafile = true
 
 [[files]]

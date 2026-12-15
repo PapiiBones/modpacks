@@ -823,7 +823,7 @@
 					id: "6DE4D53859FE3294"
 					item: {
 						count: 1
-						id: "forbidden_arcanus:hephaestus_forge"
+						id: "forbidden_arcanus:hephaestus_forge_tier_1"
 					}
 					type: "item"
 				}
@@ -954,6 +954,131 @@
 			]
 			x: 14.0d
 			y: 4.0d
+		}
+		{
+			dependencies: ["35F291C8F7A8D6EA"]
+			id: "3DE6DFB2EEFFA8C4"
+			optional: true
+			rewards: [
+				{
+					id: "640D8E8D56423AA1"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "23E8A0D120AB04A2"
+					item: {
+						count: 1
+						id: "ars_elemental:fire_focus"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["542ED1B2A56A8C8E"]
+			id: "563AA6FFEABCC1B6"
+			optional: true
+			rewards: [
+				{
+					id: "0CB14090D7676D89"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "048D396381E95D49"
+					item: {
+						count: 1
+						id: "malstone:soul_device"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3DE6DFB2EEFFA8C4"]
+			id: "43B67293327949E4"
+			optional: true
+			rewards: [
+				{
+					id: "5697AA026E8C905C"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "16736BD4AAD246F8"
+					item: {
+						count: 1
+						id: "ars_elemancy:cinder_focus"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2F924AB1960B693D"]
+			id: "58C83D2EB90FE255"
+			optional: true
+			rewards: [
+				{
+					id: "041116099F25E68D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "125957FAE7923A3F"
+					item: {
+						count: 1
+						id: "ars_additions:ender_source_jar"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2F924AB1960B693D", "65803F63821132BC"]
+			id: "7FBDB57812C852A2"
+			optional: true
+			rewards: [
+				{
+					id: "15D7F556D7DCEA9A"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "390FA7041BE2FD52"
+					item: {
+						count: 1
+						id: "ars_ocultas:altar"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 3.0d
 		}
 	]
 }
