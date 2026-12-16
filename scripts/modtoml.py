@@ -6,8 +6,8 @@ needed Quark at load time). The jar's META-INF/neoforge.mods.toml is what
 NeoForge actually enforces, so export_packwiz.py calls check() after locking.
 
 Results are cached in packs/<name>/modids.json: per slug, the locked jar
-filename, the mod ids it provides (including jar-in-jar libraries), and the
-mod ids it requires or declares incompatible. Only jars whose filename
+filename, its size in bytes (validate.py's size cap reads it), the mod ids it
+provides (including jar-in-jar libraries), and the mod ids it requires or declares incompatible. Only jars whose filename
 changed since the cache was written are downloaded, so a normal run fetches
 just the new and bumped mods. Commit modids.json with the packwiz output.
 """
@@ -25,7 +25,10 @@ def _parse_toml(text):
 
 
 def _vkey(v):
-    return [(0, int(x), "") if x.isdigit() else (1, 0, x) for x in re.split(r"[.\-+_]", v) if x]
+    # Maven compares each hyphen-separated part on its own: "1.21.1-3.9.6" >= "1.21-3.2.3" because
+    # 1.21.1 > 1.21, whatever follows. Flattening both into one list compared 1 with 3 (2026-12-16).
+    return [[(0, int(x), "") if x.isdigit() else (1, 0, x) for x in re.split(r"[.+_]", part) if x]
+            for part in v.split("-") if part]
 
 
 def in_range(version, spec):
@@ -135,7 +138,7 @@ def check(pack_dir, pack, lock, get):
     errors, fetched = [], 0
     for slug, meta in lock.items():
         c = cache.get(slug)
-        if c and c.get("filename") == meta["filename"] and "ranges" in c:
+        if c and c.get("filename") == meta["filename"] and "ranges" in c and "size" in c:
             continue
         try:
             local = [f for f in pack_dir.parent.parent.glob(f"build/*/mods/{meta['filename']}")]
@@ -147,7 +150,7 @@ def check(pack_dir, pack, lock, get):
         fetched += 1
         cache[slug] = {"filename": meta["filename"], "provides": dict(sorted(pv.items())),
                        "requires": dict(sorted(rq.items())), "incompatible": dict(sorted(ic.items())),
-                       "ranges": dict(sorted(rg.items()))}
+                       "ranges": dict(sorted(rg.items())), "size": len(data)}
     for slug in list(cache):
         if slug not in lock:
             del cache[slug]

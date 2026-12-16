@@ -244,6 +244,51 @@ def drift(mod, meta, mc, loader):
     return None
 
 
+def pw_toml(mod, meta):
+    """The .pw.toml text for one locked mod. A mod with "optional": true gets an [option]
+    block (off unless "default": true), which packwiz-installer shows as a checkbox."""
+    body = f'name = {toml_str(meta.get("title") or mod["slug"])}\nfilename = {toml_str(meta["filename"])}\nside = {toml_str(mod["side"])}\n\n[download]\n'
+    if meta["url"]:
+        body += f'url = {toml_str(meta["url"])}\n'
+    else:
+        body += 'mode = "metadata:curseforge"\n'
+    body += f'hash-format = "{meta["hash-format"]}"\nhash = "{meta["hash"]}"\n'
+    if mod.get("optional"):
+        body += f'\n[option]\noptional = true\ndefault = {"true" if mod.get("default") else "false"}\n'
+        if mod.get("description"):
+            body += f'description = {toml_str(mod["description"])}\n'
+    return body + f'\n{meta["update"]}'
+
+
+def stage_dir(out):
+    """A fresh copy of out/ beside it to write into, so a crash mid-export leaves out/ as it was.
+    (A reader that holds file paths across the swap can still mix old and new files: don't export
+    while boot_test.py or client_shots.py runs.)"""
+    stage = out.with_name(f".{out.name}.staging")
+    if stage.exists():  # left behind by a crashed run
+        shutil.rmtree(stage)
+    old = out.with_name(f".{out.name}.old")
+    if not out.exists() and old.is_dir():  # killed between swap_in's two renames
+        old.rename(out)
+    if out.is_dir():
+        shutil.copytree(out, stage)
+    else:
+        stage.mkdir(parents=True)
+    return stage
+
+
+def swap_in(stage, out):
+    """Replace out/ with stage/: two renames, so out/ is missing only for an instant."""
+    old = out.with_name(f".{out.name}.old")
+    if old.exists():
+        shutil.rmtree(old)
+    if out.exists():
+        out.rename(old)
+    stage.rename(out)
+    if old.exists():
+        shutil.rmtree(old)
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     check_drift = "--drift" in sys.argv
@@ -251,7 +296,8 @@ def main():
     pack_dir = ROOT / "packs" / name
     pack = json.loads((pack_dir / "pack.json").read_text())
     mc, loader = pack["minecraft"], pack["loader"]
-    out = pack_dir / "packwiz"
+    live = pack_dir / "packwiz"
+    out = stage_dir(live)  # written here, swapped in at the end
     mods_dir = out / "mods"
     mods_dir.mkdir(parents=True, exist_ok=True)
     # overrides: rebuild quests, then mirror overrides/ (everything but mods/ and the toml roots)
@@ -274,7 +320,7 @@ def main():
     for old in mods_dir.glob("*.pw.toml"):
         old.unlink()
 
-    committed = committed_filenames(mods_dir)
+    committed = committed_filenames(live / "mods")
     errors, lock, ids, wanted = list(quest_errors), {}, {}, {}
     for mod in pack["mods"]:
         slug, src = mod["slug"], mod.get("source", "modrinth")
@@ -290,13 +336,7 @@ def main():
             ids[pid] = slug
             wanted[slug] = deps
         lock[slug] = meta
-        body = f'name = {toml_str(meta.get("title") or slug)}\nfilename = {toml_str(meta["filename"])}\nside = {toml_str(mod["side"])}\n\n[download]\n'
-        if meta["url"]:
-            body += f'url = {toml_str(meta["url"])}\n'
-        else:
-            body += 'mode = "metadata:curseforge"\n'
-        body += f'hash-format = "{meta["hash-format"]}"\nhash = "{meta["hash"]}"\n\n{meta["update"]}'
-        (mods_dir / f"{slug}.pw.toml").write_text(body)
+        (mods_dir / f"{slug}.pw.toml").write_text(pw_toml(mod, meta))
         if meta.get("held"):
             print(f"HELD {slug:45} {meta['version']}  (newer {meta['held']} is under {QUARANTINE_HOURS}h old)")
         else:
@@ -335,7 +375,7 @@ def main():
                     print(f"DRIFT {w}")
 
     if "--diff" in sys.argv:
-        old = committed_filenames(mods_dir)
+        old = committed_filenames(live / "mods")
         for slug in sorted(set(old) | set(lock)):
             new = lock.get(slug, {}).get("filename")
             if slug not in lock:
@@ -345,6 +385,7 @@ def main():
             elif old[slug] != new:
                 print(f"BUMP {slug:45} {old[slug]} -> {new}")
 
+    swap_in(out, live)
     print(f"\n{len(lock)} mods locked, minecraft {mc}" + (f", neoforge {neo}" if neo else ""))
     for e in errors:
         print(f"FAIL {e}")

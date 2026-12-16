@@ -576,5 +576,139 @@
 			x: 8.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["7416EE2CDA6B6189"]
+			id: "285D327FF7EDBFC6"
+			rewards: [
+				{
+					count: 4
+					id: "067011FFB164D91D"
+					item: {
+						count: 1
+						id: "functionalstorage:oak_1"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "3995A8544B41613C"
+					item: {
+						count: 1
+						id: "functionalstorage:oak_1"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "75482AA18F807DE5"
+					item: {
+						count: 1
+						id: "functionalstorage:storage_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7C8C580E830B908C"]
+			id: "13A3511894DBC07E"
+			optional: true
+			rewards: [
+				{
+					id: "749C86410018E1CD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4B769461678D5E22"
+					item: {
+						count: 1
+						id: "aquaculture:iron_fishing_rod"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "4E82CD58AF1D490E"
+					item: {
+						count: 1
+						id: "aquaculture:tackle_box"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3962AD38DD307681"]
+			id: "1CD7333427527CA8"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "23C855B7D2B52368"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7652926FA56325BB"
+					item: {
+						count: 1
+						id: "spelunkery:rope_ladder"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "028E42A097950EB7"
+					item: {
+						count: 1
+						id: "spelunkery:glowstick"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["60520DD9C1F7AE75"]
+			id: "4B6AE49AE123882A"
+			optional: true
+			rewards: [
+				{
+					id: "277A242251C23C09"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5F0874C6315F7755"
+					item: {
+						count: 1
+						id: "spelunkery:magnetic_compass"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
 	]
 }

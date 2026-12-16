@@ -26,7 +26,7 @@ already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
 The tour is driven from the server console, so it needs no input tools; the
 player is in spectator mode so it can't die or fall mid-tour.
 """
-import argparse, datetime, fcntl, hashlib, json, os, pathlib, queue, re, shutil, subprocess, sys, threading, time, tomllib
+import signal, argparse, datetime, fcntl, hashlib, json, os, pathlib, queue, re, shutil, subprocess, sys, threading, time, tomllib
 
 from boot_test import fetch, mod_url
 
@@ -54,7 +54,8 @@ class Proc:
 
     def __init__(self, cmd, cwd, env=None, log=None):
         self.p = subprocess.Popen(cmd, cwd=cwd, env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
-                                  stderr=subprocess.STDOUT, text=True, bufsize=1, errors="replace")
+                                  stderr=subprocess.STDOUT, text=True, bufsize=1, errors="replace",
+                                  start_new_session=True)  # own process group, so stop() reaches its children
         self.lines, self.q, self.log = [], queue.Queue(), open(log, "w") if log else None
         threading.Thread(target=self._pump, daemon=True).start()
 
@@ -90,8 +91,18 @@ class Proc:
                 self.p.wait(grace)
             except Exception:
                 pass
-        if self.p.poll() is None:
-            self.p.kill()
+        # portablemc starts Minecraft as a child; killing only the wrapper left the JVM running (2026-12-14)
+        try:
+            os.killpg(self.p.pid, signal.SIGKILL)
+        except (ProcessLookupError, PermissionError):
+            pass
+        self.p.wait()
+
+
+def installs_by_default(entry):
+    """True if packwiz-installer puts this .pw.toml entry on a client without the player ticking a box."""
+    opt = entry.get("option", {})
+    return entry["side"] != "server" and (not opt.get("optional") or bool(opt.get("default")))
 
 
 def client_mods(pack_dir, mods):
@@ -99,7 +110,7 @@ def client_mods(pack_dir, mods):
     mods.mkdir(parents=True, exist_ok=True)
     for f in sorted((pack_dir / "packwiz" / "mods").glob("*.pw.toml")):
         e = tomllib.loads(f.read_text())
-        if e["side"] == "server":
+        if not installs_by_default(e):
             continue
         want.add(e["filename"])
         dest = mods / e["filename"]
@@ -150,6 +161,31 @@ def same_screen(a, b, limit=0.02):
     """True when two shots are nearly identical (normalized RMSE below limit): the client hadn't redrawn yet."""
     d = rmse(a, b)
     return d is not None and d < limit
+
+
+# Mean edge strength of the lower 60% of a frame (the top band holds the minimap and biome titles).
+# Measured on 12-12..12-14: a plain sky 0.0019, the 12-12 fogged snow shot 0.0004, the flattest real
+# shot (sandstorm) 0.0137, night-sky stops 0.018-0.022, End/void stops 0.017-0.037.
+# A frame below BLANK_EDGE shows nothing: chunks not drawn yet.
+BLANK_EDGE = 0.005
+
+
+def edge_mean(path):
+    """Mean edge strength of the lower 60% of an image, or None if it is missing or unreadable."""
+    if not (path and path.exists()):
+        return None
+    r = subprocess.run(["convert", str(path), "-gravity", "south", "-crop", "100%x60%+0+0", "+repage",
+                        "-resize", "640x", "-colorspace", "Gray", "-edge", "1", "-format", "%[fx:mean]", "info:"],
+                       capture_output=True, text=True)
+    try:
+        return float(r.stdout.strip())
+    except ValueError:
+        return None
+
+
+def looks_blank(edges, limit=BLANK_EDGE):
+    """True when a frame's edge_mean says nothing is drawn (empty sky, fog, an undrawn world)."""
+    return edges is not None and edges < limit
 
 
 SETTLE_LIMIT, SETTLE_GAP = 0.08, 15
@@ -234,8 +270,16 @@ def probe_top(srv, dim, x, z, r, step=8, candidates=24):
     return best
 
 
-def alive(srv, timeout=60):
-    """True if the server console still answers a command (its main thread is not hung)."""
+def forceload_xz(x, z, top):
+    """The column to force-load before a located stop's teleport: the probe's top when it found one, since
+    the stop teleports to {tx} {tz}, else the /locate point."""
+    return (top[0], top[2]) if top else (x, z)
+
+
+def alive(srv, timeout=150):
+    """True if the server console still answers a command (its main thread is not hung).
+    Generous: a first teleport into the End stalled the server thread 70 s on 2026-12-13 and a
+    60 s limit called that a hang."""
     mark = len(srv.lines)
     try:
         srv.send("list")
@@ -250,6 +294,8 @@ def main():
     ap.add_argument("--out", default=None)
     ap.add_argument("--only", default=None, help="comma-separated shot names to take (default: all)")
     ap.add_argument("--load-timeout", type=int, default=1500)
+    ap.add_argument("--client-ram", type=int, default=None, help="client heap in GB (default: min(4, recommended_ram_gb))")
+    ap.add_argument("--server-ram", type=int, default=4, help="server heap in GB")
     ap.add_argument("--keep", action="store_true", help="leave the server world in place for the next run")
     a = ap.parse_args()
 
@@ -292,7 +338,7 @@ def main():
                "enforce-secure-profile": "false", "broadcast-console-to-ops": "false"})
     props.write_text("".join(f"{k}={v}\n" for k, v in kv.items()))
     # both JVMs share one box: each JVM uses ~3 GB on top of its heap (seen: 6 GB heap -> 7.6 GB RSS), so keep the heaps at 4 + 4 GB (3 GB ran out generating the End) on a 16 GB box so the kernel doesn't kill one
-    (server / "user_jvm_args.txt").write_text("-Xms1G\n-Xmx4G\n-XX:ReservedCodeCacheSize=160m\n")
+    (server / "user_jvm_args.txt").write_text(f"-Xms1G\n-Xmx{a.server_ram}G\n-XX:ReservedCodeCacheSize=160m\n")
     print("starting server...")
     t0 = time.time()
     srv = Proc(["bash", "run.sh", "nogui"], server, log=ROOT / "build" / "client_shots-server.log")
@@ -339,13 +385,19 @@ def main():
                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     env = dict(os.environ, DISPLAY=disp, LIBGL_ALWAYS_SOFTWARE="1", GALLIUM_DRIVER="llvmpipe",
                LP_NUM_THREADS=str(os.cpu_count() or 4))
-    ram = min(4, pack.get("recommended_ram_gb", 6))
+    ram = a.client_ram or min(4, pack.get("recommended_ram_gb", 6))
     cmd = ["portablemc", "--main-dir", str(pmc), "start", "--mc-dir", str(client),
            f"neoforge::{pack['loader_version']}", "-u", PLAYER, "--resolution", RES,
            "--join-server", "127.0.0.1", f"--jvm-arg=-Xms1G,-Xmx{ram}G,-XX:ReservedCodeCacheSize=160m"]
     print("starting client...")
     t1 = time.time()
-    cli = Proc(cmd, ROOT / "build", env=env, log=ROOT / "build" / "client_shots-client.log")
+    try:
+        cli = Proc(cmd, ROOT / "build", env=env, log=ROOT / "build" / "client_shots-client.log")
+    except BaseException:
+        # 2026-12-14: portablemc missing -> FileNotFoundError left the server running, holding the port
+        srv.stop("stop", 90)
+        xvfb.kill()
+        raise
     index = [f"# {pack['name']} {pack['version']}: screenshot tour\n",
              f"Taken {datetime.date.today().isoformat()} by `scripts/client_shots.py` (software rendering, 1280x720, render distance 5).\n"]
     n, prev = 0, None
@@ -377,7 +429,8 @@ def main():
                 # rewards whose loot modifiers (Aether gloves) read block entities at the player, and an unloaded
                 # chunk there hangs the server thread until the watchdog kills it (2026-12-07)
                 dim = loc.split("@")[0] if "@" in loc else "minecraft:overworld"
-                srv.send(f"execute in {dim} run forceload add {x} {z}")
+                fx, fz = forceload_xz(x, z, tops.get(s["name"]))
+                srv.send(f"execute in {dim} run forceload add {fx} {fz}")
                 time.sleep(20)
             for c in s.get("commands", []) if ok else []:
                 if loc:
@@ -394,7 +447,7 @@ def main():
                 continue
             time.sleep(s.get("wait", 40))
             if loc:
-                srv.send(f"execute in {dim} run forceload remove {x} {z}")
+                srv.send(f"execute in {dim} run forceload remove {fx} {fz}")
             # a hung server thread leaves the client on a stale frame, then on "Connection Lost"
             if not alive(srv):
                 print(f"server stopped answering at {s['name']}; tour stopped")
@@ -410,6 +463,17 @@ def main():
                 diffs = settle(disp, out / fn)
                 if len(diffs) > 1:
                     print(f"  {fn} was still drawing (diff {', '.join(f'{d:.3f}' for d in diffs if d is not None)}); kept the settled grab")
+            # an undrawn world settles too: two empty-sky frames agree (jungle fortress, 2026-12-14)
+            if s.get("settle", bool(loc)) and looks_blank(edges := edge_mean(out / fn)):
+                print(f"  {fn} is blank (edges {edges:.4f}); waiting 45 s and retaking")
+                time.sleep(45)
+                grab(disp, out / fn)
+                settle(disp, out / fn)  # the retake can catch chunks mid-stream, like any structure grab
+                if looks_blank(edge_mean(out / fn)):
+                    print(f"  {fn} still blank; dropped")
+                    (out / fn).unlink()
+                    n -= 1
+                    continue
             # a long teleport can leave the old view on screen; retake once before saving a duplicate
             if same_screen(prev, out / fn):
                 print(f"  {fn} matches the previous shot; waiting 30 s and retaking")
