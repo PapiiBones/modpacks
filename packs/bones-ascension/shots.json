@@ -66,7 +66,7 @@
     "execute in minecraft:overworld run tp @p 6507.5 305 -6.5 facing 6507.5 301 0.5"
    ],
    "wait": 45,
-   "caption": "Back row, left to right: Hexalia's small cauldron, ritual brazier, ritual table, herb jar and salt lamp, then Spelunkery's raw magnetite block and rough diamond block. Front row: a Spelunkery rock salt block, a target dummy (MmmMmmMmmMmm), a Guard Villagers guard (frozen for the photo) and a Spelunkery diamond grindstone, on moss."
+   "caption": "Front row, left to right: Spelunkery's rough diamond block and raw magnetite block, then Hexalia's salt lamp, herb jar, ritual table, ritual brazier and small cauldron. Behind them, left to right: a Spelunkery diamond grindstone, a Guard Villagers guard (frozen for the photo), a MmmMmmMmmMmm target dummy and a Spelunkery rock salt block, on moss."
   },
   {
    "name": "herbalist-hut",
@@ -81,7 +81,7 @@
     "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-14 ~8 ~-14 facing ~ ~2 ~"
    ],
    "wait": 45,
-   "caption": "A Hexalia herbalist hut. The new Arcane Studies quest 'The Herbalist's Hut' sends players here.",
+   "caption": "A Hexalia herbalist hut (lower left: the wooden porch and lantern under the canopy) on a floating island in a blue forest, 2530 blocks from spawn on the test seed. The new Arcane Studies quest 'The Herbalist's Hut' sends players here. The framing needs hand-tuning.",
    "settle": true,
    "probe": 24
   },
