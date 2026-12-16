@@ -94,6 +94,14 @@
     {"key": "fishing", "title": "Gone Fishing", "x": 0, "y": -2, "deps": ["welcome"], "optional": true,
      "desc": ["Aquaculture adds over forty fish, tiered rods, hooks, bait and lines, and Neptune's treasure in the ocean.", "An iron rod and a tackle box are enough to start. Fish fillets feed you well early on."],
      "tasks": [{"item": "aquaculture:iron_fishing_rod"}, {"item": "aquaculture:tackle_box"}],
-     "rewards": [{"xp": 100}]}
+     "rewards": [{"xp": 100}]},
+    {"key": "tangle-ladder", "title": "Rope and Light", "x": 2, "y": 4, "deps": ["stone"], "optional": true,
+     "desc": ["&6Spelunkery&r makes caves worth a proper trip: tangle roots hang from cave ceilings, and big ore veins, geodes and salt run through the stone.", "Craft a tangle ladder (tangle roots and sticks) to climb back out of a ravine, and a glowstick (slime ball, glow ink or glowstone dust, stick) that you can throw down a shaft."],
+     "tasks": [{"item": "spelunkery:rope_ladder"}, {"item": "spelunkery:glowstick"}],
+     "rewards": [{"item": "minecraft:torch", "count": 16}]},
+    {"key": "magnetic-compass", "title": "Magnetic North", "x": 10, "y": 4, "deps": ["nether"], "optional": true,
+     "desc": ["Spelunkery hides &cmagnetite geodes&r in the Nether. Four raw magnetite around redstone make a magnetic compass, which points at the nearest magnetite: your way to the next geode."],
+     "tasks": [{"item": "spelunkery:magnetic_compass"}],
+     "rewards": [{"xp": 150}]}
   ]
 }

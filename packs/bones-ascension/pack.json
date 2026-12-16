@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.51.0",
+  "version": "0.52.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -2214,6 +2214,48 @@
       "category": "magic",
       "chapter": "arcane-studies",
       "why": "Malstone: Malum add-on with new spirit items, tools and rituals, extending Malum's soul-magic line"
+    },
+    {
+      "slug": "hexalia",
+      "side": "both",
+      "category": "magic",
+      "chapter": "arcane-studies",
+      "why": "Hexalia: hedge-witch herbalism with ritual brazier, cauldron brews, salts and runes, a planting-and-brewing path into magic that starts in the garden; herbalist huts in the overworld"
+    },
+    {
+      "slug": "spelunkery",
+      "side": "both",
+      "category": "world",
+      "chapter": "getting-started",
+      "why": "Spelunkery: caving kit (rope ladders, glowsticks, magnetic compass, portal fluid) plus large ore veins, geodes and stone noise underground, so early mining trips are worth planning"
+    },
+    {
+      "slug": "guard-villagers",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "homestead",
+      "why": "Guard Villagers: villages spawn armed guards and you can hire more, so the trading hall you build in Homestead survives raids and Born in Chaos nights"
+    },
+    {
+      "slug": "mmmmmmmmmmmm",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "dungeon-delving",
+      "why": "MmmMmmMmmMmm: an armorable target dummy that shows damage numbers, to test Simply Swords, Iron's spells and Ars glyph builds before a boss fight"
+    },
+    {
+      "slug": "shoulder-surfing-reloaded",
+      "side": "client",
+      "category": "ui",
+      "chapter": "core",
+      "why": "Shoulder Surfing Reloaded: an over-the-shoulder third-person camera with an adaptive crosshair, for Better Combat swings, spell aiming and flying Create aircraft"
+    },
+    {
+      "slug": "netherportalfix",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "core",
+      "why": "NetherPortalFix: you return through the portal you came from, so linked Nether highways and multiple bases don't cross-link portals"
     }
   ]
 }

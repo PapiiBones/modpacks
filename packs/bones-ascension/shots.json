@@ -44,6 +44,48 @@
    "settle": true
   },
   {
+   "name": "witch-deck",
+   "title": "New in 0.52.0: Hexalia, Spelunkery, Guard Villagers and the target dummy",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 6507 306 -10",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 6500 300 -5 6514 300 5 minecraft:moss_block",
+    "execute in minecraft:overworld run setblock 6501 301 -2 hexalia:small_cauldron",
+    "execute in minecraft:overworld run setblock 6503 301 -2 hexalia:ritual_brazier",
+    "execute in minecraft:overworld run setblock 6505 301 -2 hexalia:ritual_table",
+    "execute in minecraft:overworld run setblock 6507 301 -2 hexalia:herb_jar",
+    "execute in minecraft:overworld run setblock 6509 301 -2 hexalia:salt_lamp",
+    "execute in minecraft:overworld run setblock 6511 301 -2 spelunkery:raw_magnetite_block",
+    "execute in minecraft:overworld run setblock 6513 301 -2 spelunkery:rough_diamond_block",
+    "execute in minecraft:overworld run setblock 6501 301 2 spelunkery:rock_salt_block",
+    "execute in minecraft:overworld run setblock 6513 301 2 spelunkery:diamond_grindstone",
+    "execute in minecraft:overworld run summon dummmmmmy:target_dummy 6504.5 301 2.5 {Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon guardvillagers:guard 6509.5 301 2.5 {NoAI:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run tp @p 6507.5 305 -6.5 facing 6507.5 301 0.5"
+   ],
+   "wait": 45,
+   "caption": "Back row, left to right: Hexalia's small cauldron, ritual brazier, ritual table, herb jar and salt lamp, then Spelunkery's raw magnetite block and rough diamond block. Front row: a Spelunkery rock salt block, a target dummy (MmmMmmMmmMmm), a Guard Villagers guard (frozen for the photo) and a Spelunkery diamond grindstone, on moss."
+  },
+  {
+   "name": "herbalist-hut",
+   "title": "New quest in 0.52.0: a Hexalia herbalist hut",
+   "locate": "hexalia:herbalist_hut",
+   "commands": [
+    "effect clear @p minecraft:night_vision",
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-14 ~8 ~-14 facing ~ ~2 ~"
+   ],
+   "wait": 45,
+   "caption": "A Hexalia herbalist hut. The new Arcane Studies quest 'The Herbalist's Hut' sends players here.",
+   "settle": true,
+   "probe": 24
+  },
+  {
    "name": "polish-deck",
    "title": "New quests in 0.51.0: the machines and blocks behind them",
    "commands": [

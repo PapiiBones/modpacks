@@ -1080,5 +1080,73 @@
 			x: 12.0d
 			y: 3.0d
 		}
+		{
+			dependencies: ["35E26FD350C30461"]
+			id: "5277E68F2B9DC88B"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "0D1A282E08A0D8B4"
+					item: {
+						count: 1
+						id: "minecraft:glow_berries"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "0A6EC4CD41D969C4"
+					item: {
+						count: 1
+						id: "hexalia:mortar_and_pestle"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "771BF5490F8B8393"
+					item: {
+						count: 1
+						id: "hexalia:small_cauldron"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "23B3881D842BE608"
+					item: {
+						count: 1
+						id: "hexalia:rustic_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5277E68F2B9DC88B"]
+			id: "5AD01B0D2B102C3C"
+			optional: true
+			rewards: [
+				{
+					id: "03BC3E57CBC2D23F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "77035B3C48A67545"
+					structure: "hexalia:herbalist_hut"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
 	]
 }

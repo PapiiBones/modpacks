@@ -179,6 +179,8 @@
 	quest.1C6F74F54C8A6A2B.title: "Hypertubes"
 	quest.1C76A4D9F9A81425.quest_desc: ["Irradiate the right elements to make a neutron source pellet, the first step toward refined californium."]
 	quest.1C76A4D9F9A81425.title: "Neutron Source"
+	quest.1CD7333427527CA8.quest_desc: ["&6Spelunkery&r makes caves worth a proper trip: tangle roots hang from cave ceilings, and big ore veins, geodes and salt run through the stone.", "Craft a tangle ladder (tangle roots and sticks) to climb back out of a ravine, and a glowstick (slime ball, glow ink or glowstone dust, stick) that you can throw down a shaft."]
+	quest.1CD7333427527CA8.title: "Rope and Light"
 	quest.1CE509012619E915.quest_desc: ["Rocket fuel starts as oil. Ad Astra oil wells dot the oceans, and with the Giselle addon an Industrial Foregoing &eFluid Laser Drill&r can mine oil from any spot.", "Fill a bucket, then feed the Fuel Refinery."]
 	quest.1CE509012619E915.title: "Black Gold"
 	quest.1D33CE1E16324C2C.quest_desc: ["Flawless budding quartz grows certus forever. Growth accelerators speed it up a lot."]
@@ -235,6 +237,8 @@
 	quest.27201B043B858CBB.title: "Scripted Signage"
 	quest.273194639F2EAC06.quest_desc: ["Friends & Foes hides a &cCitadel&r of red nether brick in the Nether. Its master, the Wildfire, circles behind four fire shields.", "Break the shields with ranged hits, then go for the crown."]
 	quest.273194639F2EAC06.title: "Where There's Smoke"
+	quest.276528818D5EB200.quest_desc: ["A &etarget dummy&r (a hay bale on an armor stand) shows the damage of every hit. Dress it in armor to test a sword, a Better Combat combo or an Iron's or Ars spell before a boss fight."]
+	quest.276528818D5EB200.title: "Practice Swing"
 	quest.27A651FF14278718.quest_desc: ["Hold the &eUltimine&r key (default &e`&r) while chopping to fell a whole tree.", "It costs hunger per block, so keep food on you."]
 	quest.27A651FF14278718.title: "Punch a Tree"
 	quest.28207C8944CEBD67.quest_desc: ["The Hydra lifts the Dark Forest's blindness. Its Goblin Stronghold hides six ghostly knights.", "Beat them to open the Dark Tower. Their knightmetal makes tough armour."]
@@ -439,6 +443,8 @@
 	quest.4A96EEF953E52531.title: "Wind and Water"
 	quest.4B42226B6277990E.quest_desc: ["Tier installers turn a machine into a factory that works on 3, 5, 7 or 9 items at once. Speed and energy upgrades stack on top."]
 	quest.4B42226B6277990E.title: "Factories"
+	quest.4B6AE49AE123882A.quest_desc: ["Spelunkery hides &cmagnetite geodes&r in the Nether. Four raw magnetite around redstone make a magnetic compass, which points at the nearest magnetite: your way to the next geode."]
+	quest.4B6AE49AE123882A.title: "Magnetic North"
 	quest.4BD0FFA18A4E4DE6.quest_desc: ["Mekanism Turrets fire lasers powered from your grid. Set them to hit hostile mobs only and your base stays safe through any night or raid.", "An Electric Fence is a cheaper way to keep mobs off your farms."]
 	quest.4BD0FFA18A4E4DE6.title: "Perimeter Defense"
 	quest.4BDA6B41982A566D.quest_desc: ["Above the Aether there is a worse sky. Mine &7Stellar Portal Frame Ore&r deep in the overworld, build the frame and light it with a Stellar Lighter.", "Step through into &7Aerial Hell&r."]
@@ -465,6 +471,8 @@
 	quest.520A1945C156CD59.title: "The Red Planet"
 	quest.5262E77D00CA70E7.quest_desc: ["Deep Aether adds the Brass Dungeon, home of Eots, a storm serpent made of segments. Hit the glowing segments to break it apart.", "Its loot includes the storm sword and storm bow."]
 	quest.5262E77D00CA70E7.title: "Storm Ruler"
+	quest.5277E68F2B9DC88B.quest_desc: ["&2Hexalia&r is garden magic: grow witchy herbs (mandrake, sunfire tomatoes, nightshade), grind them in a mortar and pestle, and brew them in a small cauldron over a fire.", "Craft the mortar and pestle (a bowl and stone), the small cauldron (cobbled deepslate, coal and logs) and rustic bottles (glass and clay) to hold the brews."]
+	quest.5277E68F2B9DC88B.title: "Hedge Witchery"
 	quest.52EACE2202F14534.quest_desc: ["Applied Energistics starts with a meteorite. Craft a Meteorite Compass from certus quartz and follow it.", "Every meteorite holds one of the four inscriber presses in its core. Look for the mysterious cube."]
 	quest.52EACE2202F14534.title: "Fallen Star"
 	quest.52F7FBE872B99CF5.quest_desc: ["Kill the Ender Dragon. Already did it earlier? Four End Crystals on the exit portal bring her back for a rematch."]
@@ -531,6 +539,8 @@
 	quest.5A76F2BBA50771DA.title: "Redstone Relay"
 	quest.5ABAEAB9AEA1E77E.quest_desc: ["Ink, paper and a focus make a scroll of your choice. Higher inks give higher spell levels."]
 	quest.5ABAEAB9AEA1E77E.title: "Forge Your Own Scrolls"
+	quest.5AD01B0D2B102C3C.quest_desc: ["Hexalia's herbalists live in small huts in the wild. Find one: they keep seeds, herbs and brewing gear you can't craft yet."]
+	quest.5AD01B0D2B102C3C.title: "The Herbalist's Hut"
 	quest.5ADFF3CB34664860.quest_desc: ["&7Goety&r is necromancy: a Dark Altar powers rituals, focus wands cast with souls, and undead servants fight for you. Go far enough and you can become a lich.", "Crypts and dark manors in the overworld hold the first pages. Build the altar and the wand."]
 	quest.5ADFF3CB34664860.title: "The Dark Arts"
 	quest.5BA85FD9B98F5D48.quest_desc: ["Brew inks up to Legendary in the Alchemist Cauldron to inscribe the strongest scrolls."]

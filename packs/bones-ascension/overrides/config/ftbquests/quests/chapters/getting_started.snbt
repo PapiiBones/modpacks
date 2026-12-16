@@ -647,5 +647,68 @@
 			x: 0.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["3962AD38DD307681"]
+			id: "1CD7333427527CA8"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "23C855B7D2B52368"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7652926FA56325BB"
+					item: {
+						count: 1
+						id: "spelunkery:rope_ladder"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "028E42A097950EB7"
+					item: {
+						count: 1
+						id: "spelunkery:glowstick"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["60520DD9C1F7AE75"]
+			id: "4B6AE49AE123882A"
+			optional: true
+			rewards: [
+				{
+					id: "277A242251C23C09"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5F0874C6315F7755"
+					item: {
+						count: 1
+						id: "spelunkery:magnetic_compass"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
 	]
 }

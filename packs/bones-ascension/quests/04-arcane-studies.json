@@ -154,6 +154,14 @@
     {"key": "ocultas-altar", "title": "Spirits in the Glyphs", "x": 12, "y": 3, "deps": ["apparatus", "afrit"], "optional": true,
      "desc": ["&dArs Ocultas&r bridges Ars Nouveau and Occultism. Its altar turns a bound spirit into a spell glyph source.", "Silver, sourcestone, a drygmy shard and a mob jar around a golden sacrificial bowl."],
      "tasks": [{"item": "ars_ocultas:altar"}],
-     "rewards": [{"xp": 300}]}
+     "rewards": [{"xp": 300}]},
+    {"key": "hedge-witch", "title": "Hedge Witchery", "x": 0, "y": 3, "deps": ["arcane"], "optional": true,
+     "desc": ["&2Hexalia&r is garden magic: grow witchy herbs (mandrake, sunfire tomatoes, nightshade), grind them in a mortar and pestle, and brew them in a small cauldron over a fire.", "Craft the mortar and pestle (a bowl and stone), the small cauldron (cobbled deepslate, coal and logs) and rustic bottles (glass and clay) to hold the brews."],
+     "tasks": [{"item": "hexalia:mortar_and_pestle"}, {"item": "hexalia:small_cauldron"}, {"item": "hexalia:rustic_bottle"}],
+     "rewards": [{"item": "minecraft:glow_berries", "count": 8}]},
+    {"key": "herbalist-hut", "title": "The Herbalist's Hut", "x": 0, "y": 6, "deps": ["hedge-witch"], "optional": true,
+     "desc": ["Hexalia's herbalists live in small huts in the wild. Find one: they keep seeds, herbs and brewing gear you can't craft yet."],
+     "tasks": [{"structure": "hexalia:herbalist_hut"}],
+     "rewards": [{"xp": 200}]}
   ]
 }

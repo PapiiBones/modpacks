@@ -25,7 +25,10 @@ def _parse_toml(text):
 
 
 def _vkey(v):
-    return [(0, int(x), "") if x.isdigit() else (1, 0, x) for x in re.split(r"[.\-+_]", v) if x]
+    # Maven compares each hyphen-separated part on its own: "1.21.1-3.9.6" >= "1.21-3.2.3" because
+    # 1.21.1 > 1.21, whatever follows. Flattening both into one list compared 1 with 3 (2026-12-16).
+    return [[(0, int(x), "") if x.isdigit() else (1, 0, x) for x in re.split(r"[.+_]", part) if x]
+            for part in v.split("-") if part]
 
 
 def in_range(version, spec):

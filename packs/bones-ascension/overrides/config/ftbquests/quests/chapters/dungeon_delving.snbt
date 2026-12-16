@@ -1783,5 +1783,30 @@
 			x: -2.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			id: "276528818D5EB200"
+			optional: true
+			rewards: [
+				{
+					id: "374749BE82541992"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1FBA1DBED5559D22"
+					item: {
+						count: 1
+						id: "dummmmmmy:target_dummy"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 2.0d
+		}
 	]
 }

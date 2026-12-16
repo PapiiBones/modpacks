@@ -2036,6 +2036,16 @@
   "ranges": {},
   "size": 322082
  },
+ "guard-villagers": {
+  "filename": "guardvillagers-2.4.13-1.21.1.jar",
+  "provides": {
+   "guardvillagers": "2.4.13"
+  },
+  "requires": {},
+  "incompatible": {},
+  "ranges": {},
+  "size": 283466
+ },
  "guideme": {
   "filename": "guideme-21.1.22.jar",
   "provides": {
@@ -2059,6 +2069,22 @@
    "resourcefullib": "[3.0.0,)"
   },
   "size": 7132842
+ },
+ "hexalia": {
+  "filename": "hexalia-1.3.8.3-1.21.1+neoforge.jar",
+  "provides": {
+   "hexalia": "1.3.8.3"
+  },
+  "requires": {
+   "architectury": "BOTH",
+   "geckolib": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "architectury": "[13.0.8,)",
+   "geckolib": "[4.7.6,)"
+  },
+  "size": 3250067
  },
  "hostile-neural-networks": {
   "filename": "HostileNeuralNetworks-1.21.1-6.6.0.jar",
@@ -2720,6 +2746,20 @@
   "ranges": {},
   "size": 664111
  },
+ "mmmmmmmmmmmm": {
+  "filename": "dummmmmmy-1.21-2.1.2-neoforge.jar",
+  "provides": {
+   "dummmmmmy": "1.21-2.1.2"
+  },
+  "requires": {
+   "moonlight": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "moonlight": "[1.21-3.2.3,)"
+  },
+  "size": 215883
+ },
  "modernfix": {
   "filename": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
   "provides": {
@@ -2869,6 +2909,20 @@
   "incompatible": {},
   "ranges": {},
   "size": 590699
+ },
+ "netherportalfix": {
+  "filename": "netherportalfix-neoforge-1.21.1-21.1.1.jar",
+  "provides": {
+   "netherportalfix": "21.1.1"
+  },
+  "requires": {
+   "balm": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "balm": "[21.0.0,)"
+  },
+  "size": 211972
  },
  "not-enough-animations": {
   "filename": "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
@@ -3083,9 +3137,9 @@
   "size": 5377508
  },
  "rechiseled": {
-  "filename": "rechiseled-1.2.6-neoforge-mc1.21.jar",
+  "filename": "rechiseled-1.3.0-neoforge-mc1.21.jar",
   "provides": {
-   "rechiseled": "1.2.6"
+   "rechiseled": "1.3.0"
   },
   "requires": {
    "fusion": "CLIENT",
@@ -3098,7 +3152,7 @@
    "supermartijn642configlib": "[1.1.6,)",
    "supermartijn642corelib": "[1.1.20,1.2.0)"
   },
-  "size": 11526036
+  "size": 13882705
  },
  "rechiseled-create": {
   "filename": "rechiseledcreate-1.1.1-neoforge-mc1.21.jar",
@@ -3258,6 +3312,22 @@
   "incompatible": {},
   "ranges": {},
   "size": 77326
+ },
+ "shoulder-surfing-reloaded": {
+  "filename": "ShoulderSurfing-NeoForge-1.21.1-5.4.0.jar",
+  "provides": {
+   "shouldersurfing": "1.21.1-5.4.0"
+  },
+  "requires": {},
+  "incompatible": {
+   "betterthirdperson": "*",
+   "camerautils": "*",
+   "customcameraview": "*",
+   "nimble": "*",
+   "valkyrienskies": "(,2.4.11]"
+  },
+  "ranges": {},
+  "size": 453520
  },
  "simple-backups": {
   "filename": "SimpleBackups-1.21-4.0.21.jar",
@@ -3474,6 +3544,20 @@
   "ranges": {},
   "size": 3642581
  },
+ "spelunkery": {
+  "filename": "spelunkery-1.21.1-0.4.5-neoforge.jar",
+  "provides": {
+   "spelunkery": "1.21.1-0.4.5"
+  },
+  "requires": {
+   "moonlight": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "moonlight": "[1.20-2.12.21,]"
+  },
+  "size": 2080979
+ },
  "stellarview": {
   "filename": "Stellar.View-1.21.1-0.5.3-NeoForge.jar",
   "provides": {
@@ -3529,14 +3613,14 @@
   "size": 207514
  },
  "supermartijn642s-core-lib": {
-  "filename": "supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
+  "filename": "supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
   "provides": {
-   "supermartijn642corelib": "1.1.27"
+   "supermartijn642corelib": "1.1.28"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
-  "size": 593897
+  "size": 594133
  },
  "supplementaries": {
   "filename": "supplementaries-1.21.1-4.1.6-neoforge.jar",
@@ -3667,14 +3751,14 @@
   "size": 161205
  },
  "totw-modded": {
-  "filename": "totw_modded-neoforge-1.21-1.1.1.jar",
+  "filename": "totw_modded-neoforge-1.21-1.1.2.jar",
   "provides": {
-   "totw_modded": "1.1.1"
+   "totw_modded": "1.1.2"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
-  "size": 281350
+  "size": 280965
  },
  "trashslot": {
   "filename": "trashslot-neoforge-1.21.1-21.1.11.jar",
