@@ -50,7 +50,7 @@
     "time set 1500",
     "weather clear",
     "execute in minecraft:overworld run tp @p 6807 306 -10",
-    "sleep 40",
+    "sleep 60",
     "execute in minecraft:overworld run fill 6800 300 -5 6814 300 5 minecraft:snow_block",
     "execute in minecraft:overworld run fill 6800 301 4 6814 304 4 create_confectionery:gingerbreak_bricks",
     "execute in minecraft:overworld run fill 6805 301 3 6809 301 3 create_confectionery:gingerbread_block",
@@ -66,8 +66,9 @@
     "execute in minecraft:overworld run setblock 6807 301 -1 hexalia:ritual_table",
     "execute in minecraft:overworld run tp @p 6807.5 305 -7.5 facing 6807.5 302 1.5"
    ],
-   "wait": 45,
-   "caption": "CAPTION_AFTER_VIEWING"
+   "wait": 60,
+   "caption": "Born in Chaos's Krampus (right) and a Krampus henchman (left) on a snow deck, in front of a wall of Create: Confectionery gingerbread bricks with a row of gingerbread blocks and candy cane blocks at the corners. In the middle is Hexalia's ritual table. The item frames on the wall hold this update's quest items. Left to right: a gingerbread man, a Spelunkery parachute and depth gauge, and a Hexalia Sage Pendant. Krampus hides the Brew of Daybloom. Retaken once: on the first try the server was 48 s behind and the deck chunks hadn't drawn.",
+   "settle": true
   },
   {
    "name": "witch-deck",
@@ -96,7 +97,7 @@
   },
   {
    "name": "herbalist-hut",
-   "title": "New quest in 0.52.0: a Hexalia herbalist hut",
+   "title": "Re-framed in 0.53.0: a Hexalia herbalist hut",
    "locate": "hexalia:herbalist_hut",
    "commands": [
     "effect clear @p minecraft:night_vision",
@@ -107,7 +108,7 @@
     "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~14 ~6 ~14 facing ~ ~2 ~"
    ],
    "wait": 45,
-   "caption": "A Hexalia herbalist hut (lower left: the wooden porch and lantern under the canopy) on a floating island in a blue forest, 2530 blocks from spawn on the test seed. The new Arcane Studies quest 'The Herbalist's Hut' sends players here. The framing needs hand-tuning.",
+   "caption": "A Hexalia herbalist hut on a floating island in a blue forest, 2530 blocks from spawn on the test seed, re-framed from the island side (`~14 ~6 ~14`). The whole hut shows now: the thatched roof, the vines and the door. The camera clips into the hillside on the left. The Arcane Studies quest 'The Herbalist's Hut' sends players here.",
    "settle": true,
    "probe": 24
   },
