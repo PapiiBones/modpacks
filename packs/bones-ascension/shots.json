@@ -44,6 +44,32 @@
    "settle": true
   },
   {
+   "name": "christmas-deck",
+   "title": "New in 0.53.0: Krampus, gingerbread and the new quest items",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 6807 306 -10",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 6800 300 -5 6814 300 5 minecraft:snow_block",
+    "execute in minecraft:overworld run fill 6800 301 4 6814 304 4 create_confectionery:gingerbreak_bricks",
+    "execute in minecraft:overworld run fill 6805 301 3 6809 301 3 create_confectionery:gingerbread_block",
+    "execute in minecraft:overworld run setblock 6801 301 -2 create_confectionery:candy_cane_block",
+    "execute in minecraft:overworld run setblock 6813 301 -2 create_confectionery:candy_cane_block",
+    "execute in minecraft:overworld run summon minecraft:item_frame 6803 303 3 {Facing:2b,Fixed:1b,Item:{id:\"hexalia:brew_of_daybloom\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 6805 303 3 {Facing:2b,Fixed:1b,Item:{id:\"hexalia:sage_pendant\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 6807 303 3 {Facing:2b,Fixed:1b,Item:{id:\"spelunkery:depth_gauge\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 6809 303 3 {Facing:2b,Fixed:1b,Item:{id:\"spelunkery:parachute\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 6811 303 3 {Facing:2b,Fixed:1b,Item:{id:\"create_confectionery:gingerbread_man\",count:1}}",
+    "execute in minecraft:overworld run summon born_in_chaos_v1:krampus 6804.5 301 0.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon born_in_chaos_v1:krampus_henchman 6810.5 301 0.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run setblock 6807 301 -1 hexalia:ritual_table",
+    "execute in minecraft:overworld run tp @p 6807.5 305 -7.5 facing 6807.5 302 1.5"
+   ],
+   "wait": 45,
+   "caption": "CAPTION_AFTER_VIEWING"
+  },
+  {
    "name": "witch-deck",
    "title": "New in 0.52.0: Hexalia, Spelunkery, Guard Villagers and the target dummy",
    "commands": [
@@ -78,7 +104,7 @@
     "weather clear",
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-14 ~8 ~-14 facing ~ ~2 ~"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~14 ~6 ~14 facing ~ ~2 ~"
    ],
    "wait": 45,
    "caption": "A Hexalia herbalist hut (lower left: the wooden porch and lantern under the canopy) on a floating island in a blue forest, 2530 blocks from spawn on the test seed. The new Arcane Studies quest 'The Herbalist's Hut' sends players here. The framing needs hand-tuning.",

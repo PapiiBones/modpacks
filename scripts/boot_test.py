@@ -247,7 +247,7 @@ def boot_once(work, a, pack):
                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
     tail, done, notable = [], False, []
     locate = load_locate(a) if getattr(a, "locate_now", False) else []
-    found, pending, loc_start = {}, set(), None
+    queue, loc_start = LocateQueue(locate), None
     pat = re.compile(r"(ERROR|FATAL|Exception|Missing or unsupported mandatory dependencies|Mod loading error)")
     quest_lines, unknown, unknown_ents, fixes = [], set(), set(), []
     for line in proc.stdout:
@@ -264,15 +264,11 @@ def boot_once(work, a, pack):
             quest_lines.append(line.rstrip())
         if pat.search(line) and len(notable) < 80:
             notable.append(line.rstrip())
-        if pending and (m := LOCATE_RE.search(line)):
-            sid = m["ok"] or m["nf"] or m["bad"]
-            if sid in pending:
-                pending.discard(sid)
-                found[sid] = (f"{m['dist']} blocks" if m["ok"] else "NOT FOUND" if m["nf"] else "UNKNOWN ID")
-                if not pending:
-                    print(f"  locate: {len(found)} structures answered in {time.time() - loc_start:.0f}s")
-                    proc.stdin.write("stop\n")
-                    proc.stdin.flush()
+        if loc_start and queue.feed(line):
+            proc.stdin.write(queue.next_command() or "stop\n")
+            proc.stdin.flush()
+            if queue.done:
+                print(f"  locate: {len(queue.found)} structures answered in {time.time() - loc_start:.0f}s")
         if re.search(r"Done \(\d", line):
             done = True
             secs = time.time() - start
@@ -285,16 +281,12 @@ def boot_once(work, a, pack):
                 proc.stdin.write(f"execute if entity @e[type={eid},limit=1]\n")
             if locate:
                 loc_start = time.time()
-                for dim, sid in locate:
-                    pending.add(sid)
-                    proc.stdin.write(f"execute in {dim} run locate structure {sid}\n")
+                proc.stdin.write(queue.next_command())
             else:
                 proc.stdin.write("stop\n")
             proc.stdin.flush()
-        if pending and loc_start and time.time() - loc_start > a.locate_timeout:
-            for sid in pending:
-                found[sid] = "TIMEOUT"
-            pending.clear()
+        if loc_start and not queue.done and time.time() - loc_start > a.locate_timeout:
+            queue.expire()
             proc.stdin.write("stop\n")
             proc.stdin.flush()
         if time.time() - start > a.timeout:
@@ -321,7 +313,7 @@ def boot_once(work, a, pack):
             return 1
         print(f"  items: all {len(items)} questbook item ids are registered")
         print(f"  entities: all {len(ents)} questbook kill-task entity ids are registered")
-        return kubejs_check(work) or quest_resave_check(work, a.pack) or locate_report(locate, found, locate_max(a))
+        return kubejs_check(work) or quest_resave_check(work, a.pack) or locate_report(locate, queue.found, locate_max(a))
     print(f"BOOT FAIL  {a.pack} {pack['version']} (exit {proc.returncode})")
     report_config_loops(fixes)
     print("--- notable lines ---\n" + "\n".join(notable[:40]))
@@ -335,6 +327,44 @@ LOCATE_RE = re.compile(
     r"The nearest (?P<ok>[a-z0-9_.-]+:[a-z0-9_/.-]+) is at .*?\((?P<dist>\d+) blocks away\)"
     r"|Could not find a structure of type \"(?P<nf>[^\"]+)\""
     r"|There is no structure with type \"(?P<bad>[^\"]+)\"")
+
+
+class LocateQueue:
+    """Sends the locate.json checks one at a time.
+
+    The server runs every queued console command in the same tick, so writing all of them at once made one
+    tick as long as all the locates together. On 2026-12-18 that was 300 s (the Cataclysm cursed pyramid alone
+    took 91 s), the watchdog (max-tick-time) killed the server, and the last four never answered. One locate in
+    flight gives each its own tick."""
+
+    def __init__(self, locate):
+        self.todo, self.current, self.found = list(locate), None, {}
+
+    def next_command(self):
+        """The console line for the next locate, or None when every one was sent."""
+        if not self.todo:
+            self.current = None
+            return None
+        dim, self.current = self.todo.pop(0)
+        return f"execute in {dim} run locate structure {self.current}\n"
+
+    def feed(self, line):
+        """Record line if it answers the locate in flight; True when it did."""
+        m = LOCATE_RE.search(line)
+        if not m or self.current is None or (m["ok"] or m["nf"] or m["bad"]) != self.current:
+            return False
+        self.found[self.current] = (f"{m['dist']} blocks" if m["ok"] else "NOT FOUND" if m["nf"] else "UNKNOWN ID")
+        self.current = None
+        return True
+
+    @property
+    def done(self):
+        return self.current is None and not self.todo
+
+    def expire(self):
+        for sid in ([self.current] if self.current else []) + [sid for _, sid in self.todo]:
+            self.found[sid] = "TIMEOUT"
+        self.current, self.todo = None, []
 
 
 def load_locate(a):

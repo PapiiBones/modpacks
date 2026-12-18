@@ -4,7 +4,7 @@ Run: python3 -m unittest discover -s scripts -p 'test_*.py'
 """
 import pathlib, tempfile, unittest
 
-from boot_test import quest_item_failures, quest_item_ids, unknown_item
+from boot_test import LocateQueue, quest_item_failures, quest_item_ids, unknown_item
 
 
 class RegistryCheck(unittest.TestCase):
@@ -71,6 +71,35 @@ class ConfigLoop(unittest.TestCase):
     def test_one_correction_on_first_boot_is_normal(self):
         from boot_test import config_loops
         self.assertEqual(config_loops([self.LINE, "unrelated", self.LINE]), {})
+
+
+class LocateOneAtATime(unittest.TestCase):
+    # 2026-12-18: all 64 locates were written to the console at once. The server runs every queued console
+    # command in one tick, the locates added up to 300 s, and the watchdog (max-tick-time 300000) killed the
+    # server before the last four answered. The queue keeps one locate in flight, so each gets its own tick.
+    LOC = [("minecraft:overworld", "a:one"), ("minecraft:the_nether", "b:two"), ("minecraft:the_end", "c:three")]
+
+    def test_one_command_in_flight(self):
+        q = LocateQueue(self.LOC)
+        self.assertEqual(q.next_command(), "execute in minecraft:overworld run locate structure a:one\n")
+        self.assertFalse(q.feed("[Server thread/INFO]: The nearest b:two is at [1, ~, 2] (30 blocks away)"))
+        self.assertFalse(q.feed("[Server thread/INFO]: Locating element a:one took 91158 ms"))
+        self.assertTrue(q.feed("[Server thread/INFO]: The nearest a:one is at [1, ~, 2] (120 blocks away)"))
+        self.assertEqual(q.next_command(), "execute in minecraft:the_nether run locate structure b:two\n")
+        self.assertTrue(q.feed('Could not find a structure of type "b:two" nearby'))
+        self.assertFalse(q.done)
+        q.next_command()
+        self.assertTrue(q.feed('There is no structure with type "c:three"'))
+        self.assertIsNone(q.next_command())
+        self.assertTrue(q.done)
+        self.assertEqual(q.found, {"a:one": "120 blocks", "b:two": "NOT FOUND", "c:three": "UNKNOWN ID"})
+
+    def test_expire_marks_the_rest(self):
+        q = LocateQueue(self.LOC)
+        q.next_command()
+        q.expire()
+        self.assertTrue(q.done)
+        self.assertEqual(q.found, {"a:one": "TIMEOUT", "b:two": "TIMEOUT", "c:three": "TIMEOUT"})
 
 
 if __name__ == "__main__":

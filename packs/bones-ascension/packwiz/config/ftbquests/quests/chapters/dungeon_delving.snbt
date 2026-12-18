@@ -1696,6 +1696,28 @@
 			y: -4.0d
 		}
 		{
+			dependencies: ["3002BD9433F47726"]
+			id: "6FA5EE4262FA225E"
+			optional: true
+			rewards: [
+				{
+					id: "2FF2A0B33707579F"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:krampus"
+					id: "5273976E4D805011"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -2.0d
+			y: -4.0d
+		}
+		{
 			dependencies: ["2B60B38DB100D7C7"]
 			id: "4CA21EB2ECA87645"
 			optional: true

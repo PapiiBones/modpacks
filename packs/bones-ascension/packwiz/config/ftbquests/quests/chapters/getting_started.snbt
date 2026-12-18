@@ -686,6 +686,64 @@
 			y: 4.0d
 		}
 		{
+			dependencies: ["1CD7333427527CA8"]
+			id: "2288080D8AA147FE"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "4C20C1FA0D48AD21"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3AEB05D7A4AA00AE"
+					item: {
+						count: 1
+						id: "spelunkery:parachute"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1CD7333427527CA8"]
+			id: "17C3AA2460B77923"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "31081431D13EA558"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "56CA6FB00AD7FBB2"
+					item: {
+						count: 1
+						id: "spelunkery:depth_gauge"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
 			dependencies: ["60520DD9C1F7AE75"]
 			id: "4B6AE49AE123882A"
 			optional: true

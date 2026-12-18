@@ -1078,6 +1078,44 @@
 			y: 4.0d
 		}
 		{
+			dependencies: ["40201F58EA9F67B2", "4375047C0D6297DD"]
+			id: "6AA75DDC2E33517F"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "6E9A6AD1266C42C5"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "358A8A08DC55BD59"
+					item: {
+						count: 1
+						id: "create_confectionery:gingerbread_man"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "37274B0541CE556B"
+					item: {
+						count: 1
+						id: "create_confectionery:gingerbreak_bricks"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
 			dependencies: ["6B2C7BC16554E10C"]
 			id: "4A30727D0672C51D"
 			optional: true

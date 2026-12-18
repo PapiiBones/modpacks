@@ -155,6 +155,8 @@
 	quest.1788EDCA135514E2.title: "Town Square"
 	quest.17BAB8FAFE02EF3A.quest_desc: ["Building Gadgets run on FE. The Building Gadget places rows and walls of blocks from your inventory, and the Exchanger swaps whole surfaces in one click.", "The Copy-Paste Gadget saves a build and pastes it somewhere else. Charge it first."]
 	quest.17BAB8FAFE02EF3A.title: "Copy That"
+	quest.17C3AA2460B77923.quest_desc: ["Spelunkery's &edepth gauge&r (four copper ingots around redstone) shows how far down you are, so you know when you've reached diamond depth without pressing F3."]
+	quest.17C3AA2460B77923.title: "How Deep?"
 	quest.17D46F954C8CD0C2.quest_desc: ["You have power from Immersive Engineering, Powah, Create and Mekanism, and no idea how much is flowing. Put an &7Energy Meter&r in a cable line: it shows FE/t, can cap the rate, and works as a redstone switch.", "A CC: Tweaked computer can read it as a peripheral."]
 	quest.17D46F954C8CD0C2.title: "Read the Meter"
 	quest.18851188C895C0E0.quest_desc: ["Mekanism More Machine adds a CNC line: the Stamper, Lathe and Rolling Mill turn ingots into plates, rods and wire without Create or IE.", "Every new machine also has basic to ultimate factory tiers, so upgrade them the same way as your enrichment chambers."]
@@ -167,6 +169,8 @@
 	quest.18ED9160A4EB19B8.title: "Frostmaw"
 	quest.19025F24EA904D6B.quest_desc: ["A Spell Turret casts a spell from a parchment when powered by redstone. Mob farms, block breakers, anything."]
 	quest.19025F24EA904D6B.title: "Spell Turrets"
+	quest.1922D2528E531621.quest_desc: ["Drink all eight of Hexalia's brews: Arachnid Grace, Bloodlust, Daybloom, Hollow Silence, Homestead, Siphon, Slimewalker and Spikeskin.", "Completes on Hexalia's own &6Brewed Awakening&r advancement."]
+	quest.1922D2528E531621.title: "Brewed Awakening"
 	quest.19531317E028DF3B.quest_desc: ["A Schematic Compute &7Radar&r draws everything around it as a 3D hologram. Feed it to a Holographic Monitor for a control room worth showing off."]
 	quest.19531317E028DF3B.title: "Holographic Radar"
 	quest.199BDEF8D81625A6.quest_desc: ["Place an Imbuement Chamber and turn amethyst into &dSource Gems&r."]
@@ -203,6 +207,8 @@
 	quest.2234CEF7ED507D4E.title: "Do You Believe in Magic?"
 	quest.224C93D92F146C5F.quest_desc: ["A multiblock turbine turns steam into a lot of power. Pair it with the fission reactor's heated coolant or a boiler."]
 	quest.224C93D92F146C5F.title: "Industrial Turbine"
+	quest.2288080D8AA147FE.quest_desc: ["Three wool (or Farmer's Delight canvas) over four string make a &eparachute&r. Hold it while you fall to drift down a ravine instead of hitting the bottom. Repair it with more wool."]
+	quest.2288080D8AA147FE.title: "Soft Landing"
 	quest.232E4C603A20F70B.quest_desc: ["Iron's Spells 'n Spellbooks: scrolls from dungeon loot can be inscribed into a spell book here.", "Arcane Essence comes from disenchanting and from wizard loot."]
 	quest.232E4C603A20F70B.title: "Scribe's Desk"
 	quest.236CE1C2F00FD447.quest_desc: ["Abandoned &7Create airship hangars&r stand in plains, forests, jungles and savannas. Their chests hold Aeronautics parts: enough to start a ship before you can craft one.", "Find one on the plains."]
@@ -351,6 +357,8 @@
 	quest.3A357067E7275EEA.title: "Unstoppable Anger"
 	quest.3A3C22F07D6549DA.quest_desc: ["One screen for every item on the network, with a crafting grid that pulls from storage."]
 	quest.3A3C22F07D6549DA.title: "Crafting Terminal"
+	quest.3A684D0075EA6D8F.quest_desc: ["The &eritual table&r (deepslate around a moss carpet) holds a centre item; offerings placed around it are consumed to make something new.", "The &eSage Pendant&r takes a gold ingot in the centre and a book, a bottle o' enchanting, spirit powder, lapis and tree resin as offerings."]
+	quest.3A684D0075EA6D8F.title: "Nature's Ritual"
 	quest.3ADDB2ACF145F215.quest_desc: ["Cast a spell across both systems. You have mastered every school in Bones Ascension."]
 	quest.3ADDB2ACF145F215.title: "Two Schools, One Mind"
 	quest.3B448274F677B8FD.quest_desc: ["Build an airtight Hot Air Envelope, light a Hot Air Burner under it and fill it until your ship lifts off. Grab the Steering Wheel to fly.", "An airship is the Brass Age way to reach the Skyward chapter: the Aether's Gold Dungeon floats far from any island you can bridge to."]
@@ -463,6 +471,8 @@
 	quest.4EF283FD0E152D45.title: "Forbidden Reading"
 	quest.4EFEA816F2CE6D73.quest_desc: ["Fluid tanks + blaze burners + steam engines: the strongest Create power. Diesel generators come later."]
 	quest.4EFEA816F2CE6D73.title: "Full Steam"
+	quest.4F7F3B17D823BE46.quest_desc: ["Hexalia's brews take time: four ingredients simmer in the small cauldron for four minutes.", "The &eBrew of Daybloom&r needs a sunfire tomato, glow berries, witchweed and &dspirit powder&r. Spirit powder is a ground spirit bloom, and a spirit bloom is a blue orchid you right-click with a &dMutavis&r (tree resin, a slime ball and crushed herbs in the mortar). Witchweed comes from mutation too: check EMI's Mutation tab."]
+	quest.4F7F3B17D823BE46.title: "The First Brew"
 	quest.507741A2505854BB.quest_desc: ["Iron's Jewelry adds rings and necklaces cut from gems found in dungeons. Each piece adds spell power, mana or a school bonus.", "Build a Jewelcrafting Station and mix metals and gems for the bonuses your spellbook needs."]
 	quest.507741A2505854BB.title: "Jewelcrafting"
 	quest.50E9F60BF0A38485.quest_desc: ["Somewhere in the hive the &6Bee Queen&r sits on her Throne Pillar. A Honey Compass from a chest will point you there.", "Meet her to start her own advancement line, &6The Queen's Desire&r. She trades for honey and rewards each finished task with Royal Jelly."]
@@ -640,6 +650,8 @@
 	quest.6A59B2A744804909.title: "Create Displays"
 	quest.6A7417CA05310A4B.quest_desc: ["Someone built &ctemples&r on Mars long before you landed. Explore one."]
 	quest.6A7417CA05310A4B.title: "Red Planet Ruins"
+	quest.6AA75DDC2E33517F.quest_desc: ["Still December. Mix sugar, wheat flour, &ccinder flour&r (crushed netherrack) and 250 mB of honey into &egingerdough&r.", "Press the dough into a gingerbread man. For the house, four dough make a gingerbread block, and four blocks make four gingerbread bricks."]
+	quest.6AA75DDC2E33517F.title: "Gingerbread"
 	quest.6AB0386BBC15A0A8.quest_desc: ["Kill a Warden. Its carapace makes the best armor in the Otherside."]
 	quest.6AB0386BBC15A0A8.title: "Silence the Warden"
 	quest.6AE4722E6BF2D844.quest_desc: ["A Torchmaster Mega Torch stops hostile spawns in a large radius. Your base will thank you."]
@@ -684,6 +696,8 @@
 	quest.6F2E5487D4AB732F.title: "A Finer Finish"
 	quest.6F776AC1A22018D5.quest_desc: ["Deep in the Golem Forge, the Starlight Golem wakes up. Shut down its energy blocks to stop it healing."]
 	quest.6F776AC1A22018D5.title: "The Starlight Golem"
+	quest.6FA5EE4262FA225E.quest_desc: ["Born in Chaos's &cKrampus&r is a rare night spawn under open sky in the Overworld (not in the Deep Dark or on mushroom islands). His henchmen roam too. Merry Christmas.", "Kill him for his horn (four permafrost shards and dark metal nuggets around it make a Stormcaller's Horn) and Krampus's bag."]
+	quest.6FA5EE4262FA225E.title: "Wrong Santa"
 	quest.6FE2E3DFB1C1A276.quest_desc: ["In this pack the Inscriber is built from five steel plates instead of iron ingots, so digital storage starts after the IE steel age.", "Put a press in the top slot to copy it, or use it to print circuits."]
 	quest.6FE2E3DFB1C1A276.title: "The Inscriber"
 	quest.7044F67CE1B1E1E1.quest_desc: ["A huge serpent in a stone courtyard. Its scales make the first Twilight armour.", "Killing it lifts the curse on the Lich's tower."]

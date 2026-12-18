@@ -21,6 +21,20 @@ class InRange(unittest.TestCase):
         self.assertIs(in_range("1.21.1", "[1.21.1]"), True)
         self.assertIs(in_range("2.0", "(,1.0]"), False)
 
+    def test_prerelease_qualifiers_sort_below_release(self):
+        # Maven: alpha < beta < milestone < rc < snapshot < release. "1.0-beta" used to sort above "1.0"
+        # because the longer list won (2026-12-18).
+        self.assertIs(in_range("1.0-beta", "[1.0,)"), False)
+        self.assertIs(in_range("1.0-rc1", "[1.0,)"), False)
+        self.assertIs(in_range("1.0-SNAPSHOT", "[1.0,)"), False)
+        self.assertIs(in_range("1.0-beta.2", "[1.0-beta.1,)"), True)
+        self.assertIs(in_range("1.0-rc1", "[1.0-beta,)"), True)
+        self.assertIs(in_range("1.0-alpha", "[1.0-beta,)"), False)
+        self.assertIs(in_range("1.0", "[1.0-rc1,)"), True)
+        self.assertIs(in_range("0.9", "[1.0-alpha,)"), False)
+        # a numeric part after the hyphen is not a qualifier and still sorts above the bare version
+        self.assertIs(in_range("1.0-1", "(1.0,)"), True)
+
 
 if __name__ == "__main__":
     unittest.main()

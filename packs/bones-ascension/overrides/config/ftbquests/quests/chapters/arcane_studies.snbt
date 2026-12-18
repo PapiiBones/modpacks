@@ -1129,6 +1129,92 @@
 		}
 		{
 			dependencies: ["5277E68F2B9DC88B"]
+			id: "4F7F3B17D823BE46"
+			optional: true
+			rewards: [
+				{
+					id: "7606CC532342A6F2"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "488ABC3AE9F3DB35"
+					item: {
+						count: 1
+						id: "hexalia:brew_of_daybloom"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4F7F3B17D823BE46"]
+			id: "1922D2528E531621"
+			optional: true
+			rewards: [
+				{
+					id: "39EC34BF71532D73"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					advancement: "hexalia:brewed_awakening"
+					criterion: ""
+					id: "3CEABE74C76DFBF1"
+					type: "advancement"
+				}
+			]
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4F7F3B17D823BE46"]
+			id: "3A684D0075EA6D8F"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "4E8D43B54E9E620A"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "666A4BD3E52BCFA7"
+					item: {
+						count: 1
+						id: "hexalia:ritual_table"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "433EF507FC547270"
+					item: {
+						count: 1
+						id: "hexalia:sage_pendant"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5277E68F2B9DC88B"]
 			id: "5AD01B0D2B102C3C"
 			optional: true
 			rewards: [
