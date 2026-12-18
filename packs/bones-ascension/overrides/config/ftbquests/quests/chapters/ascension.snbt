@@ -595,5 +595,82 @@
 			x: 12.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["52F7FBE872B99CF5", "2F906CAAD04BB56C", "69ECF5A959FA8DE5", "62F952DFB2A459EE", "37A795F47E5F5127", "72C8ECC3B1036146"]
+			id: "312B17B7F3FCDCE4"
+			optional: true
+			rewards: [
+				{
+					id: "02672BB2A37B42E6"
+					item: {
+						count: 1
+						id: "minecraft:dragon_egg"
+					}
+					type: "item"
+				}
+				{
+					id: "3840ACCEC36B06FA"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+				{
+					id: "2090893A8969DCAB"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "388033A47FB52864"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1BA926C70EDFC02D"]
+			id: "125DE22D1FDE0F03"
+			optional: true
+			rewards: [
+				{
+					id: "6FA2245C6A7D65DD"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "4956F583735647E9"
+					structure: "endervillages:village_end"
+					type: "structure"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1BA926C70EDFC02D"]
+			id: "71441853010AE640"
+			optional: true
+			rewards: [
+				{
+					id: "57FE7778B82E0F05"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "533BDEBAF38F032C"
+					structure: "nullscape:dragon_skeleton"
+					type: "structure"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
 	]
 }
