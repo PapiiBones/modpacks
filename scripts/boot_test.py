@@ -264,12 +264,16 @@ def boot_once(work, a, pack):
             quest_lines.append(line.rstrip())
         if pat.search(line) and len(notable) < 80:
             notable.append(line.rstrip())
+        if loc_start and not queue.done and queue.overdue():
+            queue.skip()
+            proc.stdin.write(queue.next_command() or "stop\n")
+            proc.stdin.flush()
         if loc_start and queue.feed(line):
             proc.stdin.write(queue.next_command() or "stop\n")
             proc.stdin.flush()
             if queue.done:
                 print(f"  locate: {len(queue.found)} structures answered in {time.time() - loc_start:.0f}s")
-        if re.search(r"Done \(\d", line):
+        if not done and re.search(r"Done \(\d", line):
             done = True
             secs = time.time() - start
             # Live registry check: an id with a model or lang key in its jar can still be unregistered
@@ -328,6 +332,10 @@ LOCATE_RE = re.compile(
     r"|Could not find a structure of type \"(?P<nf>[^\"]+)\""
     r"|There is no structure with type \"(?P<bad>[^\"]+)\"")
 
+# Only errors the locate itself can cause: the /give and entity checks are written just before the first locate,
+# so their parse errors ("Incorrect argument", "Unknown item") arrive while it is in flight.
+LOCATE_ERR_RE = re.compile(r"Unknown dimension|An unexpected error occurred trying to execute")
+
 
 class LocateQueue:
     """Sends the locate.json checks one at a time.
@@ -337,8 +345,9 @@ class LocateQueue:
     took 91 s), the watchdog (max-tick-time) killed the server, and the last four never answered. One locate in
     flight gives each its own tick."""
 
-    def __init__(self, locate):
+    def __init__(self, locate, per_locate=300, now=time.time):
         self.todo, self.current, self.found = list(locate), None, {}
+        self.per_locate, self.now, self.sent = per_locate, now, 0
 
     def next_command(self):
         """The console line for the next locate, or None when every one was sent."""
@@ -346,16 +355,33 @@ class LocateQueue:
             self.current = None
             return None
         dim, self.current = self.todo.pop(0)
+        self.sent = self.now()
         return f"execute in {dim} run locate structure {self.current}\n"
 
     def feed(self, line):
-        """Record line if it answers the locate in flight; True when it did."""
-        m = LOCATE_RE.search(line)
-        if not m or self.current is None or (m["ok"] or m["nf"] or m["bad"]) != self.current:
+        """Record line if it answers the locate in flight; True when it did. With one locate in flight, a
+        command error (unknown dimension, exception) can only be its answer, so it counts too."""
+        if self.current is None:
             return False
-        self.found[self.current] = (f"{m['dist']} blocks" if m["ok"] else "NOT FOUND" if m["nf"] else "UNKNOWN ID")
+        if m := LOCATE_RE.search(line):
+            if (m["ok"] or m["nf"] or m["bad"]) != self.current:
+                return False
+            self.found[self.current] = (f"{m['dist']} blocks" if m["ok"] else "NOT FOUND" if m["nf"] else "UNKNOWN ID")
+        elif LOCATE_ERR_RE.search(line):
+            self.found[self.current] = "COMMAND ERROR"
+        else:
+            return False
         self.current = None
         return True
+
+    def overdue(self):
+        """True when the locate in flight has had more than per_locate seconds."""
+        return self.current is not None and self.now() - self.sent > self.per_locate
+
+    def skip(self):
+        """Give up on the locate in flight (TIMEOUT); the caller sends the next one."""
+        self.found[self.current] = "TIMEOUT"
+        self.current = None
 
     @property
     def done(self):

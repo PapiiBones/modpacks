@@ -24,22 +24,24 @@ def _parse_toml(text):
         return None
 
 
-_QUALIFIER = re.compile(r"(alpha|a|beta|b|milestone|m|rc|cr|pre|snapshot)[.]?(\d*)$")
-_QUALIFIER_RANK = {"alpha": 0, "a": 0, "beta": 1, "b": 1, "milestone": 2, "m": 2,
-                   "rc": 3, "cr": 3, "pre": 3, "snapshot": 4}
+_QUALIFIER = re.compile(r"(alpha|beta|milestone|rc|cr|pre|snapshot)[.]?(\d*)(?:[.+].*)?$")
+_QUALIFIER_RANK = {"alpha": 0, "beta": 1, "milestone": 2, "rc": 3, "cr": 3, "pre": 3, "snapshot": 4}
+_RELEASE = {"final", "ga", "release"}
 
 
 def _vkey(v):
     # Maven compares each hyphen-separated part on its own: "1.21.1-3.9.6" >= "1.21-3.2.3" because
     # 1.21.1 > 1.21, whatever follows. Flattening both into one list compared 1 with 3 (2026-12-16).
-    # A part that is a pre-release qualifier ("beta", "rc1", "beta.2") sorts below the end of the version,
-    # so 1.0-beta < 1.0; any other part sorts above it, so 1.0-1 > 1.0. The (0,) end marker does that (2026-12-18).
+    # A part that starts with a pre-release qualifier ("beta", "rc1", "beta.3+mc1.21.1") sorts below the end of
+    # the version, so 1.0-beta < 1.0; "final", "ga" and "release" equal it; any other part ("1", "b45", a build
+    # tag) sorts above it, so 1.0-1 > 1.0. The (0,) end marker does that (2026-12-18). Single letters (a, b, m)
+    # are not qualifiers here: in mod versions "b45" is a build number.
     key = []
     for part in v.split("-"):
-        if not part:
+        low = part.lower()
+        if not part or low in _RELEASE:
             continue
-        q = _QUALIFIER.match(part.lower())
-        if q:
+        if q := _QUALIFIER.match(low):
             key.append((-1, _QUALIFIER_RANK[q[1]], int(q[2] or 0)))
         else:
             key.append((1, [(0, int(x), "") if x.isdigit() else (1, 0, x) for x in re.split(r"[.+_]", part) if x]))

@@ -94,6 +94,24 @@ class LocateOneAtATime(unittest.TestCase):
         self.assertTrue(q.done)
         self.assertEqual(q.found, {"a:one": "120 blocks", "b:two": "NOT FOUND", "c:three": "UNKNOWN ID"})
 
+    def test_command_error_answers_the_locate_in_flight(self):
+        # code review 2026-12-18: an unknown dimension prints no LOCATE_RE line, which stalled every later locate
+        q = LocateQueue(self.LOC)
+        q.next_command()
+        self.assertTrue(q.feed("[Server thread/INFO]: Unknown dimension 'minecraft:overworld'"))
+        self.assertEqual(q.found, {"a:one": "COMMAND ERROR"})
+        self.assertFalse(q.feed("[Server thread/INFO]: An unexpected error occurred trying to execute that command"))
+
+    def test_slow_locate_times_out_alone(self):
+        q = LocateQueue(self.LOC, per_locate=5, now=lambda: 0)
+        q.next_command()
+        q.now = lambda: 6
+        self.assertTrue(q.overdue())
+        q.skip()
+        self.assertEqual(q.found, {"a:one": "TIMEOUT"})
+        self.assertEqual(q.next_command(), "execute in minecraft:the_nether run locate structure b:two\n")
+        self.assertFalse(q.overdue())
+
     def test_expire_marks_the_rest(self):
         q = LocateQueue(self.LOC)
         q.next_command()

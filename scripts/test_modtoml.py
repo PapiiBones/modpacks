@@ -35,6 +35,18 @@ class InRange(unittest.TestCase):
         # a numeric part after the hyphen is not a qualifier and still sorts above the bare version
         self.assertIs(in_range("1.0-1", "(1.0,)"), True)
 
+    def test_qualifier_with_build_metadata(self):
+        # code review 2026-12-18: "beta.3+mc1.21.1" fell through to the text branch and sorted above the release
+        self.assertIs(in_range("2.0.0-beta.3+mc1.21.1", "[2.0.0,)"), False)
+        self.assertIs(in_range("2.0.0-rc1+build.5", "[2.0.0,)"), False)
+        self.assertIs(in_range("2.0.0-beta.2.1", "[2.0.0,)"), False)
+
+    def test_build_tags_are_not_qualifiers(self):
+        # "b45" is a loader build number, not beta 45; "final", "ga" and "release" equal the bare version
+        self.assertIs(in_range("1.21.1-b45", "[1.21.1,)"), True)
+        self.assertIs(in_range("1.0-final", "(1.0,)"), False)
+        self.assertIs(in_range("1.0-final", "[1.0,)"), True)
+
 
 if __name__ == "__main__":
     unittest.main()
