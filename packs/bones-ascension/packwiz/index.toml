@@ -322,7 +322,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "d79610c079699acf91bc75e7ebe3bfdc8892963c2b6c8c7ebb55e5726ebdf9a5"
+hash = "a7b1262b8bb29f66f06f979c7c741cba1868187fd385a9a7a6a28f02acdd18cf"
 metafile = true
 
 [[files]]
