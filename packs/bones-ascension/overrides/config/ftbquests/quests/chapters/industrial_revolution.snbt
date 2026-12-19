@@ -831,5 +831,222 @@
 			x: 8.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["6AE5DD1D9997F6B4"]
+			id: "6E1E474E0B0D898F"
+			rewards: [
+				{
+					count: 8
+					id: "48273836F8AD2F42"
+					item: {
+						count: 1
+						id: "pipez:universal_pipe"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "0C5A16531178BE4F"
+					item: {
+						count: 1
+						id: "pipez:item_pipe"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5335DC436150186E"
+					item: {
+						count: 1
+						id: "pipez:universal_pipe"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["263675F44BCCC4BB"]
+			id: "54B66F8622C88595"
+			rewards: [
+				{
+					count: 8
+					id: "31F8D76F0416862C"
+					item: {
+						count: 1
+						id: "industrialforegoing:plastic"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "08D3B1B013D97BFC"
+					item: {
+						count: 1
+						id: "industrialforegoing:machine_frame_pity"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "51D607DF3C57B617"
+					item: {
+						count: 1
+						id: "industrialforegoing:fluid_extractor"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "41864ECB06DA851F"
+					item: {
+						count: 1
+						id: "industrialforegoing:plastic"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["263675F44BCCC4BB"]
+			id: "454B4559F634C773"
+			rewards: [
+				{
+					count: 8
+					id: "293842DABEC5A59A"
+					item: {
+						count: 1
+						id: "pneumaticcraft:ingot_iron_compressed"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1E9C8003A69E86F9"
+					item: {
+						count: 1
+						id: "pneumaticcraft:air_compressor"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1CE6F7553A15C431"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pressure_tube"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1B8635D1D12C714F"
+					item: {
+						count: 1
+						id: "pneumaticcraft:ingot_iron_compressed"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["350500DE7B623DE2"]
+			id: "20F77C2D0FB7B0F4"
+			optional: true
+			rewards: [
+				{
+					id: "331755395EBF6255"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "39B90687445392A8"
+					item: {
+						count: 1
+						id: "productivebees:advanced_oak_beehive"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "0DCFABABC16AC438"
+					item: {
+						count: 1
+						id: "productivebees:centrifuge"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5824A4E58E354D51"]
+			id: "3E8F14AD9C81D582"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "2C423DDF5969C906"
+					item: {
+						count: 1
+						id: "minecraft:coal_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7411804893178643"
+					item: {
+						count: 1
+						id: "immersive_aircraft:biplane"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["350500DE7B623DE2"]
+			id: "04995304DA7C8B51"
+			optional: true
+			rewards: [
+				{
+					id: "56E79C629E8310AF"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "08A51399694DC4F1"
+					item: {
+						count: 1
+						id: "mysticalautomation:farmer"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
 	]
 }

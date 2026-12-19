@@ -319,7 +319,7 @@
 					id: "27EB373CB97E3013"
 					item: {
 						count: 1
-						id: "cookingforblockheads:fridge"
+						id: "cookingforblockheads:white_fridge"
 					}
 					type: "item"
 				}
@@ -578,6 +578,52 @@
 			y: 2.0d
 		}
 		{
+			dependencies: ["53A3F0DBCE5A0E05"]
+			icon: {
+				count: 1
+				id: "farmersdelight:skillet"
+			}
+			id: "761F8A1DC1A5BFB7"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "7C0B33E9DFCF4060"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "186CDF152F5CF023"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "64740093C97D4D62"
+					item: {
+						count: 1
+						id: "farmersdelight:skillet"
+					}
+					type: "item"
+				}
+				{
+					id: "7935877A7F9B94D3"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
 			dependencies: ["45D2A7AC438F9D17"]
 			id: "1FB259B970A688B5"
 			optional: true
@@ -614,6 +660,39 @@
 			]
 			x: 10.0d
 			y: 2.0d
+		}
+		{
+			dependencies: ["1FB259B970A688B5"]
+			icon: {
+				count: 1
+				id: "fishermens_trap:fishtrap"
+			}
+			id: "70DD22C9BD9F809A"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "5D62C96822EE6A65"
+					item: {
+						count: 1
+						id: "minecraft:sweet_berries"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "52324B732AF6A5A5"
+					item: {
+						count: 1
+						id: "fishermens_trap:fishtrap"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["1FB259B970A688B5", "60520DD9C1F7AE75"]
@@ -675,7 +754,7 @@
 					id: "0F1A74E036D5F244"
 					item: {
 						count: 1
-						id: "mynethersdelight:nether_stove"
+						id: "mynethersdelight:nether_bricks_stove"
 					}
 					type: "item"
 				}
@@ -691,6 +770,166 @@
 			]
 			x: 14.0d
 			y: 4.0d
+		}
+		{
+			dependencies: ["3C3E5C2B80EF2DCA"]
+			id: "162FFE8AB548D2C6"
+			optional: true
+			rewards: [
+				{
+					id: "3FA63B5B7F8BDFBC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3348832F060C8017"
+					item: {
+						count: 1
+						id: "mcwdoors:oak_barn_door"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "5E049CC4CD19F866"
+					item: {
+						count: 1
+						id: "mcwlights:classic_street_lamp"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "474554A90852A53B"
+					item: {
+						count: 1
+						id: "mcwpaths:andesite_basket_weave_paving"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C3E5C2B80EF2DCA"]
+			icon: {
+				count: 1
+				id: "naturalist:capture_net"
+			}
+			id: "26BE9EDAABC4A41D"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "1831C099D9481D8E"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5CDFDBFCA2A26CC8"
+					item: {
+						count: 1
+						id: "naturalist:capture_net"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["26BE9EDAABC4A41D"]
+			icon: {
+				count: 1
+				id: "naturalist:butterfly"
+			}
+			id: "4C2A85F3A9ACDCF6"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "1E9AA29DA081C858"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "54161E848D83E82E"
+					item: {
+						count: 1
+						id: "naturalist:butterfly"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "4C92EE13FED7E178"
+					item: {
+						count: 1
+						id: "naturalist:firefly"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["26BE9EDAABC4A41D"]
+			icon: {
+				count: 1
+				id: "naturalist:cooked_venison"
+			}
+			id: "4ECE0C96D3C04075"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "7C95071E439DB1A5"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4E2D2D5275418A8A"
+					item: {
+						count: 1
+						id: "naturalist:cooked_venison"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7FEA233B936C6804"
+					item: {
+						count: 1
+						id: "naturalist:knapsack"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -4.0d
 		}
 	]
 }

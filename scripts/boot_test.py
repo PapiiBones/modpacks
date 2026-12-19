@@ -14,7 +14,10 @@ With --boots N the server is started N times (fresh world each time) to catch
 intermittent crashes. If packs/<name>/locate.json exists (dimension -> list of
 structure ids, optional "_max_distance", "_seed" and "_namespaces"), every listed structure is located with /locate on the first
 boot before "stop"; an unknown id or a structure that can't be found fails the
-test (boss arenas that never generate are invisible to a plain boot). The last log lines, any crash report, and mod-loading errors are printed.
+test (boss arenas that never generate are invisible to a plain boot). Every boot
+also sends "give @a <id>" for each questbook item id and fails on "Unknown item",
+and "execute if entity @e[type=<id>,limit=1]" for each kill-task entity id (fails on an unknown type),
+which catches ids the jar scan can't (a model or lang key with no registered item). The last log lines, any crash report, and mod-loading errors are printed.
 Needs Java 21 on PATH.
 """
 import argparse, fcntl, hashlib, json, pathlib, re, shutil, subprocess, sys, time, tomllib, urllib.parse, urllib.request, zipfile
@@ -47,7 +50,7 @@ def mod_url(entry):
 def missing_quest_ids(pack_dir, mods):
     """Modded item, entity and advancement ids used in quests/*.json that no server-side jar defines (tables/ included).
 
-    Items: an item model or an item./block. lang key. Entities: an entity. lang key.
+    Items: an item model, an item. lang key, or a block. key with a blockstate of the same id. Entities: an entity. lang key.
     Advancements: a data/<ns>/advancement(s)/<path>.json file. minecraft: ids are skipped.
     Returns a list of "kind id" strings.
     """
@@ -55,7 +58,7 @@ def missing_quest_ids(pack_dir, mods):
     for f in (pack_dir / "quests").rglob("*.json"):
         t = f.read_text()
         used["item"] |= set(re.findall(r'"(?:item|icon)": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', t))
-        used["entity"] |= set(re.findall(r'"kill": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', t))
+        used["entity"] |= set(re.findall(r'"kill"\s*:\s*"([a-z0-9_.-]+:[a-z0-9_/.-]+)"', t))
         used["advancement"] |= set(re.findall(r'"advancement": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', t))
     used = {k: {i for i in v if not i.startswith("minecraft:")} for k, v in used.items()}
     if not any(used.values()):
@@ -163,6 +166,78 @@ def main():
     return 0
 
 
+def quest_item_ids(pack_dir):
+    """Every item and icon id in quests/*.json and quests/tables/*.json, minecraft: included, sorted."""
+    used = set()
+    for f in (pack_dir / "quests").rglob("*.json"):
+        used |= set(re.findall(r'"(?:item|icon)": "([a-z0-9_.-]+:[a-z0-9_/.-]+)"', f.read_text()))
+    return sorted(used)
+
+
+def quest_entity_ids(pack_dir):
+    """Every entity id in a "kill" task in quests/*.json, sorted."""
+    used = set()
+    for f in (pack_dir / "quests").rglob("*.json"):
+        used |= set(re.findall(r'"kill"\s*:\s*"([a-z0-9_.-]+:[a-z0-9_/.-]+)"', f.read_text()))
+    return sorted(used)
+
+
+UNKNOWN_ENTITY_RE = re.compile(r"Invalid or unknown entity type '([a-z0-9_.-]+:[a-z0-9_/.-]+)'")
+
+
+def unknown_entity(line):
+    """The id in a console "Invalid or unknown entity type 'ns:id'" reply to an @e[type=...] selector, else None."""
+    m = UNKNOWN_ENTITY_RE.search(line)
+    return m[1] if m else None
+
+
+UNKNOWN_ITEM_RE = re.compile(r"Unknown item '([a-z0-9_.-]+:[a-z0-9_/.-]+)'")
+
+
+def unknown_item(line):
+    """The id in a console "Unknown item 'ns:id'" reply to /give, else None."""
+    m = UNKNOWN_ITEM_RE.search(line)
+    return m[1] if m else None
+
+
+def quest_item_failures(unknown, quest_ids):
+    """The questbook ids among the console's Unknown item ids (datapacks and scripts log their own), sorted."""
+    return sorted(set(unknown) & set(quest_ids))
+
+
+CONFIG_FIX_RE = re.compile(r"Configuration file (.+?) is not correct\. Correcting")
+CONFIG_LOOP_MIN = 5  # a file may be corrected once per load (first boot, world load); 5+ times means a loop
+
+# Loops we know about and can't fix from the pack. Anything else fails the boot.
+KNOWN_CONFIG_LOOPS = {
+    # Evolved Mekanism 1.3.0-fix3: APT energyStorage/energyPerInput use define(name, Long); TOML reads them
+    # back as Integer and the type check never passes. Every load corrects it once; in ~1 of 5 starts the FileWatcher
+    # catches that write and it loops at ~2 rewrites per second (2026-12-15).
+    "config/EvolvedMekanism/general.toml",
+}
+
+
+def config_loops(lines, limit=CONFIG_LOOP_MIN):
+    """{config path: corrections} for every config file "corrected" at least `limit` times in these log lines."""
+    counts = {}
+    for line in lines:
+        if m := CONFIG_FIX_RE.search(line):
+            path = m[1].replace("\\", "/")
+            k = re.search(r"(?:^|/)((?:server)?config/.+)$", path)
+            key = k[1] if k else path
+            counts[key] = counts.get(key, 0) + 1
+    return {k: v for k, v in counts.items() if v >= limit}
+
+
+def report_config_loops(fixes):
+    """Print every config loop in these log lines; True if any is not in KNOWN_CONFIG_LOOPS."""
+    loops = config_loops(fixes)
+    for path, n in sorted(loops.items()):
+        known = path in KNOWN_CONFIG_LOOPS
+        print(f"{'  config loop (known, upstream bug)' if known else 'CONFIG LOOP FAIL'}: {path} corrected {n} times")
+    return any(p not in KNOWN_CONFIG_LOOPS for p in loops)
+
+
 def boot_once(work, a, pack):
     for crash in (work / "crash-reports").glob("*.txt") if (work / "crash-reports").exists() else []:
         crash.unlink()
@@ -172,10 +247,16 @@ def boot_once(work, a, pack):
                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
     tail, done, notable = [], False, []
     locate = load_locate(a) if getattr(a, "locate_now", False) else []
-    found, pending, loc_start = {}, set(), None
+    queue, loc_start = LocateQueue(locate), None
     pat = re.compile(r"(ERROR|FATAL|Exception|Missing or unsupported mandatory dependencies|Mod loading error)")
-    quest_lines = []
+    quest_lines, unknown, unknown_ents, fixes = [], set(), set(), []
     for line in proc.stdout:
+        if "is not correct. Correcting" in line:
+            fixes.append(line)
+        if bad := unknown_item(line):
+            unknown.add(bad)
+        if bad := unknown_entity(line):
+            unknown_ents.add(bad)
         tail = (tail + [line.rstrip()])[-60:]
         if "Loaded" in line and "chapter groups" in line:
             quest_lines.append(line.rstrip())
@@ -183,30 +264,33 @@ def boot_once(work, a, pack):
             quest_lines.append(line.rstrip())
         if pat.search(line) and len(notable) < 80:
             notable.append(line.rstrip())
-        if pending and (m := LOCATE_RE.search(line)):
-            sid = m["ok"] or m["nf"] or m["bad"]
-            if sid in pending:
-                pending.discard(sid)
-                found[sid] = (f"{m['dist']} blocks" if m["ok"] else "NOT FOUND" if m["nf"] else "UNKNOWN ID")
-                if not pending:
-                    print(f"  locate: {len(found)} structures answered in {time.time() - loc_start:.0f}s")
-                    proc.stdin.write("stop\n")
-                    proc.stdin.flush()
-        if re.search(r"Done \(\d", line):
+        if loc_start and not queue.done and queue.overdue():
+            queue.skip()
+            proc.stdin.write(queue.next_command() or "stop\n")
+            proc.stdin.flush()
+        if loc_start and queue.feed(line):
+            proc.stdin.write(queue.next_command() or "stop\n")
+            proc.stdin.flush()
+            if queue.done:
+                print(f"  locate: {len(queue.found)} structures answered in {time.time() - loc_start:.0f}s")
+        if not done and re.search(r"Done \(\d", line):
             done = True
             secs = time.time() - start
+            # Live registry check: an id with a model or lang key in its jar can still be unregistered
+            # (cookingforblockheads:fridge is only white_fridge..black_fridge). /give answers "Unknown item".
+            for iid in quest_item_ids(ROOT / "packs" / a.pack):
+                proc.stdin.write(f"give @a {iid}\n")
+            # Kill tasks: the selector parser rejects an unregistered type without summoning anything.
+            for eid in quest_entity_ids(ROOT / "packs" / a.pack):
+                proc.stdin.write(f"execute if entity @e[type={eid},limit=1]\n")
             if locate:
                 loc_start = time.time()
-                for dim, sid in locate:
-                    pending.add(sid)
-                    proc.stdin.write(f"execute in {dim} run locate structure {sid}\n")
+                proc.stdin.write(queue.next_command())
             else:
                 proc.stdin.write("stop\n")
             proc.stdin.flush()
-        if pending and loc_start and time.time() - loc_start > a.locate_timeout:
-            for sid in pending:
-                found[sid] = "TIMEOUT"
-            pending.clear()
+        if loc_start and not queue.done and time.time() - loc_start > a.locate_timeout:
+            queue.expire()
             proc.stdin.write("stop\n")
             proc.stdin.flush()
         if time.time() - start > a.timeout:
@@ -220,8 +304,22 @@ def boot_once(work, a, pack):
             print(f"  quests: {l}")
         if notable:
             print(f"  ({len(notable)} ERROR/Exception lines logged; see {work}/logs/latest.log)")
-        return kubejs_check(work) or quest_resave_check(work, a.pack) or locate_report(locate, found, locate_max(a))
+        loop_fail = report_config_loops(fixes)
+        items, ents = quest_item_ids(ROOT / "packs" / a.pack), quest_entity_ids(ROOT / "packs" / a.pack)
+        bad_items, bad_ents = quest_item_failures(unknown, items), quest_item_failures(unknown_ents, ents)
+        if bad_items:
+            print("QUEST ID FAIL (the live item registry says Unknown item; /give with each questbook id):\n  "
+                  + "\n  ".join(bad_items))
+        if bad_ents:
+            print("QUEST ID FAIL (the live entity registry says unknown entity type; kill tasks):\n  "
+                  + "\n  ".join(bad_ents))
+        if bad_items or bad_ents or loop_fail:
+            return 1
+        print(f"  items: all {len(items)} questbook item ids are registered")
+        print(f"  entities: all {len(ents)} questbook kill-task entity ids are registered")
+        return kubejs_check(work) or quest_resave_check(work, a.pack) or locate_report(locate, queue.found, locate_max(a))
     print(f"BOOT FAIL  {a.pack} {pack['version']} (exit {proc.returncode})")
+    report_config_loops(fixes)
     print("--- notable lines ---\n" + "\n".join(notable[:40]))
     print("--- last lines ---\n" + "\n".join(tail))
     for crash in sorted((work / "crash-reports").glob("*.txt")) if (work / "crash-reports").exists() else []:
@@ -233,6 +331,66 @@ LOCATE_RE = re.compile(
     r"The nearest (?P<ok>[a-z0-9_.-]+:[a-z0-9_/.-]+) is at .*?\((?P<dist>\d+) blocks away\)"
     r"|Could not find a structure of type \"(?P<nf>[^\"]+)\""
     r"|There is no structure with type \"(?P<bad>[^\"]+)\"")
+
+# Only errors the locate itself can cause: the /give and entity checks are written just before the first locate,
+# so their parse errors ("Incorrect argument", "Unknown item") arrive while it is in flight.
+LOCATE_ERR_RE = re.compile(r"Unknown dimension|An unexpected error occurred trying to execute")
+
+
+class LocateQueue:
+    """Sends the locate.json checks one at a time.
+
+    The server runs every queued console command in the same tick, so writing all of them at once made one
+    tick as long as all the locates together. On 2026-12-18 that was 300 s (the Cataclysm cursed pyramid alone
+    took 91 s), the watchdog (max-tick-time) killed the server, and the last four never answered. One locate in
+    flight gives each its own tick."""
+
+    def __init__(self, locate, per_locate=300, now=time.time):
+        self.todo, self.current, self.found = list(locate), None, {}
+        self.per_locate, self.now, self.sent = per_locate, now, 0
+
+    def next_command(self):
+        """The console line for the next locate, or None when every one was sent."""
+        if not self.todo:
+            self.current = None
+            return None
+        dim, self.current = self.todo.pop(0)
+        self.sent = self.now()
+        return f"execute in {dim} run locate structure {self.current}\n"
+
+    def feed(self, line):
+        """Record line if it answers the locate in flight; True when it did. With one locate in flight, a
+        command error (unknown dimension, exception) can only be its answer, so it counts too."""
+        if self.current is None:
+            return False
+        if m := LOCATE_RE.search(line):
+            if (m["ok"] or m["nf"] or m["bad"]) != self.current:
+                return False
+            self.found[self.current] = (f"{m['dist']} blocks" if m["ok"] else "NOT FOUND" if m["nf"] else "UNKNOWN ID")
+        elif LOCATE_ERR_RE.search(line):
+            self.found[self.current] = "COMMAND ERROR"
+        else:
+            return False
+        self.current = None
+        return True
+
+    def overdue(self):
+        """True when the locate in flight has had more than per_locate seconds."""
+        return self.current is not None and self.now() - self.sent > self.per_locate
+
+    def skip(self):
+        """Give up on the locate in flight (TIMEOUT); the caller sends the next one."""
+        self.found[self.current] = "TIMEOUT"
+        self.current = None
+
+    @property
+    def done(self):
+        return self.current is None and not self.todo
+
+    def expire(self):
+        for sid in ([self.current] if self.current else []) + [sid for _, sid in self.todo]:
+            self.found[sid] = "TIMEOUT"
+        self.current, self.todo = None, []
 
 
 def load_locate(a):
