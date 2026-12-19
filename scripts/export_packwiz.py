@@ -153,7 +153,10 @@ def read_lock(path):
     m = {k: re.search(rf'^{k} = "?([^"\n]+)"?$', t, re.M) for k in ("filename", "hash", "file-id", "project-id")}
     if not all(m.values()):
         return None
-    return {k: v.group(1) for k, v in m.items()}
+    lock = {k: v.group(1) for k, v in m.items()}
+    if name := re.search(r'^name = "((?:[^"\\]|\\.)*)"$', t, re.M):
+        lock["name"] = json.loads(f'"{name.group(1)}"')
+    return lock
 
 
 def committed_filenames(mods_dir):
@@ -176,7 +179,23 @@ def committed_filenames(mods_dir):
 def curseforge(mod, mc, loader, prev=None):
     if "cf_id" not in mod:
         raise LookupError("curseforge mod needs cf_id in pack.json")
-    d = get(f"https://api.cfwidget.com/{mod['cf_id']}")
+    try:
+        d = get(f"https://api.cfwidget.com/{mod['cf_id']}")
+    except urllib.error.HTTPError as e:
+        # cfwidget can 522 on single project ids for hours (2026-12-19). With a committed lock for
+        # the same project, keep it rather than fail the whole export; with none, there is nothing to keep.
+        if e.code < 500 or not prev or prev["project-id"] != str(mod["cf_id"]):
+            raise
+        print(f"WARN {mod['slug']}: cfwidget HTTP {e.code}; kept the committed lock {prev['filename']}")
+        return {
+            "filename": prev["filename"],
+            "url": None,
+            "hash-format": "sha1",
+            "hash": prev["hash"],
+            "update": f"[update.curseforge]\nfile-id = {int(prev['file-id'])}\nproject-id = {mod['cf_id']}\n",
+            "version": prev["filename"] + f" (kept: cfwidget unreachable, HTTP {e.code})",
+            "title": prev.get("name"),
+        }, None, []
     lname = {"neoforge": "NeoForge", "forge": "Forge", "fabric": "Fabric", "quilt": "Quilt"}[loader]
     fs = [f for f in d["files"] if mc in f["versions"] and lname in f["versions"]]
     if not fs:
@@ -385,8 +404,12 @@ def main():
             elif old[slug] != new:
                 print(f"BUMP {slug:45} {old[slug]} -> {new}")
 
-    swap_in(out, live)
-    print(f"\n{len(lock)} mods locked, minecraft {mc}" + (f", neoforge {neo}" if neo else ""))
+    if errors:  # a failed lookup (even a transient HTTP 5xx) would drop that mod's lock: keep packwiz/ as it was
+        shutil.rmtree(out)
+        print(f"\n{len(lock)} of {len(pack['mods'])} mods resolved; packwiz/ left unchanged")
+    else:
+        swap_in(out, live)
+        print(f"\n{len(lock)} mods locked, minecraft {mc}" + (f", neoforge {neo}" if neo else ""))
     for e in errors:
         print(f"FAIL {e}")
     sys.exit(1 if errors else 0)

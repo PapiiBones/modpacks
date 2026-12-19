@@ -6,7 +6,7 @@ Our own Minecraft modpacks, played through Prism Launcher.
 
 | Pack | MC | Loader | Idea |
 |---|---|---|---|
-| [Bones Ascension](packs/bones-ascension/pack.json) | 1.21.1 | NeoForge 21.1.265 | FTB-style tech + magic + exploration with a questbook, 308 mods (plan: [docs](docs/bones-ascension-progression.md), rules: [mission](docs/mission.md)) |
+| [Bones Ascension](packs/bones-ascension/pack.json) | 1.21.1 | NeoForge 21.1.265 | FTB-style tech + magic + exploration with a questbook, 311 mods (plan: [docs](docs/bones-ascension-progression.md), rules: [mission](docs/mission.md)) |
 
 ## Play it in Prism Launcher
 

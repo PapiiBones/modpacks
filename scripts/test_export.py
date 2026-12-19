@@ -87,6 +87,68 @@ class Staging(unittest.TestCase):
         self.assertTrue((self.out / "mods" / "a.pw.toml").exists())
 
 
+class FailedLookupKeepsLock(unittest.TestCase):
+    """2026-12-19: three CurseForge mods got HTTP 522 through every retry. The exporter
+    still swapped in its staged packwiz/, which had lost those mods' .pw.toml files, so
+    the committed lockfile dropped three mods. A failed lookup must leave packwiz/ alone."""
+
+    def test_failed_mod_lookup_does_not_drop_its_lock(self):
+        import json, sys
+        from unittest import mock
+        import export_packwiz as ex
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = pathlib.Path(tmp.name)
+        pack = root / "packs" / "p"
+        (pack / "packwiz" / "mods").mkdir(parents=True)
+        (pack / "packwiz" / "mods" / "a.pw.toml").write_text("locked")
+        (pack / "pack.json").write_text(json.dumps({"name": "P", "version": "1", "minecraft": "1.21.1",
+            "loader": "neoforge", "loader_version": "21.1.265", "mods": [{"slug": "a"}]}))
+
+        def down(*a, **k):
+            raise RuntimeError("HTTP Error 522")
+        with mock.patch.object(ex, "ROOT", root), mock.patch.object(ex, "modrinth", down), \
+                mock.patch.object(ex.build_quests, "build", lambda name: []), \
+                mock.patch.object(sys, "argv", ["export_packwiz.py", "p", "--no-modtoml"]):
+            with self.assertRaises(SystemExit) as e:
+                ex.main()
+        self.assertEqual(e.exception.code, 1)
+        self.assertEqual((pack / "packwiz" / "mods" / "a.pw.toml").read_text(), "locked")
+
+
+class CfwidgetDownKeepsLock(unittest.TestCase):
+    """2026-12-19: cfwidget answered HTTP 522 for three project ids on every try (others were
+    fine). With a committed lock for the same project, the export keeps it instead of failing."""
+
+    PREV = {"filename": "a-1.jar", "hash": "abc", "file-id": "123", "project-id": "42", "name": "A"}
+
+    def run_down(self, prev, code=522):
+        import urllib.error
+        from unittest import mock
+        import export_packwiz as ex
+
+        def down(url, *a, **k):
+            raise urllib.error.HTTPError(url, code, "down", {}, None)
+        with mock.patch.object(ex, "get", down):
+            return ex.curseforge({"slug": "a", "cf_id": 42}, "1.21.1", "neoforge", prev)
+
+    def test_5xx_with_committed_lock_keeps_it(self):
+        meta, pid, deps = self.run_down(self.PREV)
+        self.assertEqual((meta["filename"], meta["hash"]), ("a-1.jar", "abc"))
+        self.assertIn("file-id = 123", meta["update"])
+        self.assertIn("cfwidget unreachable", meta["version"])
+
+    def test_5xx_without_lock_still_fails(self):
+        import urllib.error
+        with self.assertRaises(urllib.error.HTTPError):
+            self.run_down(None)
+
+    def test_4xx_is_not_masked(self):
+        import urllib.error
+        with self.assertRaises(urllib.error.HTTPError):
+            self.run_down(self.PREV, code=404)
+
+
 class PwToml(unittest.TestCase):
     META = {"title": "Distant Horizons", "filename": "dh.jar", "url": "https://x/dh.jar",
             "hash-format": "sha512", "hash": "ab", "update": "[update.modrinth]\nmod-id = \"x\"\nversion = \"y\"\n"}

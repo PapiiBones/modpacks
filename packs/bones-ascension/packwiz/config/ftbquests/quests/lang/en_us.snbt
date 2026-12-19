@@ -237,6 +237,8 @@
 	quest.2645E5B4C43D5D66.title: "Shape Anything"
 	quest.264F9AD173742BC6.quest_desc: ["Build a &6Portable QIO Dashboard&r. With &6Mekanism Curios&r it gets its own Curios slot and a key to open your QIO grid anywhere, and the Portable Teleporter gets a slot and a quick-teleport key too."]
 	quest.264F9AD173742BC6.title: "Pocket Network"
+	quest.26BE9EDAABC4A41D.quest_desc: ["Naturalist fills the land with real animals: deer, boar and bears in forests, bears in taiga too, ducks and alligators in swamps, and lions, zebras and elephants in savannas. Pigs no longer spawn in forests, so look for them on the plains.", "", "Craft a Capture Net: bamboo along the diagonal and string under it. Swing it at a butterfly, firefly, dragonfly, bee or caterpillar to catch it as an item."]
+	quest.26BE9EDAABC4A41D.title: "Wild Neighbours"
 	quest.270A3DFD2E1AC7A2.quest_desc: ["The Moon hides &7dungeons&r below its craters, guarded by Lunarians gone wrong. Find one and step inside."]
 	quest.270A3DFD2E1AC7A2.title: "Under the Regolith"
 	quest.27201B043B858CBB.quest_desc: ["&7CC:C Bridge&r lets a computer talk to Create. A Source Block sends text from Lua to any Display Link target, and a Target Block reads Create's display sources back into the computer.", "Craft a Source Block and drive a Create display board from a script.", "Bonus: the Animatronic is a puppet you pose from Lua. Your base needs a mascot."]
@@ -457,6 +459,8 @@
 	quest.4BD0FFA18A4E4DE6.title: "Perimeter Defense"
 	quest.4BDA6B41982A566D.quest_desc: ["Above the Aether there is a worse sky. Mine &7Stellar Portal Frame Ore&r deep in the overworld, build the frame and light it with a Stellar Lighter.", "Step through into &7Aerial Hell&r."]
 	quest.4BDA6B41982A566D.title: "Stellar Portal"
+	quest.4C2A85F3A9ACDCF6.quest_desc: ["Butterflies live in forests, plains and swamps. Fireflies live there too (and on mushroom islands); they light up after dark.", "", "Catch one of each with the Capture Net."]
+	quest.4C2A85F3A9ACDCF6.title: "Bug Collector"
 	quest.4CA21EB2ECA87645.quest_desc: ["&6Repurposed Structures&r rebuilds vanilla structures for every biome: birch and desert mansions, icy and badlands outposts, an End mineshaft, even a Nether ancient city.", "Start with the &2Jungle Fortress&r: a Nether fortress grown over with vines, guarded by skeletons and full of loot."]
 	quest.4CA21EB2ECA87645.title: "Every Biome a Fortress"
 	quest.4D0C1E8B929DCCD9.quest_desc: ["A thermoelectric generator between lava and ice. Hands-off power once it is set up."]
@@ -467,6 +471,8 @@
 	quest.4E9E439ACFA86238.title: "Camping Out"
 	quest.4EAC78F487141BF3.quest_desc: ["A Tier 4 rocket built with calorite leaves the solar system. Glacio is a frozen world orbiting another star.", "Bones gate: the Calorite Engine needs two &eAntimatter Pellets&r from the SPS."]
 	quest.4EAC78F487141BF3.title: "Interstellar"
+	quest.4ECE0C96D3C04075.quest_desc: ["Deer drop venison and sometimes an antler. They spook easily, so sneak up on them. Boar, rhinos, elephants and komodo dragons drop hide.", "", "Cook the venison in a furnace, smoker or on a campfire. Stitch three hides into a Knapsack. Right-click an animal with it to carry the animal, then right-click a block to set it down: an easy way to bring livestock home."]
+	quest.4ECE0C96D3C04075.title: "Hunter's Supper"
 	quest.4EF283FD0E152D45.quest_desc: ["&5Discerning the Eldritch&r opens the Eldritch school of Iron's Spells: cultists, apothic keys and spells that should stay unread.", "Surround a blank rune with eldritch focus items to make the Eldritch rune."]
 	quest.4EF283FD0E152D45.title: "Forbidden Reading"
 	quest.4EFEA816F2CE6D73.quest_desc: ["Fluid tanks + blaze burners + steam engines: the strongest Create power. Diesel generators come later."]
@@ -708,6 +714,8 @@
 	quest.70B479C284654B7C.title: "Know Your Land"
 	quest.70D13782EDD9C88D.quest_desc: ["YUNG's Better Dungeons have skeleton, zombie and spider variants with their own spawners."]
 	quest.70D13782EDD9C88D.title: "Clear the Halls"
+	quest.70DD22C9BD9F809A.quest_desc: ["Fisherman's Trap catches fish while you are away. Craft it from canvas and sticks (with Farmer's Delight loaded, the string recipe is turned off).", "", "Place the trap in water in an ocean, river, beach or swamp, then put bait in its bait slot: bread, beetroot, sweet berries, melon slices or golden carrots. Each bait gives different fish. Empty the catch into a chest, or pipe it out with a hopper."]
+	quest.70DD22C9BD9F809A.title: "Set and Forget"
 	quest.71141BFD7698F41E.quest_desc: ["Summon a Foliot crusher. It doubles ores for you, and needs no power."]
 	quest.71141BFD7698F41E.title: "Bind a Foliot"
 	quest.71441853010AE640.quest_desc: ["&5Nullscape&r reshapes the outer End: floating islands, crystal spires, and the bones of dragons that came before.", "Find a dragon skeleton."]
@@ -734,6 +742,8 @@
 	quest.7558886BF4182863.title: "Free Power"
 	quest.7560D71EAAD9D599.quest_desc: ["The Lunatic Temple floats among crystal forests. Its priest fights with moonlight.", "Defeat the &7Lunar Priest&r."]
 	quest.7560D71EAAD9D599.title: "The Lunar Priest"
+	quest.761F8A1DC1A5BFB7.quest_desc: ["Chef's Delight adds two villager jobs. A villager next to a Cooking Pot becomes a Chef; one next to a Skillet becomes a Cook. Both trade Farmer's Delight meals and ingredients for emeralds.", "", "Look for their houses in plains, desert, taiga, savanna and snowy villages, or put both job blocks in your trading hall."]
+	quest.761F8A1DC1A5BFB7.title: "Kitchen Staff"
 	quest.76AE19465CA8A9AE.quest_desc: ["The &7ME Placement Tool&r places blocks, fluids and AE2 parts straight from your network. Link it to a wireless access point, pick a block and click. The cable tool lays whole cable runs."]
 	quest.76AE19465CA8A9AE.title: "Build From the Network"
 	quest.79028A715CCA311C.title: "Gears and Shafts"
@@ -800,4 +810,5 @@
 	task.535243E1EF1F6174.title: "My dashboard shows live base data"
 	task.593F6B44F4409130.title: "Read me"
 	task.76664EE13F66A3FB.title: "Opened the world map and claimed a chunk"
+	task.7935877A7F9B94D3.title: "Hire a Chef and a Cook"
 }

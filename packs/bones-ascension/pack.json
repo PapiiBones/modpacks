@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.53.0",
+  "version": "0.54.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -2256,6 +2256,27 @@
       "category": "gameplay",
       "chapter": "core",
       "why": "NetherPortalFix: you return through the portal you came from, so linked Nether highways and multiple bases don't cross-link portals"
+    },
+    {
+      "slug": "naturalist",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "homestead",
+      "why": "Naturalist: real-world wildlife (bears, deer, ducks, snakes, birds, butterflies) by biome, so the land around your Homestead feels alive and gives a bug net and a hunting side path"
+    },
+    {
+      "slug": "chefs-delight",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "homestead",
+      "why": "Chef's Delight: chef and cook villager professions that trade Farmer's Delight meals and ingredients, so the Homestead trading hall gets a kitchen wing"
+    },
+    {
+      "slug": "fishermens-trap",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "homestead",
+      "why": "Fisherman's Trap: a hands-free fish trap that catches with bait, feeding Aquaculture and Ocean's Delight cooking without AFK fishing"
     }
   ]
 }
