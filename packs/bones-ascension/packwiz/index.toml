@@ -282,7 +282,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-n-spells.pw.toml"
-hash = "960add86800b57f9cb679789bb2d217d0d1eb74e9924c2e02b9014ea0fdc10f3"
+hash = "44c027d3e3a7f79939db4a7b27e76351777a33ec08e43d26c6852e96818bd2f1"
 metafile = true
 
 [[files]]

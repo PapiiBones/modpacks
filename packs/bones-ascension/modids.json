@@ -396,9 +396,9 @@
   "size": 2273778
  },
  "ars-n-spells": {
-  "filename": "ars_n_spells-3.4.9.jar",
+  "filename": "ars_n_spells-3.5.0.jar",
   "provides": {
-   "ars_n_spells": "3.4.9"
+   "ars_n_spells": "3.5.0"
   },
   "requires": {
    "ars_nouveau": "BOTH"
@@ -407,7 +407,7 @@
   "ranges": {
    "ars_nouveau": "[5.13,6.0)"
   },
-  "size": 4019354
+  "size": 4099449
  },
  "ars-nouveau": {
   "filename": "ars_nouveau-1.21.1-5.14.0.jar",
