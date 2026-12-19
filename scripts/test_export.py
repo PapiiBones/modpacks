@@ -92,28 +92,49 @@ class FailedLookupKeepsLock(unittest.TestCase):
     still swapped in its staged packwiz/, which had lost those mods' .pw.toml files, so
     the committed lockfile dropped three mods. A failed lookup must leave packwiz/ alone."""
 
-    def test_failed_mod_lookup_does_not_drop_its_lock(self):
+    def export(self, lookup, quest_errors=()):
         import json, sys
         from unittest import mock
         import export_packwiz as ex
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         root = pathlib.Path(tmp.name)
-        pack = root / "packs" / "p"
-        (pack / "packwiz" / "mods").mkdir(parents=True)
-        (pack / "packwiz" / "mods" / "a.pw.toml").write_text("locked")
-        (pack / "pack.json").write_text(json.dumps({"name": "P", "version": "1", "minecraft": "1.21.1",
-            "loader": "neoforge", "loader_version": "21.1.265", "mods": [{"slug": "a"}]}))
-
-        def down(*a, **k):
-            raise RuntimeError("HTTP Error 522")
-        with mock.patch.object(ex, "ROOT", root), mock.patch.object(ex, "modrinth", down), \
-                mock.patch.object(ex.build_quests, "build", lambda name: []), \
-                mock.patch.object(sys, "argv", ["export_packwiz.py", "p", "--no-modtoml"]):
+        self.pack = root / "packs" / "p"
+        (self.pack / "packwiz" / "mods").mkdir(parents=True)
+        (self.pack / "packwiz" / "mods" / "a.pw.toml").write_text("locked")
+        (self.pack / "pack.json").write_text(json.dumps({"name": "P", "version": "1", "minecraft": "1.21.1",
+            "loader": "neoforge", "loader_version": "21.1.265", "mods": [{"slug": "a", "side": "both"}]}))
+        self.modtoml = mock.Mock(return_value=[])
+        with mock.patch.object(ex, "ROOT", root), mock.patch.object(ex, "modrinth", lookup), \
+                mock.patch.object(ex.build_quests, "build", lambda name: list(quest_errors)), \
+                mock.patch.object(ex.modtoml, "check", self.modtoml), \
+                mock.patch.object(sys, "argv", ["export_packwiz.py", "p"]):
             with self.assertRaises(SystemExit) as e:
                 ex.main()
-        self.assertEqual(e.exception.code, 1)
-        self.assertEqual((pack / "packwiz" / "mods" / "a.pw.toml").read_text(), "locked")
+        return e.exception.code
+
+    @staticmethod
+    def down(*a, **k):
+        raise RuntimeError("HTTP Error 522")
+
+    @staticmethod
+    def up(*a, **k):
+        return {"filename": "a-2.jar", "url": "https://x/a-2.jar", "hash-format": "sha512",
+                "hash": "f", "update": "", "version": "2", "title": "A"}, "pid", []
+
+    def test_failed_mod_lookup_does_not_drop_its_lock(self):
+        self.assertEqual(self.export(self.down), 1)
+        self.assertEqual((self.pack / "packwiz" / "mods" / "a.pw.toml").read_text(), "locked")
+
+    def test_failed_lookup_skips_the_modids_cache_rewrite(self):
+        # modtoml.check prunes modids.json to the slugs in this run's lock, and the failed slug is missing
+        self.export(self.down)
+        self.modtoml.assert_not_called()
+
+    def test_other_errors_still_swap_the_new_lock_in(self):
+        # only failed lookups lose locks; a quest error still writes the new lock and exits 1
+        self.assertEqual(self.export(self.up, quest_errors=["quest x: unknown item"]), 1)
+        self.assertIn("a-2.jar", (self.pack / "packwiz" / "mods" / "a.pw.toml").read_text())
 
 
 class CfwidgetDownKeepsLock(unittest.TestCase):
@@ -142,6 +163,15 @@ class CfwidgetDownKeepsLock(unittest.TestCase):
         import urllib.error
         with self.assertRaises(urllib.error.HTTPError):
             self.run_down(None)
+
+    def test_changed_pin_is_not_masked(self):
+        import urllib.error, unittest.mock as mock
+        import export_packwiz as ex
+
+        def down(url, *a, **k):
+            raise urllib.error.HTTPError(url, 522, "down", {}, None)
+        with mock.patch.object(ex, "get", down), self.assertRaises(urllib.error.HTTPError):
+            ex.curseforge({"slug": "a", "cf_id": 42, "pin": 999}, "1.21.1", "neoforge", self.PREV)
 
     def test_4xx_is_not_masked(self):
         import urllib.error

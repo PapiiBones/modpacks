@@ -186,6 +186,8 @@ def curseforge(mod, mc, loader, prev=None):
         # the same project, keep it rather than fail the whole export; with none, there is nothing to keep.
         if e.code < 500 or not prev or prev["project-id"] != str(mod["cf_id"]):
             raise
+        if mod.get("pin") and int(mod["pin"]) != int(prev["file-id"]):
+            raise  # a new pin can't be honoured without cfwidget
         print(f"WARN {mod['slug']}: cfwidget HTTP {e.code}; kept the committed lock {prev['filename']}")
         return {
             "filename": prev["filename"],
@@ -341,6 +343,7 @@ def main():
 
     committed = committed_filenames(live / "mods")
     errors, lock, ids, wanted = list(quest_errors), {}, {}, {}
+    lookup_failed = []
     for mod in pack["mods"]:
         slug, src = mod["slug"], mod.get("source", "modrinth")
         try:
@@ -350,6 +353,7 @@ def main():
                 meta, pid, deps = modrinth(mod, mc, loader, committed.get(slug))
         except Exception as e:  # report every bad mod, not just the first
             errors.append(f"{slug}: {e}")
+            lookup_failed.append(slug)
             continue
         if pid:
             ids[pid] = slug
@@ -370,7 +374,9 @@ def main():
             else:  # the dependency's Modrinth project was deleted; nothing to add
                 print(f"WARN {slug}: required dependency {dep} no longer exists on Modrinth")
 
-    if "--no-modtoml" not in sys.argv:
+    if lookup_failed:  # modtoml.check prunes modids.json to this run's lock, which lacks the failed mods
+        print(f"mods.toml check skipped: {len(lookup_failed)} lookup(s) failed")
+    elif "--no-modtoml" not in sys.argv:
         errors += modtoml.check(pack_dir, pack, lock, get)
 
     neo = (pack.get("loader_version") or latest_neoforge(mc)) if loader == "neoforge" else None
@@ -404,7 +410,7 @@ def main():
             elif old[slug] != new:
                 print(f"BUMP {slug:45} {old[slug]} -> {new}")
 
-    if errors:  # a failed lookup (even a transient HTTP 5xx) would drop that mod's lock: keep packwiz/ as it was
+    if lookup_failed:  # swapping in would drop those mods' locks (2026-12-19: cfwidget 522s): keep packwiz/ as it was
         shutil.rmtree(out)
         print(f"\n{len(lock)} of {len(pack['mods'])} mods resolved; packwiz/ left unchanged")
     else:
