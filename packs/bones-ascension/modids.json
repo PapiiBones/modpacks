@@ -193,9 +193,9 @@
   "size": 27059287
  },
  "amendments": {
-  "filename": "amendments-1.21-2.3.6-neoforge.jar",
+  "filename": "amendments-1.21-2.3.7-neoforge.jar",
   "provides": {
-   "amendments": "1.21-2.3.6"
+   "amendments": "1.21-2.3.7"
   },
   "requires": {
    "moonlight": "BOTH"
@@ -206,7 +206,7 @@
   "ranges": {
    "moonlight": "[1.21.1-3.8.7,)"
   },
-  "size": 1252869
+  "size": 1257256
  },
  "appflux": {
   "filename": "AppliedFlux-1.21-2.1.5-neoforge.jar",
