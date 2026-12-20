@@ -1619,5 +1619,253 @@
 			x: 0.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["145A7A7F1BACFB04"]
+			id: "507741A2505854BB"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "16A0EB59FB4B3352"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "38C3B70920BB80F2"
+					item: {
+						count: 1
+						id: "irons_jewelry:jewelcrafting_station"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["70D13782EDD9C88D"]
+			id: "3002BD9433F47726"
+			optional: true
+			rewards: [
+				{
+					id: "511513B9E8482242"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "63B93F3FD8AF291A"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:dark_metal_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3002BD9433F47726"]
+			id: "009EC3473BA54645"
+			optional: true
+			rewards: [
+				{
+					id: "7274198039A1A0CD"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "born_in_chaos_v1:pumpkin_lord"
+					criterion: ""
+					id: "3898D3246ACA2AC2"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3002BD9433F47726"]
+			id: "6FA5EE4262FA225E"
+			optional: true
+			rewards: [
+				{
+					id: "2FF2A0B33707579F"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:krampus"
+					id: "5273976E4D805011"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2B60B38DB100D7C7"]
+			id: "4CA21EB2ECA87645"
+			optional: true
+			rewards: [
+				{
+					id: "0068438DB994CAC3"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "3B0FF9F57DD05831"
+					structure: "repurposed_structures:fortress_jungle"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5ABAEAB9AEA1E77E"]
+			id: "4EF283FD0E152D45"
+			optional: true
+			rewards: [
+				{
+					id: "21E1CFBF78D58E2B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "30EB550C4B823C42"
+					item: {
+						count: 1
+						id: "discerning_the_eldritch:eldritch_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2B60B38DB100D7C7"]
+			id: "00440758CCCEA0A2"
+			optional: true
+			rewards: [
+				{
+					id: "41B3F4AF1CBDCA3F"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "0EB63698EEBBC816"
+					structure: "dungeons_arise:monastery"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			id: "46CD5E2549E299BB"
+			optional: true
+			rewards: [
+				{
+					id: "0AAD6903BB85195D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "6A918CB9F3ADFE6D"
+					structure: "betterdungeons:skeleton_dungeon"
+					type: "structure"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			id: "276528818D5EB200"
+			optional: true
+			rewards: [
+				{
+					id: "374749BE82541992"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1FBA1DBED5559D22"
+					item: {
+						count: 1
+						id: "dummmmmmy:target_dummy"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["232E4C603A20F70B"]
+			icon: {
+				count: 1
+				id: "alshanex_familiars:familiar_guide"
+			}
+			id: "5DF36BFC549DD846"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "15E5A09DCF08A354"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7AC20595EF155E46"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "075558FD1F6F5E7B"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
 	]
 }

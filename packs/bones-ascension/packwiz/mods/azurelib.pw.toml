@@ -1,12 +1,12 @@
 name = "azurelib"
-filename = "azurelib-neo-1.21.1-3.2.11.jar"
+filename = "azurelib-neo-1.21.1-3.2.12.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/7zlUOZvb/versions/4i9tCplB/azurelib-neo-1.21.1-3.2.11.jar"
+url = "https://cdn.modrinth.com/data/7zlUOZvb/versions/TXjQNJzx/azurelib-neo-1.21.1-3.2.12.jar"
 hash-format = "sha512"
-hash = "4fec68a6f5043410a8aaa8d31761377370a2452fd23cb1231d248dde5a1c59a8970ff8d5f24b1fb4156b96a81c9541a3f79235923d1763ba892fd27044e53952"
+hash = "076b29e43b52790b09377c36de72ee7376f3a13731bfb91c3eaa8287a78396d2ca9d3a753ceb2327d25ea89ed365193079f732136cae6bc2a587653a35793bd5"
 
 [update.modrinth]
 mod-id = "7zlUOZvb"
-version = "4i9tCplB"
+version = "TXjQNJzx"

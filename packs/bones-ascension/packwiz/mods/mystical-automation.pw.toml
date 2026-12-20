@@ -1,0 +1,12 @@
+name = "mystical-automation"
+filename = "MysticalAutomation-1.21.1-1.0.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wtZsRhqk/versions/tSBll6bM/MysticalAutomation-1.21.1-1.0.9.jar"
+hash-format = "sha512"
+hash = "dd62816e56a41841b2d6dd71ecf5b7a524a1ec868cd578d63fb98010966023118c91b2daf1633f8e12ff134cc7120354678febf90272a1833ac9a7f68c2714e9"
+
+[update.modrinth]
+mod-id = "wtZsRhqk"
+version = "tSBll6bM"
