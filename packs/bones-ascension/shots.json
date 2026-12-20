@@ -13,6 +13,72 @@
    "caption": "Where every new world starts: Terralith and Tectonic terrain, Structory and YUNG's structures around it."
   },
   {
+   "name": "vista",
+   "title": "Overworld from above",
+   "commands": [
+    "execute at @p positioned over world_surface run tp @p ~ ~45 ~ facing ~70 ~ ~70"
+   ],
+   "wait": 45,
+   "caption": "The same spot from 45 blocks up."
+  },
+  {
+   "name": "rain",
+   "title": "New in 0.42.0: weather you can see",
+   "commands": [
+    "weather rain 1200",
+    "execute at @p positioned over world_surface run tp @p ~ ~4 ~ 135 4"
+   ],
+   "wait": 40,
+   "caption": "Particle Rain draws rain as falling particles with mist, and Subtle Effects adds small ambient touches. The same spawn spot as shot 2, in a storm."
+  },
+  {
+   "name": "night-sky",
+   "title": "New in 0.44.0: the galaxy at night",
+   "commands": [
+    "time set 18000",
+    "weather clear",
+    "execute at @p positioned over world_surface run tp @p ~ ~2 ~ 135 -35"
+   ],
+   "wait": 40,
+   "caption": "Stellar View replaces the night sky with a 3D galaxy: the Milky Way band, real star colours and distant galaxies. Exposure: Space players photograph these objects through a telescopic lens.",
+   "settle": true
+  },
+  {
+   "name": "quest-deck-polish",
+   "title": "New quests in 0.55.0 (polish day)",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 75 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 68 300 -77 82 300 -67 minecraft:polished_andesite",
+    "execute in minecraft:overworld run fill 68 301 -68 82 304 -68 minecraft:stone_bricks",
+    "execute in minecraft:overworld run setblock 70 300 -71 create:blaze_burner[blaze=kindled]",
+    "execute in minecraft:overworld run setblock 70 301 -71 create:basin",
+    "execute in minecraft:overworld run setblock 70 303 -71 create_bic_bit:mechanical_fryer",
+    "execute in minecraft:overworld run setblock 73 301 -71 create_connected:kinetic_battery",
+    "execute in minecraft:overworld run setblock 75 301 -71 create_connected:item_silo",
+    "execute in minecraft:overworld run setblock 75 302 -71 create_connected:item_silo",
+    "execute in minecraft:overworld run setblock 77 301 -70 createdeco:yellow_brass_lamp",
+    "execute in minecraft:overworld run setblock 78 302 -68 createdeco:brass_window",
+    "execute in minecraft:overworld run setblock 79 301 -71 supplementaries:jar",
+    "execute in minecraft:overworld run fill 81 301 -70 81 303 -70 supplementaries:rope",
+    "execute in minecraft:overworld run fill 68 301 -76 72 301 -76 mcwfences:oak_picket_fence",
+    "execute in minecraft:overworld run fill 78 301 -76 82 301 -76 mcwfences:oak_hedge",
+    "execute in minecraft:overworld run summon minecraft:item_frame 69 303 -69 {Facing:2b,Fixed:1b,Item:{id:\\\"naturalist:antler\\\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 71 303 -69 {Facing:2b,Fixed:1b,Item:{id:\\\"naturalist:fur\\\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 73 303 -69 {Facing:2b,Fixed:1b,Item:{id:\\\"naturalist:whistle\\\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 75 303 -69 {Facing:2b,Fixed:1b,Item:{id:\\\"minecraft:honeycomb\\\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 77 303 -69 {Facing:2b,Fixed:1b,Item:{id:\\\"irons_spellbooks:arcane_essence\\\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 79 303 -69 {Facing:2b,Fixed:1b,Item:{id:\\\"create_bic_bit:fries\\\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 81 303 -69 {Facing:2b,Fixed:1b,Item:{id:\\\"minecraft:totem_of_undying\\\",count:1}}",
+    "execute in minecraft:overworld run tp @p 75.5 305 -79.5 0 24"
+   ],
+   "wait": 60,
+   "caption": "Things today's 12 new quests ask for. Left: a Create: Bitterballen Mechanical Fryer over a basin on a lit Blaze Burner. Middle: a Create: Connected Kinetic Battery and a two-high Item Silo. Right: a Create Deco brass lamp, a brass window in the back wall, a Supplementaries jar and a hanging rope. Macaw's picket fence (front left) and hedge (front right). Item frames, left to right: antler, fur, whistle, honeycomb, arcane essence, fries and a totem (the Wither's Wrath challenges). Built 230 blocks above world spawn like the other decks.",
+   "settle": true
+  },
+  {
    "name": "wildlife-deck",
    "title": "New in 0.54.0: Naturalist wildlife",
    "commands": [
@@ -68,37 +134,6 @@
    ],
    "wait": 60,
    "caption": "Chef's Delight villagers: a Cook at a Farmer's Delight skillet (middle) and a Chef at a cooking pot over a campfire (right; the smoke rises from the pot). Two Fisherman's Traps sit in the pool on the left. The water spills down under the deck because the deck floats in the sky. The item frames on the wall hold this update's quest items, left to right: a fish trap, a butterfly, cooked venison, a knapsack and a capture net. The Naturalist deck is on the right. Built 230 blocks above world spawn so the client already has the chunks drawn.",
-   "settle": true
-  },
-  {
-   "name": "vista",
-   "title": "Overworld from above",
-   "commands": [
-    "execute at @p positioned over world_surface run tp @p ~ ~45 ~ facing ~70 ~ ~70"
-   ],
-   "wait": 45,
-   "caption": "The same spot from 45 blocks up."
-  },
-  {
-   "name": "rain",
-   "title": "New in 0.42.0: weather you can see",
-   "commands": [
-    "weather rain 1200",
-    "execute at @p positioned over world_surface run tp @p ~ ~4 ~ 135 4"
-   ],
-   "wait": 40,
-   "caption": "Particle Rain draws rain as falling particles with mist, and Subtle Effects adds small ambient touches. The same spawn spot as shot 2, in a storm."
-  },
-  {
-   "name": "night-sky",
-   "title": "New in 0.44.0: the galaxy at night",
-   "commands": [
-    "time set 18000",
-    "weather clear",
-    "execute at @p positioned over world_surface run tp @p ~ ~2 ~ 135 -35"
-   ],
-   "wait": 40,
-   "caption": "Stellar View replaces the night sky with a 3D galaxy: the Milky Way band, real star colours and distant galaxies. Exposure: Space players photograph these objects through a telescopic lens.",
    "settle": true
   },
   {

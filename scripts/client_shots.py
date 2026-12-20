@@ -288,6 +288,21 @@ def alive(srv, timeout=150):
     return srv.wait_for(r"players online", timeout, mark) is not None
 
 
+TOOLS = {
+    "portablemc": "pip install portablemc",
+    "Xvfb": "apt-get install xvfb",
+    "convert": "apt-get install imagemagick",
+    "java": "install Java 21",
+}
+
+
+def missing_tools(which=shutil.which):
+    """One line per outside program the tour needs but can't find on PATH. Checked before the server
+    starts: a fresh container without portablemc used to fail only at client launch, after every
+    probe had run (40 minutes on 2026-12-20, and on 2026-12-14)."""
+    return [f"{name} not found ({fix})" for name, fix in TOOLS.items() if not which(name)]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("pack", nargs="?", default="bones-ascension")
@@ -298,6 +313,9 @@ def main():
     ap.add_argument("--server-ram", type=int, default=4, help="server heap in GB")
     ap.add_argument("--keep", action="store_true", help="leave the server world in place for the next run")
     a = ap.parse_args()
+    if missing := missing_tools():
+        print("MISSING TOOLS\n  " + "\n  ".join(missing))
+        return 1
 
     pack_dir = ROOT / "packs" / a.pack
     pack = json.loads((pack_dir / "pack.json").read_text())

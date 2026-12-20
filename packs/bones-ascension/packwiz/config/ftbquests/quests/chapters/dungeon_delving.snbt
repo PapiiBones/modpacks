@@ -1830,5 +1830,42 @@
 			x: -2.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["232E4C603A20F70B"]
+			icon: {
+				count: 1
+				id: "alshanex_familiars:familiar_guide"
+			}
+			id: "5DF36BFC549DD846"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "15E5A09DCF08A354"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7AC20595EF155E46"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "075558FD1F6F5E7B"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
 	]
 }

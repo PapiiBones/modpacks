@@ -22,11 +22,11 @@ hash = "460846c17888888ee3f560977a924f9204770aee0e2d2bf956f12063716b45d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "9dfc04e8d8a0b0bec7adcaa66a93c3f198d349a5e98c89e3b1d686a76629a29a"
+hash = "d8bdd49efe067baae7922094daa5023c46b09a6a7b389ee2e3c5652f615e1636"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
-hash = "56a911486942dc245978e48d58873b247248c409f77514e775da9e066051f2c9"
+hash = "b983ba7fd06c2b47c2f4aa5be0857e5dda00f3a44c8f40132b0a36284fefbcf8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/digital_storage.snbt"
@@ -34,7 +34,7 @@ hash = "e10e34b3dc63460ed0bf8396f0f1e1db716c94ce339700b2a4d62629ec1fbd5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "121f6b482cee9b05afef9176ee9d609d40900274f27a77a73f851fa752fe22a2"
+hash = "893eab4160b881724058da050dd5e1849eb1e7e23853533ae2e4af0fd272fb92"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -42,7 +42,7 @@ hash = "79fe20500af56bf8485370346c88874b38332f3ed7e86f557f5f88298b71f200"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
-hash = "ab426d5fd3800c6333c13cd926fc09f3f70c1c778bf77318237275be2633183a"
+hash = "fcf0a478be52b7f899a1cb07eb2b2bde281318992235d2a467562237335b6e54"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "e1dbccc2d921e1153e0ff1fd7267ff73a50f8caef8e6a64de8eca6319f5c1005"
+hash = "6702ebf16cde984ff08a4c8d93ae9439c65a35018301a945bec9a01dfc98a4d2"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -537,7 +537,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-flight-control.pw.toml"
-hash = "bf0d2661144606a3cabd94ecc8643c55717959b9329f44501ae04e8966765dcf"
+hash = "01ea5f65e56d6300cc3e70c7bf47a2595139a219979076b138411acefe7a4ced"
 metafile = true
 
 [[files]]
@@ -847,7 +847,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-quests.pw.toml"
-hash = "94671e115407926febce37a6cee302e9a258f3bf7c00d87f6c6924155f11ec32"
+hash = "f12c2f092076b71f5a4c467f2988a90cec9fdd5c8da773c157f0be63d8b6f65d"
 metafile = true
 
 [[files]]
@@ -877,7 +877,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "5c3f9da4f47799b237c35f8bea52a7bca51c969f2f9c180715581e52060a37e4"
+hash = "61ddcb0cec90ea914ab6447da0e880ad11596768dfb296984914b66a42dcba05"
 metafile = true
 
 [[files]]
@@ -1197,7 +1197,7 @@ metafile = true
 
 [[files]]
 file = "mods/modonomicon.pw.toml"
-hash = "3f0cc27229e649730a2536178dcadbc802aeaf0c697722601ed4548e1eb238f6"
+hash = "651bb7c546e78cd7a89e69b3d155fcc0672a79a7350c1a38bb1b921a65f39a8e"
 metafile = true
 
 [[files]]
@@ -1472,7 +1472,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "9b96e7ff9f91271c8651007e90d417c93294b347bfa20ce3b899247cdf9db362"
+hash = "b3a8067c1f5b2900cf0da2d7410594f9a080b3579f5c757d8ce3e3c21242d7e5"
 metafile = true
 
 [[files]]
@@ -1487,7 +1487,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "f1c4900be5ab59b711104f472f7d7c53bd55a9acda5bb060b63319f470c1661a"
+hash = "5af4d38ba02d819fb8e6e5639b9abc3220ccba2c6a39b9be6810a1c44a25a07e"
 metafile = true
 
 [[files]]
@@ -1532,12 +1532,12 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "617e0d039092b291e74758916905f4a77631a991650a44bf3aa81d19e886b85c"
+hash = "b50363453ff5bc08fc186ab3f08e5def306de7420bf2a69d6be9dce1479a084e"
 metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "a22538968f42b26269bd2a99c9abde63429113325c3ad2da1208e0ec19f78c6e"
+hash = "b0b47e1a1bb5ead369ec3d2b401c5b0ac4fe4b04b38c149bca3edcbdcfc42391"
 metafile = true
 
 [[files]]

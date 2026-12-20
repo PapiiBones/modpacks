@@ -672,5 +672,57 @@
 			x: 10.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["41478B6016BC1A47"]
+			icon: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			id: "38F0156F6546A71A"
+			optional: true
+			rewards: [
+				{
+					id: "777C4E8DCF818AF1"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "wither:wither/untouchable"
+					criterion: ""
+					id: "00151D81B4EA7B5A"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["41478B6016BC1A47"]
+			icon: {
+				count: 1
+				id: "minecraft:clock"
+			}
+			id: "197D6F2F65D25B68"
+			optional: true
+			rewards: [
+				{
+					id: "4CF7F1E4716FC590"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "wither:wither/swift_wrath"
+					criterion: ""
+					id: "2B4888B5086CA813"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -3.0d
+		}
 	]
 }

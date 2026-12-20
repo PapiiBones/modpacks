@@ -931,5 +931,203 @@
 			x: 2.0d
 			y: -4.0d
 		}
+		{
+			dependencies: ["4ECE0C96D3C04075"]
+			icon: {
+				count: 1
+				id: "naturalist:antler"
+			}
+			id: "5DD5EB27C6A95C43"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1B03E41CC6789277"
+					item: {
+						count: 1
+						id: "minecraft:item_frame"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5A5CD547855679DA"
+					item: {
+						count: 1
+						id: "naturalist:antler"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3D2F930DED3E317A"
+					item: {
+						count: 1
+						id: "naturalist:fur"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4ECE0C96D3C04075"]
+			icon: {
+				count: 1
+				id: "minecraft:honeycomb"
+			}
+			id: "6E84BECCDB3866B8"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "04B72750FD2F6BCF"
+					item: {
+						count: 1
+						id: "minecraft:honey_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "naturalist:husbandry/feed_bear_honeycomb"
+					criterion: ""
+					id: "755606AE217C1447"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["26BE9EDAABC4A41D"]
+			icon: {
+				count: 1
+				id: "naturalist:whistle"
+			}
+			id: "3A5A1A87D2BD50B4"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "56A625BBC6FA79C4"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5FFB43BACB52E09A"
+					item: {
+						count: 1
+						id: "naturalist:whistle"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C3E5C2B80EF2DCA"]
+			icon: {
+				count: 1
+				id: "supplementaries:jar"
+			}
+			id: "0AEE947DDB557745"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "21820F57ADBC6135"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "37FDCC6618320561"
+					item: {
+						count: 1
+						id: "supplementaries:jar"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7ACAADF6AB896EA3"
+					item: {
+						count: 1
+						id: "supplementaries:rope"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["162FFE8AB548D2C6"]
+			icon: {
+				count: 1
+				id: "mcwfences:oak_picket_fence"
+			}
+			id: "1682775CC0EC544F"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "0B85B114AFD0B3B7"
+					item: {
+						count: 1
+						id: "minecraft:oak_sapling"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4BD97A7586A37C84"
+					item: {
+						count: 1
+						id: "mcwfences:oak_picket_fence"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "07DA79E74B65D3C4"
+					item: {
+						count: 1
+						id: "mcwfences:oak_hedge"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7004E16E33271CF7"
+					item: {
+						count: 1
+						id: "mcwfences:oak_highley_gate"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
 	]
 }

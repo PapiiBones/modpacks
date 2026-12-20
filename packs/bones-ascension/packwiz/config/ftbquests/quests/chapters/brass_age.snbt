@@ -1161,5 +1161,170 @@
 			x: 2.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["66F97C7BE479262D", "7FC6813F5D196354"]
+			icon: {
+				count: 1
+				id: "create_bic_bit:fries"
+			}
+			id: "22A341E813EDBB13"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "5848F98A24BC1217"
+					item: {
+						count: 1
+						id: "minecraft:potato"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7415F84CCA683C36"
+					item: {
+						count: 1
+						id: "create_bic_bit:mechanical_fryer"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5E4DC3E082BC1BC6"
+					item: {
+						count: 1
+						id: "create_bic_bit:fries"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["22A341E813EDBB13", "607B4A0B945A215D", "70DD22C9BD9F809A"]
+			icon: {
+				count: 1
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "1F51F0D9827FCB00"
+			optional: true
+			rewards: [
+				{
+					id: "6E6D17AC07BD49B1"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7AF3618461E78955"
+					item: {
+						count: 1
+						id: "create:mechanical_arm"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "6319ED7BE4F7E662"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+				{
+					id: "791DD7FECC0828E6"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["42939F244DDE64FD"]
+			icon: {
+				count: 1
+				id: "createdeco:yellow_brass_lamp"
+			}
+			id: "35D573478D749BBF"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5865A69C1349A93A"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "12BFFB9E277A91AD"
+					item: {
+						count: 1
+						id: "createdeco:yellow_brass_lamp"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0CDB72275CE84E83"
+					item: {
+						count: 1
+						id: "createdeco:brass_window"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["42939F244DDE64FD"]
+			icon: {
+				count: 1
+				id: "create_connected:kinetic_battery"
+			}
+			id: "46E47A901617204C"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "76655E1F5A980A19"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "2D0F91F0812355B4"
+					item: {
+						count: 1
+						id: "create_connected:item_silo"
+					}
+					type: "item"
+				}
+				{
+					advancement: "create_connected:kinetic_battery"
+					criterion: ""
+					id: "53E0E6708A3D4E57"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
 	]
 }

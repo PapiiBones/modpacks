@@ -279,6 +279,11 @@
     {"key": "target-dummy", "title": "Practice Swing", "x": -2, "y": 2, "deps": ["delve"], "optional": true,
      "desc": ["A &etarget dummy&r (a hay bale on an armor stand) shows the damage of every hit. Dress it in armor to test a sword, a Better Combat combo or an Iron's or Ars spell before a boss fight."],
      "tasks": [{"item": "dummmmmmy:target_dummy"}],
-     "rewards": [{"xp": 100}]}
+     "rewards": [{"xp": 100}]},
+    {"key": "familiars", "title": "A Familiar Face", "x": 6, "y": 0, "deps": ["inscription"], "optional": true,
+     "icon": "alshanex_familiars:familiar_guide",
+     "desc": ["Alshanex's Familiars: small spellcasters (mages, clerics, druids, hunters, necromancers and more) live all over the world.", "", "Right-click one with &6Arcane Essence&r to tame it. Each try uses one essence and works 40% of the time: hearts mean success, smoke means try again. You can keep up to 10."],
+     "tasks": [{"item": "irons_spellbooks:arcane_essence", "count": 8}, {"checkmark": "Tame a familiar"}],
+     "rewards": [{"item": "irons_spellbooks:arcane_essence", "count": 8}]}
   ]
 }

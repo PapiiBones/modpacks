@@ -141,6 +141,26 @@
     {"key": "arise-ruins", "title": "Somebody Else's Windmill", "x": 2, "y": 2, "deps": ["cogs"], "optional": true,
      "desc": ["&6Create Structures Arise&r scatters 28 Create-built ruins over the world: windmills, mine trains, lost train stations, a pillager steampunk airship.", "Their chests hold kinetic parts. Find a windmill and see how someone else did it."],
      "tasks": [{"structure": "create_structures_arise:windmill"}],
-     "rewards": [{"xp": 150}]}
+     "rewards": [{"xp": 150}]},
+    {"key": "deep-fried", "title": "Deep Fried", "x": 6, "y": 4, "deps": ["mixer", "blaze-burner"], "optional": true,
+     "icon": "create_bic_bit:fries",
+     "desc": ["Create: Bitterballen adds a &6Mechanical Fryer&r: a shaft over copper casing over an andesite basket. Put it over a basin of Frying Oil heated by a Blaze Burner.", "", "Oil: a mixer turns a sunflower into seeds, a millstone crushes them, and a heated mixer stirs the crushed seeds into water. Fries: a mixer cuts potatoes into raw fries, then the fryer finishes them."],
+     "tasks": [{"item": "create_bic_bit:mechanical_fryer"}, {"item": "create_bic_bit:fries", "count": 8}],
+     "rewards": [{"item": "minecraft:potato", "count": 32}]},
+    {"key": "auto-kitchen", "title": "The Automated Kitchen", "x": 6, "y": 6, "deps": ["deep-fried", "precision", "homestead:fish-trap"], "optional": true,
+     "icon": "farmersdelight:cooking_pot",
+     "desc": ["Create: Central Kitchen lets Create run a Farmer's Delight kitchen. A Mechanical Arm loads a Cutting Board, a Deployer holding a knife or a Mechanical Saw cuts on it, a Blaze Burner heats a Cooking Pot, and a funnel takes the cooked meals out.", "", "Put it together: a Fisherman's Trap feeds a hopper, a belt carries the fish to the cutting board, and the pot cooks Ocean's Delight meals without you."],
+     "tasks": [{"item": "create:mechanical_arm"}, {"item": "farmersdelight:cutting_board"}, {"checkmark": "Cook a meal with no hands on the pot"}],
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "brass-deco", "title": "Brass and Glass", "x": 4, "y": 2, "deps": ["brass"], "optional": true,
+     "icon": "createdeco:yellow_brass_lamp",
+     "desc": ["Create Deco adds factory decor in every Create metal: lamps, catwalks, bars, sheet metal, windows and doors.", "", "A brass lamp is a torch between a brass nugget and a brass sheet. A brass window is glass framed in brass ingots."],
+     "tasks": [{"item": "createdeco:yellow_brass_lamp", "count": 4}, {"item": "createdeco:brass_window", "count": 4}],
+     "rewards": [{"item": "create:brass_ingot", "count": 8}]},
+    {"key": "connected", "title": "Store the Spin", "x": 6, "y": -4, "deps": ["brass"], "optional": true,
+     "icon": "create_connected:kinetic_battery",
+     "desc": ["Create: Connected adds the parts Create forgot. A &6Kinetic Battery&r soaks up rotation while you have spare, then gives it back when the water wheel stops. An &6Item Silo&r is a vault that stacks upward instead of sideways.", "", "Build an Item Silo, then charge a Kinetic Battery to full."],
+     "tasks": [{"item": "create_connected:item_silo"}, {"advancement": "create_connected:kinetic_battery"}],
+     "rewards": [{"item": "create:andesite_alloy", "count": 16}]}
   ]
 }

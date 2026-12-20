@@ -74,6 +74,8 @@
 	quest.0A05561E1E85D668.title: "Over the River"
 	quest.0A8392A80E03741E.quest_desc: ["The Explorer's Compass points to any structure. With Terralith, YUNG's and When Dungeons Arise there are a lot to find."]
 	quest.0A8392A80E03741E.title: "Treasure Hunter"
+	quest.0AEE947DDB557745.quest_desc: ["Supplementaries adds dozens of small blocks that make a base feel lived in.", "", "A &6Jar&r (glass around a wooden slab lid) holds cookies, potions, buckets of fish and even small mobs. &6Rope&r is three flax in a column: climb it, tie it to fences, or pull things up with a pulley. Flax grows from Flax Seeds."]
+	quest.0AEE947DDB557745.title: "Odds and Ends"
 	quest.0B57DF2B4CD19D7D.quest_desc: ["The &7Redstone Link Bridge&r makes every Create Redstone Link frequency a ComputerCraft peripheral. Call &7getLinkSignal&r and &7sendLinkSignal&r with the two frequency items to read and drive links across your base from Lua."]
 	quest.0B57DF2B4CD19D7D.title: "Wireless Redstone, Scripted"
 	quest.0B92EBA6DDB589CF.quest_desc: ["Under the swamp lies a maze. Its heart holds the Minoshroom and its axe.", "Its meef stroganoff cures the swamp's hunger curse."]
@@ -143,6 +145,8 @@
 	quest.15BDE1ED6A18C5B0.title: "Hands Off the Wheel"
 	quest.162FFE8AB548D2C6.quest_desc: ["&aMacaw's&r doors, lights and paths turn a shed into a home: barn doors, street lamps and paved paths in every wood and stone.", "Craft one of each."]
 	quest.162FFE8AB548D2C6.title: "Front Door, Lit Path"
+	quest.1682775CC0EC544F.quest_desc: ["Macaw's Fences and Walls: picket fences, horse fences, hedges and fancy gates in every wood and stone.", "", "Fence in the garden with one of each."]
+	quest.1682775CC0EC544F.title: "Good Fences"
 	quest.1683383CCC6C9835.quest_desc: ["Upgrade your book on the Apparatus. More glyph slots, more mana."]
 	quest.1683383CCC6C9835.title: "Mage's Spell Book"
 	quest.16C72941D25D815E.quest_desc: ["Summon the &cWilden Chimera&r with a Wilden Tribute ritual and defeat it. It drops what the Archmage book needs."]
@@ -173,6 +177,8 @@
 	quest.1922D2528E531621.title: "Brewed Awakening"
 	quest.19531317E028DF3B.quest_desc: ["A Schematic Compute &7Radar&r draws everything around it as a 3D hologram. Feed it to a Holographic Monitor for a control room worth showing off."]
 	quest.19531317E028DF3B.title: "Holographic Radar"
+	quest.197D6F2F65D25B68.quest_desc: ["A Wither's Wrath challenge: beat the Wither in under five minutes. Bring your best weapon and plenty of healing."]
+	quest.197D6F2F65D25B68.title: "Swift Wrath"
 	quest.199BDEF8D81625A6.quest_desc: ["Place an Imbuement Chamber and turn amethyst into &dSource Gems&r."]
 	quest.199BDEF8D81625A6.title: "Imbuement"
 	quest.19A68566F9F5BE1F.quest_desc: ["Mekanism Additions brings glow panels for lighting, balloons that lift mobs, walkie-talkies and plastic blocks."]
@@ -193,6 +199,8 @@
 	quest.1D5D5F762EC6DCD8.title: "Golden Hardware"
 	quest.1DE5666A403EDEC7.quest_desc: ["The Gatekeeper guards the way into the Golem Forge. Challenge it at its arena."]
 	quest.1DE5666A403EDEC7.title: "The Gatekeeper"
+	quest.1F51F0D9827FCB00.quest_desc: ["Create: Central Kitchen lets Create run a Farmer's Delight kitchen. A Mechanical Arm loads a Cutting Board, a Deployer holding a knife or a Mechanical Saw cuts on it, a Blaze Burner heats a Cooking Pot, and a funnel takes the cooked meals out.", "", "Put it together: a Fisherman's Trap feeds a hopper, a belt carries the fish to the cutting board, and the pot cooks Ocean's Delight meals without you."]
+	quest.1F51F0D9827FCB00.title: "The Automated Kitchen"
 	quest.1FB259B970A688B5.quest_desc: ["Ocean's Delight turns squid, cod, pufferfish and even guardians into proper meals in the Cooking Pot and on the Cutting Board.", "Fry up some squid rings, then roll a fugu with rice. The Aquaculture fishing trip finally pays off at the dinner table."]
 	quest.1FB259B970A688B5.title: "Catch of the Day"
 	quest.205631A177A14759.quest_desc: ["A Moa is fast, but it has no armour of its own. &7Aether: Protect Your Moa&r adds six tiers of Moa armour, from leather to gravitite.", "Craft zanite Moa armour and put it on your mount."]
@@ -209,6 +217,8 @@
 	quest.224C93D92F146C5F.title: "Industrial Turbine"
 	quest.2288080D8AA147FE.quest_desc: ["Three wool (or Farmer's Delight canvas) over four string make a &eparachute&r. Hold it while you fall to drift down a ravine instead of hitting the bottom. Repair it with more wool."]
 	quest.2288080D8AA147FE.title: "Soft Landing"
+	quest.22A341E813EDBB13.quest_desc: ["Create: Bitterballen adds a &6Mechanical Fryer&r: a shaft over copper casing over an andesite basket. Put it over a basin of Frying Oil heated by a Blaze Burner.", "", "Oil: a mixer turns a sunflower into seeds, a millstone crushes them, and a heated mixer stirs the crushed seeds into water. Fries: a mixer cuts potatoes into raw fries, then the fryer finishes them."]
+	quest.22A341E813EDBB13.title: "Deep Fried"
 	quest.232E4C603A20F70B.quest_desc: ["Iron's Spells 'n Spellbooks: scrolls from dungeon loot can be inscribed into a spell book here.", "Arcane Essence comes from disenchanting and from wizard loot."]
 	quest.232E4C603A20F70B.title: "Scribe's Desk"
 	quest.236CE1C2F00FD447.quest_desc: ["Abandoned &7Create airship hangars&r stand in plains, forests, jungles and savannas. Their chests hold Aeronautics parts: enough to start a ship before you can craft one.", "Find one on the plains."]
@@ -328,6 +338,8 @@
 	quest.350500DE7B623DE2.title: "Growing Resources"
 	quest.3578102A4E5E17B0.quest_desc: ["The outer End isn't empty any more. &7Medieval Buildings End Edition&r scatters castles, pyramids, ships, houses and shrines over the End highlands. Glide out and find a castle."]
 	quest.3578102A4E5E17B0.title: "Castles at the Edge"
+	quest.35D573478D749BBF.quest_desc: ["Create Deco adds factory decor in every Create metal: lamps, catwalks, bars, sheet metal, windows and doors.", "", "A brass lamp is a torch between a brass nugget and a brass sheet. A brass window is glass framed in brass ingots."]
+	quest.35D573478D749BBF.title: "Brass and Glass"
 	quest.35D8CEBE10614D2B.quest_desc: ["Space has no air and no warmth. A full Space Suit, with oxygen loaded into it, keeps you alive on the Moon and in orbit."]
 	quest.35D8CEBE10614D2B.title: "Dress for Vacuum"
 	quest.35E26FD350C30461.quest_desc: ["Three schools of magic live in this pack:", "", "&dArs Nouveau&r (top row): build your own spells from glyphs, powered by Source.", "&5Occultism&r (bottom row): bind spirits to do your work.", "&9Iron's Spells&r (right): the spellbooks and inks you met in Dungeon Delving.", "", "Ars 'n Spells links Ars and Iron's so mana and spell power carry across."]
@@ -346,6 +358,8 @@
 	quest.3846695E749D80C9.title: "Coin of the Realm"
 	quest.38BB1A1950F8BC78.quest_desc: ["A pharaoh's guardian under a desert Cursed Pyramid (Desert Eye). Sandstorms blind you; fight near a wall."]
 	quest.38BB1A1950F8BC78.title: "The Ancient Remnant"
+	quest.38F0156F6546A71A.quest_desc: ["A Wither's Wrath challenge: beat the Wither without anyone in the fight dying. That counts your whole team."]
+	quest.38F0156F6546A71A.title: "Untouchable"
 	quest.3958672143E45044.quest_desc: ["Set foot on one of the wrecked &bpirate ships&r frozen into the Ice Maze. Cornelia's crew still walks the deck, and the hold has loot worth the chill."]
 	quest.3958672143E45044.title: "Dead Men's Decks"
 	quest.3962AD38DD307681.title: "Stone Age"
@@ -359,6 +373,8 @@
 	quest.3A357067E7275EEA.title: "Unstoppable Anger"
 	quest.3A3C22F07D6549DA.quest_desc: ["One screen for every item on the network, with a crafting grid that pulls from storage."]
 	quest.3A3C22F07D6549DA.title: "Crafting Terminal"
+	quest.3A5A1A87D2BD50B4.quest_desc: ["A Whistle is a copper ingot over a string.", "", "Blow it at a Naturalist animal that follows you (bears, lions, tigers, ducks, capybaras, tortoises and more) to switch it between &aFollowing&r and &7Wandering&r."]
+	quest.3A5A1A87D2BD50B4.title: "Call of the Wild"
 	quest.3A684D0075EA6D8F.quest_desc: ["The &eritual table&r (deepslate around a moss carpet) holds a centre item; offerings placed around it are consumed to make something new.", "The &eSage Pendant&r takes a gold ingot in the centre and a book, a bottle o' enchanting, spirit powder, lapis and tree resin as offerings."]
 	quest.3A684D0075EA6D8F.title: "Nature's Ritual"
 	quest.3ADDB2ACF145F215.quest_desc: ["Cast a spell across both systems. You have mastered every school in Bones Ascension."]
@@ -431,6 +447,8 @@
 	quest.4697383B6AA0F56F.title: "Ars Familiar"
 	quest.46CD5E2549E299BB.quest_desc: ["&6YUNG's Better Dungeons&r replaces the old cobblestone box with skeleton crypts, spider caves and zombie halls.", "Find a skeleton dungeon."]
 	quest.46CD5E2549E299BB.title: "Not Just a Spawner Room"
+	quest.46E47A901617204C.quest_desc: ["Create: Connected adds the parts Create forgot. A &6Kinetic Battery&r soaks up rotation while you have spare, then gives it back when the water wheel stops. An &6Item Silo&r is a vault that stacks upward instead of sideways.", "", "Build an Item Silo, then charge a Kinetic Battery to full."]
+	quest.46E47A901617204C.title: "Store the Spin"
 	quest.4739A958D55E5D97.quest_desc: ["The &cMaze Mother&r swims the deepest corridors of the Ice Maze. Her drops make the Abyssal armor set, the best deep-sea gear in the pack."]
 	quest.4739A958D55E5D97.title: "Mother of the Maze"
 	quest.4898ADC8AE7CBDB9.quest_desc: ["Iron nuggets (or zinc) plus andesite. This is the backbone of every Create machine.", "Press &eW&r while hovering a Create item for its Ponder scene."]
@@ -569,6 +587,10 @@
 	quest.5CAADD6D28DFB2A7.title: "The Harbinger"
 	quest.5D28063DCC577A9A.quest_desc: ["A disk drive and floppy disks carry programs between computers.", "A program saved as `startup.lua` runs every time the computer boots."]
 	quest.5D28063DCC577A9A.title: "Save to Floppy"
+	quest.5DD5EB27C6A95C43.quest_desc: ["Deer sometimes drop an Antler with their venison. Bears (brown in forests, black in taiga) drop Fur.", "", "Neither is crafted into anything. They are trophies: hang them in item frames over the fireplace."]
+	quest.5DD5EB27C6A95C43.title: "Trophy Wall"
+	quest.5DF36BFC549DD846.quest_desc: ["Alshanex's Familiars: small spellcasters (mages, clerics, druids, hunters, necromancers and more) live all over the world.", "", "Right-click one with &6Arcane Essence&r to tame it. Each try uses one essence and works 40% of the time: hearts mean success, smoke means try again. You can keep up to 10."]
+	quest.5DF36BFC549DD846.title: "A Familiar Face"
 	quest.5E1A0C725D4503AE.quest_desc: ["An Oxygen Distributor fills a sealed room with breathable air. Build a moon base you can walk around in without the helmet."]
 	quest.5E1A0C725D4503AE.title: "A Breath of Fresh Air"
 	quest.5E58BA919E75A7B8.quest_desc: ["A turtle is a computer that moves. Craft one with a diamond pickaxe to make a mining turtle.", "Fuel it with coal (`refuel`), then run `excavate 8` and watch it dig an 8 by 8 shaft for you."]
@@ -686,6 +708,8 @@
 	quest.6E39ADBDDE7DD094.title: "Arcane Kitchen"
 	quest.6E765D7E33CB4483.quest_desc: ["Macaw's Windows: framed windows, shutters, blinds and curtains. Shutters and blinds open with a right-click."]
 	quest.6E765D7E33CB4483.title: "Let the Light In"
+	quest.6E84BECCDB3866B8.quest_desc: ["Bears love honey. Throw a Honeycomb on the ground next to an adult bear (press Q) and let it pick it up.", "", "A fed bear calms down. Do it from a safe distance the first time."]
+	quest.6E84BECCDB3866B8.title: "Oh Bother"
 	quest.6E86874C19C83224.quest_desc: ["The Arcane Anvil combines scrolls into your Iron's spellbook and applies upgrade orbs to armour."]
 	quest.6E86874C19C83224.title: "Arcane Anvil"
 	quest.6E9C7DBA78AE6F06.quest_desc: ["Before you build a rocket, look at where it's going. &6Stellar View&r draws a 3D galaxy over a clear night sky: the Milky Way, Andromeda, real star colours and meteor showers.", "Craft a camera (&6Exposure&r) and take the sky's picture."]
@@ -797,6 +821,7 @@
 	reward_table.17DD0025C23F5979.title: "Major Bounty"
 	task.03265A706FD7A8C3.title: "Got it"
 	task.06BE65E2B28E6422.title: "Carried a full chest to a new spot"
+	task.075558FD1F6F5E7B.title: "Tame a familiar"
 	task.0BAD5AD5B3DD59E3.title: "Give the team a tour"
 	task.10D994051F8E4BD5.title: "My Lua sorter moved items between chests"
 	task.16B8CF14FC524198.title: "Visited an overhauled village"
@@ -810,5 +835,6 @@
 	task.535243E1EF1F6174.title: "My dashboard shows live base data"
 	task.593F6B44F4409130.title: "Read me"
 	task.76664EE13F66A3FB.title: "Opened the world map and claimed a chunk"
+	task.791DD7FECC0828E6.title: "Cook a meal with no hands on the pot"
 	task.7935877A7F9B94D3.title: "Hire a Chef and a Cook"
 }
