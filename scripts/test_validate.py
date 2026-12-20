@@ -53,3 +53,49 @@ class OptionFields(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+from validate import EYE, facing_to_rotation
+
+
+class FacingToRotation(unittest.TestCase):
+    """`tp @p ... facing ...` does not turn the tour's spectator (2026-12-19 kitchen deck, 2026-12-20
+    ladder decks: each kept the previous stop's yaw). validate.py rewrites it as explicit yaw/pitch."""
+
+    def rot(self, cmd):
+        out = facing_to_rotation(cmd)
+        self.assertIsNotNone(out)
+        self.assertNotIn("facing", out)
+        yaw, pitch = map(float, out.split()[-2:])
+        return yaw, pitch
+
+    def test_absolute_south_east(self):
+        yaw, pitch = self.rot(f"execute in minecraft:overworld run tp @p 0 {10 - EYE} 0 facing 10 10 10")
+        self.assertAlmostEqual(yaw, -45.0, places=1)
+        self.assertAlmostEqual(pitch, 0.0, places=1)
+
+    def test_absolute_straight_south_looking_down(self):
+        yaw, pitch = self.rot(f"run tp @p 5.5 {305 - EYE} -7.5 facing 5.5 301 0.5")
+        self.assertAlmostEqual(yaw, 0.0, places=1)
+        self.assertAlmostEqual(pitch, 26.6, places=1)  # 4 down over 8 across
+
+    def test_relative_both_sides(self):
+        yaw, pitch = self.rot("execute at @p run tp @p ~ ~45 ~ facing ~70 ~ ~70")
+        self.assertAlmostEqual(yaw, -45.0, places=1)
+        self.assertGreater(pitch, 0)  # looking down
+
+    def test_placeholder_target_is_the_anchor(self):
+        yaw, _ = self.rot("execute positioned {tx} {ty} {tz} run tp @p ~-35 ~12 ~-35 facing {tx} {ty} {tz}")
+        self.assertAlmostEqual(yaw, -45.0, places=1)
+
+    def test_placeholder_target_with_numeric_height(self):
+        _, pitch = self.rot("execute positioned {x} 190 {z} run tp @p ~-30 ~10 ~-30 facing {x} 190 {z}")
+        _, lower = self.rot("execute positioned {x} 190 {z} run tp @p ~-30 ~10 ~-30 facing {x} 175 {z}")
+        self.assertGreater(lower, pitch)
+
+    def test_north_west_is_positive_yaw(self):
+        yaw, _ = self.rot(f"run tp @p 10 {0 - EYE} 10 facing 0 0 0")
+        self.assertAlmostEqual(yaw, 135.0, places=1)
+
+    def test_no_facing_is_left_alone(self):
+        self.assertIsNone(facing_to_rotation("run tp @p 1 2 3 0 24"))

@@ -418,7 +418,7 @@ def main():
         raise
     index = [f"# {pack['name']} {pack['version']}: screenshot tour\n",
              f"Taken {datetime.date.today().isoformat()} by `scripts/client_shots.py` (software rendering, 1280x720, render distance 5).\n"]
-    n, prev = 0, None
+    n, prev, stopped = 0, None, None
     try:
         # loading screen while mods initialise
         time.sleep(90)
@@ -469,9 +469,11 @@ def main():
             # a hung server thread leaves the client on a stale frame, then on "Connection Lost"
             if not alive(srv):
                 print(f"server stopped answering at {s['name']}; tour stopped")
+                stopped = s["name"]
                 break
             if cli.p.poll() is not None or any(f"{PLAYER} lost connection" in l for l in srv.lines[mark:]):
                 print(f"client disconnected or exited at {s['name']}; tour stopped")
+                stopped = s["name"]
                 break
             n += 1
             fn = f"{n:02d}-{s['name']}.jpg"
@@ -514,7 +516,8 @@ def main():
             shutil.rmtree(server / "world", ignore_errors=True)
     crash = sorted((client / "crash-reports").glob("*.txt")) if (client / "crash-reports").exists() else []
     print(f"{n} screenshots in {out}" + (f"; client crash report: {crash[-1]}" if crash else ""))
-    return 0 if n > 1 else 1
+    # a tour that stopped early is a failure even with shots saved (2026-12-20: 3 of 53 shots, exit 0)
+    return 0 if n > 1 and not stopped else 1
 
 
 if __name__ == "__main__":
