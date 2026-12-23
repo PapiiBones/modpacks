@@ -64,7 +64,7 @@
     "execute in minecraft:overworld run tp @p 115.5 305.5 -82.5 0 17"
    ],
    "wait": 60,
-   "caption": "TODO",
+   "caption": "Mobs of Mythology, frozen for the photo. Back row, left to right: a drake, a pegasus, a basilisk and a bronze Automaton. Front row: a sporeling, a kobold, a kobold warrior and a chupacabra. Drakes, basilisks, pegasi and Automatons can all be tamed.",
    "settle": true
   },
   {
@@ -88,7 +88,7 @@
     "execute in minecraft:overworld run tp @p 145.5 304.5 -79.5 0 16"
    ],
    "wait": 60,
-   "caption": "TODO",
+   "caption": "Right: four Mekanism bronze blocks in a T. Left: the same T after a carved pumpkin went on top. It became a living Automaton. This did not work until today's tag fix (the mod only accepted its own bronze block, which players can't get in this pack). Mekanism quest 'Heart of Bronze'.",
    "settle": true
   },
   {
@@ -122,7 +122,7 @@
     "execute in minecraft:overworld run tp @p 175.5 304.5 -79.5 0 18"
    ],
    "wait": 60,
-   "caption": "TODO",
+   "caption": "Back row, left to right: two ancient vases, then chicken, villager and wolf fossils, and the Archeology Table. Front row: a gold candle holder, brass and copper lanterns and dyed sacks from Supplementaries Squared, then suspicious red sand and fossiliferous dirt to brush. Frames: rusty bomb, unidentified artifact, artifact shards, iron brush.",
    "settle": true
   },
   {
@@ -132,14 +132,13 @@
    "commands": [
     "time set 1500",
     "weather clear",
-    "execute in minecraft:overworld run tp @p {tx} 200 {tz}",
-    "sleep 25",
-    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-28 ~4 ~-28 -45.0 18.0"
+    "execute in minecraft:overworld run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-24 ~38 ~-24 -45.0 32.0"
    ],
    "wait": 45,
-   "caption": "TODO",
-   "settle": true,
-   "probe": 24
+   "caption": "A ruined copper tower in the mountains. A dormant bronze Automaton stands inside with its pumpkin one block too high; move it down to wake it.",
+   "settle": true
   },
   {
    "name": "light-temple",
@@ -148,14 +147,13 @@
    "commands": [
     "time set 1500",
     "weather clear",
-    "execute in minecraft:overworld run tp @p {tx} 200 {tz}",
-    "sleep 25",
-    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-28 ~18 ~-28 -45.0 25.0"
+    "execute in minecraft:overworld run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-24 ~30 ~-24 -45.0 35.0"
    ],
    "wait": 45,
-   "caption": "TODO",
-   "settle": true,
-   "probe": 32
+   "caption": "A small Better Archeology temple by the water, with vases and suspicious blocks to search.",
+   "settle": true
   },
   {
    "name": "jungle-ruin",
@@ -164,14 +162,13 @@
    "commands": [
     "time set 1500",
     "weather clear",
-    "execute in minecraft:overworld run tp @p {tx} 200 {tz}",
-    "sleep 25",
-    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-28 ~18 ~-28 -45.0 25.0"
+    "execute in minecraft:overworld run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-20 ~30 ~-20 -45.0 35.0"
    ],
    "wait": 45,
-   "caption": "TODO",
-   "settle": true,
-   "probe": 24
+   "caption": "A stepped pyramid in the jungle from Better Archeology, 1,675 blocks from spawn on the test seed.",
+   "settle": true
   },
   {
    "name": "quest-deck-polish",

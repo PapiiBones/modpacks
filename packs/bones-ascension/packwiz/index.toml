@@ -97,6 +97,10 @@ file = "config/paxi/datapacks/bones-worldgen/data/bosses_of_mass_destruction/wor
 hash = "2260d3fa807d5cd91807c530cc588f2f51b28d451692261f3229359a3ce7660c"
 
 [[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/c/tags/block/bronze_blocks.json"
+hash = "6118673b78fd66d84035fc9d32841b00bdd94d9761776e79cfe46644cd5c5dfd"
+
+[[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/cataclysm/tags/worldgen/biome/has_structure/acropolis_biomes.json"
 hash = "52d563960a2479c9717c143b41721342ff091921d541fe5fbe68184d282de1d6"
 
@@ -142,7 +146,7 @@ hash = "ec3c23d69479d7c614991263de21faaec3b62b03ea0846d14d0288bd8db67532"
 
 [[files]]
 file = "kubejs/server_scripts/spawns.js"
-hash = "77ae6b2b2a3e8f19d00f4834d5bb10cd144925a996099e4f1d1a23be27797625"
+hash = "18f467e412c0182a340eae2caf2d12ec4e7fd119ae8fd6ecd5eec4d418f02a53"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
