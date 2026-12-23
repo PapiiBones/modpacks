@@ -688,14 +688,14 @@
   "size": 50235
  },
  "carry-on": {
-  "filename": "carryon-neoforge-1.21.1-2.2.7.jar",
+  "filename": "carryon-neoforge-1.21.1-2.2.8.jar",
   "provides": {
-   "carryon": "2.2.7"
+   "carryon": "2.2.8"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
-  "size": 370951
+  "size": 370879
  },
  "cc-redstone-link-bridge": {
   "filename": "ccredstonelinkbridge-neoforge-1.1.0.jar",

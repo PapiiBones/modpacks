@@ -1,12 +1,12 @@
 name = "carry-on"
-filename = "carryon-neoforge-1.21.1-2.2.7.jar"
+filename = "carryon-neoforge-1.21.1-2.2.8.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/joEfVgkn/versions/K72useqg/carryon-neoforge-1.21.1-2.2.7.jar"
+url = "https://cdn.modrinth.com/data/joEfVgkn/versions/2Zp8DMwR/carryon-neoforge-1.21.1-2.2.8.jar"
 hash-format = "sha512"
-hash = "e8678d7793bb5fea30adbd4c55da3779734826852848a1277cd9d87cd3d2894047571e61a6975229da63008e361d2e73aa51ea96dd14266e2cb8c4cfc8cd5cc4"
+hash = "c1a5915bdf3f15ebfd51bbf501fc76a5c95508d72557f7ae0cb85af2a63cf35f1b8f7844a705f02c29d86a1b2682b5ef3aae1f32e59194edcae52ea40ed402fe"
 
 [update.modrinth]
 mod-id = "joEfVgkn"
-version = "K72useqg"
+version = "2Zp8DMwR"
