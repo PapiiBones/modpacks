@@ -110,6 +110,11 @@
     {"key": "linkage", "title": "Flexible Drive", "x": 6, "y": -4, "deps": ["sky-captain"], "optional": true,
      "desc": ["A &6Brass Universal Joint&r carries rotation across angles and between linked ships, and a &6Hydraulic Rod&r pushes and pulls between them. Folding wings, swinging cranes, towed barges."],
      "tasks": [{"item": "aeronautics_utility_objects:brass_universal_joint"}],
-     "rewards": [{"xp": 250}]}
+     "rewards": [{"xp": 250}]},
+    {"key": "pegasus", "title": "On White Wings", "x": -2, "y": 2, "deps": ["getting-started:iron"], "optional": true,
+     "icon": "mobs_of_mythology:pegasus_spawn_egg",
+     "desc": ["A rare &fPegasus&r sometimes grazes in the mountains by day.", "", "Tame it like a horse: climb on with an empty hand until it accepts you. It needs no saddle. Press &ejump&r to leap and &ejump again&r in the air to fly. You can't get off until you land, which is probably for the best."],
+     "tasks": [{"checkmark": "Fly on a pegasus"}],
+     "rewards": [{"item": "minecraft:golden_apple"}, {"item": "minecraft:hay_block", "count": 4}]}
   ]
 }

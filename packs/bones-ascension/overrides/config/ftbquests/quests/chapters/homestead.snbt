@@ -1129,5 +1129,102 @@
 			x: 0.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["0AEE947DDB557745"]
+			icon: {
+				count: 1
+				id: "suppsquared:sack_blue"
+			}
+			id: "7FBBD1A1533BEF55"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "40DC7CBEA64ABA75"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5F9AD6B3230CEE9C"
+					item: {
+						count: 1
+						id: "suppsquared:sack_blue"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "2BBF33B9D9E4AF2B"
+					item: {
+						count: 1
+						id: "suppsquared:sack_red"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "6945F22686363952"
+					item: {
+						count: 1
+						id: "suppsquared:copper_plaque"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["53A3F0DBCE5A0E05"]
+			icon: {
+				count: 1
+				id: "minecraft:iron_sword"
+			}
+			id: "42115F3E0F3D0170"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "52CE5022A7FA6437"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "56BE7882895B7BB7"
+					item: {
+						count: 1
+						id: "minecraft:iron_sword"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7F3C93CFD065820F"
+					item: {
+						count: 1
+						id: "minecraft:shield"
+					}
+					type: "item"
+				}
+				{
+					id: "0C2B17AF0EB46D59"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: -2.0d
+		}
 	]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.55.0",
+  "version": "0.56.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -457,9 +457,7 @@
       "side": "client",
       "category": "performance",
       "why": "Rendering rewrite",
-      "chapter": "core",
-      "pin": "mc1.21.1-0.8.13-neoforge",
-      "pin_reason": "0.8.14 and 0.8.15 (2026-12-08) declare Veil below 4.3.3 / 4.5.3 incompatible, and Sable 2.0.6 bundles Veil 4.3.2. Unpin (with sodium-extra and reeses-sodium-options) when Sable ships a newer Veil."
+      "chapter": "core"
     },
     {
       "slug": "entityculling",
@@ -926,18 +924,14 @@
       "side": "client",
       "category": "performance",
       "why": "Extra video options for Sodium",
-      "chapter": "core",
-      "pin": "mc1.21.1-0.9.5+neoforge",
-      "pin_reason": "Sodium is pinned to 0.8.13 (see its pin_reason), and newer builds of this add-on require exactly Sodium 0.8.14 or 0.8.15. Unpin together with Sodium."
+      "chapter": "core"
     },
     {
       "slug": "reeses-sodium-options",
       "side": "client",
       "category": "performance",
       "why": "Cleaner Sodium video settings screen",
-      "chapter": "core",
-      "pin": "mc1.21.1-2.2.6+neoforge",
-      "pin_reason": "Sodium is pinned to 0.8.13 (see its pin_reason), and newer builds of this add-on require exactly Sodium 0.8.14 or 0.8.15. Unpin together with Sodium."
+      "chapter": "core"
     },
     {
       "slug": "create-easy-stock-ticker",
@@ -2277,6 +2271,27 @@
       "category": "gameplay",
       "chapter": "homestead",
       "why": "Fisherman's Trap: a hands-free fish trap that catches with bait, feeding Aquaculture and Ocean's Delight cooking without AFK fishing"
+    },
+    {
+      "slug": "better-archeology",
+      "side": "both",
+      "category": "world",
+      "chapter": "dungeon-delving",
+      "why": "Better Archeology: catacombs, light temples, stonehenges and fossil sites to brush, with an Archeology Table that identifies artifacts into three unique enchantments. Gives the vanilla brush a quest line and needs no new library"
+    },
+    {
+      "slug": "mobs-of-mythology",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "dungeon-delving",
+      "why": "Mobs of Mythology: chupacabras, drakes, basilisks, pegasi, kobolds and buildable bronze Automatons. Tameable companions for Dungeon Delving, Mekanism and Skyward quests, needs no new library"
+    },
+    {
+      "slug": "supplementaries-squared",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "homestead",
+      "why": "Supplementaries Squared: dyed sacks, metal plaques, more lanterns and candle holders on top of Supplementaries, which is already in the pack"
     }
   ]
 }

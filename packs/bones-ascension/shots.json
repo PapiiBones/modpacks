@@ -44,6 +44,136 @@
    "settle": true
   },
   {
+   "name": "myth-deck",
+   "title": "New in 0.56.0: Mobs of Mythology",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 115 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 105 300 -77 125 300 -65 minecraft:grass_block",
+    "execute in minecraft:overworld run fill 105 301 -65 125 301 -65 minecraft:stone_brick_wall",
+    "execute in minecraft:overworld run summon mobs_of_mythology:automaton 108.5 301 -69.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon mobs_of_mythology:basilisk 112.5 301 -69.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon mobs_of_mythology:pegasus 117.5 301 -69.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon mobs_of_mythology:drake 121.5 301 -70.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon mobs_of_mythology:chupacabra 111.5 301 -74.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon mobs_of_mythology:kobold_warrior 114.5 301 -74.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon mobs_of_mythology:kobold 116.5 301 -74.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon mobs_of_mythology:sporeling 119.5 301 -74.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run tp @p 115.5 305.5 -82.5 0 17"
+   ],
+   "wait": 60,
+   "caption": "TODO",
+   "settle": true
+  },
+  {
+   "name": "automaton-build",
+   "title": "New in 0.56.0: building an Automaton from Mekanism bronze",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 145 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 138 300 -77 152 300 -67 minecraft:polished_andesite",
+    "execute in minecraft:overworld run fill 138 301 -68 152 304 -68 minecraft:cut_copper",
+    "execute in minecraft:overworld run setblock 141 301 -71 mekanism:block_bronze",
+    "execute in minecraft:overworld run fill 140 302 -71 142 302 -71 mekanism:block_bronze",
+    "execute in minecraft:overworld run setblock 148 301 -71 mekanism:block_bronze",
+    "execute in minecraft:overworld run fill 147 302 -71 149 302 -71 mekanism:block_bronze",
+    "sleep 2",
+    "execute in minecraft:overworld run setblock 148 303 -71 minecraft:carved_pumpkin[facing=north]",
+    "sleep 3",
+    "execute in minecraft:overworld as @e[type=mobs_of_mythology:automaton,x=148,y=301,z=-71,distance=..6] run data merge entity @s {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run tp @p 145.5 304.5 -79.5 0 16"
+   ],
+   "wait": 60,
+   "caption": "TODO",
+   "settle": true
+  },
+  {
+   "name": "archeology-deck",
+   "title": "New in 0.56.0: Better Archeology and Supplementaries Squared",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 175 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 168 300 -77 182 300 -67 minecraft:mud_bricks",
+    "execute in minecraft:overworld run fill 168 301 -68 182 304 -68 minecraft:packed_mud",
+    "execute in minecraft:overworld run setblock 170 301 -71 betterarcheology:archeology_table",
+    "execute in minecraft:overworld run setblock 172 301 -71 betterarcheology:wolf_fossil",
+    "execute in minecraft:overworld run setblock 174 301 -71 betterarcheology:villager_fossil",
+    "execute in minecraft:overworld run setblock 176 301 -71 betterarcheology:chicken_fossil",
+    "execute in minecraft:overworld run setblock 178 301 -71 betterarcheology:loot_vase",
+    "execute in minecraft:overworld run setblock 180 301 -71 betterarcheology:loot_vase_creeper",
+    "execute in minecraft:overworld run setblock 170 301 -74 betterarcheology:fossiliferous_dirt",
+    "execute in minecraft:overworld run setblock 171 301 -74 betterarcheology:suspicious_red_sand",
+    "execute in minecraft:overworld run setblock 174 301 -74 suppsquared:sack_red",
+    "execute in minecraft:overworld run setblock 175 301 -74 suppsquared:sack_blue",
+    "execute in minecraft:overworld run setblock 176 301 -74 suppsquared:sack_yellow",
+    "execute in minecraft:overworld run setblock 178 301 -74 suppsquared:copper_lantern",
+    "execute in minecraft:overworld run setblock 179 301 -74 suppsquared:brass_lantern",
+    "execute in minecraft:overworld run setblock 180 301 -74 suppsquared:gold_candle_holder",
+    "execute in minecraft:overworld run summon minecraft:item_frame 171 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"betterarcheology:iron_brush\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 174 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"betterarcheology:artifact_shards\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 177 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"betterarcheology:unidentified_artifact\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 180 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"betterarcheology:bomb\",count:1}}",
+    "execute in minecraft:overworld run tp @p 175.5 304.5 -79.5 0 18"
+   ],
+   "wait": 60,
+   "caption": "TODO",
+   "settle": true
+  },
+  {
+   "name": "automaton-tower",
+   "title": "New in 0.56.0: the copper tower and its sleeping Automaton",
+   "locate": "mobs_of_mythology:automaton_structure",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {tx} 200 {tz}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-28 ~4 ~-28 -45.0 18.0"
+   ],
+   "wait": 45,
+   "caption": "TODO",
+   "settle": true,
+   "probe": 24
+  },
+  {
+   "name": "light-temple",
+   "title": "New in 0.56.0: Light Temple",
+   "locate": "betterarcheology:light_temple",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {tx} 200 {tz}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-28 ~18 ~-28 -45.0 25.0"
+   ],
+   "wait": 45,
+   "caption": "TODO",
+   "settle": true,
+   "probe": 32
+  },
+  {
+   "name": "jungle-ruin",
+   "title": "New in 0.56.0: a jungle temple ruin",
+   "locate": "betterarcheology:temple_jungle",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {tx} 200 {tz}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-28 ~18 ~-28 -45.0 25.0"
+   ],
+   "wait": 45,
+   "caption": "TODO",
+   "settle": true,
+   "probe": 24
+  },
+  {
    "name": "quest-deck-polish",
    "title": "New quests in 0.55.0 (polish day)",
    "commands": [

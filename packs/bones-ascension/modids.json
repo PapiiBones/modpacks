@@ -167,14 +167,14 @@
   "size": 50256
  },
  "almostunified": {
-  "filename": "almostunified-neoforge-1.21.1-1.4.2.jar",
+  "filename": "almostunified-neoforge-1.21.1-1.5.0.jar",
   "provides": {
-   "almostunified": "1.21.1-1.4.2"
+   "almostunified": "1.21.1-1.5.0"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
-  "size": 295093
+  "size": 296592
  },
  "alshanexs-familiars": {
   "filename": "alshanex_familiars-1.21.1_v5.0.jar",
@@ -396,9 +396,9 @@
   "size": 2273778
  },
  "ars-n-spells": {
-  "filename": "ars_n_spells-3.5.0.jar",
+  "filename": "ars_n_spells-3.5.1.jar",
   "provides": {
-   "ars_n_spells": "3.5.0"
+   "ars_n_spells": "3.5.1"
   },
   "requires": {
    "ars_nouveau": "BOTH"
@@ -407,7 +407,7 @@
   "ranges": {
    "ars_nouveau": "[5.13,6.0)"
   },
-  "size": 4099449
+  "size": 4184410
  },
  "ars-nouveau": {
   "filename": "ars_nouveau-1.21.1-5.14.0.jar",
@@ -513,14 +513,14 @@
   "size": 28419
  },
  "azurelib": {
-  "filename": "azurelib-neo-1.21.1-3.2.12.jar",
+  "filename": "azurelib-neo-1.21.1-3.2.14.jar",
   "provides": {
-   "azurelib": "3.2.12"
+   "azurelib": "3.2.14"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
-  "size": 1432687
+  "size": 1434347
  },
  "badoptimizations": {
   "filename": "BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
@@ -562,6 +562,22 @@
   "incompatible": {},
   "ranges": {},
   "size": 98641
+ },
+ "better-archeology": {
+  "filename": "betterarcheology-neoforge-1.21.1-1.3.9.jar",
+  "provides": {
+   "betterarcheology": "1.21.1-1.3.9"
+  },
+  "requires": {
+   "architectury": "BOTH",
+   "resourcefulconfig": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "architectury": "[13.0.2,)",
+   "resourcefulconfig": "[3.0.3,)"
+  },
+  "size": 3106751
  },
  "better-combat": {
   "filename": "bettercombat-neoforge-2.4.0+1.21.1.jar",
@@ -672,14 +688,14 @@
   "size": 50235
  },
  "carry-on": {
-  "filename": "carryon-neoforge-1.21.1-2.2.6.13.jar",
+  "filename": "carryon-neoforge-1.21.1-2.2.7.jar",
   "provides": {
-   "carryon": "2.2.6"
+   "carryon": "2.2.7"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
-  "size": 361486
+  "size": 370951
  },
  "cc-redstone-link-bridge": {
   "filename": "ccredstonelinkbridge-neoforge-1.1.0.jar",
@@ -938,9 +954,9 @@
   "size": 3771506
  },
  "create-bitterballen": {
-  "filename": "create_bitterballen+1.21.1-1.0.4.jar",
+  "filename": "create_bitterballen+1.21.1-1.1.0.jar",
   "provides": {
-   "create_bic_bit": "1.0.4"
+   "create_bic_bit": "1.1.0"
   },
   "requires": {
    "create": "BOTH"
@@ -949,7 +965,7 @@
   "ranges": {
    "create": "[6.0.10,6.1.0)"
   },
-  "size": 396179
+  "size": 1156450
  },
  "create-central-kitchen": {
   "filename": "create-central-kitchen-2.6.2b.jar",
@@ -1096,9 +1112,9 @@
   "size": 84366
  },
  "create-flight-control": {
-  "filename": "create_flight_control-neoforge-0.9.0.jar",
+  "filename": "create_flight_control-neoforge-0.9.1.jar",
   "provides": {
-   "create_flight_control": "0.9.0"
+   "create_flight_control": "0.9.1"
   },
   "requires": {
    "create": "BOTH",
@@ -1111,7 +1127,7 @@
    "geckolib": "[4.9.3,)",
    "sable": "[2.0.3,2.1.0)"
   },
-  "size": 7152614
+  "size": 7234799
  },
  "create-garnished": {
   "filename": "garnished-2.1.9.2+1.21.1-neoforged.jar",
@@ -1839,14 +1855,14 @@
   "size": 4306766
  },
  "friends-and-foes-forge": {
-  "filename": "friendsandfoes-neoforge-5.0.8+mc1.21.1.jar",
+  "filename": "friendsandfoes-neoforge-5.0.9+mc1.21.1.jar",
   "provides": {
-   "friendsandfoes": "5.0.8"
+   "friendsandfoes": "5.0.9"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
-  "size": 5294990
+  "size": 5294996
  },
  "ftb-chunks": {
   "filename": "ftb-chunks-neoforge-2101.1.25.jar",
@@ -2271,9 +2287,9 @@
   "size": 515870
  },
  "irons-spells-n-spellbooks": {
-  "filename": "irons_spellbooks-1.21.1-3.16.4.jar",
+  "filename": "irons_spellbooks-1.21.1-3.16.5.jar",
   "provides": {
-   "irons_spellbooks": "1.21.1-3.16.4"
+   "irons_spellbooks": "1.21.1-3.16.5"
   },
   "requires": {
    "curios": "BOTH",
@@ -2288,7 +2304,7 @@
    "irons_lib": "[1.21.1-2,1.21.1-3)",
    "playeranimator": "[2.0.1+1.21.1,)"
   },
-  "size": 13900016
+  "size": 14079219
  },
  "jade": {
   "filename": "Jade-1.21.1-NeoForge-15.10.6.jar",
@@ -2427,14 +2443,14 @@
   "size": 818829
  },
  "lootr": {
-  "filename": "lootr-neoforge-1.21.1-1.11.38.127.jar",
+  "filename": "lootr-neoforge-1.21.1-1.11.38.128.jar",
   "provides": {
-   "lootr": "1.21.1-1.11.38.127"
+   "lootr": "1.21.1-1.11.38.128"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
-  "size": 1075929
+  "size": 1177461
  },
  "macaws-bridges": {
   "filename": "mcw-bridges-3.1.2-mc1.21.1neoforge.jar",
@@ -2581,9 +2597,9 @@
   "size": 1137276
  },
  "mekanism": {
-  "filename": "Mekanism-1.21.1-10.7.19.85.jar",
+  "filename": "Mekanism-1.21.1-10.7.20.86.jar",
   "provides": {
-   "mekanism": "10.7.19"
+   "mekanism": "10.7.20"
   },
   "requires": {},
   "incompatible": {
@@ -2594,7 +2610,7 @@
    "laserio": "[,1.9.9]"
   },
   "ranges": {},
-  "size": 11976009
+  "size": 12206554
  },
  "mekanism-ad-astra-ores": {
   "filename": "mekanism-ad-astra-ores-neoforge-1.21.1-1.1.0.jar",
@@ -2611,18 +2627,18 @@
   "size": 134483
  },
  "mekanism-additions": {
-  "filename": "MekanismAdditions-1.21.1-10.7.19.85.jar",
+  "filename": "MekanismAdditions-1.21.1-10.7.20.86.jar",
   "provides": {
-   "mekanismadditions": "10.7.19"
+   "mekanismadditions": "10.7.20"
   },
   "requires": {
    "mekanism": "BOTH"
   },
   "incompatible": {},
   "ranges": {
-   "mekanism": "[10.7.19]"
+   "mekanism": "[10.7.20]"
   },
-  "size": 1162551
+  "size": 1173220
  },
  "mekanism-curios": {
   "filename": "mekanismcurios-1.21.1-1.2.1.jar",
@@ -2659,18 +2675,18 @@
   "size": 3390901
  },
  "mekanism-generators": {
-  "filename": "MekanismGenerators-1.21.1-10.7.19.85.jar",
+  "filename": "MekanismGenerators-1.21.1-10.7.20.86.jar",
   "provides": {
-   "mekanismgenerators": "10.7.19"
+   "mekanismgenerators": "10.7.20"
   },
   "requires": {
    "mekanism": "BOTH"
   },
   "incompatible": {},
   "ranges": {
-   "mekanism": "[10.7.19]"
+   "mekanism": "[10.7.20]"
   },
-  "size": 1114598
+  "size": 1151100
  },
  "mekanism-ponders": {
   "filename": "mekanism_ponders-1.0.4-1.21.1.jar",
@@ -2689,18 +2705,18 @@
   "size": 1699512
  },
  "mekanism-tools": {
-  "filename": "MekanismTools-1.21.1-10.7.19.85.jar",
+  "filename": "MekanismTools-1.21.1-10.7.20.86.jar",
   "provides": {
-   "mekanismtools": "10.7.19"
+   "mekanismtools": "10.7.20"
   },
   "requires": {
    "mekanism": "BOTH"
   },
   "incompatible": {},
   "ranges": {
-   "mekanism": "[10.7.19]"
+   "mekanism": "[10.7.20]"
   },
-  "size": 526620
+  "size": 567399
  },
  "mekanism-turrets": {
   "filename": "mekanism_turrets-2.2.2.jar",
@@ -2783,6 +2799,24 @@
    "moonlight": "[1.21-3.2.3,)"
   },
   "size": 215883
+ },
+ "mobs-of-mythology": {
+  "filename": "mobs_of_mythology-neoforge-1.21.1-3.1.0.jar",
+  "provides": {
+   "mobs_of_mythology": "3.1.0"
+  },
+  "requires": {
+   "architectury": "BOTH",
+   "azurelib": "BOTH",
+   "smartbrainlib": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "architectury": "[13.0.8,)",
+   "azurelib": "[3.1.10,)",
+   "smartbrainlib": "[1.16.11,)"
+  },
+  "size": 1104772
  },
  "modernfix": {
   "filename": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
@@ -3207,9 +3241,9 @@
   "size": 983177
  },
  "reeses-sodium-options": {
-  "filename": "reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
+  "filename": "reeses-sodium-options-neoforge-2.2.9+mc1.21.1.jar",
   "provides": {
-   "reeses_sodium_options": "2.2.6+mc1.21.1"
+   "reeses_sodium_options": "2.2.9+mc1.21.1"
   },
   "requires": {
    "sodium": "CLIENT"
@@ -3218,9 +3252,9 @@
    "sodiumoptionsapi": "[0,)"
   },
   "ranges": {
-   "sodium": "[0.8.13+mc1.21.1]"
+   "sodium": "[0.8.15+mc1.21.1]"
   },
-  "size": 266738
+  "size": 266884
  },
  "repurposed-structures-forge": {
   "filename": "repurposed_structures-7.5.22+1.21.1-neoforge.jar",
@@ -3303,11 +3337,11 @@
   "size": 1031957
  },
  "sable": {
-  "filename": "sable-neoforge-1.21.1-2.0.6.jar",
+  "filename": "sable-neoforge-1.21.1-2.0.7.jar",
   "provides": {
-   "sable": "2.0.6",
+   "sable": "2.0.7",
    "sablecompanion": "1.6.0",
-   "veil": "4.3.2"
+   "veil": "4.6.0"
   },
   "requires": {},
   "incompatible": {
@@ -3316,10 +3350,10 @@
    "rubidium": "*",
    "sablecompanion": "(1.6.0,)",
    "scalablelux": "*",
-   "sodium": "(,0.8.12-alpha.2+mc1.21.1)"
+   "sodium": "(,0.8.14-beta.3+mc1.21.1)"
   },
   "ranges": {},
-  "size": 12986135
+  "size": 13035732
  },
  "schematic-energistics": {
   "filename": "schematicenergistics-1.21.1-1.5.6.jar",
@@ -3445,34 +3479,38 @@
   "size": 391053
  },
  "sodium": {
-  "filename": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+  "filename": "sodium-neoforge-0.8.15+mc1.21.1.jar",
   "provides": {
    "fabric_api_base": "0.4.42+d1308ded19",
    "fabric_block_view_api_v2": "1.0.10+9afaaf8c19",
    "fabric_renderer_api_v1": "3.4.1+9125b6dc19",
    "fabric_rendering_data_attachment_v1": "0.3.48+73761d2e19",
-   "sodium": "0.8.13+mc1.21.1"
+   "sodium": "0.8.15+mc1.21.1"
   },
   "requires": {},
   "incompatible": {
-   "embeddium": "[0.0.1,)"
+   "embeddium": "[0.0.1,)",
+   "iceberg": "(,1.3.3)",
+   "iris": "(,1.8.13)",
+   "simplebedrockmodel": "(,2.6.4)",
+   "veil": "(,4.5.3)"
   },
   "ranges": {},
-  "size": 1292934
+  "size": 1298426
  },
  "sodium-extra": {
-  "filename": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+  "filename": "sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
   "provides": {
-   "sodium_extra": "0.9.5+mc1.21.1"
+   "sodium_extra": "0.9.7+mc1.21.1"
   },
   "requires": {
    "sodium": "CLIENT"
   },
   "incompatible": {},
   "ranges": {
-   "sodium": "[0.8.13+mc1.21.1]"
+   "sodium": "[0.8.15+mc1.21.1]"
   },
-  "size": 483373
+  "size": 483383
  },
  "sophisticated-backpacks": {
   "filename": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
@@ -3505,19 +3543,19 @@
   "size": 94059
  },
  "sophisticated-core": {
-  "filename": "sophisticatedcore-1.21.1-1.5.51.2541.jar",
+  "filename": "sophisticatedcore-1.21.1-1.5.52.2544.jar",
   "provides": {
-   "sophisticatedcore": "1.5.51"
+   "sophisticatedcore": "1.5.52"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
-  "size": 1888179
+  "size": 1888177
  },
  "sophisticated-storage": {
-  "filename": "sophisticatedstorage-1.21.1-1.6.30.2280.jar",
+  "filename": "sophisticatedstorage-1.21.1-1.6.31.2284.jar",
   "provides": {
-   "sophisticatedstorage": "1.6.30"
+   "sophisticatedstorage": "1.6.31"
   },
   "requires": {
    "sophisticatedcore": "BOTH"
@@ -3526,7 +3564,7 @@
   "ranges": {
    "sophisticatedcore": "[1.5.45,)"
   },
-  "size": 2120768
+  "size": 2120828
  },
  "sophisticated-storage-create-integration": {
   "filename": "sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar",
@@ -3647,21 +3685,21 @@
   "size": 207514
  },
  "supermartijn642s-core-lib": {
-  "filename": "supermartijn642corelib-1.1.29-neoforge-mc1.21.jar",
+  "filename": "supermartijn642corelib-1.1.29.1-neoforge-mc1.21.jar",
   "provides": {
-   "supermartijn642corelib": "1.1.29"
+   "supermartijn642corelib": "1.1.29.1"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
-  "size": 595411
+  "size": 595500
  },
  "supplementaries": {
-  "filename": "supplementaries-1.21.1-4.1.7-neoforge.jar",
+  "filename": "supplementaries-1.21.1-4.1.8-neoforge.jar",
   "provides": {
    "mixinsquared": "0.3.9",
    "sablecompanion": "1.6.0",
-   "supplementaries": "1.21.1-4.1.7"
+   "supplementaries": "1.21.1-4.1.8"
   },
   "requires": {
    "moonlight": "BOTH"
@@ -3673,7 +3711,23 @@
   "ranges": {
    "moonlight": "[1.21.1-3.9.0,]"
   },
-  "size": 13947648
+  "size": 13948218
+ },
+ "supplementaries-squared": {
+  "filename": "suppsquared-neoforge-1.21-1.2.18.jar",
+  "provides": {
+   "suppsquared": "1.21-1.2.18"
+  },
+  "requires": {
+   "moonlight": "BOTH",
+   "supplementaries": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "moonlight": "[1.21-2.29.17,)",
+   "supplementaries": "[1.21-2.9.0,)"
+  },
+  "size": 752062
  },
  "tectonic": {
   "filename": "tectonic-3.0.28-neoforge-21.1.jar",

@@ -139,6 +139,16 @@
      "icon": "mcwfences:oak_picket_fence",
      "desc": ["Macaw's Fences and Walls: picket fences, horse fences, hedges and fancy gates in every wood and stone.", "", "Fence in the garden with one of each."],
      "tasks": [{"item": "mcwfences:oak_picket_fence"}, {"item": "mcwfences:oak_hedge"}, {"item": "mcwfences:oak_highley_gate"}],
-     "rewards": [{"item": "minecraft:oak_sapling", "count": 8}]}
+     "rewards": [{"item": "minecraft:oak_sapling", "count": 8}]},
+    {"key": "sorted", "title": "Sorted by Colour", "x": -4, "y": 0, "deps": ["odds-and-ends"], "optional": true,
+     "icon": "suppsquared:sack_blue",
+     "desc": ["&6Supplementaries Squared&r adds more of everything. A Sack holds a small pile of items and keeps them when you break it. Craft it with any dye to colour it, so you know which one has the seeds.", "", "&6Plaques&r (three copper, iron or gold ingots in a row) label the wall above them."],
+     "tasks": [{"item": "suppsquared:sack_blue"}, {"item": "suppsquared:sack_red"}, {"item": "suppsquared:copper_plaque", "count": 3}],
+     "rewards": [{"item": "minecraft:copper_ingot", "count": 6}]},
+    {"key": "town-watch", "title": "Town Watch", "x": 14, "y": -2, "deps": ["trading-hall"], "optional": true,
+     "icon": "minecraft:iron_sword",
+     "desc": ["Guard Villagers: crouch and right-click a villager with &eno job&r while holding any sword or crossbow. It becomes a &6Guard&r that defends the village from raids and monsters.", "", "Right-click a guard to give it armor, a shield and food."],
+     "tasks": [{"item": "minecraft:iron_sword"}, {"item": "minecraft:shield"}, {"checkmark": "Hire a guard"}],
+     "rewards": [{"item": "minecraft:iron_ingot", "count": 6}]}
   ]
 }

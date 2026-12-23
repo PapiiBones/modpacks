@@ -68,6 +68,8 @@
 	quest.08605F9C49D4F36A.title: "Reforged in the Sky"
 	quest.08DAE3E7F953BFA8.quest_desc: ["&6Create Structures Arise&r scatters 28 Create-built ruins over the world: windmills, mine trains, lost train stations, a pillager steampunk airship.", "Their chests hold kinetic parts. Find a windmill and see how someone else did it."]
 	quest.08DAE3E7F953BFA8.title: "Somebody Else's Windmill"
+	quest.094B91F35AB59FF3.quest_desc: ["Something is eating the livestock. &cChupacabras&r prowl temperate and hot biomes after dark and go for you or any animal they see. Fence and light the farm.", "", "Hunt three and cook the meat. Raw, it makes you hungry. Cooked, drakes love it."]
+	quest.094B91F35AB59FF3.title: "The Goatsucker"
 	quest.09D6BDA32B0523CE.quest_desc: ["Forbidden & Arcanus hides &dArcane Crystal&r ore deep underground, near bedrock. It is the base of every ritual in the mod.", "Grind some into dust; you will need a lot of it."]
 	quest.09D6BDA32B0523CE.title: "Forbidden Knowledge"
 	quest.0A05561E1E85D668.quest_desc: ["Macaw's Bridges: rope, log, rail and stone bridges with railings. Lay them in a line and the railings join up."]
@@ -80,6 +82,8 @@
 	quest.0B57DF2B4CD19D7D.title: "Wireless Redstone, Scripted"
 	quest.0B92EBA6DDB589CF.quest_desc: ["Under the swamp lies a maze. Its heart holds the Minoshroom and its axe.", "Its meef stroganoff cures the swamp's hunger curse."]
 	quest.0B92EBA6DDB589CF.title: "The Labyrinth"
+	quest.0BF84803948CCAD7.quest_desc: ["&6Basilisks&r wander the badlands. They hunt monsters and leave you alone unless you hit them first.", "", "Tame one like a horse: climb on with an empty hand until it stops throwing you off. Then add a saddle to steer it and a chest to carry your loot."]
+	quest.0BF84803948CCAD7.title: "Gentle Giant"
 	quest.0C0FAB2045F7DFF5.quest_desc: ["It's true after all."]
 	quest.0C0FAB2045F7DFF5.title: "Made of Cheese"
 	quest.0DB614DA11ED1D81.quest_desc: ["Bind a Djinni into a Dimensional Storage Actuator: a magic alternative to AE2 for your first big storage."]
@@ -143,6 +147,8 @@
 	quest.1594CD71AE894BCA.title: "Runic Arts"
 	quest.15BDE1ED6A18C5B0.quest_desc: ["&7Create: Flight Control&r turns airships into aircraft. An &7Altitude Hold&r keeps your ship at a set height while you walk the deck; an Attitude Hold keeps it level."]
 	quest.15BDE1ED6A18C5B0.title: "Hands Off the Wheel"
+	quest.15DFFDECF6085351.quest_desc: ["&6Drakes&r live in deserts and badlands. Feed a wild one &aCooked Chupacabra Meat&r: each piece has a one in three chance to tame it.", "", "A tamed drake follows you and fights at your side. Right-click to make it sit or stand."]
+	quest.15DFFDECF6085351.title: "How to Train Your Drake"
 	quest.162FFE8AB548D2C6.quest_desc: ["&aMacaw's&r doors, lights and paths turn a shed into a home: barn doors, street lamps and paved paths in every wood and stone.", "Craft one of each."]
 	quest.162FFE8AB548D2C6.title: "Front Door, Lit Path"
 	quest.1682775CC0EC544F.quest_desc: ["Macaw's Fences and Walls: picket fences, horse fences, hedges and fancy gates in every wood and stone.", "", "Fence in the garden with one of each."]
@@ -189,6 +195,8 @@
 	quest.1C6F74F54C8A6A2B.title: "Hypertubes"
 	quest.1C76A4D9F9A81425.quest_desc: ["Irradiate the right elements to make a neutron source pellet, the first step toward refined californium."]
 	quest.1C76A4D9F9A81425.title: "Neutron Source"
+	quest.1CCAF6D12EA5A9D7.quest_desc: ["&6Better Archeology&r hides ruins, stone circles, burial mounds and abandoned camps all over the Overworld.", "", "Take a brush to anything suspicious: sand, gravel and now &edirt&r and &ered sand&r. An &aIron Brush&r (feather, iron ingot, stick) works faster than the vanilla one. &6Artifact Shards&r turn up in suspicious blocks and inside ancient vases."]
+	quest.1CCAF6D12EA5A9D7.title: "Brush with History"
 	quest.1CD7333427527CA8.quest_desc: ["&6Spelunkery&r makes caves worth a proper trip: tangle roots hang from cave ceilings, and big ore veins, geodes and salt run through the stone.", "Craft a tangle ladder (tangle roots and sticks) to climb back out of a ravine, and a glowstick (slime ball, glow ink or glowstone dust, stick) that you can throw down a shaft."]
 	quest.1CD7333427527CA8.title: "Rope and Light"
 	quest.1CE509012619E915.quest_desc: ["Rocket fuel starts as oil. Ad Astra oil wells dot the oceans, and with the Giselle addon an Industrial Foregoing &eFluid Laser Drill&r can mine oil from any spot.", "Fill a bucket, then feed the Fuel Refinery."]
@@ -297,6 +305,8 @@
 	quest.2DFAD8DF3FD04540.title: "Long Live the King"
 	quest.2E4134A530E1CB07.quest_desc: ["The Replicator copies items from UU-Matter. It is the most powerful machine in the pack, so in Bones Ascension its recipe takes an antimatter pellet from the SPS.", "Feed it a scan target and a lot of power."]
 	quest.2E4134A530E1CB07.title: "Matter from Nothing"
+	quest.2ECF9C8B3683DCC9.quest_desc: ["Bronze from the Metallurgic Infuser can walk. Stand four &6Bronze Blocks&r in a T, like an iron golem, and put a &eCarved Pumpkin&r on top to build an &6Automaton&r: 100 health and a very heavy fist.", "", "It has no master yet. Right-click it with an &aAutomaton Gear&r (four bronze ingots in a ring). Each gear has a one in three chance to win it over, so bring a few.", "", "Ruined copper towers in the mountains hold one that never woke up: its pumpkin hangs one block too high. Move it down onto the shoulders."]
+	quest.2ECF9C8B3683DCC9.title: "Heart of Bronze"
 	quest.2F0107E2902D04D0.quest_desc: ["Deep Aether's stratus armor is the top tier of sky gear. Craft a full set from stratus ingots."]
 	quest.2F0107E2902D04D0.title: "Cover Me in Sunshine"
 	quest.2F5F45945D8FE8BD.quest_desc: ["&6Applied Create&r lets AE2 drive Create. A &6Brass Pattern Provider&r pushes autocrafting patterns into a Mechanical Crafter grid, the ME Gearbox and Stress P2P tunnels carry rotation through the network, and stress cells store it."]
@@ -409,6 +419,8 @@
 	quest.41478B6016BC1A47.title: "Summon the Wither"
 	quest.41741BA9051794A4.quest_desc: ["Find Iron's Catacombs, home of the Dead King."]
 	quest.41741BA9051794A4.title: "The Catacombs"
+	quest.42115F3E0F3D0170.quest_desc: ["Guard Villagers: crouch and right-click a villager with &eno job&r while holding any sword or crossbow. It becomes a &6Guard&r that defends the village from raids and monsters.", "", "Right-click a guard to give it armor, a shield and food."]
+	quest.42115F3E0F3D0170.title: "Town Watch"
 	quest.422F6E480871A26F.quest_desc: ["Print a circuit and a silicon plate, then press them together with redstone.", "Logic (gold), calculation (certus) and engineering (diamond) processors build everything else.", "Mekanism's Digital Miner also needs a logic processor."]
 	quest.422F6E480871A26F.title: "Three Processors"
 	quest.42587D456CC63BFB.quest_desc: ["Super Factory Manager moves items, fluids and power with a tiny script written on a disk.", "Cable your machines to a Factory Manager, label them with the label gun, and write `EVERY 20 TICKS DO INPUT FROM a OUTPUT TO b END`."]
@@ -451,6 +463,8 @@
 	quest.46E47A901617204C.title: "Store the Spin"
 	quest.4739A958D55E5D97.quest_desc: ["The &cMaze Mother&r swims the deepest corridors of the Ice Maze. Her drops make the Abyssal armor set, the best deep-sea gear in the pack."]
 	quest.4739A958D55E5D97.title: "Mother of the Maze"
+	quest.4798DBFFC613E6EE.quest_desc: ["A rare &fPegasus&r sometimes grazes in the mountains by day.", "", "Tame it like a horse: climb on with an empty hand until it accepts you. It needs no saddle. Press &ejump&r to leap and &ejump again&r in the air to fly. You can't get off until you land, which is probably for the best."]
+	quest.4798DBFFC613E6EE.title: "On White Wings"
 	quest.4898ADC8AE7CBDB9.quest_desc: ["Iron nuggets (or zinc) plus andesite. This is the backbone of every Create machine.", "Press &eW&r while hovering a Create item for its Ponder scene."]
 	quest.4898ADC8AE7CBDB9.title: "Andesite Alloy"
 	quest.49E4471248007E1F.quest_desc: ["With the Essence of the Bees in you, the &dSempiternal Sanctums&r open. Each colour holds a trial and an Essence: Raging, Knowing, Calming, Life, Radiance or Continuity.", "Enter any Sanctum. The trials inside are the Bumblezone's real boss fights."]
@@ -581,6 +595,8 @@
 	quest.5BA85FD9B98F5D48.title: "Legendary Ink"
 	quest.5BE2B5EB7598863B.quest_desc: ["Handcrafted adds tables, chairs, couches, shelves, counters and more. Right-click a chair, bench or couch to sit.", "Put a sheet or cushion on furniture to change its color."]
 	quest.5BE2B5EB7598863B.title: "Pull Up a Chair"
+	quest.5C2994ACFB441BF0.quest_desc: ["Small fossil sites hold &6Fossiliferous Dirt&r. Brush it for a skull or a body, then craft the two halves together.", "", "A finished fossil is more than a trophy. A &awolf&r fossil scares skeletons away, an &aocelot&r fossil scares creepers, and a &achicken&r fossil gives nearby players Slow Falling."]
+	quest.5C2994ACFB441BF0.title: "Old Bones"
 	quest.5C79E2087FD02F84.quest_desc: ["Illager hideouts hide a vault of loot under a camp. Clear the guards and take it."]
 	quest.5C79E2087FD02F84.title: "Raid the Raiders"
 	quest.5CAADD6D28DFB2A7.quest_desc: ["A Wither-tech machine under the Ancient Factory (Mech Eye). It recharges at its stations, so break them first."]
@@ -595,6 +611,8 @@
 	quest.5E1A0C725D4503AE.title: "A Breath of Fresh Air"
 	quest.5E58BA919E75A7B8.quest_desc: ["A turtle is a computer that moves. Craft one with a diamond pickaxe to make a mining turtle.", "Fuel it with coal (`refuel`), then run `excavate 8` and watch it dig an 8 by 8 shaft for you."]
 	quest.5E58BA919E75A7B8.title: "Turtle Power"
+	quest.5EB075AD39BB19F7.quest_desc: ["Nine Artifact Shards make an &6Unidentified Artifact&r. Put it in an &6Archeology Table&r (a brush, a shard and four planks) with a brush to learn what it was.", "", "The result is a book with one of three enchantments you can't get from an enchanting table:", "&bTunneling&r also breaks the block below the one you mine.", "&bSoaring Winds&r gives an Elytra a boost at take-off.", "&bPenetrating Strike&r partly ignores Protection."]
+	quest.5EB075AD39BB19F7.title: "It Belongs in a Museum"
 	quest.5EC98D3FEE23B007.quest_desc: ["&7Theurgy&r is alchemy from the author of Occultism. Its divination rod is tuned to one block and points to the nearest one.", "Look for sal ammoniac ore first: every Theurgy machine needs it."]
 	quest.5EC98D3FEE23B007.title: "Rods that Find Ore"
 	quest.5FA984A78D47B4DD.quest_desc: ["Throw an ender pearl at a &ebee nest or beehive&r and you fall into &eThe Bumblezone&r: a whole dimension of honeycomb, sugar water and very protective bees.", "Don't mine the brood blocks or pick up honey in front of the bees unless you want the Wrath of the Hive. To leave, fly or fall below the bottom of the world."]
@@ -728,6 +746,8 @@
 	quest.6F776AC1A22018D5.title: "The Starlight Golem"
 	quest.6FA5EE4262FA225E.quest_desc: ["Born in Chaos's &cKrampus&r is a rare night spawn under open sky in the Overworld (not in the Deep Dark or on mushroom islands). His henchmen roam too. Merry Christmas.", "Kill him for his horn (four permafrost shards and dark metal nuggets around it make a Stormcaller's Horn) and Krampus's bag."]
 	quest.6FA5EE4262FA225E.title: "Wrong Santa"
+	quest.6FDAA86E3FAC74DE.quest_desc: ["Under some taigas and jungles lies a &cburied catacomb&r: a maze of tombs, libraries and vaults, full of ancient vases to smash.", "", "Bring torches and a way back up. Explorer's Compass can find one if you search for &ecatacombs&r (pick the Better Archeology one)."]
+	quest.6FDAA86E3FAC74DE.title: "Beneath the Old Stones"
 	quest.6FE2E3DFB1C1A276.quest_desc: ["In this pack the Inscriber is built from five steel plates instead of iron ingots, so digital storage starts after the IE steel age.", "Put a press in the top slot to copy it, or use it to print circuits."]
 	quest.6FE2E3DFB1C1A276.title: "The Inscriber"
 	quest.7044F67CE1B1E1E1.quest_desc: ["A huge serpent in a stone courtyard. Its scales make the first Twilight armour.", "Killing it lifts the curse on the Lich's tower."]
@@ -813,6 +833,8 @@
 	quest.7F1F249AAA4D899E.title: "The Hydra"
 	quest.7F80C6129D71024F.quest_desc: ["Giselle's addon automates the space program. The Automation NASA Workbench builds rockets from piped-in parts, and the Fuel Loader fills any nearby rocket or rover.", "Add a Rocket Sensor and a comparator to launch on a redstone signal."]
 	quest.7F80C6129D71024F.title: "Mission Control"
+	quest.7FBBD1A1533BEF55.quest_desc: ["&6Supplementaries Squared&r adds more of everything. A Sack holds a small pile of items and keeps them when you break it. Craft it with any dye to colour it, so you know which one has the seeds.", "", "&6Plaques&r (three copper, iron or gold ingots in a row) label the wall above them."]
+	quest.7FBBD1A1533BEF55.title: "Sorted by Colour"
 	quest.7FBDB57812C852A2.quest_desc: ["&dArs Ocultas&r bridges Ars Nouveau and Occultism. Its altar turns a bound spirit into a spell glyph source.", "Silver, sourcestone, a drygmy shard and a mob jar around a golden sacrificial bowl."]
 	quest.7FBDB57812C852A2.title: "Spirits in the Glyphs"
 	quest.7FC6813F5D196354.quest_desc: ["Catch a blaze in an empty blaze burner. Feed it coal for heat, or blaze cakes for super-heating."]
@@ -822,16 +844,20 @@
 	task.03265A706FD7A8C3.title: "Got it"
 	task.06BE65E2B28E6422.title: "Carried a full chest to a new spot"
 	task.075558FD1F6F5E7B.title: "Tame a familiar"
+	task.0B35BE29BBA8B726.title: "Fly on a pegasus"
 	task.0BAD5AD5B3DD59E3.title: "Give the team a tour"
+	task.0C2B17AF0EB46D59.title: "Hire a guard"
 	task.10D994051F8E4BD5.title: "My Lua sorter moved items between chests"
 	task.16B8CF14FC524198.title: "Visited an overhauled village"
 	task.223EA996037232C1.title: "A turtle ran excavate"
 	task.24FB3BFD47F6A39E.title: "Pick a spot for your base"
 	task.27F25BF72076E4E9.title: "I'm ready to ascend"
+	task.303C2B9BBD0846C0.title: "Tame a drake"
 	task.332A2E862B65B8D9.title: "Ready"
 	task.34ECA3983903EDE8.title: "Gained height from a campfire updraft"
 	task.36804DEE255085B6.title: "Begin"
 	task.388033A47FB52864.title: "I have beaten every boss in the End"
+	task.443EC6416469784B.title: "Build and tame an Automaton"
 	task.535243E1EF1F6174.title: "My dashboard shows live base data"
 	task.593F6B44F4409130.title: "Read me"
 	task.76664EE13F66A3FB.title: "Opened the world map and claimed a chunk"

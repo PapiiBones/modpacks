@@ -130,6 +130,11 @@
     {"key": "meka-weapons", "title": "Meka-Weapons", "x": 12, "y": 6, "deps": ["mekasuit"], "optional": true,
      "desc": ["Mekanism Weapons adds the Meka-Tana and Meka-Bow. They take modules like the Mekasuit and drain energy instead of durability."],
      "tasks": [{"item": "mekaweapons:meka_tana"}],
-     "rewards": [{"table": "major-bounty"}]}
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "automaton", "title": "Heart of Bronze", "x": -2, "y": 0, "deps": ["casing"], "optional": true,
+     "icon": "mobs_of_mythology:automaton_head",
+     "desc": ["Bronze from the Metallurgic Infuser can walk. Stand four &6Bronze Blocks&r in a T, like an iron golem, and put a &eCarved Pumpkin&r on top to build an &6Automaton&r: 100 health and a very heavy fist.", "", "It has no master yet. Right-click it with an &aAutomaton Gear&r (four bronze ingots in a ring). Each gear has a one in three chance to win it over, so bring a few.", "", "Ruined copper towers in the mountains hold one that never woke up: its pumpkin hangs one block too high. Move it down onto the shoulders."],
+     "tasks": [{"item": "mekanism:block_bronze", "count": 4}, {"item": "mobs_of_mythology:gear", "count": 3}, {"checkmark": "Build and tame an Automaton"}],
+     "rewards": [{"item": "mekanism:ingot_bronze", "count": 16}, {"xp": 200}]}
   ]
 }

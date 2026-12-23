@@ -1100,5 +1100,56 @@
 			x: 12.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["68FD4FB3ED767561"]
+			icon: {
+				count: 1
+				id: "mobs_of_mythology:automaton_head"
+			}
+			id: "2ECF9C8B3683DCC9"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "3CDEC4A6D004536F"
+					item: {
+						count: 1
+						id: "mekanism:ingot_bronze"
+					}
+					type: "item"
+				}
+				{
+					id: "2F0F171350D5F359"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "62A1EFFB1DDF9568"
+					item: {
+						count: 1
+						id: "mekanism:block_bronze"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "28259EC520935284"
+					item: {
+						count: 1
+						id: "mobs_of_mythology:gear"
+					}
+					type: "item"
+				}
+				{
+					id: "443EC6416469784B"
+					type: "checkmark"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
 	]
 }

@@ -1867,5 +1867,287 @@
 			x: 6.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			icon: {
+				count: 1
+				id: "betterarcheology:iron_brush"
+			}
+			id: "1CCAF6D12EA5A9D7"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1C63FC2F458EC2AF"
+					item: {
+						count: 1
+						id: "minecraft:feather"
+					}
+					type: "item"
+				}
+				{
+					id: "11411224D26BFEEA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "52F6CF022617B8E5"
+					item: {
+						count: 1
+						id: "betterarcheology:iron_brush"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "4D63870E051FE1A7"
+					item: {
+						count: 1
+						id: "betterarcheology:artifact_shards"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1CCAF6D12EA5A9D7"]
+			icon: {
+				count: 1
+				id: "betterarcheology:wolf_fossil"
+			}
+			id: "5C2994ACFB441BF0"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "05057F3ED7FA2847"
+					item: {
+						count: 1
+						id: "minecraft:bone_block"
+					}
+					type: "item"
+				}
+				{
+					id: "72A8E7C73264DA47"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "betterarcheology:fossil_found"
+					criterion: ""
+					id: "01538988470DC145"
+					type: "advancement"
+				}
+			]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1CCAF6D12EA5A9D7"]
+			icon: {
+				count: 1
+				id: "betterarcheology:archeology_table"
+			}
+			id: "5EB075AD39BB19F7"
+			optional: true
+			rewards: [
+				{
+					count: 3
+					id: "19154ECAA66D3BA6"
+					item: {
+						count: 1
+						id: "betterarcheology:artifact_shards"
+					}
+					type: "item"
+				}
+				{
+					id: "47162AE8BE18363D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4023177C858931D5"
+					item: {
+						count: 1
+						id: "betterarcheology:archeology_table"
+					}
+					type: "item"
+				}
+				{
+					advancement: "betterarcheology:unidentified_artifact"
+					criterion: ""
+					id: "1ED0A7D3C830E531"
+					type: "advancement"
+				}
+			]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5EB075AD39BB19F7"]
+			icon: {
+				count: 1
+				id: "betterarcheology:loot_vase"
+			}
+			id: "6FDAA86E3FAC74DE"
+			optional: true
+			rewards: [
+				{
+					id: "45ABD25F08D900CB"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1B8BA5EB09128475"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1143E6900949C0C8"
+					structure: "betterarcheology:catacombs"
+					type: "structure"
+				}
+			]
+			x: -6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2B60B38DB100D7C7"]
+			icon: {
+				count: 1
+				id: "mobs_of_mythology:cooked_chupacabra_meat"
+			}
+			id: "094B91F35AB59FF3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "667D50F09DC6484E"
+					item: {
+						count: 1
+						id: "minecraft:lead"
+					}
+					type: "item"
+				}
+				{
+					id: "74E2C83D8A0D0E99"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					entity: "mobs_of_mythology:chupacabra"
+					id: "7278B6573C75FDAF"
+					type: "kill"
+					value: 3L
+				}
+				{
+					count: 3L
+					id: "5F0D303EA5DC85F1"
+					item: {
+						count: 1
+						id: "mobs_of_mythology:cooked_chupacabra_meat"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["094B91F35AB59FF3"]
+			icon: {
+				count: 1
+				id: "mobs_of_mythology:drake_spawn_egg"
+			}
+			id: "15DFFDECF6085351"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "75201CECD71E3B16"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "37CCACAD08B61AA7"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 5L
+					id: "676920E56900ED6F"
+					item: {
+						count: 1
+						id: "mobs_of_mythology:cooked_chupacabra_meat"
+					}
+					type: "item"
+				}
+				{
+					id: "303C2B9BBD0846C0"
+					type: "checkmark"
+				}
+			]
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["094B91F35AB59FF3"]
+			icon: {
+				count: 1
+				id: "mobs_of_mythology:basilisk_head"
+			}
+			id: "0BF84803948CCAD7"
+			optional: true
+			rewards: [
+				{
+					id: "155568E47E0C8217"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+				{
+					id: "72DE2B993ABB73B2"
+					item: {
+						count: 1
+						id: "minecraft:chest"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "mobs_of_mythology:tame_basilisk"
+					criterion: ""
+					id: "2B6131B7C48A7057"
+					type: "advancement"
+				}
+			]
+			x: -4.0d
+			y: 4.0d
+		}
 	]
 }

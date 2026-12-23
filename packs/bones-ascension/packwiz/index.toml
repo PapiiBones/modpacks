@@ -34,7 +34,7 @@ hash = "e10e34b3dc63460ed0bf8396f0f1e1db716c94ce339700b2a4d62629ec1fbd5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "893eab4160b881724058da050dd5e1849eb1e7e23853533ae2e4af0fd272fb92"
+hash = "1405abad20a9b374fee5f2bb4f367080e4b0e40033377245a68ad90c7acfc353"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -42,7 +42,7 @@ hash = "79fe20500af56bf8485370346c88874b38332f3ed7e86f557f5f88298b71f200"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
-hash = "fcf0a478be52b7f899a1cb07eb2b2bde281318992235d2a467562237335b6e54"
+hash = "44fd4b2580de257b2a07839f28b4b75daae58d0020839b111a5a9a7f668c9522"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
@@ -50,7 +50,7 @@ hash = "226d226395abceb90da8d4b52f7eb55bf28991a112950a721cb20e7ae30dd835"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "ab7818bdda02c13958d6d634a751cccf77ff9f7b78e1eb337f3c3ed274e1465f"
+hash = "46628e457f2fac92d6b16a538bc747fe6a4c0f24a495d97fac224bd676a26afd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/programming.snbt"
@@ -58,7 +58,7 @@ hash = "5d80877da8e7aaae94d4dc806d8b44ae6b619ed0c49cc132ce3cc7acbab8b162"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skyward.snbt"
-hash = "70e71226e20bde47490bae19d3ce9fdf22793e35704dfa816045174b0b5eb3cc"
+hash = "5fc4ae2db98acff27bd293082f2be1642da7bc218af7b797e5583facc02c3474"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/space_race.snbt"
@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6702ebf16cde984ff08a4c8d93ae9439c65a35018301a945bec9a01dfc98a4d2"
+hash = "ca61e7d394f5fc6d8a38ecd1d7e0cc9dc993894c512b9fa5759999db1fc9b339"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -141,6 +141,10 @@ file = "kubejs/server_scripts/gates.js"
 hash = "ec3c23d69479d7c614991263de21faaec3b62b03ea0846d14d0288bd8db67532"
 
 [[files]]
+file = "kubejs/server_scripts/spawns.js"
+hash = "77ae6b2b2a3e8f19d00f4834d5bb10cd144925a996099e4f1d1a23be27797625"
+
+[[files]]
 file = "mods/aces-spell-utils.pw.toml"
 hash = "62ac8d1527d4ea8e667e3cb8c652067f93aa4b0203addc350c905690c57310d5"
 metafile = true
@@ -202,7 +206,7 @@ metafile = true
 
 [[files]]
 file = "mods/almostunified.pw.toml"
-hash = "c1e9a7dbd8e5fa32b9d371dc5099bbda268b17a15978fade36d3426492d70ac7"
+hash = "b3ac9c23743b9a08c150918752a1c2ed9aeaa1ff3103134871f6a2989973c76c"
 metafile = true
 
 [[files]]
@@ -282,7 +286,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-n-spells.pw.toml"
-hash = "44c027d3e3a7f79939db4a7b27e76351777a33ec08e43d26c6852e96818bd2f1"
+hash = "45623475e2816e4d428ca2922dab9d5b68ab737b1311c8a060e3ccdd31573f9f"
 metafile = true
 
 [[files]]
@@ -322,7 +326,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "a7b1262b8bb29f66f06f979c7c741cba1868187fd385a9a7a6a28f02acdd18cf"
+hash = "b2b9ba51c31de482edc1a7c95261ccf71bbdbb0198711d2708de040c837f1d15"
 metafile = true
 
 [[files]]
@@ -343,6 +347,11 @@ metafile = true
 [[files]]
 file = "mods/better-advancements.pw.toml"
 hash = "3f847f6652d70430d9b1621aa78fa2b78ff3d97c536852435d1575562f44a963"
+metafile = true
+
+[[files]]
+file = "mods/better-archeology.pw.toml"
+hash = "8c8ae93648557e7c53e02936264a048ae824c9b3d838a3d30967f0fdfe6935a0"
 metafile = true
 
 [[files]]
@@ -387,7 +396,7 @@ metafile = true
 
 [[files]]
 file = "mods/carry-on.pw.toml"
-hash = "20266e65db8d011397d71e0b5e0ef27ebb083e96b8750f25700eabf7d33c043f"
+hash = "6f6a698ac3c1f327007ab6025da31c0e89f9c0b95ec604c6a4b7751814a10058"
 metafile = true
 
 [[files]]
@@ -482,7 +491,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-bitterballen.pw.toml"
-hash = "489d843b71fc943d754161780c689240ee0c4fc90d2d7863fea3b3d400b403b5"
+hash = "69db34ca39d60621285cd17867e2d055a70a8ecb84d867f27dadc42f1f8cb5e5"
 metafile = true
 
 [[files]]
@@ -537,7 +546,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-flight-control.pw.toml"
-hash = "01ea5f65e56d6300cc3e70c7bf47a2595139a219979076b138411acefe7a4ced"
+hash = "0805089e566adf24a32eb0f4c484b9884178873a283f6e7bb213a0c47a24fe8c"
 metafile = true
 
 [[files]]
@@ -827,7 +836,7 @@ metafile = true
 
 [[files]]
 file = "mods/friends-and-foes-forge.pw.toml"
-hash = "db6eea8396996be248b2bd63c1e939c2d5959a963e30584d1fd45356de7cbd8e"
+hash = "4620fd0ee8c15a9863fa7a4785aca8c815c7f8e73796e7a8af988e83f2db1319"
 metafile = true
 
 [[files]]
@@ -987,7 +996,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "d1314bacf5b862c0153f4270ef04aeeda17ef56bfcf50736736546ab33c0fce1"
+hash = "bb7fc085399008d683b1b4cfe2dba9429a3bf98ec329d413dad975f7ffa34a52"
 metafile = true
 
 [[files]]
@@ -1052,7 +1061,7 @@ metafile = true
 
 [[files]]
 file = "mods/lootr.pw.toml"
-hash = "e95b9412a29a8b368447384e72775977601793fe514126eb6421eacd79d8d0e9"
+hash = "7bb870551504f48b52f95ea64b7e2f9c7ae854cb616757f87e642fbadf872cec"
 metafile = true
 
 [[files]]
@@ -1127,7 +1136,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism-additions.pw.toml"
-hash = "298328fee4c612b3c6c6fbdd5f42d441d1403d2fb933bfd149d2d51b76e4ef25"
+hash = "1fd4d3eb26992ccaade83550dc2ee2a148be410076306db1997b0d8d54b242e9"
 metafile = true
 
 [[files]]
@@ -1142,7 +1151,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism-generators.pw.toml"
-hash = "889a492e508c024307f572d1d8087e8e7ceb22765a7e9c46d2d0f8905d01f234"
+hash = "3c8433ec3b4ad4d17684fe1c160d928b59f7c2ff3c8ee060212465f5f5bebefc"
 metafile = true
 
 [[files]]
@@ -1152,7 +1161,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism-tools.pw.toml"
-hash = "eb7a3f0da2240527cb23652a4e9e68c93bb6413aa4a10566f71f0b059dbb3107"
+hash = "b9d87cd0956739400ca7964a18521b83dedd066731edc9079eee0e7893aea671"
 metafile = true
 
 [[files]]
@@ -1167,7 +1176,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism.pw.toml"
-hash = "aa7b2987a59dd7b9afbef5d55783a0e8093eed382edaa4c4443c54cbf98d1836"
+hash = "ad4b4dc2536c2197d398642c4e017bf27ccb2887c5a18e71e39bba24dd23a0a9"
 metafile = true
 
 [[files]]
@@ -1188,6 +1197,11 @@ metafile = true
 [[files]]
 file = "mods/mmmmmmmmmmmm.pw.toml"
 hash = "a2bfe8fa98acf1110482a1b043a2b6b9eabddbe1c47e204331d3a4e4bbe2742c"
+metafile = true
+
+[[files]]
+file = "mods/mobs-of-mythology.pw.toml"
+hash = "345e87353ab207b2588cb6be481719f6bfe7ecd7eb4097257981bb128c48dad2"
 metafile = true
 
 [[files]]
@@ -1362,7 +1376,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "573d1db102a9b5105652523b3ef7f04dc44b3298d451b599adec6b55246ea0c4"
+hash = "f45e693dbc1af5676ae8556c628574d17219a6ccd0d65269e72430c38bf7b6d2"
 metafile = true
 
 [[files]]
@@ -1402,7 +1416,7 @@ metafile = true
 
 [[files]]
 file = "mods/sable.pw.toml"
-hash = "a59c4ce15b366b7e27795c3886bdf91e6a62e1116782e46d7ce064bbf5f243ec"
+hash = "f5b41539814e3f2acc0407c8c6b439dd2aa374b64cc5319164db5a7c48d59d3b"
 metafile = true
 
 [[files]]
@@ -1452,12 +1466,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "b3517a472097565528032fe6dc575ae90bc7e98638744d60da1055c42feb924f"
+hash = "bb61417e3ccf3b48bc2fde0d7d110afd2a98ff2889764658aea727d5a8c7339f"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "f0ece9051b89e9d2eec40bab4e4b1963cf35b37851866abf88c66a0585fed627"
+hash = "2db82ab71dffacb12978b9ea53d281128426a70decdb93a545b80161d892ac49"
 metafile = true
 
 [[files]]
@@ -1472,7 +1486,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "b3a8067c1f5b2900cf0da2d7410594f9a080b3579f5c757d8ce3e3c21242d7e5"
+hash = "38aaea56ccb8a037c39bb09d40910fa803e0e63daa9e01cf7ba8ec34fe4e8048"
 metafile = true
 
 [[files]]
@@ -1487,7 +1501,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "5af4d38ba02d819fb8e6e5639b9abc3220ccba2c6a39b9be6810a1c44a25a07e"
+hash = "149f319dbf283d14a797e0c9ae4ebd009db2eaad9ee1ca9a8e8b17960d153ff4"
 metafile = true
 
 [[files]]
@@ -1532,12 +1546,17 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "b50363453ff5bc08fc186ab3f08e5def306de7420bf2a69d6be9dce1479a084e"
+hash = "ec605363df0adcbffc3101b4165eae1e2708ff0456d4baf7055e5ceeeb6f3eeb"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries-squared.pw.toml"
+hash = "2c8d2cb603402e9092479e0b292398852eee884d2d5dae45128b5f86b5fee9bb"
 metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "b0b47e1a1bb5ead369ec3d2b401c5b0ac4fe4b04b38c149bca3edcbdcfc42391"
+hash = "4c87d3fd4a519b97646fb09ed8f54ef2db6f0e33d731389bf3532b8349697758"
 metafile = true
 
 [[files]]
