@@ -1,12 +1,12 @@
 name = "totw-modded"
-filename = "totw_modded-neoforge-1.21-1.0.9.jar"
+filename = "totw_modded-neoforge-1.21-1.1.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/54eqfZSC/versions/AxSm5PB9/totw_modded-neoforge-1.21-1.0.9.jar"
+url = "https://cdn.modrinth.com/data/54eqfZSC/versions/gmNDu7iI/totw_modded-neoforge-1.21-1.1.5.jar"
 hash-format = "sha512"
-hash = "c08945af3fac429e42ce0d7081d4995e953dd8d385c50e0270883d46db4d7f734189eb3e1bf94a858c6b4391a1f7054a2cada939cee85fd5fe3318c24ec505ed"
+hash = "12be208dbf5598f545399b1da3fd65204de3febbf2ad7f567039f7fcee48f80766cf865f431f40fb383a707a74742712779b5b321225d6abc0a05f32565ec712"
 
 [update.modrinth]
 mod-id = "54eqfZSC"
-version = "AxSm5PB9"
+version = "gmNDu7iI"

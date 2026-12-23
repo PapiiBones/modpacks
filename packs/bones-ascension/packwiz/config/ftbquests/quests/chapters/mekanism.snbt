@@ -978,5 +978,178 @@
 			x: 6.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["14CCE3B29D5417F8"]
+			id: "7962CCA6F5459B9A"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "6DFF2B0A88381B00"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "0135060E932C1723"
+					item: {
+						count: 1
+						id: "mekanismtools:osmium_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["68FD4FB3ED767561"]
+			id: "19A68566F9F5BE1F"
+			optional: true
+			rewards: [
+				{
+					id: "743BDCF31DDF99C8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4076480A2B2454B7"
+					item: {
+						count: 1
+						id: "mekanismadditions:white_glow_panel"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "25302BB0B70D500E"
+					item: {
+						count: 1
+						id: "mekanismadditions:white_balloon"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4B42226B6277990E"]
+			id: "25076F385F15330B"
+			optional: true
+			rewards: [
+				{
+					id: "3A25AF0DC91F7C50"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "6148D507737D9ED8"
+					item: {
+						count: 1
+						id: "evolvedmekanism:overclocked_control_circuit"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7071BF358408E02A"
+					item: {
+						count: 1
+						id: "evolvedmekanism:alloyer"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["62FE7087FB73F39C"]
+			id: "307D1B8989C1F352"
+			optional: true
+			rewards: [
+				{
+					id: "564667CAC8119946"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "585C00EDCD261ABC"
+					item: {
+						count: 1
+						id: "mekaweapons:meka_tana"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["68FD4FB3ED767561"]
+			icon: {
+				count: 1
+				id: "mobs_of_mythology:automaton_head"
+			}
+			id: "2ECF9C8B3683DCC9"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "3CDEC4A6D004536F"
+					item: {
+						count: 1
+						id: "mekanism:ingot_bronze"
+					}
+					type: "item"
+				}
+				{
+					id: "2F0F171350D5F359"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "62A1EFFB1DDF9568"
+					item: {
+						count: 1
+						id: "mekanism:block_bronze"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "28259EC520935284"
+					item: {
+						count: 1
+						id: "mobs_of_mythology:gear"
+					}
+					type: "item"
+				}
+				{
+					id: "443EC6416469784B"
+					type: "checkmark"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
 	]
 }
