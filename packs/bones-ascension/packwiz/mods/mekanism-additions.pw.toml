@@ -1,12 +1,12 @@
 name = "mekanism-additions"
-filename = "MekanismAdditions-1.21.1-10.7.19.85.jar"
+filename = "MekanismAdditions-1.21.1-10.7.20.86.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/a6F3uASn/versions/6mkdykZa/MekanismAdditions-1.21.1-10.7.19.85.jar"
+url = "https://cdn.modrinth.com/data/a6F3uASn/versions/22AY7AkC/MekanismAdditions-1.21.1-10.7.20.86.jar"
 hash-format = "sha512"
-hash = "6bdd4b00d19f316c7486ec27e78fe1204427fea4ad1c15c13a395956c4d1d7eb7f55438f0399b623820eae02fa5a690cece6cbb57c1b5923e1185c389bf0ddb7"
+hash = "b1c257dd19a1584b6136c2a2ed09fdb7e4ad1de52c42459d9ea037ea5e1d884a01d5778d76c532f491e7d839716ed55d9d3ecccc5553ee8ef91cfd44a1636a3f"
 
 [update.modrinth]
 mod-id = "a6F3uASn"
-version = "6mkdykZa"
+version = "22AY7AkC"

@@ -14,7 +14,7 @@ Minecraft version and loader. cfwidget has no dependency data, so the newest
 jar is downloaded and its mods.toml read (the same reader export_packwiz.py
 uses): "needs" lists required mod ids that no jar in modids.json provides.
 """
-import argparse, json, pathlib, sys, urllib.parse, urllib.request
+import argparse, json, pathlib, sys, urllib.error, urllib.parse, urllib.request
 
 import modtoml
 
@@ -97,7 +97,12 @@ def main():
                 continue
             pid = dep["project_id"]
             if pid not in names:
-                names[pid] = get(f"/project/{pid}")["slug"]
+                try:
+                    names[pid] = get(f"/project/{pid}")["slug"]
+                except urllib.error.HTTPError as e:
+                    if e.code != 404:  # 404: a deleted or private dependency (2026-12-24)
+                        raise
+                    names[pid] = f"{pid} (gone from Modrinth)"
             if names[pid] not in have:
                 missing.append(names[pid])
         print(f"{slug:32} {len(vers):3} builds  {v['version_number']}  {v['date_published'][:10]}  "

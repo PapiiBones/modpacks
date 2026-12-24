@@ -1,0 +1,10 @@
+{
+  "structures": [
+    { "structure": "nova_structures:stray_fort", "weight": 2 },
+    { "structure": "nova_structures:lone_citadel", "weight": 1 }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread", "salt": 5004938900, "spacing": 80, "separation": 16,
+    "exclusion_zone": { "other_set": "minecraft:villages", "chunk_count": 10 }
+  }
+}

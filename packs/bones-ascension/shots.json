@@ -16,7 +16,7 @@
    "name": "vista",
    "title": "Overworld from above",
    "commands": [
-    "execute at @p positioned over world_surface run tp @p ~ ~45 ~ facing ~70 ~ ~70"
+    "execute at @p positioned over world_surface run tp @p ~ ~45 ~ -45.0 25.2"
    ],
    "wait": 45,
    "caption": "The same spot from 45 blocks up."
@@ -44,13 +44,553 @@
    "settle": true
   },
   {
+   "name": "christmas-town",
+   "title": "New quest in 0.57.0: Christmas Town",
+   "locate": "#ctov:village_christmas",
+   "commands": [
+    "time set 12000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~24 ~-28 -45.0 30.0"
+   ],
+   "wait": 75,
+   "caption": "ChoiceTheorem's Christmas village in the snow, for Christmas Eve. The Getting Started quest 'Christmas Town' sends players here.",
+   "settle": true
+  },
+  {
+   "name": "lone-citadel",
+   "title": "New quest in 0.57.0: the Lone Citadel",
+   "locate": "nova_structures:lone_citadel",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {tx} 280 {tz}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-38 ~8 ~-38 -45.0 18.0"
+   ],
+   "wait": 75,
+   "caption": "A Dungeons and Taverns citadel in the snow: trial rooms, then a frozen Breeze boss. Today's datapack change makes it easier to find. Dungeon Delving quest 'The Freezing Breeze'.",
+   "settle": true,
+   "probe": 64
+  },
+  {
+   "name": "toxic-lair",
+   "title": "New quest in 0.57.0: the Toxic Lair",
+   "locate": "nova_structures:toxic_lair",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~26 ~-30 -45.0 32.0"
+   ],
+   "wait": 45,
+   "caption": "An overgrown stepped temple in the swamp, home of the Spider Queen. The nearest one was 23,800 blocks from spawn; today's datapack change brings it to 5,900. Dungeon Delving quest 'Pest Control'.",
+   "settle": true
+  },
+  {
+   "name": "desert-temple",
+   "title": "New quest in 0.57.0: the Pharaoh's temple",
+   "locate": "betterdeserttemples:desert_temple",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-42 ~34 ~-42 -45.0 30.0"
+   ],
+   "wait": 45,
+   "caption": "YUNG's Better Desert Temple. The Pharaoh waits below. Dungeon Delving quest 'Eternal Slumber'.",
+   "settle": true
+  },
+  {
+   "name": "dnt-end-castle",
+   "title": "New quest in 0.57.0: the End Castle",
+   "locate": "minecraft:the_end@nova_structures:end_castle",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_end run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in minecraft:the_end positioned {x} 0 {z} positioned over world_surface run tp @p ~-45 ~34 ~-45 -45.0 27.0"
+   ],
+   "wait": 45,
+   "caption": "The Dungeons and Taverns End Castle, home of the Phantom miniboss and the last stop of the quest 'Dungeon Master'.",
+   "settle": true
+  },
+  {
+   "name": "myth-deck",
+   "title": "New in 0.56.0: Mobs of Mythology",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 115 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 105 300 -77 125 300 -65 minecraft:grass_block",
+    "execute in minecraft:overworld run fill 105 301 -65 125 301 -65 minecraft:stone_brick_wall",
+    "execute in minecraft:overworld run summon mobs_of_mythology:automaton 108.5 301 -69.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon mobs_of_mythology:basilisk 112.5 301 -69.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon mobs_of_mythology:pegasus 117.5 301 -69.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon mobs_of_mythology:drake 121.5 301 -70.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon mobs_of_mythology:chupacabra 111.5 301 -74.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon mobs_of_mythology:kobold_warrior 114.5 301 -74.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon mobs_of_mythology:kobold 116.5 301 -74.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon mobs_of_mythology:sporeling 119.5 301 -74.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run tp @p 115.5 305.5 -82.5 0 17"
+   ],
+   "wait": 60,
+   "caption": "Mobs of Mythology, frozen for the photo. Back row, left to right: a drake, a pegasus, a basilisk and a bronze Automaton. Front row: a sporeling, a kobold, a kobold warrior and a chupacabra. Drakes, basilisks, pegasi and Automatons can all be tamed.",
+   "settle": true
+  },
+  {
+   "name": "automaton-build",
+   "title": "New in 0.56.0: building an Automaton from Mekanism bronze",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 145 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 138 300 -77 152 300 -67 minecraft:polished_andesite",
+    "execute in minecraft:overworld run fill 138 301 -68 152 304 -68 minecraft:cut_copper",
+    "execute in minecraft:overworld run setblock 141 301 -71 mekanism:block_bronze",
+    "execute in minecraft:overworld run fill 140 302 -71 142 302 -71 mekanism:block_bronze",
+    "execute in minecraft:overworld run setblock 148 301 -71 mekanism:block_bronze",
+    "execute in minecraft:overworld run fill 147 302 -71 149 302 -71 mekanism:block_bronze",
+    "sleep 2",
+    "execute in minecraft:overworld run setblock 148 303 -71 minecraft:carved_pumpkin[facing=north]",
+    "sleep 3",
+    "execute in minecraft:overworld as @e[type=mobs_of_mythology:automaton,x=148,y=301,z=-71,distance=..6] run data merge entity @s {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run tp @p 145.5 304.5 -79.5 0 16"
+   ],
+   "wait": 60,
+   "caption": "Right: four Mekanism bronze blocks in a T. Left: the same T after a carved pumpkin went on top. It became a living Automaton. This did not work until today's tag fix (the mod only accepted its own bronze block, which players can't get in this pack). Mekanism quest 'Heart of Bronze'.",
+   "settle": true
+  },
+  {
+   "name": "archeology-deck",
+   "title": "New in 0.56.0: Better Archeology and Supplementaries Squared",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 175 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 168 300 -77 182 300 -67 minecraft:mud_bricks",
+    "execute in minecraft:overworld run fill 168 301 -68 182 304 -68 minecraft:packed_mud",
+    "execute in minecraft:overworld run setblock 170 301 -71 betterarcheology:archeology_table",
+    "execute in minecraft:overworld run setblock 172 301 -71 betterarcheology:wolf_fossil",
+    "execute in minecraft:overworld run setblock 174 301 -71 betterarcheology:villager_fossil",
+    "execute in minecraft:overworld run setblock 176 301 -71 betterarcheology:chicken_fossil",
+    "execute in minecraft:overworld run setblock 178 301 -71 betterarcheology:loot_vase",
+    "execute in minecraft:overworld run setblock 180 301 -71 betterarcheology:loot_vase_creeper",
+    "execute in minecraft:overworld run setblock 170 301 -74 betterarcheology:fossiliferous_dirt",
+    "execute in minecraft:overworld run setblock 171 301 -74 betterarcheology:suspicious_red_sand",
+    "execute in minecraft:overworld run setblock 174 301 -74 suppsquared:sack_red",
+    "execute in minecraft:overworld run setblock 175 301 -74 suppsquared:sack_blue",
+    "execute in minecraft:overworld run setblock 176 301 -74 suppsquared:sack_yellow",
+    "execute in minecraft:overworld run setblock 178 301 -74 suppsquared:copper_lantern",
+    "execute in minecraft:overworld run setblock 179 301 -74 suppsquared:brass_lantern",
+    "execute in minecraft:overworld run setblock 180 301 -74 suppsquared:gold_candle_holder",
+    "execute in minecraft:overworld run summon minecraft:item_frame 171 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"betterarcheology:iron_brush\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 174 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"betterarcheology:artifact_shards\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 177 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"betterarcheology:unidentified_artifact\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 180 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"betterarcheology:bomb\",count:1}}",
+    "execute in minecraft:overworld run tp @p 175.5 304.5 -79.5 0 18"
+   ],
+   "wait": 60,
+   "caption": "Back row, left to right: two ancient vases, then chicken, villager and wolf fossils, and the Archeology Table. Front row: a gold candle holder, brass and copper lanterns and dyed sacks from Supplementaries Squared, then suspicious red sand and fossiliferous dirt to brush. Frames: rusty bomb, unidentified artifact, artifact shards, iron brush.",
+   "settle": true
+  },
+  {
+   "name": "automaton-tower",
+   "title": "New in 0.56.0: the copper tower and its sleeping Automaton",
+   "locate": "mobs_of_mythology:automaton_structure",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-24 ~38 ~-24 -45.0 32.0"
+   ],
+   "wait": 45,
+   "caption": "A ruined copper tower in the mountains. A dormant bronze Automaton stands inside with its pumpkin one block too high; move it down to wake it.",
+   "settle": true
+  },
+  {
+   "name": "light-temple",
+   "title": "New in 0.56.0: Light Temple",
+   "locate": "betterarcheology:light_temple",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-24 ~30 ~-24 -45.0 35.0"
+   ],
+   "wait": 45,
+   "caption": "A small Better Archeology temple by the water, with vases and suspicious blocks to search.",
+   "settle": true
+  },
+  {
+   "name": "jungle-ruin",
+   "title": "New in 0.56.0: a jungle temple ruin",
+   "locate": "betterarcheology:temple_jungle",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-20 ~30 ~-20 -45.0 35.0"
+   ],
+   "wait": 45,
+   "caption": "A stepped pyramid in the jungle from Better Archeology, 1,675 blocks from spawn on the test seed.",
+   "settle": true
+  },
+  {
+   "name": "quest-deck-polish",
+   "title": "New quests in 0.55.0 (polish day)",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 75 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 68 300 -77 82 300 -67 minecraft:polished_andesite",
+    "execute in minecraft:overworld run fill 68 301 -68 82 304 -68 minecraft:stone_bricks",
+    "execute in minecraft:overworld run setblock 70 300 -71 create:blaze_burner[blaze=kindled]",
+    "execute in minecraft:overworld run setblock 70 301 -71 create:basin",
+    "execute in minecraft:overworld run setblock 70 303 -71 create_bic_bit:mechanical_fryer",
+    "execute in minecraft:overworld run setblock 73 301 -71 create_connected:kinetic_battery",
+    "execute in minecraft:overworld run setblock 75 301 -71 create_connected:item_silo",
+    "execute in minecraft:overworld run setblock 75 302 -71 create_connected:item_silo",
+    "execute in minecraft:overworld run setblock 77 301 -70 createdeco:yellow_brass_lamp",
+    "execute in minecraft:overworld run setblock 78 302 -68 createdeco:brass_window",
+    "execute in minecraft:overworld run setblock 79 301 -71 supplementaries:jar",
+    "execute in minecraft:overworld run fill 81 301 -70 81 303 -70 supplementaries:rope",
+    "execute in minecraft:overworld run fill 68 301 -76 72 301 -76 mcwfences:oak_picket_fence",
+    "execute in minecraft:overworld run fill 78 301 -76 82 301 -76 mcwfences:oak_hedge",
+    "execute in minecraft:overworld run summon minecraft:item_frame 69 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"naturalist:antler\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 71 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"naturalist:fur\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 73 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"naturalist:whistle\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 75 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"minecraft:honeycomb\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 77 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"irons_spellbooks:arcane_essence\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 79 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"create_bic_bit:fries\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 81 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"minecraft:totem_of_undying\",count:1}}",
+    "execute in minecraft:overworld run tp @p 75.5 305 -79.5 0 24"
+   ],
+   "wait": 60,
+   "caption": "Things today's 12 new quests ask for. Right: a Create: Bitterballen Mechanical Fryer over a basin on a lit Blaze Burner. Middle: a Create: Connected Kinetic Battery (gold) and a two-high Item Silo (blue). Left: a Supplementaries jar and a hanging rope, a Create Deco brass lamp, and a brass window in the back wall. Macaw's picket fence (front right) and hedge (front left). Item frames, left to right: a totem (the Wither's Wrath challenges), fries, arcane essence, honeycomb, whistle, fur and antler. Built 230 blocks above world spawn like the other decks; the camera faces south.",
+   "settle": true
+  },
+  {
+   "name": "wildlife-deck",
+   "title": "New in 0.54.0: Naturalist wildlife",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 35 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 28 300 -77 42 300 -67 minecraft:grass_block",
+    "execute in minecraft:overworld run fill 28 301 -68 42 301 -68 minecraft:oak_fence",
+    "execute in minecraft:overworld run setblock 29 301 -76 minecraft:poppy",
+    "execute in minecraft:overworld run setblock 30 301 -76 minecraft:dandelion",
+    "execute in minecraft:overworld run setblock 40 301 -76 minecraft:cornflower",
+    "execute in minecraft:overworld run setblock 41 301 -76 minecraft:allium",
+    "execute in minecraft:overworld run summon naturalist:bear 30.5 301 -70.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon naturalist:deer 33.5 301 -70.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon naturalist:boar 36.5 301 -70.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon naturalist:elephant 39.5 301 -69.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon naturalist:duck 32.5 301 -74.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon naturalist:hedgehog 35.5 301 -74.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon naturalist:tortoise 38.5 301 -74.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon naturalist:butterfly 31.5 303 -73.5 {NoAI:1b,PersistenceRequired:1b}",
+    "execute in minecraft:overworld run summon naturalist:butterfly 37.5 303 -72.5 {NoAI:1b,PersistenceRequired:1b}",
+    "execute in minecraft:overworld run tp @p 35.5 305 -80.5 0 18"
+   ],
+   "wait": 60,
+   "caption": "Naturalist animals on a meadow deck, frozen for the photo. Back row, left to right: an elephant, a boar, a deer and a brown bear, with two orange butterflies beside the elephant and the bear. Front row: a tortoise, a hedgehog and a duck. Built 230 blocks above world spawn so the client already has the chunks drawn.",
+   "settle": true
+  },
+  {
+   "name": "kitchen-deck",
+   "title": "New in 0.54.0: Chef's Delight and Fisherman's Trap",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 55 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 48 300 -77 62 300 -67 minecraft:spruce_planks",
+    "execute in minecraft:overworld run fill 48 301 -68 62 304 -68 minecraft:bricks",
+    "execute in minecraft:overworld run setblock 51 301 -70 farmersdelight:cooking_pot",
+    "execute in minecraft:overworld run setblock 51 300 -70 minecraft:campfire",
+    "execute in minecraft:overworld run setblock 55 301 -70 farmersdelight:skillet",
+    "execute in minecraft:overworld run summon minecraft:villager 51.5 301 -71.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f],VillagerData:{profession:\"chefsdelight:chef\",level:2,type:\"minecraft:plains\"}}",
+    "execute in minecraft:overworld run summon minecraft:villager 55.5 301 -71.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f],VillagerData:{profession:\"chefsdelight:cook\",level:2,type:\"minecraft:plains\"}}",
+    "execute in minecraft:overworld run fill 58 300 -74 61 300 -70 minecraft:water",
+    "execute in minecraft:overworld run setblock 59 300 -72 fishermens_trap:fishtrap",
+    "execute in minecraft:overworld run setblock 60 300 -73 fishermens_trap:fishtrap",
+    "execute in minecraft:overworld run summon minecraft:item_frame 50 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"naturalist:capture_net\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 52 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"naturalist:knapsack\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 54 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"naturalist:cooked_venison\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 56 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"naturalist:butterfly\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 58 303 -69 {Facing:2b,Fixed:1b,Item:{id:\"fishermens_trap:fishtrap\",count:1}}",
+    "execute in minecraft:overworld run tp @p 55.5 305 -79.5 0 24"
+   ],
+   "wait": 60,
+   "caption": "Chef's Delight villagers: a Cook at a Farmer's Delight skillet (middle) and a Chef at a cooking pot over a campfire (right; the smoke rises from the pot). Two Fisherman's Traps sit in the pool on the left. The water spills down under the deck because the deck floats in the sky. The item frames on the wall hold this update's quest items, left to right: a fish trap, a butterfly, cooked venison, a knapsack and a capture net. The Naturalist deck is on the right. Built 230 blocks above world spawn so the client already has the chunks drawn.",
+   "settle": true
+  },
+  {
+   "name": "christmas-deck",
+   "title": "New in 0.53.0: Krampus, gingerbread and the new quest items",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 6807 306 -10",
+    "sleep 60",
+    "execute in minecraft:overworld run fill 6800 300 -5 6814 300 5 minecraft:snow_block",
+    "execute in minecraft:overworld run fill 6800 301 4 6814 304 4 create_confectionery:gingerbreak_bricks",
+    "execute in minecraft:overworld run fill 6805 301 3 6809 301 3 create_confectionery:gingerbread_block",
+    "execute in minecraft:overworld run setblock 6801 301 -2 create_confectionery:candy_cane_block",
+    "execute in minecraft:overworld run setblock 6813 301 -2 create_confectionery:candy_cane_block",
+    "execute in minecraft:overworld run summon minecraft:item_frame 6803 303 3 {Facing:2b,Fixed:1b,Item:{id:\"hexalia:brew_of_daybloom\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 6805 303 3 {Facing:2b,Fixed:1b,Item:{id:\"hexalia:sage_pendant\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 6807 303 3 {Facing:2b,Fixed:1b,Item:{id:\"spelunkery:depth_gauge\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 6809 303 3 {Facing:2b,Fixed:1b,Item:{id:\"spelunkery:parachute\",count:1}}",
+    "execute in minecraft:overworld run summon minecraft:item_frame 6811 303 3 {Facing:2b,Fixed:1b,Item:{id:\"create_confectionery:gingerbread_man\",count:1}}",
+    "execute in minecraft:overworld run summon born_in_chaos_v1:krampus 6804.5 301 0.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon born_in_chaos_v1:krampus_henchman 6810.5 301 0.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run setblock 6807 301 -1 hexalia:ritual_table",
+    "execute in minecraft:overworld run tp @p 6807.5 305 -7.5 0.0 27.2"
+   ],
+   "wait": 60,
+   "caption": "Born in Chaos's Krampus (right) and a Krampus henchman (left) on a snow deck, in front of a wall of Create: Confectionery gingerbread bricks with a row of gingerbread blocks and candy cane blocks at the corners. In the middle is Hexalia's ritual table. The item frames on the wall hold this update's quest items. Left to right: a gingerbread man, a Spelunkery parachute and depth gauge, and a Hexalia Sage Pendant. Krampus hides the Brew of Daybloom. Retaken once: on the first try the server was 48 s behind and the deck chunks hadn't drawn.",
+   "settle": true
+  },
+  {
+   "name": "witch-deck",
+   "title": "New in 0.52.0: Hexalia, Spelunkery, Guard Villagers and the target dummy",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 6507 306 -10",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 6500 300 -5 6514 300 5 minecraft:moss_block",
+    "execute in minecraft:overworld run setblock 6501 301 -2 hexalia:small_cauldron",
+    "execute in minecraft:overworld run setblock 6503 301 -2 hexalia:ritual_brazier",
+    "execute in minecraft:overworld run setblock 6505 301 -2 hexalia:ritual_table",
+    "execute in minecraft:overworld run setblock 6507 301 -2 hexalia:herb_jar",
+    "execute in minecraft:overworld run setblock 6509 301 -2 hexalia:salt_lamp",
+    "execute in minecraft:overworld run setblock 6511 301 -2 spelunkery:raw_magnetite_block",
+    "execute in minecraft:overworld run setblock 6513 301 -2 spelunkery:rough_diamond_block",
+    "execute in minecraft:overworld run setblock 6501 301 2 spelunkery:rock_salt_block",
+    "execute in minecraft:overworld run setblock 6513 301 2 spelunkery:diamond_grindstone",
+    "execute in minecraft:overworld run summon dummmmmmy:target_dummy 6504.5 301 2.5 {Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon guardvillagers:guard 6509.5 301 2.5 {NoAI:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run tp @p 6507.5 305 -6.5 0.0 38.8"
+   ],
+   "wait": 45,
+   "caption": "Front row, left to right: Spelunkery's rough diamond block and raw magnetite block, then Hexalia's salt lamp, herb jar, ritual table, ritual brazier and small cauldron. Behind them, left to right: a Spelunkery diamond grindstone, a Guard Villagers guard (frozen for the photo), a MmmMmmMmmMmm target dummy and a Spelunkery rock salt block, on moss."
+  },
+  {
+   "name": "herbalist-hut",
+   "title": "Re-framed in 0.53.0: a Hexalia herbalist hut",
+   "locate": "hexalia:herbalist_hut",
+   "commands": [
+    "effect clear @p minecraft:night_vision",
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~14 ~6 ~14 135.0 15.8"
+   ],
+   "wait": 45,
+   "caption": "A Hexalia herbalist hut on a floating island in a blue forest, 2530 blocks from spawn on the test seed, re-framed from the island side (`~14 ~6 ~14`). The whole hut shows now: the thatched roof, the vines and the door. The camera clips into the hillside on the left. The Arcane Studies quest 'The Herbalist's Hut' sends players here.",
+   "settle": true,
+   "probe": 24
+  },
+  {
+   "name": "polish-deck",
+   "title": "New quests in 0.51.0: the machines and blocks behind them",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 6007 306 -10",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 6000 300 -5 6014 300 5 mcwpaths:andesite_basket_weave_paving",
+    "execute in minecraft:overworld run setblock 6001 301 -2 create_power_loader:andesite_chunk_loader",
+    "execute in minecraft:overworld run setblock 6003 301 -2 createendertransmission:item_transmitter",
+    "execute in minecraft:overworld run setblock 6005 301 -2 createstockbridge:ae_bridge",
+    "execute in minecraft:overworld run setblock 6007 301 -2 ars_additions:ender_source_jar",
+    "execute in minecraft:overworld run setblock 6009 301 -2 ars_ocultas:altar",
+    "execute in minecraft:overworld run setblock 6011 301 -2 create_confectionery:candy_cane_block",
+    "execute in minecraft:overworld run setblock 6013 301 -2 mcwlights:classic_street_lamp",
+    "execute in minecraft:overworld run setblock 6007 301 2 mcwdoors:oak_barn_door[half=lower,facing=north]",
+    "execute in minecraft:overworld run setblock 6007 302 2 mcwdoors:oak_barn_door[half=upper,facing=north]",
+    "execute in minecraft:overworld run tp @p 6007.5 305 -7.5 0.0 35.1"
+   ],
+   "wait": 45,
+   "caption": "Left to right: a Macaw's street lamp, a candy cane block (Create: Confectionery), the Ars Ocultas altar, an Ars Additions Ender Source Jar, the Stock Bridge AE bridge, an Ender Transmission item transmitter and Create: Power Loader's andesite chunk loader in its glass cage. Behind them stands a Macaw's oak barn door, and the floor is Macaw's andesite basket-weave paving."
+  },
+  {
+   "name": "monastery",
+   "title": "New quest in 0.51.0: a When Dungeons Arise monastery",
+   "locate": "dungeons_arise:monastery",
+   "commands": [
+    "effect clear @p minecraft:night_vision",
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 220 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-45 ~35 ~-45 -45.0 26.4"
+   ],
+   "wait": 45,
+   "caption": "A monastery from When Dungeons Arise, 1754 blocks from spawn on the test seed. The new Dungeon Delving quest 'When Dungeons Arise' sends players here.",
+   "settle": true,
+   "probe": 48
+  },
+  {
+   "name": "windmill",
+   "title": "New quest in 0.51.0: somebody else's windmill",
+   "locate": "create_structures_arise:windmill",
+   "commands": [
+    "effect clear @p minecraft:night_vision",
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-24 ~16 ~-24 -45.0 18.9"
+   ],
+   "wait": 45,
+   "caption": "A Create Structures Arise windmill, with kinetic parts in its chests. The Brass Age quest 'Somebody Else's Windmill' points here.",
+   "settle": true,
+   "probe": 32
+  },
+  {
+   "name": "dragon-skeleton",
+   "title": "New quest in 0.51.0: bones in the void",
+   "locate": "minecraft:the_end@nullscape:dragon_skeleton",
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_end run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:the_end positioned {x} 0 {z} positioned over world_surface run tp @p ~-22 ~20 ~-22 -45.0 34.8"
+   ],
+   "wait": 45,
+   "caption": "A Nullscape dragon skeleton in the outer End. The Ascension quest 'Bones in the Void' asks players to find one.",
+   "settle": true,
+   "probe": 32
+  },
+  {
+   "name": "chaos-deck",
+   "title": "New in 0.50.0: Born in Chaos and the new machines",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 5507 306 -10",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 5500 300 -5 5514 300 5 minecraft:polished_blackstone",
+    "execute in minecraft:overworld run setblock 5501 301 -2 mysticalautomation:farmer",
+    "execute in minecraft:overworld run setblock 5503 301 -2 mysticalautomation:infuser",
+    "execute in minecraft:overworld run setblock 5505 301 -2 mysticalautomation:crafter",
+    "execute in minecraft:overworld run setblock 5507 301 -2 appliedpneumatics:me_pressure_interface_block",
+    "execute in minecraft:overworld run setblock 5509 301 -2 appliedpneumatics:me_temperature_interface",
+    "execute in minecraft:overworld run setblock 5511 301 -2 endervillages:end_composter",
+    "execute in minecraft:overworld run setblock 5513 301 -2 born_in_chaos_v1:dark_metal_deposit",
+    "execute in minecraft:overworld run setblock 5501 301 2 born_in_chaos_v1:infernal_evil_pumpkin",
+    "execute in minecraft:overworld run setblock 5513 301 2 born_in_chaos_v1:dark_metal_block",
+    "execute in minecraft:overworld run summon born_in_chaos_v1:lord_pumpkinhead 5504.5 301 2.5 {NoAI:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon born_in_chaos_v1:skeleton_thrasher 5507.5 301 2.5 {NoAI:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon born_in_chaos_v1:dread_hound 5510.5 301 2.5 {NoAI:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run tp @p 5507.5 305 -6.5 0.0 38.8"
+   ],
+   "wait": 45,
+   "caption": "Back row: Mystical Automation's farmer, infuser and crafter, Applied Pneumatics' ME pressure and temperature interfaces, an Ender Villages composter and a dark metal deposit. Front row: a skeleton thrasher, Born in Chaos's Lord Pumpkinhead (on foot; the felsteed is a separate mob) and a dread hound (frozen for the photo), between an infernal pumpkin and a dark metal block."
+  },
+  {
+   "name": "jungle-fortress",
+   "title": "New in 0.50.0: a fortress in the jungle",
+   "locate": "repurposed_structures:fortress_jungle",
+   "commands": [
+    "kill @e[type=born_in_chaos_v1:lord_pumpkinhead]",
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {tx} 200 {tz}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-30 ~18 ~-30 -45.0 24.8"
+   ],
+   "wait": 45,
+   "caption": "Repurposed Structures' Jungle Fortress: a Nether fortress rebuilt in mossy stone for the jungle. The Dungeon Delving quest 'Every Biome a Fortress' sends players here.",
+   "settle": true,
+   "probe": 32
+  },
+  {
+   "name": "ender-village",
+   "title": "New in 0.50.0: a village in the End",
+   "locate": "minecraft:the_end@endervillages:village_end",
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_end run tp @p {tx} 200 {tz}",
+    "sleep 30",
+    "execute in minecraft:the_end positioned {tx} {ty} {tz} run tp @p ~-28 ~18 ~-28 -45.0 26.4"
+   ],
+   "wait": 45,
+   "caption": "Ender Villages: purpur houses, ender wheat fields and ender villagers on the End highlands. The Ascension quest 'Villages in the Void' points here.",
+   "settle": true,
+   "probe": 32
+  },
+  {
+   "name": "dark-tower",
+   "title": "New in 0.50.0: a Born in Chaos dark tower",
+   "locate": "born_in_chaos_v1:dark_tower_forest",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {tx} 200 {tz}",
+    "sleep 25",
+    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-22 ~8 ~-22 -45.0 17.2"
+   ],
+   "wait": 45,
+   "caption": "A Born in Chaos dark tower in a forest, one of the mod's haunted structures.",
+   "settle": true,
+   "probe": 24
+  },
+  {
+   "name": "quest-deck",
+   "title": "Polish in 0.49.0: blocks that finally have quests",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 5307 306 -10",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 5300 300 -5 5314 300 5 minecraft:polished_deepslate",
+    "execute in minecraft:overworld run setblock 5301 301 -2 functionalstorage:oak_1",
+    "execute in minecraft:overworld run setblock 5303 301 -2 functionalstorage:storage_controller",
+    "execute in minecraft:overworld run setblock 5305 301 -2 cookingforblockheads:white_fridge",
+    "execute in minecraft:overworld run setblock 5307 301 -2 mynethersdelight:nether_stove",
+    "execute in minecraft:overworld run setblock 5309 301 -2 forbidden_arcanus:hephaestus_forge_tier_1",
+    "execute in minecraft:overworld run setblock 5311 301 -2 irons_jewelry:jewelcrafting_station",
+    "execute in minecraft:overworld run setblock 5313 301 -2 aquaculture:tackle_box",
+    "execute in minecraft:overworld run setblock 5301 301 2 industrialforegoing:machine_frame_pity",
+    "execute in minecraft:overworld run setblock 5303 301 2 industrialforegoing:fluid_extractor",
+    "execute in minecraft:overworld run setblock 5305 301 2 pneumaticcraft:air_compressor",
+    "execute in minecraft:overworld run setblock 5307 301 2 productivebees:centrifuge",
+    "execute in minecraft:overworld run setblock 5309 301 2 productivebees:advanced_oak_beehive",
+    "execute in minecraft:overworld run setblock 5311 301 2 evolvedmekanism:alloyer",
+    "execute in minecraft:overworld run setblock 5313 301 2 create_hypertube:hypertube_entrance",
+    "execute in minecraft:overworld run tp @p 5307.5 305 -5.5 0.0 43.1"
+   ],
+   "wait": 45,
+   "caption": "Blocks from today's new and fixed quests. Back row: Functional Storage drawer and controller, the Cooking for Blockheads fridge, the Nether Stove, the Hephaestus Forge and the Iron's Jewelry jewelcrafting station, then an Aquaculture tackle box. Front row: an Industrial Foregoing pity frame and fluid extractor, a PneumaticCraft air compressor, a Productive Bees centrifuge and advanced hive, an Evolved Mekanism alloyer and a hypertube entrance. The fridge, stove and forge quests were uncompletable until today."
+  },
+  {
    "name": "moon-tower",
    "title": "New in 0.47.0: a tower on the Moon",
    "locate": "ad_astra:moon@totw_modded:moon",
    "commands": [
     "execute in ad_astra:moon run tp @p {x} 200 {z}",
     "sleep 25",
-    "execute in ad_astra:moon positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~10 ~-28 facing ~ ~10 ~"
+    "execute in ad_astra:moon positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~10 ~-28 -45.0 2.3"
    ],
    "wait": 45,
    "caption": "Towers of the Wild: Modded puts a tower with a Waystone on the Moon, Mars, Venus, Mercury and Glacio. The Space Race quest 'A Tower on the Moon' sends players here.",
@@ -65,7 +605,7 @@
     "weather clear",
     "execute in minecraft:overworld run tp @p {x} 150 {z}",
     "sleep 25",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~18 ~-30 facing ~ ~ ~"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~18 ~-30 -45.0 24.8"
    ],
    "wait": 45,
    "caption": "Create: Hangars scatters airship hangars across the overworld, with Aeronautics parts in the chests. The Skyward quest 'Somebody's Hangar' points here.",
@@ -92,7 +632,7 @@
     "execute in minecraft:overworld run setblock 4599 301 4 drivebywire:controller_hub",
     "execute in minecraft:overworld run setblock 4605 301 1 aeronautics_utility_objects:brass_universal_joint",
     "execute in minecraft:overworld run setblock 4605 301 4 mynethersdelight:nether_stove",
-    "execute in minecraft:overworld run tp @p 4591.5 305 -8.5 facing 4600 301 0"
+    "execute in minecraft:overworld run tp @p 4591.5 305 -8.5 -45.0 25.1"
    ],
    "wait": 45,
    "caption": "Today's machines on one deck: Create Propulsion thrusters (fuel, ion, vector, RCS) and wings, a Create Radars bearing, fire controller and monitor, a Drive By Wire controller hub, a brass universal joint and a Nether stove."
@@ -118,7 +658,7 @@
     "execute in minecraft:overworld run setblock 5209 301 2 energymeter:monitor",
     "execute in minecraft:overworld run setblock 5210 300 0 mysticalagradditions:nether_star_crux",
     "execute in minecraft:overworld run setblock 5210 301 0 mysticalagradditions:insanium_farmland",
-    "execute in minecraft:overworld run tp @p 5205.5 304.5 -7.5 facing 5205.5 301 0"
+    "execute in minecraft:overworld run tp @p 5205.5 304.5 -7.5 0.0 34.3"
    ],
    "wait": 45,
    "caption": "Today's blocks up close. Back row: a Theurgy calcination oven, a liquefaction cauldron on a pyromantic brazier, a Goety Dark Altar and the Dark Doppelganger's Shadow Altar. Front row: a Mekanism Elements seawater pump and radiation irradiator, an ultimate compact evaporation plant, and an Energy Meter with its monitor. Insanium farmland sits on a nether star crux at the right."
@@ -132,7 +672,7 @@
     "effect give @p minecraft:night_vision infinite 0 true",
     "execute in minecraft:the_end run tp @p {tx} 200 {tz}",
     "sleep 30",
-    "execute in minecraft:the_end positioned {tx} {ty} {tz} run tp @p ~-35 ~20 ~-35 facing {tx} {ty} {tz}"
+    "execute in minecraft:the_end positioned {tx} {ty} {tz} run tp @p ~-35 ~20 ~-35 -45.0 23.6"
    ],
    "wait": 45,
    "caption": "Legendary Monsters' Space Station on the End highlands, home of the Annihilation Pursuer. The Ascension quest 'A Station in the Void' sends players here after the dragon.",
@@ -148,7 +688,7 @@
     "weather clear",
     "execute in minecraft:overworld run tp @p {tx} 280 {tz}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-35 ~12 ~-35 facing {tx} {ty} {tz}"
+    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-35 ~12 ~-35 -45.0 15.4"
    ],
    "wait": 45,
    "caption": "Create: Sky Village floats a brass-and-propeller town over the overworld. Since 0.48.0 it generates 50 blocks lower (Y 100-200) so its 95-block-tall template no longer runs past the build limit. The Skyward quest 'Village in the Clouds' sends players here.",
@@ -167,7 +707,7 @@
     "weather clear",
     "execute in minecraft:overworld run tp @p {x} 260 {z}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {x} 190 {z} run tp @p ~-55 ~15 ~-55 facing {x} 175 {z}"
+    "execute in minecraft:overworld positioned {x} 190 {z} run tp @p ~-55 ~15 ~-55 -45.0 22.1"
    ],
    "wait": 45,
    "caption": "Ember's Floating Islands: the Steampunk Island (centre, with its crane) and a flower island below, two of 17 islands hanging over the overworld."
@@ -181,7 +721,7 @@
     "weather clear",
     "execute in minecraft:overworld run tp @p {tx} 280 {tz}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-45 ~10 ~-45 facing {tx} {ty} {tz}"
+    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-45 ~10 ~-45 -45.0 10.3"
    ],
    "wait": 45,
    "caption": "Sky Whale Ship: a giant whale carrying a town, floating at Y 180-240 over the overworld. The Dungeon Delving quest 'Whale Watching' sends players aboard.",
@@ -195,7 +735,7 @@
    "commands": [
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 25",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~20 ~-28 facing ~ ~ ~"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~20 ~-28 -45.0 28.6"
    ],
    "wait": 40,
    "caption": "Nyctophobia's Haunted Forest: dark trees and its own fog that fades in at the biome edge. The pack's bones-worldgen datapack removes the wither skeletons two of its biomes spawned, so Wither skulls still come from the Nether.",
@@ -236,7 +776,7 @@
     "weather clear",
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 25",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~22 ~-30 facing ~ ~ ~"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~22 ~-30 -45.0 29.1"
    ],
    "wait": 45,
    "caption": "ChoiceTheorem's Overhauled Village: the nearest village to spawn, rebuilt for its biome. Getting Started players meet this town first."
@@ -248,7 +788,7 @@
    "commands": [
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-38 ~24 ~-38 facing ~ ~ ~"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-38 ~24 ~-38 -45.0 25.5"
    ],
    "wait": 45,
    "caption": "When Dungeons Arise: Seven Seas, a Unicorn Galleon under sail. Ships are a Dungeon Delving target with loot below deck."
@@ -257,6 +797,8 @@
    "name": "ladder-brass",
    "title": "Milestone 1, Brass Age: the first Create line",
    "commands": [
+    "time set 3000",
+    "weather clear",
     "execute in minecraft:overworld run tp @p 3991 306 -9",
     "sleep 40",
     "execute in minecraft:overworld run fill 3994 300 -6 4006 300 6 create:andesite_casing",
@@ -275,15 +817,18 @@
     "execute in minecraft:overworld run setblock 4004 301 1 create:steam_engine",
     "execute in minecraft:overworld run setblock 3996 301 -4 create:deployer",
     "execute in minecraft:overworld run setblock 4004 301 -4 create:mechanical_saw",
-    "execute in minecraft:overworld run tp @p 3991.5 305 -8.5 facing 4000 301 0"
+    "execute in minecraft:overworld run tp @p 3994.0 304.5 -6.0 -45.0 32.0"
    ],
-   "wait": 45,
-   "caption": "Shaft power from a water wheel into a press, a mixer over a blaze burner, a millstone and a steam engine on a tank: the Brass Age chapter's first factory, placed with commands for the shot."
+   "wait": 90,
+   "caption": "Shaft power from a water wheel into a press, a mixer over a blaze burner, a millstone and a steam engine on a tank: the Brass Age chapter's first factory, placed with commands for the shot.",
+   "settle": true
   },
   {
    "name": "ladder-industrial",
    "title": "Milestone 2, Industrial Revolution",
    "commands": [
+    "time set 3000",
+    "weather clear",
     "execute in minecraft:overworld run tp @p 4051 306 -9",
     "sleep 40",
     "execute in minecraft:overworld run fill 4054 300 -6 4066 300 6 immersiveengineering:treated_wood_horizontal",
@@ -298,15 +843,18 @@
     "execute in minecraft:overworld run setblock 4061 301 0 powah:energizing_rod_basic",
     "execute in minecraft:overworld run setblock 4062 301 0 powah:solar_panel_basic",
     "execute in minecraft:overworld run setblock 4058 301 0 powah:thermo_generator_basic",
-    "execute in minecraft:overworld run tp @p 4051.5 305 -8.5 facing 4060 301 0"
+    "execute in minecraft:overworld run tp @p 4054.0 304.5 -6.0 -45.0 32.0"
    ],
    "wait": 45,
-   "caption": "Coke oven, blast furnace and alloy kiln bricks (the IE multiblocks before the hammer forms them) with Powah's energizing orb and starter generators."
+   "caption": "Coke oven, blast furnace and alloy kiln bricks (the IE multiblocks before the hammer forms them) with Powah's energizing orb and starter generators.",
+   "settle": true
   },
   {
    "name": "ladder-mekanism",
    "title": "Milestone 3, Mekanism ore processing",
    "commands": [
+    "time set 3000",
+    "weather clear",
     "execute in minecraft:overworld run tp @p 4111 306 -9",
     "sleep 40",
     "execute in minecraft:overworld run fill 4114 300 -6 4126 300 6 mekanism:steel_casing",
@@ -322,15 +870,18 @@
     "execute in minecraft:overworld run setblock 4122 301 2 mekanismgenerators:heat_generator",
     "execute in minecraft:overworld run setblock 4124 301 2 mekanismgenerators:gas_burning_generator",
     "execute in minecraft:overworld run fill 4119 301 4 4121 303 6 mekanism:induction_casing",
-    "execute in minecraft:overworld run tp @p 4111.5 305 -8.5 facing 4120 301 0"
+    "execute in minecraft:overworld run tp @p 4114.0 304.5 -6.0 -45.0 32.0"
    ],
    "wait": 45,
-   "caption": "From 2x to 4x ore: enrichment, crushing, infusing, purification and injection chambers, with the energy-cube tiers behind them. New in 0.46.0: an induction casing block at the back, the 'Matrix of Power' quest that Mekanism Ponders now teaches."
+   "caption": "From 2x to 4x ore: enrichment, crushing, infusing, purification and injection chambers, with the energy-cube tiers behind them. New in 0.46.0: an induction casing block at the back, the 'Matrix of Power' quest that Mekanism Ponders now teaches.",
+   "settle": true
   },
   {
    "name": "ladder-ae2",
    "title": "Milestone 4, Digital Storage",
    "commands": [
+    "time set 3000",
+    "weather clear",
     "execute in minecraft:overworld run tp @p 4171 306 -9",
     "sleep 40",
     "execute in minecraft:overworld run fill 4174 300 -6 4186 300 6 ae2:smooth_sky_stone_block",
@@ -348,15 +899,18 @@
     "execute in minecraft:overworld run setblock 4185 301 -1 appflux:flux_accessor",
     "execute in minecraft:overworld run setblock 4178 301 4 create:schematicannon",
     "execute in minecraft:overworld run setblock 4179 301 4 schematicenergistics:cannon_interface",
-    "execute in minecraft:overworld run tp @p 4171.5 305 -8.5 facing 4180 301 0"
+    "execute in minecraft:overworld run tp @p 4174.0 304.5 -6.0 -45.0 32.0"
    ],
    "wait": 45,
-   "caption": "An ME controller, a bank of drives, a crafting CPU and assemblers on sky stone: the end of chest sorting. New in 0.46.0: an Applied Flux accessor (right) and a Schematicannon fed by a Cannon Interface (back left)."
+   "caption": "An ME controller, a bank of drives, a crafting CPU and assemblers on sky stone: the end of chest sorting. New in 0.46.0: an Applied Flux accessor (right) and a Schematicannon fed by a Cannon Interface (back left).",
+   "settle": true
   },
   {
    "name": "ladder-arcane",
    "title": "Milestone 5, Arcane Studies",
    "commands": [
+    "time set 3000",
+    "weather clear",
     "execute in minecraft:overworld run tp @p 4231 306 -9",
     "sleep 40",
     "execute in minecraft:overworld run fill 4234 300 -6 4246 300 6 ars_nouveau:sourcestone",
@@ -379,15 +933,18 @@
     "execute in minecraft:overworld run setblock 4237 301 4 occultism:sacrificial_bowl",
     "execute in minecraft:overworld run setblock 4236 301 5 occultism:sacrificial_bowl",
     "execute in minecraft:overworld run setblock 4236 301 3 occultism:sacrificial_bowl",
-    "execute in minecraft:overworld run tp @p 4231.5 305 -8.5 facing 4240 301 0"
+    "execute in minecraft:overworld run tp @p 4234.0 304.5 -6.0 -45.0 32.0"
    ],
    "wait": 45,
-   "caption": "Ars Nouveau's enchanting apparatus on its pedestals, Malum's spirit altar and an Occultism summoning bowl ring: the three magic paths side by side."
+   "caption": "Ars Nouveau's enchanting apparatus on its pedestals, Malum's spirit altar and an Occultism summoning bowl ring: the three magic paths side by side.",
+   "settle": true
   },
   {
    "name": "ladder-space",
    "title": "Milestone 6, Space Race: first rocket",
    "commands": [
+    "time set 3000",
+    "weather clear",
     "execute in minecraft:overworld run tp @p 4291 306 -9",
     "sleep 40",
     "execute in minecraft:overworld run fill 4294 300 -6 4306 300 6 ad_astra:steel_plating",
@@ -398,10 +955,36 @@
     "execute in minecraft:overworld run setblock 4304 301 -3 ad_astra:oxygen_distributor",
     "execute in minecraft:overworld run fill 4303 301 2 4305 301 4 ad_astra:solar_panel",
     "execute in minecraft:overworld run summon ad_astra:tier_1_rocket 4300.5 300.6 0.5",
-    "execute in minecraft:overworld run tp @p 4291.5 305 -8.5 facing 4300 301 0"
+    "execute in minecraft:overworld run tp @p 4294.0 304.5 -6.0 -45.0 32.0"
    ],
    "wait": 45,
-   "caption": "A tier 1 rocket on its launch pad with the NASA workbench, fuel refinery and oxygen loader: the step from Mekanism to the Moon."
+   "caption": "A tier 1 rocket on its launch pad with the NASA workbench, fuel refinery and oxygen loader: the step from Mekanism to the Moon.",
+   "settle": true
+  },
+  {
+   "name": "ladder-ascension",
+   "title": "Milestone 7, Ascension: the last bosses and the final craft",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "gamerule mobGriefing false",
+    "execute in minecraft:overworld run tp @p 7607 306 -14",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 7597 300 -8 7617 300 7 minecraft:crying_obsidian",
+    "execute in minecraft:overworld run fill 7598 300 -7 7616 300 6 minecraft:polished_blackstone_bricks",
+    "execute in minecraft:overworld run fill 7605 301 -5 7609 301 -1 minecraft:gilded_blackstone",
+    "execute in minecraft:overworld run fill 7606 302 -4 7608 302 -2 minecraft:gold_block",
+    "execute in minecraft:overworld run setblock 7607 303 -3 mekanism:creative_energy_cube",
+    "execute in minecraft:overworld run summon cataclysm:ignis 7600.5 301 3.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon bosses_of_mass_destruction:lich 7607.5 303 4.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon cataclysm:ender_guardian 7614.5 301 3.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon minecraft:warden 7598.5 301 -2.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon cataclysm:the_harbinger 7616.5 301 -2.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run tp @p 7607.5 305.5 -12.5 0 14"
+   ],
+   "wait": 90,
+   "caption": "The end of the ladder. Around a gold pedestal with the Creative Energy Cube, the pack's final craft, stand five of its hardest fights, frozen for the photo. Left to right: Cataclysm's Harbinger and Ender Guardian, the Night Lich, Ignis and the Warden. Placed with commands.",
+   "settle": true
   },
   {
    "name": "ribbits",
@@ -410,7 +993,7 @@
    "commands": [
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 25",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~22 ~-28 facing ~ ~ ~"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~22 ~-28 -45.0 30.8"
    ],
    "wait": 45,
    "caption": "Ribbits frog village in a swamp: a second trading partner for the Homestead and Numismatics economy."
@@ -422,7 +1005,7 @@
     "effect give @p minecraft:night_vision infinite 0 true",
     "execute in minecraft:the_end run tp @p 1400 200 0",
     "sleep 35",
-    "execute in minecraft:the_end run tp @p 1400 140 0 facing 1450 70 40"
+    "execute in minecraft:the_end run tp @p 1400 140 0 -51.3 48.2"
    ],
    "wait": 50,
    "caption": "Past the dragon: Nullscape turns the outer End into floating islands, spires and void canyons for the Ascension chapter."
@@ -435,7 +1018,7 @@
     "effect give @p minecraft:night_vision infinite 0 true",
     "execute in minecraft:the_end run tp @p {x} 200 {z}",
     "sleep 30",
-    "execute in minecraft:the_end positioned {x} 0 {z} positioned over world_surface run tp @p ~-40 ~28 ~-40 facing ~ ~ ~"
+    "execute in minecraft:the_end positioned {x} 0 {z} positioned over world_surface run tp @p ~-40 ~28 ~-40 -45.0 27.6"
    ],
    "wait": 45,
    "caption": "Medieval Buildings End Edition: castles, pyramids and ships on the End highlands. The Ascension quest 'Castles at the Edge' sends players here after the dragon.",
@@ -449,7 +1032,7 @@
     "effect clear @p minecraft:night_vision",
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 25",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~22 ~-28 facing ~ ~ ~"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~22 ~-28 -45.0 30.8"
    ],
    "wait": 45,
    "caption": "A lost train station from Create: Structures Arise, an early Brass Age find."
@@ -461,7 +1044,7 @@
    "commands": [
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-50 ~40 ~-50 facing ~ ~10 ~"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-50 ~40 ~-50 -45.0 24.1"
    ],
    "wait": 45,
    "caption": "Bandit Towers from When Dungeons Arise, a Dungeon Delving target."
@@ -473,7 +1056,7 @@
    "commands": [
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 25",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-40 ~30 ~-40 facing ~ ~ ~"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-40 ~30 ~-40 -45.0 29.2"
    ],
    "wait": 45,
    "caption": "L_Ender's Cataclysm Frosted Prison (the Ignis-adjacent ice boss lair), part of the Boss Bounty table."
@@ -485,7 +1068,7 @@
    "commands": [
     "execute in twilightforest:twilight_forest run tp @p {x} 200 {z}",
     "sleep 25",
-    "execute in twilightforest:twilight_forest positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~25 ~-30 facing ~ ~ ~"
+    "execute in twilightforest:twilight_forest positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~25 ~-30 -45.0 32.1"
    ],
    "wait": 45,
    "caption": "The Naga Courtyard, first rung of the Twilight Forest boss ladder."
@@ -496,7 +1079,7 @@
    "commands": [
     "execute in aether:the_aether run tp @p {x} 200 {z}",
     "sleep 30",
-    "execute in aether:the_aether positioned {x} 0 {z} positioned over world_surface run tp @p ~-24 ~10 ~-24 facing ~ ~ ~"
+    "execute in aether:the_aether positioned {x} 0 {z} positioned over world_surface run tp @p ~-24 ~10 ~-24 -45.0 18.9"
    ],
    "wait": 45,
    "caption": "A Silver Dungeon in the Aether, the Valkyrie Queen's temple and the Skyward chapter's middle boss.",
@@ -509,7 +1092,7 @@
    "commands": [
     "execute in aether:the_aether run tp @p {x} 200 {z}",
     "sleep 30",
-    "execute in aether:the_aether positioned {x} 0 {z} positioned over world_surface run tp @p ~-22 ~12 ~-22 facing ~ ~ ~"
+    "execute in aether:the_aether positioned {x} 0 {z} positioned over world_surface run tp @p ~-22 ~12 ~-22 -45.0 23.6"
    ],
    "wait": 45,
    "caption": "Explore Ruins Aether: a Valkyrie Ship moored on a sky island, one of seven new ruins between the Skyward dungeons. Step aboard for the 'Ruins in the Clouds' quest."
@@ -530,7 +1113,7 @@
    "commands": [
     "execute in ad_astra:moon run tp @p {x} 200 {z}",
     "sleep 25",
-    "execute in ad_astra:moon positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~25 ~-30 facing ~ ~ ~"
+    "execute in ad_astra:moon positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~25 ~-30 -45.0 32.1"
    ],
    "wait": 45,
    "caption": "A Lunarian village on the Moon, the first stop of the Space Race."
@@ -542,7 +1125,7 @@
    "commands": [
     "execute in aerialhell:aerial_hell run tp @p {x} 220 {z}",
     "sleep 30",
-    "execute in aerialhell:aerial_hell positioned {x} 160 {z} run tp @p ~-50 ~25 ~-50 facing {x} 160 {z}"
+    "execute in aerialhell:aerial_hell positioned {x} 160 {z} run tp @p ~-50 ~25 ~-50 -45.0 20.6"
    ],
    "wait": 45,
    "caption": "Aerial Hell, the sky above the Aether: the Lunatic Temple, home of the Lunar Priest, the first of its four bosses. Reached through a Stellar Portal; Skyward's late ladder."
