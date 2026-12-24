@@ -6,6 +6,8 @@ import pathlib, tempfile, unittest
 
 from boot_test import LocateQueue, quest_item_failures, quest_item_ids, unknown_item
 
+SPRINT = "[Server thread/INFO]: Sprint completed with 900 ticks per second, or 1.1 ms per tick"
+
 
 class RegistryCheck(unittest.TestCase):
     def test_quest_item_ids_reads_items_icons_and_tables(self):
@@ -81,12 +83,15 @@ class LocateOneAtATime(unittest.TestCase):
 
     def test_one_command_in_flight(self):
         q = LocateQueue(self.LOC)
-        self.assertEqual(q.next_command(), "execute in minecraft:overworld run locate structure a:one\n")
+        self.assertEqual(q.next_command(), "execute in minecraft:overworld run locate structure a:one\ntick sprint 1\n")
         self.assertFalse(q.feed("[Server thread/INFO]: The nearest b:two is at [1, ~, 2] (30 blocks away)"))
         self.assertFalse(q.feed("[Server thread/INFO]: Locating element a:one took 91158 ms"))
-        self.assertTrue(q.feed("[Server thread/INFO]: The nearest a:one is at [1, ~, 2] (120 blocks away)"))
-        self.assertEqual(q.next_command(), "execute in minecraft:the_nether run locate structure b:two\n")
-        self.assertTrue(q.feed('Could not find a structure of type "b:two" nearby'))
+        self.assertFalse(q.feed("[Server thread/INFO]: The nearest a:one is at [1, ~, 2] (120 blocks away)"))
+        self.assertTrue(q.feed(SPRINT))
+        self.assertEqual(q.next_command(), "execute in minecraft:the_nether run locate structure b:two\ntick sprint 1\n")
+        self.assertFalse(q.feed(SPRINT))  # a late sprint of an earlier locate is not an answer
+        self.assertFalse(q.feed('Could not find a structure of type "b:two" nearby'))
+        self.assertTrue(q.feed(SPRINT))
         self.assertFalse(q.done)
         q.next_command()
         self.assertTrue(q.feed('There is no structure with type "c:three"'))
@@ -98,7 +103,8 @@ class LocateOneAtATime(unittest.TestCase):
         # code review 2026-12-18: an unknown dimension prints no LOCATE_RE line, which stalled every later locate
         q = LocateQueue(self.LOC)
         q.next_command()
-        self.assertTrue(q.feed("[Server thread/INFO]: Unknown dimension 'minecraft:overworld'"))
+        self.assertFalse(q.feed("[Server thread/INFO]: Unknown dimension 'minecraft:overworld'"))
+        self.assertTrue(q.feed(SPRINT))
         self.assertEqual(q.found, {"a:one": "COMMAND ERROR"})
         self.assertFalse(q.feed("[Server thread/INFO]: An unexpected error occurred trying to execute that command"))
 
@@ -109,7 +115,7 @@ class LocateOneAtATime(unittest.TestCase):
         self.assertTrue(q.overdue())
         q.skip()
         self.assertEqual(q.found, {"a:one": "TIMEOUT"})
-        self.assertEqual(q.next_command(), "execute in minecraft:the_nether run locate structure b:two\n")
+        self.assertEqual(q.next_command(), "execute in minecraft:the_nether run locate structure b:two\ntick sprint 1\n")
         self.assertFalse(q.overdue())
 
     def test_expire_marks_the_rest(self):
@@ -118,7 +124,6 @@ class LocateOneAtATime(unittest.TestCase):
         q.expire()
         self.assertTrue(q.done)
         self.assertEqual(q.found, {"a:one": "TIMEOUT", "b:two": "TIMEOUT", "c:three": "TIMEOUT"})
-
 
 
 class LocateTag(unittest.TestCase):

@@ -26,6 +26,9 @@ already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
    The client restarts every --batch stops, and once more if it dies at a stop, so a long tour fits in RAM.
 5. Saves <out>/NN-name.jpg and <out>/index.md (caption per shot).
 
+Memory: client and server together reach 14 GB. A 15 GB container without swap loses the client to the OOM killer
+(2026-12-24); add some first: fallocate -l 6G FILE && chmod 600 FILE && mkswap FILE && swapon FILE.
+
 The tour is driven from the server console, so it needs no input tools; the
 player is in spectator mode so it can't die or fall mid-tour.
 """
@@ -273,6 +276,23 @@ def probe_top(srv, dim, x, z, r, step=8, candidates=24):
     return best
 
 
+def pregenerate(srv, dim, x, z, r, timeout=90):
+    """Generate the square within r blocks of (x, z) while nobody is connected, as probe_top does on a cache miss.
+
+    The world is new on every tour; generating it under a connected client can stall the server and time it out."""
+    srv.send(f"execute in {dim} run forceload add {x - r} {z - r} {x + r} {z + r}")
+    corners, end = [(x + dx, z + dz) for dx in (-r, r) for dz in (-r, r)], time.time() + timeout
+    while corners and time.time() < end:
+        mark = len(srv.lines)
+        srv.send(f"execute in {dim} if loaded {corners[0][0]} 64 {corners[0][1]}")
+        m = srv.wait_for(r"Test (passed|failed)", 60, mark)
+        if m and m.group(1) == "passed":
+            corners.pop(0)
+        else:
+            time.sleep(1)
+    srv.send(f"execute in {dim} run forceload remove {x - r} {z - r} {x + r} {z + r}")
+
+
 def probe_key(seed, dim, sid, at, offset, r):
     """Cache key for one probe. The /locate point is part of it, so a worldgen change that moves the structure misses."""
     return f"{seed} {dim}@{sid} at {at[0]},{at[1]} offset {offset[0]},{offset[1]} r{r}"
@@ -414,6 +434,8 @@ def main():
                     ox, oz = sh.get("probe_offset", (0, 0))
                     key = probe_key(kv["level-seed"], dim, sid, (px, pz), (ox, oz), r)
                     top = None if a.reprobe else cache.get(key)
+                    if top:
+                        pregenerate(srv, dim, px + ox, pz + oz, r)
                     if not top and (top := probe_top(srv, dim, px + ox, pz + oz, r)):
                         cache[key] = top
                         save_cache(cache_file, cache)
@@ -490,6 +512,21 @@ def main():
         if not join(cli, 0):
             return 1
         todo, taken, retried = list(shots), 0, set()
+
+        def gone(cli, mark):
+            """True if the client exited or lost its connection since server line mark."""
+            return cli.p.poll() is not None or any(f"{PLAYER} lost connection" in l for l in srv.lines[mark:])
+
+        def again(cli, s):
+            """Restart a client that died at stop s and put s back in front, once per stop; the new client or None.
+            Usually the kernel's OOM killer: a fresh client has the memory back."""
+            print(f"client disconnected or exited at {s['name']}; {'tour stopped' if s['name'] in retried else 'restarting it for another try'}")
+            if s["name"] in retried:
+                return None
+            retried.add(s["name"])
+            todo.insert(0, s)
+            return restart(cli)
+
         while todo:
             s = todo.pop(0)
             if s.get("locate") and s["name"] not in where:
@@ -501,6 +538,7 @@ def main():
                     stopped = s["name"]
                     break
             taken += 1
+            srv.send(f"effect clear {PLAYER}")  # night vision from an End stop must not wash out the next one
             mark, ok = len(srv.lines), True
             loc = s.get("locate")
             if loc:
@@ -534,16 +572,10 @@ def main():
                 print(f"server stopped answering at {s['name']}; tour stopped")
                 stopped = s["name"]
                 break
-            if cli.p.poll() is not None or any(f"{PLAYER} lost connection" in l for l in srv.lines[mark:]):
-                # usually the kernel's OOM killer: a fresh client has the memory back
-                if s["name"] not in retried:
-                    retried.add(s["name"])
-                    print(f"client disconnected or exited at {s['name']}; restarting it for another try")
-                    if fresh := restart(cli):
-                        cli, taken = fresh, 0
-                        todo.insert(0, s)
-                        continue
-                print(f"client disconnected or exited at {s['name']}; tour stopped")
+            if gone(cli, mark):
+                if fresh := again(cli, s):
+                    cli, taken = fresh, 0
+                    continue
                 stopped = s["name"]
                 break
             n += 1
@@ -554,6 +586,15 @@ def main():
                 diffs = settle(disp, out / fn)
                 if len(diffs) > 1:
                     print(f"  {fn} was still drawing (diff {', '.join(f'{d:.3f}' for d in diffs if d is not None)}); kept the settled grab")
+            # it can also die between the grabs (2026-12-24): the last one is then a black screen
+            if gone(cli, mark):
+                (out / fn).unlink()
+                n -= 1
+                if fresh := again(cli, s):
+                    cli, taken = fresh, 0
+                    continue
+                stopped = s["name"]
+                break
             # an undrawn world settles too: two empty-sky frames agree (jungle fortress, 2026-12-14)
             if s.get("settle", bool(loc)) and looks_blank(edges := edge_mean(out / fn)):
                 print(f"  {fn} is blank (edges {edges:.4f}); waiting 45 s and retaking")

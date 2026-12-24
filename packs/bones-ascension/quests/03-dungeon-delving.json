@@ -342,7 +342,7 @@
      "rewards": [{"table": "boss-bounty"}]},
     {"key": "toxic-lair", "title": "Pest Control", "x": 12, "y": 2, "deps": ["citadel"], "optional": true,
      "icon": "minecraft:cobweb",
-     "desc": ["Under some swamps lies a &2Toxic Lair&r, home of the &cSpider Queen&r. Bring milk or honey for the poison.", "", "Kill her and use the boss key on her vault."],
+     "desc": ["Some swamps hide a &2Toxic Lair&r: an overgrown stepped temple, home of the &cSpider Queen&r. Bring milk or honey for the poison.", "", "Kill her and use the boss key on her vault."],
      "tasks": [{"advancement": "nova_structures:adventure/kill_cave_spider_boss"}],
      "rewards": [{"table": "boss-bounty"}]},
     {"key": "trident-trial", "title": "Abysmally Ancient", "x": 14, "y": 2, "deps": ["toxic-lair"], "optional": true,

@@ -65,10 +65,20 @@ class Commands(unittest.TestCase):
         for clear in ("fill 4 250 4 12 258 12 minecraft:air", "execute positioned 8 250 8 run kill @e[type=!minecraft:player,distance=..12]"):
             self.assertLess(cmd.index(clear), cmd.index("setblock 8 250 8 minecraft:stone"))
 
-    def test_craft_fills_a_crafter_and_skips_empty_slots(self):
-        _, cmd = begin(CRAFT)
+    def test_craft_fills_a_crafter_and_powers_it_once_every_item_is_in(self):
+        q, cmd = begin(CRAFT)
         self.assertIn('{Slot:0b,id:"m:a",count:1},{Slot:2b,id:"m:b",count:1}', cmd)
+        self.assertTrue(cmd.endswith("execute if data block 8 252 8 Items[1]\n"))
+        self.assertNotIn("redstone_block", cmd)
+        cmd = q.feed(P + "Test passed")
         self.assertIn("minecraft:redstone_block", cmd)
+        self.assertTrue(cmd.endswith("tick sprint 40\n"))
+
+    def test_an_ingredient_that_no_longer_exists_is_an_error(self):
+        # the crafter drops an unknown id without a word, so an "expect": false check would pass on an empty grid
+        q, _ = begin(dict(CRAFT, expect=False))
+        q.feed(P + "Test failed")
+        self.assertIn("ingredient", live_errors(q)[0])
 
     def test_checks_get_their_own_spot(self):
         q, _ = begin([BUILD, dict(BUILD, name="two")])
@@ -80,6 +90,8 @@ class Commands(unittest.TestCase):
 class Answers(unittest.TestCase):
     def run_one(self, check, lines):
         q, _ = begin(check)
+        if "craft" in check:
+            q.feed(P + "Test passed")  # every ingredient is in the crafter
         for line in lines:
             q.feed(line)
         return q
@@ -129,6 +141,15 @@ class Answers(unittest.TestCase):
     def test_a_test_that_does_not_parse_is_an_error(self):
         q = self.run_one(BUILD, [SPRINT, said("golem", "test"), P + "...entity @e[type=m:g]<--[HERE]"])
         self.assertIn("COMMAND ERROR", live_errors(q)[0])
+
+    def test_a_command_that_throws_is_an_error(self):
+        q = self.run_one(BUILD, [SPRINT, said("golem", "test"), P + "An unexpected error occurred trying to execute that command"])
+        self.assertIn("COMMAND ERROR", live_errors(q)[0])
+
+    def test_expect_null_only_needs_an_answer(self):
+        # a biome at a fixed spot depends on the seed; the check only proves that the id exists
+        for a in ("passed", "failed"):
+            self.assertEqual(self.run_one(dict(BUILD, expect=None), self.asked("golem", [a])).results, {"golem": "ok"})
 
     def test_a_check_that_never_answered_is_an_error(self):
         q = LiveChecks([BUILD])

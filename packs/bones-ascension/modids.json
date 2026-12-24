@@ -2819,14 +2819,14 @@
   "size": 1104772
  },
  "modernfix": {
-  "filename": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+  "filename": "modernfix-neoforge-5.29.0+mc1.21.1.jar",
   "provides": {
-   "modernfix": "5.28.0+mc1.21.1"
+   "modernfix": "5.29.0+mc1.21.1"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
-  "size": 643128
+  "size": 633020
  },
  "modonomicon": {
   "filename": "modonomicon-1.21.1-neoforge-1.123.4.jar",

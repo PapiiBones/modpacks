@@ -88,7 +88,7 @@
 	quest.0C0FAB2045F7DFF5.title: "Made of Cheese"
 	quest.0DB614DA11ED1D81.quest_desc: ["Bind a Djinni into a Dimensional Storage Actuator: a magic alternative to AE2 for your first big storage."]
 	quest.0DB614DA11ED1D81.title: "Dimensional Storage"
-	quest.0DEE87EE32FF38A9.quest_desc: ["Under some swamps lies a &2Toxic Lair&r, home of the &cSpider Queen&r. Bring milk or honey for the poison.", "", "Kill her and use the boss key on her vault."]
+	quest.0DEE87EE32FF38A9.quest_desc: ["Some swamps hide a &2Toxic Lair&r: an overgrown stepped temple, home of the &cSpider Queen&r. Bring milk or honey for the poison.", "", "Kill her and use the boss key on her vault."]
 	quest.0DEE87EE32FF38A9.title: "Pest Control"
 	quest.0DF10ED09D1BC451.quest_desc: ["YUNG's Better End Island reworked the main island. Bring Eyes of Ender, fire resistance and a lot of blocks."]
 	quest.0DF10ED09D1BC451.title: "Return to the End"

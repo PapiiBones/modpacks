@@ -21,7 +21,7 @@ which catches ids the jar scan can't (a model or lang key with no registered ite
 If packs/<name>/live.json exists, its in-game checks (see LiveChecks) run before the locates.
 Needs Java 21 on PATH.
 """
-import argparse, fcntl, hashlib, json, pathlib, re, shutil, subprocess, sys, time, tomllib, urllib.parse, urllib.request, zipfile
+import argparse, atexit, fcntl, hashlib, json, os, pathlib, re, shutil, signal, subprocess, sys, threading, time, tomllib, urllib.parse, urllib.request, zipfile
 
 import ids
 
@@ -245,7 +245,18 @@ def boot_once(work, a, pack):
 
     start, secs = time.time(), 0
     proc = subprocess.Popen(["bash", "run.sh", "nogui"], cwd=work, stdin=subprocess.PIPE,
-                            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
+                            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1,
+                            start_new_session=True)  # own process group: killing run.sh alone leaves the JVM running
+
+    def kill():
+        print(f"TIMEOUT: killed the server after {a.timeout} s")
+        os.killpg(proc.pid, signal.SIGKILL)
+
+    atexit.register(lambda: proc.poll() is None and os.killpg(proc.pid, signal.SIGKILL))  # Ctrl-C no longer reaches it
+    # a timer, not a check in the loop below: a silent server (a command that never answers) prints no lines
+    deadline = threading.Timer(a.timeout, kill)
+    deadline.daemon = True
+    deadline.start()
     tail, done, notable = [], False, []
     locate = load_locate(a) if getattr(a, "locate_now", False) else []
     queue, loc_start = LocateQueue(locate), None
@@ -309,10 +320,8 @@ def boot_once(work, a, pack):
             queue.expire()
             proc.stdin.write("stop\n")
             proc.stdin.flush()
-        if time.time() - start > a.timeout:
-            proc.kill()
-            break
     proc.wait()
+    deadline.cancel()
 
     if done:
         print(f"BOOT OK  {a.pack} {pack['version']}: dedicated server reached Done in {secs:.0f}s")
@@ -364,11 +373,16 @@ class LocateQueue:
     The server runs every queued console command in the same tick, so writing all of them at once made one
     tick as long as all the locates together. On 2026-12-18 that was 300 s (the Cataclysm cursed pyramid alone
     took 91 s), the watchdog (max-tick-time) killed the server, and the last four never answered. One locate in
-    flight gives each its own tick."""
+    flight gives each its own tick.
+
+    The lag still added up: after a long tick the server owes the lost time, and the watchdog measures that debt, not
+    one tick. On 2026-12-24 35 locates of at most 90 s each reached 300 s together and it killed the server. A sprint
+    writes the debt off, so every locate is followed by a one-tick sprint and the next one waits for it."""
 
     def __init__(self, locate, per_locate=300, now=time.time):
         self.todo, self.current, self.found = list(locate), None, {}
         self.per_locate, self.now, self.sent = per_locate, now, 0
+        self.cooling = False  # answered, waiting for its sprint
 
     def next_command(self):
         """The console line for the next locate, or None when every one was sent."""
@@ -376,12 +390,15 @@ class LocateQueue:
             self.current = None
             return None
         dim, self.current = self.todo.pop(0)
-        self.sent = self.now()
-        return f"execute in {dim} run locate structure {self.current}\n"
+        self.sent, self.cooling = self.now(), False
+        return f"execute in {dim} run locate structure {self.current}\ntick sprint 1\n"
 
     def feed(self, line):
-        """Record line if it answers the locate in flight; True when it did. With one locate in flight, a
+        """Record line if it answers the locate in flight; True when the next command can go out. With one locate in flight, a
         command error (unknown dimension, exception) can only be its answer, so it counts too."""
+        if self.cooling and "Sprint completed" in line:
+            self.cooling = False
+            return True
         if self.current is None:
             return False
         if m := LOCATE_RE.search(line):
@@ -393,7 +410,8 @@ class LocateQueue:
         else:
             return False
         self.current = None
-        return True
+        self.cooling = bool(self.todo)
+        return not self.cooling
 
     def overdue(self):
         """True when the locate in flight has had more than per_locate seconds."""
@@ -414,6 +432,9 @@ class LocateQueue:
         self.current, self.todo = None, []
 
 
+LIVE_ERR_RE = re.compile(r"<--\[HERE\]|That position is not loaded|An unexpected error occurred trying to execute")
+
+
 class LiveChecks:
     """Runs the pack's live.json checks one at a time: build something in the world, let it tick, test it.
 
@@ -421,7 +442,7 @@ class LiveChecks:
     Automaton, 2026-12-23). A check is {"name", "why"} plus either
       "commands": [...] and "test": "if entity ..." (an execute condition), or
       "craft": [9 item ids or null] and "result": item id, crafted in a vanilla Crafter.
-    "expect": false means it must NOT happen. {x} {y} {z} is the check's own spot in the
+    "expect": false means it must NOT happen; null accepts either answer (the test only proves that its ids exist). {x} {y} {z} is the check's own spot in the
     sky, one above a stone floor. "tick sprint" answers when its ticks are done, so there are no timers;
     after each sprint the test is asked again, up to TEST_TRIES times. A "say" marks where each check's output starts:
     the console still holds answers to earlier commands."""
@@ -446,16 +467,17 @@ class LiveChecks:
     def _build(self):
         c, x = self.checks[self.i], self._x()
         if "craft" in c:
-            items = ",".join(f'{{Slot:{n}b,id:"{i}",count:1}}' for n, i in enumerate(c["craft"]) if i)
-            cmds = [f"setblock {{x}} 252 {{z}} minecraft:crafter[orientation=down_north]{{Items:[{items}]}}",
-                    "setblock {x} 253 {z} minecraft:redstone_block"]
+            items = [f'{{Slot:{n}b,id:"{i}",count:1}}' for n, i in enumerate(c["craft"]) if i]
+            cmds = [f"setblock {{x}} 252 {{z}} minecraft:crafter[orientation=down_north]{{Items:[{','.join(items)}]}}"]
+            # the crafter drops an unknown item id without a word, so count what arrived before powering it
+            then = self._at(f"execute if data block {{x}} 252 {{z}} Items[{len(items) - 1}]\n")
         else:
-            cmds = c["commands"]
+            cmds, then = c["commands"], self._sprint()
         # the world outlives a run: clear the old build and its mobs and items, or they pass a broken check
         cmds = [f"fill {x - 4} 249 4 {x + 4} 249 12 minecraft:stone", f"fill {x - 4} 250 4 {x + 4} 258 12 minecraft:air",
                 "execute positioned {x} {y} {z} run kill @e[type=!minecraft:player,distance=..12]"] + cmds
         cmds = [self._at(m) for m in cmds]
-        return "\n".join(cmds) + "\n" + self._sprint()
+        return "\n".join(cmds) + "\n" + then
 
     def _sprint(self):
         return f"tick sprint {self.checks[self.i].get('ticks', 40)}\n"
@@ -487,7 +509,7 @@ class LiveChecks:
             self.state = "load"
         elif self.state == "load" and (m := re.search(r"Test (passed|failed)", line)):
             if m[1] == "passed":
-                self.state, self.tries = "sprint", 0
+                self.state, self.tries = "stock" if "craft" in c else "sprint", 0
                 return self._build()
             self.tries += 1
             if self.tries >= self.LOAD_TRIES:
@@ -495,7 +517,12 @@ class LiveChecks:
             return "tick sprint 20\n"
         elif self.state == "load" and "Sprint completed" in line:
             return self._at(self.LOADED)
-        elif self.state != "start" and re.search(r"<--\[HERE\]|That position is not loaded", line):
+        elif self.state == "stock" and (m := re.search(r"Test (passed|failed)", line)):
+            if m[1] == "failed":
+                return self._finish("an ingredient id does not exist")
+            self.state = "sprint"
+            return self._at("setblock {x} 253 {z} minecraft:redstone_block\n") + self._sprint()
+        elif self.state != "start" and LIVE_ERR_RE.search(line):
             self.error = self.error or line.split("]: ", 1)[-1].strip()
             if self.state == "answer":  # the test itself did not parse, so no "Test ..." line will come
                 return self._finish("COMMAND ERROR: " + self.error)
@@ -508,6 +535,8 @@ class LiveChecks:
             if self.error:
                 return self._finish("COMMAND ERROR: " + self.error)
             want = c.get("expect", True)
+            if want is None:
+                return self._finish("ok")
             if m[1] == "passed":
                 return self._finish("ok" if want else "it happened, but must not")
             # block ticks can start late in a chunk that has just loaded, so one "no" proves nothing

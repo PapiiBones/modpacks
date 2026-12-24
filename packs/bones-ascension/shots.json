@@ -54,7 +54,7 @@
     "sleep 30",
     "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~24 ~-28 -45.0 30.0"
    ],
-   "wait": 45,
+   "wait": 75,
    "caption": "ChoiceTheorem's Christmas village in the snow, for Christmas Eve. The Getting Started quest 'Christmas Town' sends players here.",
    "settle": true
   },
@@ -65,13 +65,14 @@
    "commands": [
     "time set 1500",
     "weather clear",
-    "execute in minecraft:overworld run tp @p {x} 250 {z}",
+    "execute in minecraft:overworld run tp @p {tx} 280 {tz}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-40 ~34 ~-40 -45.0 30.0"
+    "execute in minecraft:overworld positioned {tx} {ty} {tz} run tp @p ~-38 ~8 ~-38 -45.0 18.0"
    ],
-   "wait": 45,
+   "wait": 75,
    "caption": "A Dungeons and Taverns citadel in the snow: trial rooms, then a frozen Breeze boss. Today's datapack change makes it easier to find. Dungeon Delving quest 'The Freezing Breeze'.",
-   "settle": true
+   "settle": true,
+   "probe": 64
   },
   {
    "name": "toxic-lair",
@@ -85,7 +86,7 @@
     "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~26 ~-30 -45.0 32.0"
    ],
    "wait": 45,
-   "caption": "The swamp above the Spider Queen's lair. It was 23,800 blocks from spawn before today's datapack change. Dungeon Delving quest 'Pest Control'.",
+   "caption": "An overgrown stepped temple in the swamp, home of the Spider Queen. The nearest one was 23,800 blocks from spawn; today's datapack change brings it to 5,900. Dungeon Delving quest 'Pest Control'.",
    "settle": true
   },
   {
@@ -796,6 +797,8 @@
    "name": "ladder-brass",
    "title": "Milestone 1, Brass Age: the first Create line",
    "commands": [
+    "time set 3000",
+    "weather clear",
     "execute in minecraft:overworld run tp @p 3991 306 -9",
     "sleep 40",
     "execute in minecraft:overworld run fill 3994 300 -6 4006 300 6 create:andesite_casing",
@@ -814,15 +817,18 @@
     "execute in minecraft:overworld run setblock 4004 301 1 create:steam_engine",
     "execute in minecraft:overworld run setblock 3996 301 -4 create:deployer",
     "execute in minecraft:overworld run setblock 4004 301 -4 create:mechanical_saw",
-    "execute in minecraft:overworld run tp @p 3991.5 305 -8.5 -45.0 25.1"
+    "execute in minecraft:overworld run tp @p 3994.0 304.5 -6.0 -45.0 32.0"
    ],
-   "wait": 45,
-   "caption": "Shaft power from a water wheel into a press, a mixer over a blaze burner, a millstone and a steam engine on a tank: the Brass Age chapter's first factory, placed with commands for the shot."
+   "wait": 90,
+   "caption": "Shaft power from a water wheel into a press, a mixer over a blaze burner, a millstone and a steam engine on a tank: the Brass Age chapter's first factory, placed with commands for the shot.",
+   "settle": true
   },
   {
    "name": "ladder-industrial",
    "title": "Milestone 2, Industrial Revolution",
    "commands": [
+    "time set 3000",
+    "weather clear",
     "execute in minecraft:overworld run tp @p 4051 306 -9",
     "sleep 40",
     "execute in minecraft:overworld run fill 4054 300 -6 4066 300 6 immersiveengineering:treated_wood_horizontal",
@@ -837,15 +843,18 @@
     "execute in minecraft:overworld run setblock 4061 301 0 powah:energizing_rod_basic",
     "execute in minecraft:overworld run setblock 4062 301 0 powah:solar_panel_basic",
     "execute in minecraft:overworld run setblock 4058 301 0 powah:thermo_generator_basic",
-    "execute in minecraft:overworld run tp @p 4051.5 305 -8.5 -45.0 25.1"
+    "execute in minecraft:overworld run tp @p 4054.0 304.5 -6.0 -45.0 32.0"
    ],
    "wait": 45,
-   "caption": "Coke oven, blast furnace and alloy kiln bricks (the IE multiblocks before the hammer forms them) with Powah's energizing orb and starter generators."
+   "caption": "Coke oven, blast furnace and alloy kiln bricks (the IE multiblocks before the hammer forms them) with Powah's energizing orb and starter generators.",
+   "settle": true
   },
   {
    "name": "ladder-mekanism",
    "title": "Milestone 3, Mekanism ore processing",
    "commands": [
+    "time set 3000",
+    "weather clear",
     "execute in minecraft:overworld run tp @p 4111 306 -9",
     "sleep 40",
     "execute in minecraft:overworld run fill 4114 300 -6 4126 300 6 mekanism:steel_casing",
@@ -861,15 +870,18 @@
     "execute in minecraft:overworld run setblock 4122 301 2 mekanismgenerators:heat_generator",
     "execute in minecraft:overworld run setblock 4124 301 2 mekanismgenerators:gas_burning_generator",
     "execute in minecraft:overworld run fill 4119 301 4 4121 303 6 mekanism:induction_casing",
-    "execute in minecraft:overworld run tp @p 4111.5 305 -8.5 -45.0 25.1"
+    "execute in minecraft:overworld run tp @p 4114.0 304.5 -6.0 -45.0 32.0"
    ],
    "wait": 45,
-   "caption": "From 2x to 4x ore: enrichment, crushing, infusing, purification and injection chambers, with the energy-cube tiers behind them. New in 0.46.0: an induction casing block at the back, the 'Matrix of Power' quest that Mekanism Ponders now teaches."
+   "caption": "From 2x to 4x ore: enrichment, crushing, infusing, purification and injection chambers, with the energy-cube tiers behind them. New in 0.46.0: an induction casing block at the back, the 'Matrix of Power' quest that Mekanism Ponders now teaches.",
+   "settle": true
   },
   {
    "name": "ladder-ae2",
    "title": "Milestone 4, Digital Storage",
    "commands": [
+    "time set 3000",
+    "weather clear",
     "execute in minecraft:overworld run tp @p 4171 306 -9",
     "sleep 40",
     "execute in minecraft:overworld run fill 4174 300 -6 4186 300 6 ae2:smooth_sky_stone_block",
@@ -887,15 +899,18 @@
     "execute in minecraft:overworld run setblock 4185 301 -1 appflux:flux_accessor",
     "execute in minecraft:overworld run setblock 4178 301 4 create:schematicannon",
     "execute in minecraft:overworld run setblock 4179 301 4 schematicenergistics:cannon_interface",
-    "execute in minecraft:overworld run tp @p 4171.5 305 -8.5 -45.0 25.1"
+    "execute in minecraft:overworld run tp @p 4174.0 304.5 -6.0 -45.0 32.0"
    ],
    "wait": 45,
-   "caption": "An ME controller, a bank of drives, a crafting CPU and assemblers on sky stone: the end of chest sorting. New in 0.46.0: an Applied Flux accessor (right) and a Schematicannon fed by a Cannon Interface (back left)."
+   "caption": "An ME controller, a bank of drives, a crafting CPU and assemblers on sky stone: the end of chest sorting. New in 0.46.0: an Applied Flux accessor (right) and a Schematicannon fed by a Cannon Interface (back left).",
+   "settle": true
   },
   {
    "name": "ladder-arcane",
    "title": "Milestone 5, Arcane Studies",
    "commands": [
+    "time set 3000",
+    "weather clear",
     "execute in minecraft:overworld run tp @p 4231 306 -9",
     "sleep 40",
     "execute in minecraft:overworld run fill 4234 300 -6 4246 300 6 ars_nouveau:sourcestone",
@@ -918,15 +933,18 @@
     "execute in minecraft:overworld run setblock 4237 301 4 occultism:sacrificial_bowl",
     "execute in minecraft:overworld run setblock 4236 301 5 occultism:sacrificial_bowl",
     "execute in minecraft:overworld run setblock 4236 301 3 occultism:sacrificial_bowl",
-    "execute in minecraft:overworld run tp @p 4231.5 305 -8.5 -45.0 25.1"
+    "execute in minecraft:overworld run tp @p 4234.0 304.5 -6.0 -45.0 32.0"
    ],
    "wait": 45,
-   "caption": "Ars Nouveau's enchanting apparatus on its pedestals, Malum's spirit altar and an Occultism summoning bowl ring: the three magic paths side by side."
+   "caption": "Ars Nouveau's enchanting apparatus on its pedestals, Malum's spirit altar and an Occultism summoning bowl ring: the three magic paths side by side.",
+   "settle": true
   },
   {
    "name": "ladder-space",
    "title": "Milestone 6, Space Race: first rocket",
    "commands": [
+    "time set 3000",
+    "weather clear",
     "execute in minecraft:overworld run tp @p 4291 306 -9",
     "sleep 40",
     "execute in minecraft:overworld run fill 4294 300 -6 4306 300 6 ad_astra:steel_plating",
@@ -937,17 +955,19 @@
     "execute in minecraft:overworld run setblock 4304 301 -3 ad_astra:oxygen_distributor",
     "execute in minecraft:overworld run fill 4303 301 2 4305 301 4 ad_astra:solar_panel",
     "execute in minecraft:overworld run summon ad_astra:tier_1_rocket 4300.5 300.6 0.5",
-    "execute in minecraft:overworld run tp @p 4291.5 305 -8.5 -45.0 25.1"
+    "execute in minecraft:overworld run tp @p 4294.0 304.5 -6.0 -45.0 32.0"
    ],
    "wait": 45,
-   "caption": "A tier 1 rocket on its launch pad with the NASA workbench, fuel refinery and oxygen loader: the step from Mekanism to the Moon."
+   "caption": "A tier 1 rocket on its launch pad with the NASA workbench, fuel refinery and oxygen loader: the step from Mekanism to the Moon.",
+   "settle": true
   },
   {
    "name": "ladder-ascension",
    "title": "Milestone 7, Ascension: the last bosses and the final craft",
    "commands": [
-    "time set 13500",
+    "time set 3000",
     "weather clear",
+    "gamerule mobGriefing false",
     "execute in minecraft:overworld run tp @p 7607 306 -14",
     "sleep 40",
     "execute in minecraft:overworld run fill 7597 300 -8 7617 300 7 minecraft:crying_obsidian",
@@ -956,14 +976,14 @@
     "execute in minecraft:overworld run fill 7606 302 -4 7608 302 -2 minecraft:gold_block",
     "execute in minecraft:overworld run setblock 7607 303 -3 mekanism:creative_energy_cube",
     "execute in minecraft:overworld run summon cataclysm:ignis 7600.5 301 3.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
-    "execute in minecraft:overworld run summon minecraft:wither 7607.5 301 4.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon bosses_of_mass_destruction:lich 7607.5 303 4.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
     "execute in minecraft:overworld run summon cataclysm:ender_guardian 7614.5 301 3.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
-    "execute in minecraft:overworld run summon minecraft:warden 7601.5 301 -3.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
-    "execute in minecraft:overworld run summon cataclysm:the_harbinger 7613.5 301 -3.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
-    "execute in minecraft:overworld run tp @p 7607.5 307 -16.5 0 14"
+    "execute in minecraft:overworld run summon minecraft:warden 7598.5 301 -2.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon cataclysm:the_harbinger 7616.5 301 -2.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run tp @p 7607.5 305.5 -12.5 0 14"
    ],
-   "wait": 60,
-   "caption": "placeholder",
+   "wait": 90,
+   "caption": "The end of the ladder. Around a gold pedestal with the Creative Energy Cube, the pack's final craft, stand five of its hardest fights, frozen for the photo. Left to right: Cataclysm's Harbinger and Ender Guardian, the Night Lich, Ignis and the Warden. Placed with commands.",
    "settle": true
   },
   {

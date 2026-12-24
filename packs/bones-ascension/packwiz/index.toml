@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "3848b11f0976d986e9fc5749f58012bf596bbc5c0e5b926896a447992db861b0"
+hash = "948d54a1b5b847794a44dabf700c4d414bdca74140402dc4203ad98745382cc1"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -138,7 +138,7 @@ hash = "ff1bbb5a5127289f6f6734283d7bd3e8dad3e4d444660cc2c767099799d7f1fc"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/nova_structures/worldgen/structure_set/swamp_structure.json"
-hash = "4e91f0de18c68aa82add330801796d9bb2c57100042a93fb5f4845201136c2c6"
+hash = "d2ce179cfc3a916e63fe3a5ab43414e9fab8726722633672e7b78a1349a54cac"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/pack.mcmeta"
@@ -1218,7 +1218,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "2b17ef431e1fcbae6a189b3b7a3a948da70d3f73daf810317650a0aeabd14142"
+hash = "df7af03e09f1e689c5564b7c85cc851993937180fa0745128f32c3810916f8ec"
 metafile = true
 
 [[files]]

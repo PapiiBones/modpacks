@@ -99,7 +99,9 @@ def main():
             if pid not in names:
                 try:
                     names[pid] = get(f"/project/{pid}")["slug"]
-                except urllib.error.HTTPError:  # a deleted or private dependency answers 404 (2026-12-24)
+                except urllib.error.HTTPError as e:
+                    if e.code != 404:  # 404: a deleted or private dependency (2026-12-24)
+                        raise
                     names[pid] = f"{pid} (gone from Modrinth)"
             if names[pid] not in have:
                 missing.append(names[pid])
