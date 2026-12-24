@@ -78,6 +78,10 @@ def main():
     ap.add_argument("--no-locate", action="store_true", help="skip the locate.json structure check")
     a = ap.parse_args()
 
+    # turn these into a normal exit, so boot_once's atexit kill runs and no JVM is left holding the port
+    for sig in (signal.SIGTERM, signal.SIGHUP):
+        signal.signal(sig, lambda n, _: sys.exit(128 + n))
+
     pack_dir = ROOT / "packs" / a.pack
     pack = json.loads((pack_dir / "pack.json").read_text())
     work = pathlib.Path(a.dir or ROOT / "build" / f"{a.pack}-server").resolve()
@@ -248,7 +252,10 @@ def boot_once(work, a, pack):
                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1,
                             start_new_session=True)  # own process group: killing run.sh alone leaves the JVM running
 
+    timed_out = threading.Event()
+
     def kill():
+        timed_out.set()
         print(f"TIMEOUT: killed the server after {a.timeout} s")
         os.killpg(proc.pid, signal.SIGKILL)
 
@@ -322,6 +329,11 @@ def boot_once(work, a, pack):
             proc.stdin.flush()
     proc.wait()
     deadline.cancel()
+    if timed_out.is_set():  # even after Done: a server that hangs on "stop" did not pass
+        print(f"BOOT FAIL  {a.pack} {pack['version']}: {'hung after' if done else 'never reached'} Done\n--- last lines ---\n" + "\n".join(tail))
+        if done:
+            locate_report(locate, queue.found, locate_max(a))
+        return 1
 
     if done:
         print(f"BOOT OK  {a.pack} {pack['version']}: dedicated server reached Done in {secs:.0f}s")
@@ -450,7 +462,7 @@ class LiveChecks:
     def __init__(self, checks):
         self.checks, self.i, self.state, self.error, self.results = checks, -1, "idle", None, {}
 
-    LOAD_TRIES, TEST_TRIES = 200, 10
+    LOAD_TRIES, TEST_TRIES = 1000, 10
 
     def _next(self):
         self.i, self.error, self.tries = self.i + 1, None, 0
@@ -458,11 +470,18 @@ class LiveChecks:
             self.state = "done"
             return None
         self.state = "start"
-        # "if loaded" is true once the chunk ticks entities. forceload alone returns while its neighbours are still
-        # generating, and things built there stay frozen (8 of 12 checks failed that way on 2026-12-24).
+        # forceload returns while the chunk's neighbours are still generating on other threads, and things built there
+        # stay frozen (8 of 12 checks failed that way on 2026-12-24). "if loaded" still says yes before block ticks
+        # run, and sprinting only passes game time. So drop a block of sand and build once it has fallen.
         return f"say bones-live start {self.checks[self.i]['name']}\nforceload add {self._x()} 8\n" + self._at(self.LOADED)
 
     LOADED = "execute if loaded {x} {y} {z}\n"
+
+    def _canary(self):
+        return f"{self._x() - 4} 258 4"
+
+    def _fell(self):
+        return f"execute if block {self._canary()} minecraft:air\n"
 
     def _build(self):
         c, x = self.checks[self.i], self._x()
@@ -507,16 +526,17 @@ class LiveChecks:
         c = self.checks[self.i]
         if self.state == "start" and f"bones-live start {c['name']}" in line:
             self.state = "load"
-        elif self.state == "load" and (m := re.search(r"Test (passed|failed)", line)):
-            if m[1] == "passed":
-                self.state, self.tries = "stock" if "craft" in c else "sprint", 0
-                return self._build()
-            self.tries += 1
-            if self.tries >= self.LOAD_TRIES:
-                return self._finish("chunk never loaded")
-            return "tick sprint 20\n"
-        elif self.state == "load" and "Sprint completed" in line:
-            return self._at(self.LOADED)
+        elif self.state in ("load", "sand") and (m := re.search(r"Test (passed|failed)", line)):
+            if m[1] == "failed":
+                self.tries += 1
+                return self._finish("chunk never loaded") if self.tries >= self.LOAD_TRIES else "tick sprint 20\n"
+            if self.state == "load":
+                self.state = "sand"
+                return f"setblock {self._canary()} minecraft:sand\n" + self._fell()
+            self.state, self.tries = "stock" if "craft" in c else "sprint", 0
+            return self._build()
+        elif self.state in ("load", "sand") and "Sprint completed" in line:
+            return self._at(self.LOADED) if self.state == "load" else self._fell()
         elif self.state == "stock" and (m := re.search(r"Test (passed|failed)", line)):
             if m[1] == "failed":
                 return self._finish("an ingredient id does not exist")
@@ -539,7 +559,7 @@ class LiveChecks:
                 return self._finish("ok")
             if m[1] == "passed":
                 return self._finish("ok" if want else "it happened, but must not")
-            # block ticks can start late in a chunk that has just loaded, so one "no" proves nothing
+            # some builds take a while (a mob waking up), so one "no" proves nothing
             self.tries += 1
             if self.tries < self.TEST_TRIES:
                 self.state = "sprint"

@@ -19,11 +19,12 @@ SPRINT = P + "Sprint completed with 900 ticks per second, or 1.1 ms per tick"
 
 
 def begin(check):
-    """A queue whose first check has started and whose chunk is loaded, with the commands that built it."""
+    """A queue whose first check has started and whose chunk ticks blocks, with the commands that built it."""
     q = LiveChecks([check] if isinstance(check, dict) else check)
     q.start()
     q.feed(said(q.checks[0]["name"], "start"))
-    return q, q.feed(P + "Test passed")
+    q.feed(P + "Test passed")  # loaded
+    return q, q.feed(P + "Test passed")  # the sand fell
 
 
 class Commands(unittest.TestCase):
@@ -42,7 +43,18 @@ class Commands(unittest.TestCase):
         self.assertIn("tick sprint", again)
         self.assertNotIn("setblock", again)
         self.assertIn("if loaded", q.feed(SPRINT))
-        self.assertIn("setblock 8 250 8", q.feed(P + "Test passed"))
+        sand = q.feed(P + "Test passed")
+        self.assertEqual(sand, "setblock 4 258 4 minecraft:sand\nexecute if block 4 258 4 minecraft:air\n")
+
+    def test_builds_only_after_the_sand_fell(self):
+        # 2026-12-24: "if loaded" said yes, yet a crafter's block tick had not run after 400 sprinted ticks (2.5 s)
+        q = LiveChecks([BUILD])
+        q.start()
+        q.feed(said("golem", "start"))
+        q.feed(P + "Test passed")
+        self.assertEqual(q.feed(P + "Test failed"), "tick sprint 20\n")
+        self.assertEqual(q.feed(SPRINT), "execute if block 4 258 4 minecraft:air\n")
+        self.assertIn("setblock 8 250 8 minecraft:stone", q.feed(P + "Test passed"))
 
     def test_a_chunk_that_never_loads_is_an_error(self):
         q = LiveChecks([BUILD])
