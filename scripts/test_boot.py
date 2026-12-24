@@ -120,5 +120,14 @@ class LocateOneAtATime(unittest.TestCase):
         self.assertEqual(q.found, {"a:one": "TIMEOUT", "b:two": "TIMEOUT", "c:three": "TIMEOUT"})
 
 
+
+class LocateTag(unittest.TestCase):
+    def test_a_structure_tag_answers_with_the_structure_it_found(self):
+        q = LocateQueue([("minecraft:overworld", "#ctov:village_christmas")])
+        q.next_command()
+        self.assertTrue(q.feed("[x]: The nearest #ctov:village_christmas (ctov:small/village_christmas) is at [-1296, ~, 3040] (3376 blocks away)"))
+        self.assertEqual(q.found, {"#ctov:village_christmas": "3376 blocks"})
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -88,6 +88,8 @@
 	quest.0C0FAB2045F7DFF5.title: "Made of Cheese"
 	quest.0DB614DA11ED1D81.quest_desc: ["Bind a Djinni into a Dimensional Storage Actuator: a magic alternative to AE2 for your first big storage."]
 	quest.0DB614DA11ED1D81.title: "Dimensional Storage"
+	quest.0DEE87EE32FF38A9.quest_desc: ["Under some swamps lies a &2Toxic Lair&r, home of the &cSpider Queen&r. Bring milk or honey for the poison.", "", "Kill her and use the boss key on her vault."]
+	quest.0DEE87EE32FF38A9.title: "Pest Control"
 	quest.0DF10ED09D1BC451.quest_desc: ["YUNG's Better End Island reworked the main island. Bring Eyes of Ender, fire resistance and a lot of blocks."]
 	quest.0DF10ED09D1BC451.title: "Return to the End"
 	quest.0E37D11A233B36A5.quest_desc: ["&7Applied Flux&r stores Forge Energy in ME cells, the same way AE2 stores items. One network now holds your power and your items.", "Make an &7Energy Processor&r in the Inscriber (it needs an Energy Processor Press), then craft a 1k FE cell."]
@@ -269,6 +271,8 @@
 	quest.27A651FF14278718.title: "Punch a Tree"
 	quest.28207C8944CEBD67.quest_desc: ["The Hydra lifts the Dark Forest's blindness. Its Goblin Stronghold hides six ghostly knights.", "Beat them to open the Dark Tower. Their knightmetal makes tough armour."]
 	quest.28207C8944CEBD67.title: "The Knight Phantoms"
+	quest.282DAE5D063B69DB.quest_desc: ["A &bLone Citadel&r stands in the snow, its rooms full of trial spawners. The last one wakes a &bfrozen Breeze&r far stronger than the ones in trial chambers.", "", "Its key opens the boss vault. Explorer's Compass can point you to a citadel."]
+	quest.282DAE5D063B69DB.title: "The Freezing Breeze"
 	quest.284A7C54333D8A84.quest_desc: ["Farmer's Delight knives harvest straw from grass and cut food into slices."]
 	quest.284A7C54333D8A84.title: "Flint Knife"
 	quest.285D327FF7EDBFC6.quest_desc: ["Functional Storage drawers hold thousands of one item each and show the count on the front.", "A Storage Controller links every drawer within range into one inventory, so a hopper or a pipe can fill the whole wall."]
@@ -325,6 +329,8 @@
 	quest.307D1B8989C1F352.title: "Meka-Weapons"
 	quest.30AE231E1A2AF172.quest_desc: ["A pocket computer is a computer in your hand. Add a wireless modem and you can control the base from anywhere in range."]
 	quest.30AE231E1A2AF172.title: "Pocket Computer"
+	quest.30E1B0AFA767CB8B.quest_desc: ["Four minibosses: the frozen Breeze, the Spider Queen, the Ancient Guardian and one more.", "", "The last is a &5Phantom&r at the heart of the Dungeons and Taverns &5End Castle&r, so come back to this one after the dragon."]
+	quest.30E1B0AFA767CB8B.title: "Dungeon Master"
 	quest.312B17B7F3FCDCE4.quest_desc: ["The capstone of the End boss ring: the Ender Dragon, the Obsidilith, the Ender Guardian, the Space Station's bosses, your Dark Doppelganger and the Apostle.", "Finish every one of them, then claim your reward."]
 	quest.312B17B7F3FCDCE4.quest_subtitle: "Every throne in the void is empty."
 	quest.312B17B7F3FCDCE4.title: "End Conqueror"
@@ -338,8 +344,12 @@
 	quest.3315B74B38DAD001.title: "Iron Will"
 	quest.331BEEC212DA2B24.quest_desc: ["Build a Nether-portal-sized frame out of glowstone blocks and pour water inside it to open a portal to the Aether.", "The Aether is a sky dimension. Bring blocks to bridge gaps: falling off an island drops you back into the Overworld, high above the ground."]
 	quest.331BEEC212DA2B24.title: "Hostile Paradise"
+	quest.335F5CECB6593F61.quest_desc: ["&6YUNG's Better Nether Fortresses&r makes them bigger, meaner and better stocked.", "", "Find one. Bring an Empty Blaze Burner and catch a Blaze for the Brass Age, then take some Blaze Rods home for the End."]
+	quest.335F5CECB6593F61.title: "A Proper Fortress"
 	quest.33ECC1433BE50B15.quest_desc: ["Moa eggs drop from moas. Hatch one in an Incubator, raise the chick, and ride it: a black moa can jump eight times in mid-air."]
 	quest.33ECC1433BE50B15.title: "Let's Fly!"
+	quest.340D182D84307868.quest_desc: ["A drake that eats from your hand, a basilisk under saddle, a pegasus in the stable and a bronze giant at the gate.", "", "Bring all four home and give them a place worth guarding."]
+	quest.340D182D84307868.title: "Living Myths"
 	quest.346F5EBCFF4B7AAC.quest_desc: ["The Slicer is a Create machine that holds a knife. Put it over a belt or depot and it runs every cutting-board recipe: cabbage leaves, bacon, salmon slices, pie slices.", "Pair it with Central Kitchen's automated cooking pots and the kitchen runs itself."]
 	quest.346F5EBCFF4B7AAC.title: "Mise en Place"
 	quest.34D53C212AC3438D.quest_desc: ["Create: Garnished adds nut trees, hatchets and Create-made snacks. Crack nuts with a Crushing Wheel, then glaze them with a Spout."]
@@ -403,6 +413,8 @@
 	quest.3E6374510CE1F83D.title: "Blast Furnace"
 	quest.3E8F14AD9C81D582.quest_desc: ["Immersive Aircraft are simple planes and airships you build at a crafting table. A biplane is fast and cheap to fuel.", "Fly over the map long before you have an elytra."]
 	quest.3E8F14AD9C81D582.title: "Take Off"
+	quest.3F9C7F04272BBC95.quest_desc: ["&7Nyctophobia&r adds dark, foggy lands to the Overworld: Haunted Forests, Marshlands, Burnt Forests and more.", "", "Walk into a &7Haunted Forest&r with Nature's Compass as your guide. Then walk out again, if you can still see the way."]
+	quest.3F9C7F04272BBC95.title: "Something in the Fog"
 	quest.3FA1755119FCAE80.quest_desc: ["A &7Flux Accessor&r pulls power from the network into the machine next to it, or pushes it back. Hang one off your cells and Mekanism, Create: New Age and Powah machines can all share one ME-backed battery."]
 	quest.3FA1755119FCAE80.title: "Power Where It's Needed"
 	quest.3FF02F2842C6C224.quest_desc: ["The quantum computer is a crafting CPU multiblock with huge storage and multi-threading.", "It is the chapter capstone: one machine that crafts any pattern on the network, many at a time."]
@@ -447,6 +459,8 @@
 	quest.44F0C69044B9D4AA.title: "Logistical Transporters"
 	quest.44F78C8E8181EB37.quest_desc: ["Scylla, the Obsidilith, the Ender Guardian, the Snow Queen and the Wither. Every great boss of the overworld, the Twilight Forest and the Nether is down.", "Collect the Ignitium and Cursium they guard: the final recipe needs both."]
 	quest.44F78C8E8181EB37.title: "Hall of Champions"
+	quest.450A3BAB772C860F.quest_desc: ["&6YUNG's Better Desert Temples&r turns the little sandstone pyramid into a real tomb, with traps, puzzles and a &cPharaoh&r who won't stay buried.", "", "His curse gives you &7Mining Fatigue&r while he lives, so you can't dig your way in. Find the way down, kill him and the curse lifts."]
+	quest.450A3BAB772C860F.title: "Eternal Slumber"
 	quest.454B4559F634C773.quest_desc: ["PneumaticCraft runs on compressed air. An Air Compressor burns fuel into pressure, and pressure tubes carry it.", "Compressed iron is the core metal: drop iron into an explosion to make it."]
 	quest.454B4559F634C773.title: "Under Pressure"
 	quest.45884D34DB5E0C76.quest_desc: ["&7Mekanism Elements&r adds a chemistry tier on Mekanism's own machines. The seawater pump pulls sea water that splits into salts, iodine and rare elements."]
@@ -551,6 +565,8 @@
 	quest.563AA6FFEABCC1B6.title: "Twice the Spirits"
 	quest.5643509F4CE2DC8A.quest_desc: ["The Fuel Refinery turns oil into rocket fuel. Find oil wells in the oceans, pump it with a Fluid Laser Drill (see Black Gold), or bring it from a Mekanism or Create setup.", "A Tier 1 rocket needs 3 buckets."]
 	quest.5643509F4CE2DC8A.title: "Rocket Fuel"
+	quest.56BE8B7B4146EDD9.quest_desc: ["Somewhere in the snow there is a village where it is always &cChristmas&r, with lights on every roof.", "", "Find it. Explorer's Compass knows the way if you search for &evillage_christmas&r. Merry Christmas!"]
+	quest.56BE8B7B4146EDD9.title: "Christmas Town"
 	quest.56DD3BD7EC2E7101.quest_desc: ["&7My Nether's Delight&r brings Farmer's Delight to the Nether. Build a &6Nether Stove&r and cook hoglin loin over soul fire.", "Resurgent soil grows bullet peppers and Nether crops."]
 	quest.56DD3BD7EC2E7101.title: "Cooking with Fire"
 	quest.5777ACBD2309984C.quest_desc: ["The Purification Chamber burns oxygen to make three clumps per ore. Clumps go Crusher, then Enrichment Chamber.", "Get oxygen from an Electrolytic Separator fed with water."]
@@ -599,6 +615,8 @@
 	quest.5C2994ACFB441BF0.title: "Old Bones"
 	quest.5C79E2087FD02F84.quest_desc: ["Illager hideouts hide a vault of loot under a camp. Clear the guards and take it."]
 	quest.5C79E2087FD02F84.title: "Raid the Raiders"
+	quest.5CA5069E58662CFE.quest_desc: ["Dungeons and Taverns builds &cIllager Manors&r in dark, spooky forests, where you would expect a woodland mansion.", "", "Find one. Expect axes and evokers."]
+	quest.5CA5069E58662CFE.title: "Mind Your Manors"
 	quest.5CAADD6D28DFB2A7.quest_desc: ["A Wither-tech machine under the Ancient Factory (Mech Eye). It recharges at its stations, so break them first."]
 	quest.5CAADD6D28DFB2A7.title: "The Harbinger"
 	quest.5D28063DCC577A9A.quest_desc: ["A disk drive and floppy disks carry programs between computers.", "A program saved as `startup.lua` runs every time the computer boots."]
@@ -646,6 +664,8 @@
 	quest.63C539F5FF514F55.title: "Engines of Ascent"
 	quest.64081914F724F772.quest_desc: ["&7Create: Propulsion&r adds real thrusters for Aeronautics craft. A fuelled &6Thruster&r burns liquid fuel; an &6Ion Thruster&r runs on FE from your Power Grid.", "Mount one on a ship and feel the push."]
 	quest.64081914F724F772.title: "Proper Thrust"
+	quest.645E6C2074270F6C.quest_desc: ["The &3Trident Trial Monument&r is a trial chamber at the bottom of the deep ocean, guarded by an &cAncient Guardian&r.", "", "Its boss vaults can hold a Trident or a Heart of the Sea. Take a deep breath."]
+	quest.645E6C2074270F6C.title: "Abysmally Ancient"
 	quest.652C6B54FD9400EC.quest_desc: ["When you die, a gravestone keeps your items. Find it with the death waypoint on your minimap."]
 	quest.652C6B54FD9400EC.title: "Death Insurance"
 	quest.65803F63821132BC.quest_desc: ["Summon an &cunbound Afrit&r in the Nether and defeat it. Its essence powers the strongest rituals."]
@@ -700,6 +720,8 @@
 	quest.6AA75DDC2E33517F.title: "Gingerbread"
 	quest.6AB0386BBC15A0A8.quest_desc: ["Kill a Warden. Its carapace makes the best armor in the Otherside."]
 	quest.6AB0386BBC15A0A8.title: "Silence the Warden"
+	quest.6ABFA701D15569D0.quest_desc: ["&6YUNG's Better Ocean Monuments&r rebuilds the guardians' home.", "", "Bring Water Breathing, Night Vision and a bucket of milk for the Mining Fatigue."]
+	quest.6ABFA701D15569D0.title: "The Drowned Halls"
 	quest.6AE4722E6BF2D844.quest_desc: ["A Torchmaster Mega Torch stops hostile spawns in a large radius. Your base will thank you."]
 	quest.6AE4722E6BF2D844.title: "Lights Out for Mobs"
 	quest.6AE5DD1D9997F6B4.quest_desc: ["Immersive Engineering builds big multiblocks. Lay out the blocks, then hit the centre with the Engineer's Hammer.", "The Engineer's Manual shows every structure, layer by layer."]
@@ -852,6 +874,7 @@
 	task.223EA996037232C1.title: "A turtle ran excavate"
 	task.24FB3BFD47F6A39E.title: "Pick a spot for your base"
 	task.27F25BF72076E4E9.title: "I'm ready to ascend"
+	task.29A8880F58F17ACA.title: "All four live at your base"
 	task.303C2B9BBD0846C0.title: "Tame a drake"
 	task.332A2E862B65B8D9.title: "Ready"
 	task.34ECA3983903EDE8.title: "Gained height from a campfire updraft"

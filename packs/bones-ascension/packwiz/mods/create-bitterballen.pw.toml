@@ -1,12 +1,12 @@
 name = "create-bitterballen"
-filename = "create_bitterballen+1.21.1-1.1.0.jar"
+filename = "create_bitterballen+1.21.1-1.1.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/16DuAG4k/versions/HkA9CQ2N/create_bitterballen%2B1.21.1-1.1.0.jar"
+url = "https://cdn.modrinth.com/data/16DuAG4k/versions/Uk83WXsE/create_bitterballen%2B1.21.1-1.1.1.jar"
 hash-format = "sha512"
-hash = "9b97a433f4f00043cea0d2a49a4b01b41d3ee3af1bd89a0ed34cd7e8e11ec326a0f9244216285a36c32b0232b8cf963d1e618039bc04e591d4971396ef7993f2"
+hash = "5738c880d98b2915e4031ee42b929e5de8be6012ab97137be2277b002a95c5f0a7cc593ef3ccb31a7dd005c98412a9fbc496cc51cb0fbe4a887460892cec5eb3"
 
 [update.modrinth]
 mod-id = "16DuAG4k"
-version = "HkA9CQ2N"
+version = "Uk83WXsE"

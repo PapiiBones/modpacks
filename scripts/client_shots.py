@@ -2,6 +2,7 @@
 """Play the pack for real and screenshot a tour of it.
 
 Usage: python3 scripts/client_shots.py [pack-name] [--out DIR] [--only NAME[,NAME]] [--keep]
+                                       [--batch N] [--reprobe]
 
 Needs a server dir prepared by scripts/boot_test.py (build/<pack>-server, mods
 already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
@@ -21,6 +22,8 @@ already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
    of the 24 highest columns that floats (air 20-40 blocks below; then solid just below, then height). A floating structure's /locate point is a corner at an unknown height; aim its camera at this.
    "probe_offset": [dx, dz] moves the probe's centre from the /locate point (a structure placed from its
    corner, like Sky Village, has its middle half the template away).
+   Probe results are kept in packs/<pack>/probe-cache.json (commit it); --reprobe ignores it.
+   The client restarts every --batch stops, and once more if it dies at a stop, so a long tour fits in RAM.
 5. Saves <out>/NN-name.jpg and <out>/index.md (caption per shot).
 
 The tour is driven from the server console, so it needs no input tools; the
@@ -270,6 +273,25 @@ def probe_top(srv, dim, x, z, r, step=8, candidates=24):
     return best
 
 
+def probe_key(seed, dim, sid, at, offset, r):
+    """Cache key for one probe. The /locate point is part of it, so a worldgen change that moves the structure misses."""
+    return f"{seed} {dim}@{sid} at {at[0]},{at[1]} offset {offset[0]},{offset[1]} r{r}"
+
+
+def load_cache(path):
+    return {k: tuple(v) for k, v in json.loads(path.read_text()).items()} if path.exists() else {}
+
+
+def save_cache(path, cache):
+    body = ",\n".join(f"  {json.dumps(k)}: {json.dumps(list(v))}" for k, v in sorted(cache.items()))
+    path.write_text("{\n" + body + "\n}\n")
+
+
+def needs_restart(taken, batch):
+    """True when the client has done a full batch of stops (batch 0: never restart)."""
+    return batch > 0 and taken >= batch
+
+
 def forceload_xz(x, z, top):
     """The column to force-load before a located stop's teleport: the probe's top when it found one, since
     the stop teleports to {tx} {tz}, else the /locate point."""
@@ -311,6 +333,8 @@ def main():
     ap.add_argument("--load-timeout", type=int, default=1500)
     ap.add_argument("--client-ram", type=int, default=None, help="client heap in GB (default: min(4, recommended_ram_gb))")
     ap.add_argument("--server-ram", type=int, default=4, help="server heap in GB")
+    ap.add_argument("--batch", type=int, default=8, help="restart the client after this many stops (0: never)")
+    ap.add_argument("--reprobe", action="store_true", help="probe again instead of using probe-cache.json")
     ap.add_argument("--keep", action="store_true", help="leave the server world in place for the next run")
     a = ap.parse_args()
     if missing := missing_tools():
@@ -373,6 +397,8 @@ def main():
     # /locate blocks the server thread, sometimes for over 30 s; with the client connected that trips
     # its keep-alive ("Timed out"). So find every structure now, before anyone joins.
     where, tops = {}, {}
+    cache_file = pack_dir / "probe-cache.json"
+    cache = load_cache(cache_file)
     for sh in shots:
         if loc := sh.get("locate"):
             dim, sid = loc.split("@") if "@" in loc else ("minecraft:overworld", loc)
@@ -386,7 +412,11 @@ def main():
                 if r := sh.get("probe"):
                     px, pz = where[sh["name"]]
                     ox, oz = sh.get("probe_offset", (0, 0))
-                    top = probe_top(srv, dim, px + ox, pz + oz, r)
+                    key = probe_key(kv["level-seed"], dim, sid, (px, pz), (ox, oz), r)
+                    top = None if a.reprobe else cache.get(key)
+                    if not top and (top := probe_top(srv, dim, px + ox, pz + oz, r)):
+                        cache[key] = top
+                        save_cache(cache_file, cache)
                     if top:
                         tops[sh["name"]] = top
                         print(f"  {sh['name']}: top at {top[0]} {top[1]} {top[2]}")
@@ -407,10 +437,41 @@ def main():
     cmd = ["portablemc", "--main-dir", str(pmc), "start", "--mc-dir", str(client),
            f"neoforge::{pack['loader_version']}", "-u", PLAYER, "--resolution", RES,
            "--join-server", "127.0.0.1", f"--jvm-arg=-Xms1G,-Xmx{ram}G,-XX:ReservedCodeCacheSize=160m"]
+    cli = None
+
+    def launch():
+        """Start a client process."""
+        return Proc(cmd, ROOT / "build", env=env, log=ROOT / "build" / "client_shots-client.log")
+
+    def join(cli, mark):
+        """Wait until cli has joined (server lines from mark on) and its first chunks are in; False if it never does."""
+        t1, end = time.time(), time.time() + a.load_timeout
+        while not srv.wait_for(rf"{PLAYER} joined the game", 10, mark):
+            if cli.p.poll() is not None or srv.p.poll() is not None or time.time() > end:
+                print("client never joined:\n" + "".join(cli.lines[-60:]))
+                return False
+        print(f"client joined after {time.time() - t1:.0f} s")
+        srv.send(f"gamemode spectator {PLAYER}")
+        time.sleep(60)  # first chunks
+        return True
+
+    def restart(cli):
+        """Replace the client with a fresh one that has joined, or None."""
+        mark = len(srv.lines)
+        gone = cli.p.poll() is not None
+        cli.stop()
+        if not gone:
+            srv.wait_for(rf"{PLAYER} left the game", 60, mark)
+        mark = len(srv.lines)
+        cli = launch()
+        if join(cli, mark):
+            return cli
+        cli.stop()
+        return None
+
     print("starting client...")
-    t1 = time.time()
     try:
-        cli = Proc(cmd, ROOT / "build", env=env, log=ROOT / "build" / "client_shots-client.log")
+        cli = launch()
     except BaseException:
         # 2026-12-14: portablemc missing -> FileNotFoundError left the server running, holding the port
         srv.stop("stop", 90)
@@ -426,21 +487,23 @@ def main():
             n += 1
             grab(disp, out / f"{n:02d}-loading.jpg")
             index.append(f"\n## {n:02d}. Loading\n![loading]({n:02d}-loading.jpg)\n\nNeoForge loading {len(want)} client mods.\n")
-        end = time.time() + a.load_timeout
-        while not srv.wait_for(rf"{PLAYER} joined the game", 10) and cli.p.poll() is None and srv.p.poll() is None and time.time() < end:
-            pass
-        if not srv.wait_for(rf"{PLAYER} joined the game", 1):
-            print("client never joined:\n" + "".join(cli.lines[-60:]))
+        if not join(cli, 0):
             return 1
-        print(f"client joined in {time.time() - t1:.0f} s")
-        srv.send(f"gamemode spectator {PLAYER}")
-        time.sleep(60)  # first chunks
-        for s in shots:
+        todo, taken, retried = list(shots), 0, set()
+        while todo:
+            s = todo.pop(0)
+            if s.get("locate") and s["name"] not in where:
+                continue
+            if needs_restart(taken, a.batch):
+                print(f"  {taken} stops done; restarting the client")
+                cli, taken = restart(cli) or cli, 0
+                if cli.p.poll() is not None:
+                    stopped = s["name"]
+                    break
+            taken += 1
             mark, ok = len(srv.lines), True
             loc = s.get("locate")
             if loc:
-                if s["name"] not in where:
-                    continue
                 x, z = where[s["name"]]
             if loc:
                 # load the target chunk before the teleport: a first entry into a dimension fires advancement
@@ -472,6 +535,14 @@ def main():
                 stopped = s["name"]
                 break
             if cli.p.poll() is not None or any(f"{PLAYER} lost connection" in l for l in srv.lines[mark:]):
+                # usually the kernel's OOM killer: a fresh client has the memory back
+                if s["name"] not in retried:
+                    retried.add(s["name"])
+                    print(f"client disconnected or exited at {s['name']}; restarting it for another try")
+                    if fresh := restart(cli):
+                        cli, taken = fresh, 0
+                        todo.insert(0, s)
+                        continue
                 print(f"client disconnected or exited at {s['name']}; tour stopped")
                 stopped = s["name"]
                 break

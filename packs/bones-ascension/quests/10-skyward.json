@@ -115,6 +115,11 @@
      "icon": "mobs_of_mythology:pegasus_spawn_egg",
      "desc": ["A rare &fPegasus&r sometimes grazes in the mountains by day.", "", "Tame it like a horse: climb on with an empty hand until it accepts you. It needs no saddle. Press &ejump&r to leap and &ejump again&r in the air to fly. You can't get off until you land, which is probably for the best."],
      "tasks": [{"checkmark": "Fly on a pegasus"}],
-     "rewards": [{"item": "minecraft:golden_apple"}, {"item": "minecraft:hay_block", "count": 4}]}
+     "rewards": [{"item": "minecraft:golden_apple"}, {"item": "minecraft:hay_block", "count": 4}]},
+    {"key": "bestiary", "title": "Living Myths", "x": -4, "y": 2, "deps": ["pegasus", "dungeon-delving:drake", "dungeon-delving:basilisk", "mekanism:automaton"], "optional": true,
+     "icon": "mobs_of_mythology:drake_spawn_egg",
+     "desc": ["A drake that eats from your hand, a basilisk under saddle, a pegasus in the stable and a bronze giant at the gate.", "", "Bring all four home and give them a place worth guarding."],
+     "tasks": [{"checkmark": "All four live at your base"}],
+     "rewards": [{"table": "major-bounty"}]}
   ]
 }

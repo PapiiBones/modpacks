@@ -2149,5 +2149,210 @@
 			x: -4.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["46CD5E2549E299BB"]
+			icon: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			id: "450A3BAB772C860F"
+			optional: true
+			rewards: [
+				{
+					id: "00293FF46EF36A8D"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "betterdeserttemples:temple_clear"
+					criterion: ""
+					id: "1D4C41F024F94378"
+					type: "advancement"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A1F70315C305F5B"]
+			icon: {
+				count: 1
+				id: "minecraft:prismarine_bricks"
+			}
+			id: "6ABFA701D15569D0"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "2F42D1D551368B13"
+					item: {
+						count: 1
+						id: "minecraft:sponge"
+					}
+					type: "item"
+				}
+				{
+					id: "754FC6E42B6D43AF"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "4872F19A0E20F289"
+					structure: "betteroceanmonuments:ocean_monument"
+					type: "structure"
+				}
+				{
+					entity: "minecraft:elder_guardian"
+					id: "137B6839DD05D87D"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["282DAE5D063B69DB"]
+			icon: {
+				count: 1
+				id: "minecraft:dark_oak_door"
+			}
+			id: "5CA5069E58662CFE"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "128279F537DE13B1"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "0CD570245DFD1366"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/find_illager_manor"
+					criterion: ""
+					id: "77FA43DD41169B6A"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["18ED9160A4EB19B8"]
+			icon: {
+				count: 1
+				id: "minecraft:blue_ice"
+			}
+			id: "282DAE5D063B69DB"
+			optional: true
+			rewards: [
+				{
+					id: "627B2EB5E0625FFD"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/kill_breeze_boss"
+					criterion: ""
+					id: "4440881F3DA906B8"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["282DAE5D063B69DB"]
+			icon: {
+				count: 1
+				id: "minecraft:cobweb"
+			}
+			id: "0DEE87EE32FF38A9"
+			optional: true
+			rewards: [
+				{
+					id: "11BE9D0C042C7E70"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/kill_cave_spider_boss"
+					criterion: ""
+					id: "6B045DF2A874B2D6"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0DEE87EE32FF38A9"]
+			icon: {
+				count: 1
+				id: "minecraft:trident"
+			}
+			id: "645E6C2074270F6C"
+			optional: true
+			rewards: [
+				{
+					id: "17CCC7DAA277BDB9"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/kill_guardian_boss"
+					criterion: ""
+					id: "3DFF62AB58A190D4"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["645E6C2074270F6C"]
+			icon: {
+				count: 1
+				id: "minecraft:ominous_trial_key"
+			}
+			id: "30E1B0AFA767CB8B"
+			optional: true
+			rewards: [
+				{
+					id: "4269B7046D57D3D6"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:adventure/kill_all_minibosses"
+					criterion: ""
+					id: "14AAACE1C682B8B0"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 2.0d
+		}
 	]
 }

@@ -768,5 +768,114 @@
 			x: 10.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["0A8392A80E03741E"]
+			icon: {
+				count: 1
+				id: "minecraft:soul_lantern"
+			}
+			id: "3F9C7F04272BBC95"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "778547918BB6BDAD"
+					item: {
+						count: 1
+						id: "minecraft:soul_lantern"
+					}
+					type: "item"
+				}
+				{
+					id: "57D96C70485C9D54"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					biome: "nyctophobia:haunted_forest"
+					id: "2A5442DDE5B8A95C"
+					type: "biome"
+				}
+			]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["60520DD9C1F7AE75"]
+			icon: {
+				count: 1
+				id: "minecraft:nether_bricks"
+			}
+			id: "335F5CECB6593F61"
+			optional: true
+			rewards: [
+				{
+					id: "692A6186C7BD9C4F"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "284DAA6689015DE2"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "258AFA6F8479459C"
+					structure: "betterfortresses:fortress"
+					type: "structure"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1788EDCA135514E2"]
+			icon: {
+				count: 1
+				id: "minecraft:spruce_sapling"
+			}
+			id: "56BE8B7B4146EDD9"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "3171548C6EF9C376"
+					item: {
+						count: 1
+						id: "minecraft:cookie"
+					}
+					type: "item"
+				}
+				{
+					id: "51B971425FF99215"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+				{
+					id: "602C055954EC6188"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "631E0A6D2FD81BD0"
+					structure: "#ctov:village_christmas"
+					type: "structure"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
 	]
 }

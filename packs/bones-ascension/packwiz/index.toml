@@ -34,11 +34,11 @@ hash = "e10e34b3dc63460ed0bf8396f0f1e1db716c94ce339700b2a4d62629ec1fbd5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "1405abad20a9b374fee5f2bb4f367080e4b0e40033377245a68ad90c7acfc353"
+hash = "09a0a573c60db9ea4471df2945c353ee216199fc5213d11b98d9e47d057ce1dc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "79fe20500af56bf8485370346c88874b38332f3ed7e86f557f5f88298b71f200"
+hash = "3435aa4b7cc2c1fc8ddc799a0ce16d0707da322e57ef5b29f06c12c18126a5db"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
@@ -58,7 +58,7 @@ hash = "5d80877da8e7aaae94d4dc806d8b44ae6b619ed0c49cc132ce3cc7acbab8b162"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skyward.snbt"
-hash = "5fc4ae2db98acff27bd293082f2be1642da7bc218af7b797e5583facc02c3474"
+hash = "7257b61fbfcfa9d51440ada8fc3c9ee434f7db1733e0c9a160d9030a0ec47af0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/space_race.snbt"
@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "ca61e7d394f5fc6d8a38ecd1d7e0cc9dc993894c512b9fa5759999db1fc9b339"
+hash = "3848b11f0976d986e9fc5749f58012bf596bbc5c0e5b926896a447992db861b0"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -131,6 +131,14 @@ hash = "0acbaa99128ed9e658e07995320c7ef1647ca50bfcdbcff5a5a88d199e02a822"
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/medievalend/worldgen/structure_set/houses.json"
 hash = "398d429df6712ab506dd1ea9a513d4e248bacaeae519551eb2e50649f5648dbe"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/nova_structures/worldgen/structure_set/stray_fort.json"
+hash = "ff1bbb5a5127289f6f6734283d7bd3e8dad3e4d444660cc2c767099799d7f1fc"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/nova_structures/worldgen/structure_set/swamp_structure.json"
+hash = "4e91f0de18c68aa82add330801796d9bb2c57100042a93fb5f4845201136c2c6"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/pack.mcmeta"
@@ -495,7 +503,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-bitterballen.pw.toml"
-hash = "69db34ca39d60621285cd17867e2d055a70a8ecb84d867f27dadc42f1f8cb5e5"
+hash = "1a29a15cdd68d1d78cc37ca1ee5311f8c57d2295866b46d8c1b7c3dc8d5fc0b3"
 metafile = true
 
 [[files]]
@@ -690,7 +698,7 @@ metafile = true
 
 [[files]]
 file = "mods/dragonlib.pw.toml"
-hash = "d74f319abc8e3738916bcc28c983bafad08afefa7f1a4f4b907d2f0c6d41923b"
+hash = "5f205940d69d5f52fbcb23c5009ea36d9364f0c05cc6fb96f7d7620864c1e3a0"
 metafile = true
 
 [[files]]
@@ -875,7 +883,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-ultimine.pw.toml"
-hash = "4230b3f97de30a43baa884e2f78316d095997b28f27269eea36618a74a0bac75"
+hash = "cb41d7414a3752fcc2902f031bf0c540019a363cef3bbc126ce696fc9eee8857"
 metafile = true
 
 [[files]]
@@ -990,7 +998,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-jewelry.pw.toml"
-hash = "432218f155eb5b6f80ecd89491fe6b78acd623bb26673a0e0cbe3a410e24ebf6"
+hash = "ec118d4f909af6f3966eb80cd9c57a83281a234aec6e37af9686c8feb8b2d040"
 metafile = true
 
 [[files]]

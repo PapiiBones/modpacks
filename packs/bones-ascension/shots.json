@@ -44,6 +44,82 @@
    "settle": true
   },
   {
+   "name": "christmas-town",
+   "title": "New quest in 0.57.0: Christmas Town",
+   "locate": "#ctov:village_christmas",
+   "commands": [
+    "time set 12000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~24 ~-28 -45.0 30.0"
+   ],
+   "wait": 45,
+   "caption": "ChoiceTheorem's Christmas village in the snow, for Christmas Eve. The Getting Started quest 'Christmas Town' sends players here.",
+   "settle": true
+  },
+  {
+   "name": "lone-citadel",
+   "title": "New quest in 0.57.0: the Lone Citadel",
+   "locate": "nova_structures:lone_citadel",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-40 ~34 ~-40 -45.0 30.0"
+   ],
+   "wait": 45,
+   "caption": "A Dungeons and Taverns citadel in the snow: trial rooms, then a frozen Breeze boss. Today's datapack change makes it easier to find. Dungeon Delving quest 'The Freezing Breeze'.",
+   "settle": true
+  },
+  {
+   "name": "toxic-lair",
+   "title": "New quest in 0.57.0: the Toxic Lair",
+   "locate": "nova_structures:toxic_lair",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-30 ~26 ~-30 -45.0 32.0"
+   ],
+   "wait": 45,
+   "caption": "The swamp above the Spider Queen's lair. It was 23,800 blocks from spawn before today's datapack change. Dungeon Delving quest 'Pest Control'.",
+   "settle": true
+  },
+  {
+   "name": "desert-temple",
+   "title": "New quest in 0.57.0: the Pharaoh's temple",
+   "locate": "betterdeserttemples:desert_temple",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-42 ~34 ~-42 -45.0 30.0"
+   ],
+   "wait": 45,
+   "caption": "YUNG's Better Desert Temple. The Pharaoh waits below. Dungeon Delving quest 'Eternal Slumber'.",
+   "settle": true
+  },
+  {
+   "name": "dnt-end-castle",
+   "title": "New quest in 0.57.0: the End Castle",
+   "locate": "minecraft:the_end@nova_structures:end_castle",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_end run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in minecraft:the_end positioned {x} 0 {z} positioned over world_surface run tp @p ~-45 ~34 ~-45 -45.0 27.0"
+   ],
+   "wait": 45,
+   "caption": "The Dungeons and Taverns End Castle, home of the Phantom miniboss and the last stop of the quest 'Dungeon Master'.",
+   "settle": true
+  },
+  {
    "name": "myth-deck",
    "title": "New in 0.56.0: Mobs of Mythology",
    "commands": [
@@ -865,6 +941,30 @@
    ],
    "wait": 45,
    "caption": "A tier 1 rocket on its launch pad with the NASA workbench, fuel refinery and oxygen loader: the step from Mekanism to the Moon."
+  },
+  {
+   "name": "ladder-ascension",
+   "title": "Milestone 7, Ascension: the last bosses and the final craft",
+   "commands": [
+    "time set 13500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 7607 306 -14",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 7597 300 -8 7617 300 7 minecraft:crying_obsidian",
+    "execute in minecraft:overworld run fill 7598 300 -7 7616 300 6 minecraft:polished_blackstone_bricks",
+    "execute in minecraft:overworld run fill 7605 301 -5 7609 301 -1 minecraft:gilded_blackstone",
+    "execute in minecraft:overworld run fill 7606 302 -4 7608 302 -2 minecraft:gold_block",
+    "execute in minecraft:overworld run setblock 7607 303 -3 mekanism:creative_energy_cube",
+    "execute in minecraft:overworld run summon cataclysm:ignis 7600.5 301 3.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon minecraft:wither 7607.5 301 4.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon cataclysm:ender_guardian 7614.5 301 3.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon minecraft:warden 7601.5 301 -3.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon cataclysm:the_harbinger 7613.5 301 -3.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run tp @p 7607.5 307 -16.5 0 14"
+   ],
+   "wait": 60,
+   "caption": "placeholder",
+   "settle": true
   },
   {
    "name": "ribbits",

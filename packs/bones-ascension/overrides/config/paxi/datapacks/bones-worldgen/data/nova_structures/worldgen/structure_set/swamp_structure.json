@@ -1,0 +1,7 @@
+{
+  "structures": [
+    { "structure": "nova_structures:witch_villa", "weight": 1 },
+    { "structure": "nova_structures:toxic_lair", "weight": 1 }
+  ],
+  "placement": { "type": "minecraft:random_spread", "salt": 3042970, "spacing": 40, "separation": 16, "spread_type": "triangular" }
+}

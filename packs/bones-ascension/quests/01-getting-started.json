@@ -110,6 +110,21 @@
     {"key": "magnetic-compass", "title": "Magnetic North", "x": 10, "y": 4, "deps": ["nether"], "optional": true,
      "desc": ["Spelunkery hides &cmagnetite geodes&r in the Nether. Four raw magnetite around redstone make a magnetic compass, which points at the nearest magnetite: your way to the next geode."],
      "tasks": [{"item": "spelunkery:magnetic_compass"}],
-     "rewards": [{"xp": 150}]}
+     "rewards": [{"xp": 150}]},
+    {"key": "fog", "title": "Something in the Fog", "x": 10, "y": -4, "deps": ["compass"], "optional": true,
+     "icon": "minecraft:soul_lantern",
+     "desc": ["&7Nyctophobia&r adds dark, foggy lands to the Overworld: Haunted Forests, Marshlands, Burnt Forests and more.", "", "Walk into a &7Haunted Forest&r with Nature's Compass as your guide. Then walk out again, if you can still see the way."],
+     "tasks": [{"biome": "nyctophobia:haunted_forest"}],
+     "rewards": [{"item": "minecraft:soul_lantern", "count": 4}, {"xp": 100}]},
+    {"key": "fortress", "title": "A Proper Fortress", "x": 12, "y": 0, "deps": ["nether"], "optional": true,
+     "icon": "minecraft:nether_bricks",
+     "desc": ["&6YUNG's Better Nether Fortresses&r makes them bigger, meaner and better stocked.", "", "Find one. Bring an Empty Blaze Burner and catch a Blaze for the Brass Age, then take some Blaze Rods home for the End."],
+     "tasks": [{"structure": "betterfortresses:fortress"}],
+     "rewards": [{"item": "minecraft:golden_apple"}, {"xp": 150}]},
+    {"key": "christmas-town", "title": "Christmas Town", "x": 12, "y": 2, "deps": ["big-town"], "optional": true,
+     "icon": "minecraft:spruce_sapling",
+     "desc": ["Somewhere in the snow there is a village where it is always &cChristmas&r, with lights on every roof.", "", "Find it. Explorer's Compass knows the way if you search for &evillage_christmas&r. Merry Christmas!"],
+     "tasks": [{"structure": "#ctov:village_christmas"}],
+     "rewards": [{"item": "minecraft:cookie", "count": 16}, {"item": "minecraft:cake"}, {"xp": 100}]}
   ]
 }

@@ -1,12 +1,12 @@
 name = "irons-jewelry"
-filename = "irons_jewelry-1.21.1-2.0.2.jar"
+filename = "irons_jewelry-1.21.1-2.0.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/cTagjDuu/versions/MCWj9fXj/irons_jewelry-1.21.1-2.0.2.jar"
+url = "https://cdn.modrinth.com/data/cTagjDuu/versions/ZN1FeTfp/irons_jewelry-1.21.1-2.0.3.jar"
 hash-format = "sha512"
-hash = "d77f5b1e8c72ce7bba7fdf48b3e9de980bdde01db852527f316c0c2800ebe3fd99728cd0ffe86521e7997199cb7db5405856dadd8ca779ddd66b46f9bf1ff9eb"
+hash = "f159ed3cc818624d1f751eedf684ca688d59edb3853a69ebb28ec33fe3d8a0e11153ec2ae2115d02c93b7139c3b002e18cf739b4745b66ea359ffd620d06436a"
 
 [update.modrinth]
 mod-id = "cTagjDuu"
-version = "MCWj9fXj"
+version = "ZN1FeTfp"

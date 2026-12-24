@@ -74,7 +74,7 @@ def check_locate(pack_dir):
         if dim.startswith("_"):
             continue
         for rid in [dim] + sids:
-            ns = rid.split(":")[0]
+            ns = rid.lstrip("#").split(":")[0]  # "#ns:tag" locates any structure in the tag
             if ":" not in rid or ns not in ids:
                 errs.append(f"locate.json: {rid} uses namespace {ns!r}, which no jar in the pack provides")
         n += len(sids)
