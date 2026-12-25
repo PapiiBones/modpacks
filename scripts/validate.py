@@ -1,11 +1,18 @@
 #!/usr/bin/env python3
 """Validate every packs/*/pack.json. Usage: python3 scripts/validate.py"""
-import re, json, pathlib, sys
+import math, re, json, pathlib, sys
 
 REQUIRED = {"name", "version", "minecraft", "loader", "mods"}
 LOADERS = {"fabric", "forge", "neoforge", "quilt"}
 SIDES = {"client", "server", "both"}
 SOURCES = {"modrinth", "curseforge"}
+
+def option_errors(m):
+    """pw_toml writes an [option] block only for "optional": true, so default/description alone would be dropped."""
+    if ("default" in m or "description" in m) and not m.get("optional"):
+        return [f'{m.get("slug")}: default/description need "optional": true']
+    return []
+
 
 def check(path):
     errs = []
@@ -32,6 +39,7 @@ def check(path):
             errs.append(f"{slug}: category {m.get('category')!r} not in pack categories")
         if not m.get("why"):
             errs.append(f"{slug}: missing why")
+        errs += option_errors(m)
     return pack, errs
 
 def check_layout(pack_dir):
@@ -47,7 +55,7 @@ def check_layout(pack_dir):
     return errs
 
 def check_locate(pack_dir):
-    """locate.json: every dimension and structure namespace must be a mod id some jar provides (modids.json)."""
+    """locate.json: every dimension, structure and biome namespace must be a mod id some jar provides (modids.json)."""
     loc, cache = pack_dir / "locate.json", pack_dir / "modids.json"
     if not loc.exists() or not cache.exists():
         return []
@@ -66,17 +74,22 @@ def check_locate(pack_dir):
         if dim.startswith("_"):
             continue
         for rid in [dim] + sids:
-            ns = rid.split(":")[0]
+            ns = rid.removeprefix("biome:").lstrip("#").split(":")[0]  # "#ns:tag" locates any structure in the tag
             if ":" not in rid or ns not in ids:
                 errs.append(f"locate.json: {rid} uses namespace {ns!r}, which no jar in the pack provides")
         n += len(sids)
-    # structure quest tasks must be listed here too, so the boot test's /locate proves they generate
+    # structure and biome quest tasks must be listed here too, so the boot test's /locate proves they generate
+    # (biomes as "biome:ns:id")
     listed = {sid for k, v in json.loads(loc.read_text()).items() if not k.startswith("_") for sid in v}
     for qf in sorted((pack_dir / "quests").glob("*.json")):
         for sid in re.findall(r'"structure": "([^"]+)"', qf.read_text()):
             if sid not in listed:
                 errs.append(f"{qf.name}: structure task {sid} is not in locate.json, so no boot checks it exists")
-    print(f"      locate.json: {n} structures in {sum(1 for k in json.loads(loc.read_text()) if not k.startswith('_'))} dimensions")
+        for sid in re.findall(r'"biome": "([^"]+)"', qf.read_text()):
+            if f"biome:{sid}" not in listed:
+                errs.append(f"{qf.name}: biome task {sid} is not in locate.json (as biome:{sid}), "
+                            "so no boot checks it generates")
+    print(f"      locate.json: {n} structures and biomes in {sum(1 for k in json.loads(loc.read_text()) if not k.startswith('_'))} dimensions")
     return errs
 
 # Files rewritten by scripts keep a fixed indent; a reformat (e.g. json.dumps with the default
@@ -170,22 +183,101 @@ def check_camera_reach(pack_dir):
                              f"client's {limit}-block render distance; move it closer")
     return warns
 
-bad = 0
-for p in sorted(pathlib.Path("packs").glob("*/pack.json")):
-    pack, errs = check(p)
-    errs += check_locate(p.parent)
-    errs += check_layout(p.parent)
-    errs += check_format(p.parent)
-    errs += check_biome_modifiers(p.parent)
-    for w in check_shot_order(p.parent) + check_camera_reach(p.parent):
-        print(f"WARN {w}")
-    status = "FAIL" if errs else "ok"
-    print(f"{status}  {p.parent.name}  ({pack.get('minecraft')}, {pack.get('loader')}, {len(pack.get('mods', []))} mods)")
-    for e in errs:
-        print(f"      - {e}")
-    bad += bool(errs)
-# a daily doc whose boot test never ran still says BOOT_RESULTS; warn (not fail) so the next run fills it in
-for d in sorted(pathlib.Path("docs").glob("ideas-*.md")):
-    if "BOOT_RESULTS" in d.read_text().splitlines():
-        print(f"WARN {d}: boot results never filled in (run scripts/boot_test.py and replace BOOT_RESULTS)")
-sys.exit(1 if bad else 0)
+EYE = 1.62  # spectator eye height: `facing` aims from the eyes, yaw/pitch should match
+
+
+def _axis(cam, tgt, anchor):
+    """(camera, target) on one axis as numbers relative to the execute anchor, or None."""
+    def rel(tok):
+        if tok.startswith("~"):
+            return float(tok[1:] or 0)
+        if anchor is not None and tok == anchor:
+            return 0.0
+        if anchor is not None and re.fullmatch(r"-?[\d.]+", tok) and re.fullmatch(r"-?[\d.]+", anchor):
+            return float(tok) - float(anchor)
+        return None
+    if re.fullmatch(r"-?[\d.]+", cam) and re.fullmatch(r"-?[\d.]+", tgt):
+        return float(cam), float(tgt)
+    c, g = rel(cam), rel(tgt)
+    return None if c is None or g is None else (c, g)
+
+
+def facing_to_rotation(cmd):
+    """Rewrite `tp @p <pos> facing <pos>` as `tp @p <pos> <yaw> <pitch>`; None if there is no facing
+    or it can't be worked out. `facing` does not turn the tour's spectator: the 2026-12-19 kitchen deck
+    and the 2026-12-20 ladder decks kept the previous stop's yaw. Explicit yaw/pitch does turn it."""
+    m = re.search(r"tp @p (\S+) (\S+) (\S+) facing (\S+) (\S+) (\S+)\s*$", cmd)
+    if not m:
+        return None
+    anchors = re.findall(r"positioned (\S+) (\S+) (\S+)", cmd[: m.start()])
+    anchor = anchors[-1] if anchors else (None, None, None)
+    axes = [_axis(m[i + 1], m[i + 4], anchor[i]) for i in range(3)]
+    if None in axes:
+        return None
+    dx, dy, dz = (g - c for c, g in axes)
+    dy -= EYE
+    yaw = -math.degrees(math.atan2(dx, dz))
+    pitch = -math.degrees(math.atan2(dy, math.hypot(dx, dz)))
+    yaw, pitch = round(yaw, 1) + 0.0, round(pitch, 1) + 0.0  # no "-0.0"
+    return f"{cmd[: m.start()]}tp @p {m[1]} {m[2]} {m[3]} {yaw} {pitch}"
+
+
+def check_facing(pack_dir):
+    """Error for every tour teleport that still uses `facing` (see facing_to_rotation)."""
+    f = pack_dir / "shots.json"
+    if not f.exists():
+        return []
+    errs = []
+    for s in json.loads(f.read_text()).get("shots", []):
+        for c in s.get("commands", []):
+            if re.search(r"tp @p .* facing ", c):
+                fix = facing_to_rotation(c)
+                errs.append(f"shots.json: '{s['name']}' aims with `facing`, which the spectator ignores; use "
+                            + (f"yaw/pitch: {fix.split('tp @p ', 1)[1]}" if fix else "explicit yaw/pitch"))
+    return errs
+
+MAX_MODS, MAX_JAR_MB = 350, 40
+
+
+def check_size(pack, modids):
+    """Pack size cap (docs/mission.md, 2026-12-12): at most MAX_MODS mods, and a jar over MAX_JAR_MB
+    needs a "size_reason" in pack.json. Sizes come from modids.json (written by export_packwiz.py);
+    a jar without a recorded size is skipped until the next export fills it in."""
+    errs = []
+    mods = pack.get("mods", [])
+    if len(mods) > MAX_MODS:
+        errs.append(f"{len(mods)} mods is over the {MAX_MODS}-mod cap; replace a mod instead of adding one")
+    for m in mods:
+        size = modids.get(m["slug"], {}).get("size")
+        if size and size > MAX_JAR_MB * 1024 * 1024 and not m.get("size_reason"):
+            errs.append(f"{m['slug']}: jar is {size / 1048576:.0f} MB, over {MAX_JAR_MB} MB; add a size_reason")
+    return errs
+
+
+def main():
+    bad = 0
+    for p in sorted(pathlib.Path("packs").glob("*/pack.json")):
+        pack, errs = check(p)
+        errs += check_locate(p.parent)
+        errs += check_layout(p.parent)
+        ids = p.parent / "modids.json"
+        errs += check_size(pack, json.loads(ids.read_text()) if ids.exists() else {})
+        errs += check_format(p.parent)
+        errs += check_biome_modifiers(p.parent)
+        errs += check_facing(p.parent)
+        for w in check_shot_order(p.parent) + check_camera_reach(p.parent):
+            print(f"WARN {w}")
+        status = "FAIL" if errs else "ok"
+        print(f"{status}  {p.parent.name}  ({pack.get('minecraft')}, {pack.get('loader')}, {len(pack.get('mods', []))} mods)")
+        for e in errs:
+            print(f"      - {e}")
+        bad += bool(errs)
+    # a daily doc whose boot test never ran still says BOOT_RESULTS; warn (not fail) so the next run fills it in
+    for d in sorted(pathlib.Path("docs").glob("ideas-*.md")):
+        if "BOOT_RESULTS" in d.read_text().splitlines():
+            print(f"WARN {d}: boot results never filled in (run scripts/boot_test.py and replace BOOT_RESULTS)")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

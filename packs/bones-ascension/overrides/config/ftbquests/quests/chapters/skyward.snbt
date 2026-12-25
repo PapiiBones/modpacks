@@ -721,5 +721,65 @@
 			x: 6.0d
 			y: -4.0d
 		}
+		{
+			dependencies: ["3315B74B38DAD001"]
+			icon: {
+				count: 1
+				id: "mobs_of_mythology:pegasus_spawn_egg"
+			}
+			id: "4798DBFFC613E6EE"
+			optional: true
+			rewards: [
+				{
+					id: "78E613772B581ED1"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "539F7B980B963BE4"
+					item: {
+						count: 1
+						id: "minecraft:hay_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0B35BE29BBA8B726"
+					type: "checkmark"
+				}
+			]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4798DBFFC613E6EE", "15DFFDECF6085351", "0BF84803948CCAD7", "2ECF9C8B3683DCC9"]
+			icon: {
+				count: 1
+				id: "mobs_of_mythology:drake_spawn_egg"
+			}
+			id: "340D182D84307868"
+			optional: true
+			rewards: [
+				{
+					id: "3283883AE0A5706D"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "29A8880F58F17ACA"
+					type: "checkmark"
+				}
+			]
+			x: -4.0d
+			y: 2.0d
+		}
 	]
 }

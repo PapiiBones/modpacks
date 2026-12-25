@@ -6,8 +6,9 @@ needed Quark at load time). The jar's META-INF/neoforge.mods.toml is what
 NeoForge actually enforces, so export_packwiz.py calls check() after locking.
 
 Results are cached in packs/<name>/modids.json: per slug, the locked jar
-filename, the mod ids it provides (including jar-in-jar libraries), and the
-mod ids it requires or declares incompatible. Only jars whose filename
+filename, its size in bytes (validate.py's size cap reads it), the mod ids it
+provides (including jar-in-jar libraries), and the mod ids it requires or declares incompatible,
+plus the NeoForge ranges it needs. Only jars whose filename
 changed since the cache was written are downloaded, so a normal run fetches
 just the new and bumped mods. Commit modids.json with the packwiz output.
 """
@@ -24,8 +25,28 @@ def _parse_toml(text):
         return None
 
 
+_QUALIFIER = re.compile(r"(alpha|beta|milestone|rc|cr|pre|snapshot)[.]?(\d*)(?:[.+].*)?$")
+_QUALIFIER_RANK = {"alpha": 0, "beta": 1, "milestone": 2, "rc": 3, "cr": 3, "pre": 3, "snapshot": 4}
+_RELEASE = {"final", "ga", "release"}
+
+
 def _vkey(v):
-    return [(0, int(x), "") if x.isdigit() else (1, 0, x) for x in re.split(r"[.\-+_]", v) if x]
+    # Maven compares each hyphen-separated part on its own: "1.21.1-3.9.6" >= "1.21-3.2.3" because
+    # 1.21.1 > 1.21, whatever follows. Flattening both into one list compared 1 with 3 (2026-12-16).
+    # A part that starts with a pre-release qualifier ("beta", "rc1", "beta.3+mc1.21.1") sorts below the end of
+    # the version, so 1.0-beta < 1.0; "final", "ga" and "release" equal it; any other part ("1", "b45", a build
+    # tag) sorts above it, so 1.0-1 > 1.0. The (0,) end marker does that (2026-12-18). Single letters (a, b, m)
+    # are not qualifiers here: in mod versions "b45" is a build number.
+    key = []
+    for part in v.split("-"):
+        low = part.lower()
+        if not part or low in _RELEASE:
+            continue
+        if q := _QUALIFIER.match(low):
+            key.append((-1, _QUALIFIER_RANK[q[1]], int(q[2] or 0)))
+        else:
+            key.append((1, [(0, int(x), "") if x.isdigit() else (1, 0, x) for x in re.split(r"[.+_]", part) if x]))
+    return key + [(0,)]
 
 
 def in_range(version, spec):
@@ -34,7 +55,7 @@ def in_range(version, spec):
     if not version or not spec or "$" in version:
         return None
     spec = spec.strip()
-    if spec in ("*", ""):
+    if spec in ("*", "", "[*,)"):  # "[*,)": Distant Horizons on NeoForge
         return True
     if spec[0] not in "[(" and not spec[0].isdigit():
         return None  # not a Maven range (">=6.0.4 <7"); NeoForge's own parse is unknown here
@@ -63,9 +84,11 @@ def _manifest_version(z):
 
 
 def _scan_jar(data, depth=0):
-    """(provides {id: version}, requires {id: side}, incompatible {id: range}, ranges {id: range}) for one jar,
-    recursing into jar-in-jar. ranges holds the versionRange of each required dependency."""
-    provides, requires, incompatible, ranges = {}, {}, {}, {}
+    """(provides {id: version}, requires {id: side}, incompatible {id: range}, ranges {id: range},
+    platform {id: range}) for one jar, recursing into jar-in-jar. ranges holds the versionRange of each
+    required dependency; platform those on NeoForge, per mod id, since every embedded jar has its own. (Minecraft
+    ranges are not kept: 17 mods that load fine on 1.21.1 declare "[1.21,1.21.1)".)"""
+    provides, requires, incompatible, ranges, platform = {}, {}, {}, {}, {}
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         names = set(z.namelist())
         for meta in ("META-INF/neoforge.mods.toml", "META-INF/mods.toml"):
@@ -82,11 +105,13 @@ def _scan_jar(data, depth=0):
                     for owner, deps in (t.get("dependencies") or {}).items():
                         for d in deps if isinstance(deps, list) else []:
                             mid = d.get("modId")
-                            if not mid or mid in IGNORE:
-                                continue
                             kind = str(d.get("type", "")).lower()
                             if not kind:  # old Forge style
                                 kind = "required" if d.get("mandatory") else "optional"
+                            if mid == "neoforge" and kind == "required" and d.get("versionRange"):
+                                platform[owner] = str(d["versionRange"])
+                            if not mid or mid in IGNORE:
+                                continue
                             if kind == "required":
                                 requires[mid] = str(d.get("side", "BOTH")).upper()
                                 if d.get("versionRange"):
@@ -104,7 +129,7 @@ def _scan_jar(data, depth=0):
             for j in jj.get("jars", []):
                 p = j.get("path")
                 if p in names:
-                    pv, rq, ic, rg = _scan_jar(z.read(p), depth + 1)
+                    pv, rq, ic, rg, pf = _scan_jar(z.read(p), depth + 1)
                     for k, v in pv.items():
                         provides.setdefault(k, v)
                     for k, v in rq.items():
@@ -113,10 +138,12 @@ def _scan_jar(data, depth=0):
                         incompatible.setdefault(k, v)
                     for k, v in rg.items():
                         ranges.setdefault(k, v)
+                    for k, v in pf.items():
+                        platform.setdefault(k, v)
     for p in provides:
         requires.pop(p, None)  # self-references between a mod and its own embedded parts
         ranges.pop(p, None)
-    return provides, requires, incompatible, ranges
+    return provides, requires, incompatible, ranges, platform
 
 
 def jar_url(meta, mod):
@@ -135,19 +162,20 @@ def check(pack_dir, pack, lock, get):
     errors, fetched = [], 0
     for slug, meta in lock.items():
         c = cache.get(slug)
-        if c and c.get("filename") == meta["filename"] and "ranges" in c:
+        if c and c.get("filename") == meta["filename"] and isinstance(c.get("platform"), dict) and "size" in c:
             continue
         try:
             local = [f for f in pack_dir.parent.parent.glob(f"build/*/mods/{meta['filename']}")]
             data = local[0].read_bytes() if local else get(jar_url(meta, mods[slug]), raw=True)
-            pv, rq, ic, rg = _scan_jar(data)
+            pv, rq, ic, rg, pf = _scan_jar(data)
         except Exception as e:
             errors.append(f"{slug}: could not read jar for the mods.toml check ({e})")
             continue
         fetched += 1
         cache[slug] = {"filename": meta["filename"], "provides": dict(sorted(pv.items())),
                        "requires": dict(sorted(rq.items())), "incompatible": dict(sorted(ic.items())),
-                       "ranges": dict(sorted(rg.items()))}
+                       "ranges": dict(sorted(rg.items())),
+                       "platform": dict(sorted(pf.items())), "size": len(data)}
     for slug in list(cache):
         if slug not in lock:
             del cache[slug]
@@ -168,6 +196,13 @@ def check(pack_dir, pack, lock, get):
                 print(f"WARN {slug}: client-side dependency {dep} (from mods.toml) is not in the pack")
                 continue
             errors.append(f"{slug}: mods.toml requires mod id {dep!r}, which no jar in the pack provides")
+        # NeoForge itself too old or too new (2026-12-25: Create Deco 2.2.0 needs 21.1.268, the pack pins 21.1.265)
+        for owner, rng in c.get("platform", {}).items():
+            if owner in versions and c["provides"].get(owner) != versions[owner]:
+                continue  # an embedded library that another jar brings in a newer version; this copy never loads
+            if in_range(pack.get("loader_version"), rng) is False:
+                errors.append(f"{slug}: mods.toml requires NeoForge {rng}, but the pack pins {pack['loader_version']}; "
+                              "pin an older build or bump loader_version")
         # a required dependency that is present but outside the declared range (2026-12-10: Sodium Extra
         # 0.9.6 needs Sodium 0.8.14+, the pack pinned 0.8.13, and the client refused to load)
         for dep, rng in c.get("ranges", {}).items():

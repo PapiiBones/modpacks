@@ -14,7 +14,7 @@ Minecraft version and loader. cfwidget has no dependency data, so the newest
 jar is downloaded and its mods.toml read (the same reader export_packwiz.py
 uses): "needs" lists required mod ids that no jar in modids.json provides.
 """
-import argparse, json, pathlib, sys, urllib.parse, urllib.request
+import argparse, json, pathlib, sys, urllib.error, urllib.parse, urllib.request
 
 import modtoml
 
@@ -35,7 +35,7 @@ def cf_needs(f, provided):
     url = f"https://edge.forgecdn.net/files/{f['id'] // 1000}/{f['id'] % 1000}/{urllib.parse.quote(f['name'])}"
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
-            _, requires, _, _ = modtoml._scan_jar(r.read())
+            _, requires, *_ = modtoml._scan_jar(r.read())
     except Exception as e:
         return f"? (jar not read: {type(e).__name__})"
     return ", ".join(sorted(set(requires) - provided)) or "-"
@@ -97,7 +97,12 @@ def main():
                 continue
             pid = dep["project_id"]
             if pid not in names:
-                names[pid] = get(f"/project/{pid}")["slug"]
+                try:
+                    names[pid] = get(f"/project/{pid}")["slug"]
+                except urllib.error.HTTPError as e:
+                    if e.code != 404:  # 404: a deleted or private dependency (2026-12-24)
+                        raise
+                    names[pid] = f"{pid} (gone from Modrinth)"
             if names[pid] not in have:
                 missing.append(names[pid])
         print(f"{slug:32} {len(vers):3} builds  {v['version_number']}  {v['date_published'][:10]}  "
