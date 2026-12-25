@@ -110,7 +110,8 @@ class LocateOneAtATime(unittest.TestCase):
         q.feed('Could not find a biome of type "a:gone" within reasonable distance')
         self.assertTrue(q.feed(SPRINT))
         q.next_command()
-        q.feed('There is no biome with type "a:typo"')
+        # a biome id is checked by the command parser, so the line differs from a structure's
+        q.feed("Can't find element 'a:typo' of type 'minecraft:worldgen/biome'")
         self.assertEqual(q.found, {"biome:a:cave": "42 blocks", "biome:a:gone": "NOT FOUND",
                                    "biome:a:typo": "UNKNOWN ID"})
         self.assertTrue(q.done)

@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "366a0d786802c92c2d0c8540c16237fd8ad424ef7150a3ddd8e1249f96fa68be"
+hash = "d218a427e51f34e4fd1741b41507395d9d06432902422c654f9214d1c0e7cbe7"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -87,6 +87,10 @@ hash = "654f2e6ced26c731414407dfe1e664162f444b764761d943b8a4b5857404707b"
 [[files]]
 file = "config/modernfix-mixins.properties"
 hash = "09f6632d2a937bf24ad2ad7babdca89c9a12cd5f71870677d9347ce3b5497b5a"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bones/lithostitched/biome_injector/more_pink_salt_caves.json"
+hash = "be91b593d1b76af0172a7c141db7ce42aa34e41d73e8961a01db48ee0a275170"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bones/neoforge/biome_modifier/nyctophobia_no_wither_skeletons.json"
@@ -123,10 +127,6 @@ hash = "5c05da0d54da5a91691e9810f4ad169f1a4d78e68f7a56e97d978b2362077c11"
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/cataclysm/worldgen/structure_set/frosted_prison.json"
 hash = "e8d31370539102333c303487943d2180f33c255344736f1ac01d792956b8c9d6"
-
-[[files]]
-file = "config/paxi/datapacks/bones-worldgen/data/galosphere/worldgen/structure_set/pink_salt_shrine.json"
-hash = "556fdb0e189a1cf87b2fd7f782340cb37c4d915ec215639149d0a5eb62a6f733"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/medievalend/worldgen/structure_set/castles.json"

@@ -329,7 +329,7 @@
 	quest.2F906CAAD04BB56C.title: "The Obsidilith"
 	quest.2F924AB1960B693D.quest_desc: ["Arcane Core on the floor, Apparatus on top, Arcane Pedestals around it. Most Ars gear is made here."]
 	quest.2F924AB1960B693D.title: "Enchanting Apparatus"
-	quest.2F9CEB87D6A2A3B3.quest_desc: ["The Otherside is not the only place behind that frame. Blow a &6Goat Horn&r at the empty portal of an Ancient City and a &3Singer&r appears.", "", "Watch and listen: it teaches you eight notes. Tune the note blocks on the glowing deepslate with right-click and play them in order with left-click. The frame holds one portal at a time, so close the Otherside first, or play the song backwards to close this one."]
+	quest.2F9CEB87D6A2A3B3.quest_desc: ["The Otherside is not the only place behind that frame. Blow a &6Goat Horn&r at the empty portal of an Ancient City and a &3Singer&r appears.", "", "Watch and listen: it teaches you eight notes. Tune the note blocks on the glowing deepslate with right-click and play them in order with left-click. A frame that already leads to the Otherside won't answer, so find a second Ancient City."]
 	quest.2F9CEB87D6A2A3B3.title: "Song of the Past"
 	quest.3002BD9433F47726.quest_desc: ["Some nights the dead come back stranger: pumpkin spirits, dread hounds, barrel zombies and bone imps. Skeleton thrashers, fallen chaos knights and missioners drop &6piles of dark metal&r; blast them into ingots.", "Dark metal plates upgrade netherite armor on a smithing table."]
 	quest.3002BD9433F47726.title: "Born in Chaos"

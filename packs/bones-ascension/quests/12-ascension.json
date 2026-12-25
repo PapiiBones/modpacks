@@ -121,7 +121,7 @@
      "rewards": [{"table": "major-bounty"}]},
     {"key": "sift", "title": "Song of the Past", "x": 2, "y": 9, "deps": ["warden"], "optional": true,
      "icon": "minecraft:goat_horn",
-     "desc": ["The Otherside is not the only place behind that frame. Blow a &6Goat Horn&r at the empty portal of an Ancient City and a &3Singer&r appears.", "", "Watch and listen: it teaches you eight notes. Tune the note blocks on the glowing deepslate with right-click and play them in order with left-click. The frame holds one portal at a time, so close the Otherside first, or play the song backwards to close this one."],
+     "desc": ["The Otherside is not the only place behind that frame. Blow a &6Goat Horn&r at the empty portal of an Ancient City and a &3Singer&r appears.", "", "Watch and listen: it teaches you eight notes. Tune the note blocks on the glowing deepslate with right-click and play them in order with left-click. A frame that already leads to the Otherside won't answer, so find a second Ancient City."],
      "tasks": [{"advancement": "the_sift:story/song_of_the_past"}, {"dimension": "the_sift:the_sift"}],
      "rewards": [{"xp": 500}]},
     {"key": "siftite", "title": "Beyond Netherite", "x": 4, "y": 9, "deps": ["sift"], "optional": true,

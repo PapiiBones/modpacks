@@ -95,6 +95,19 @@ class LoaderRange(unittest.TestCase):
         inner = jar(toml("lib", "neoforge", "[21.1.268,)"))
         self.assertEqual(len(self.errors(jar(toml("deco", "neoforge", "[21.1.1,)"), inner))), 1)
 
+    def test_only_the_embedded_copy_that_loads_counts(self):
+        # NeoForge loads the highest version of a library that several jars embed; an older copy's range is moot
+        old = jar(toml("lib", "neoforge", "[21.0,21.1)"))
+        new = jar(toml("lib", "neoforge", "[21.1,)").replace('version="1.0"', 'version="1.2"'))
+        a, b = jar(toml("a", "neoforge", "[21.1,)"), old), jar(toml("b", "neoforge", "[21.1,)"), new)
+        with tempfile.TemporaryDirectory() as d, contextlib.redirect_stdout(io.StringIO()):
+            pack_dir = pathlib.Path(d) / "packs" / "p"
+            pack_dir.mkdir(parents=True)
+            pack = {"minecraft": "1.21.1", "loader": "neoforge", "loader_version": "21.1.265",
+                    "mods": [{"slug": "a", "side": "both"}, {"slug": "b", "side": "both"}]}
+            lock = {s: {"filename": f"{s}.jar", "url": s} for s in "ab"}
+            self.assertEqual(check(pack_dir, pack, lock, lambda url, raw=False: {"a": a, "b": b}[url]), [])
+
     def test_cache_written_before_this_check_is_read_again(self):
         old = {"deco": {"filename": "deco.jar", "provides": {"deco": "1.0"}, "requires": {}, "incompatible": {},
                         "ranges": {}, "size": 1}}

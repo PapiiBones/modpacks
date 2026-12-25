@@ -372,7 +372,8 @@ def boot_once(work, a, pack):
 LOCATE_RE = re.compile(
     r"The nearest (?P<ok>#?[a-z0-9_.-]+:[a-z0-9_/.-]+)(?: \([^)]*\))? is at .*?\((?P<dist>\d+) blocks away\)"
     r"|Could not find a (?:structure|biome) of type \"(?P<nf>[^\"]+)\""
-    r"|There is no (?:structure|biome) with type \"(?P<bad>[^\"]+)\"")
+    r"|There is no structure with type \"(?P<bad>[^\"]+)\""
+    r"|Can't find (?:element|tag) '(?P<badbiome>[^']+)'")  # /locate biome checks the id while parsing
 
 # Only errors the locate itself can cause: the /give and entity checks are written just before the first locate,
 # so their parse errors ("Incorrect argument", "Unknown item") arrive while it is in flight.
@@ -415,7 +416,7 @@ class LocateQueue:
         if self.current is None:
             return False
         if m := LOCATE_RE.search(line):
-            if (m["ok"] or m["nf"] or m["bad"]) != self.current.removeprefix("biome:"):
+            if (m["ok"] or m["nf"] or m["bad"] or m["badbiome"]) != self.current.removeprefix("biome:"):
                 return False
             self.found[self.current] = (f"{m['dist']} blocks" if m["ok"] else "NOT FOUND" if m["nf"] else "UNKNOWN ID")
         elif LOCATE_ERR_RE.search(line):

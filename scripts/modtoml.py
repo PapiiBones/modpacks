@@ -85,10 +85,10 @@ def _manifest_version(z):
 
 def _scan_jar(data, depth=0):
     """(provides {id: version}, requires {id: side}, incompatible {id: range}, ranges {id: range},
-    platform {range}) for one jar, recursing into jar-in-jar. ranges holds the versionRange of each
-    required dependency; platform those on NeoForge, of which every embedded jar has its own. (Minecraft
+    platform {id: range}) for one jar, recursing into jar-in-jar. ranges holds the versionRange of each
+    required dependency; platform those on NeoForge, per mod id, since every embedded jar has its own. (Minecraft
     ranges are not kept: 17 mods that load fine on 1.21.1 declare "[1.21,1.21.1)".)"""
-    provides, requires, incompatible, ranges, platform = {}, {}, {}, {}, set()
+    provides, requires, incompatible, ranges, platform = {}, {}, {}, {}, {}
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         names = set(z.namelist())
         for meta in ("META-INF/neoforge.mods.toml", "META-INF/mods.toml"):
@@ -109,7 +109,7 @@ def _scan_jar(data, depth=0):
                             if not kind:  # old Forge style
                                 kind = "required" if d.get("mandatory") else "optional"
                             if mid == "neoforge" and kind == "required" and d.get("versionRange"):
-                                platform.add(str(d["versionRange"]))
+                                platform[owner] = str(d["versionRange"])
                             if not mid or mid in IGNORE:
                                 continue
                             if kind == "required":
@@ -130,7 +130,6 @@ def _scan_jar(data, depth=0):
                 p = j.get("path")
                 if p in names:
                     pv, rq, ic, rg, pf = _scan_jar(z.read(p), depth + 1)
-                    platform |= pf
                     for k, v in pv.items():
                         provides.setdefault(k, v)
                     for k, v in rq.items():
@@ -139,6 +138,8 @@ def _scan_jar(data, depth=0):
                         incompatible.setdefault(k, v)
                     for k, v in rg.items():
                         ranges.setdefault(k, v)
+                    for k, v in pf.items():
+                        platform.setdefault(k, v)
     for p in provides:
         requires.pop(p, None)  # self-references between a mod and its own embedded parts
         ranges.pop(p, None)
@@ -161,7 +162,7 @@ def check(pack_dir, pack, lock, get):
     errors, fetched = [], 0
     for slug, meta in lock.items():
         c = cache.get(slug)
-        if c and c.get("filename") == meta["filename"] and "platform" in c and "size" in c:
+        if c and c.get("filename") == meta["filename"] and isinstance(c.get("platform"), dict) and "size" in c:
             continue
         try:
             local = [f for f in pack_dir.parent.parent.glob(f"build/*/mods/{meta['filename']}")]
@@ -174,7 +175,7 @@ def check(pack_dir, pack, lock, get):
         cache[slug] = {"filename": meta["filename"], "provides": dict(sorted(pv.items())),
                        "requires": dict(sorted(rq.items())), "incompatible": dict(sorted(ic.items())),
                        "ranges": dict(sorted(rg.items())),
-                       "platform": sorted(pf), "size": len(data)}
+                       "platform": dict(sorted(pf.items())), "size": len(data)}
     for slug in list(cache):
         if slug not in lock:
             del cache[slug]
@@ -196,7 +197,9 @@ def check(pack_dir, pack, lock, get):
                 continue
             errors.append(f"{slug}: mods.toml requires mod id {dep!r}, which no jar in the pack provides")
         # NeoForge itself too old or too new (2026-12-25: Create Deco 2.2.0 needs 21.1.268, the pack pins 21.1.265)
-        for rng in c.get("platform", []):
+        for owner, rng in c.get("platform", {}).items():
+            if owner in versions and c["provides"].get(owner) != versions[owner]:
+                continue  # an embedded library that another jar brings in a newer version; this copy never loads
             if in_range(pack.get("loader_version"), rng) is False:
                 errors.append(f"{slug}: mods.toml requires NeoForge {rng}, but the pack pins {pack['loader_version']}; "
                               "pin an older build or bump loader_version")
