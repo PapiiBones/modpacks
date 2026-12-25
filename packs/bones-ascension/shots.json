@@ -48,7 +48,7 @@
    "title": "New in 0.58.0: Christmas Day",
    "commands": [
     "effect clear @p minecraft:night_vision",
-    "time set 13200",
+    "time set 12300",
     "weather clear",
     "gamerule mobGriefing false",
     "execute in minecraft:overworld run tp @p 8200 306 -14",
@@ -78,10 +78,10 @@
     "execute in minecraft:overworld run summon minecraft:wolf 8203 301.2 -5 {NoAI:1b,PersistenceRequired:1b,CollarColor:14b,Owner:[I;1,2,3,4],Rotation:[180f,0f]}",
     "execute in minecraft:overworld run summon snowyspirit:gingerbread_golem 8206 301.2 -1 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
     "execute in minecraft:overworld run summon snowyspirit:gingerbread_golem 8199 301.2 0 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
-    "execute in minecraft:overworld run tp @p 8200.5 305.5 -12.5 0 16"
+    "execute in minecraft:overworld run tp @p 8200.5 303.5 -8.5 0 12"
    ],
    "wait": 90,
-   "caption": "Snowy Spirit: a gingerbread house with gumdrop trim, a tree of fairy lights, snow globes, a sled with its wolf and two gingerbread golems. Placed with commands. Homestead has five new quests for it.",
+   "caption": "Snowy Spirit: a gingerbread house with gumdrop trim and wreaths, a tree of fairy lights with a gingerbread golem under it, snow globes, and a sled with its wolf. Placed with commands. Homestead has five new quests for it.",
    "settle": true
   },
   {
@@ -97,7 +97,7 @@
     "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-10 ~7 ~-10 -45 22"
    ],
    "wait": 70,
-   "caption": "A Snowy Spirit gingerbread house in the wild. Gingerbread golems live there, and so does a witch."
+   "caption": "A Snowy Spirit gingerbread house in the mountains, 1,280 blocks from spawn, next door to a copper tower from another mod. Gingerbread golems and a witch can spawn there."
   },
   {
    "name": "crystal-deck",
@@ -129,10 +129,10 @@
     "execute in minecraft:overworld run summon galosphere:spectre 8600.5 303 2.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
     "execute in minecraft:overworld run summon galosphere:berserker 8607.5 301 3.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
     "execute in minecraft:overworld run summon galosphere:preserved 8604.5 301 1.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
-    "execute in minecraft:overworld run tp @p 8600.5 305.5 -12.5 0 14"
+    "execute in minecraft:overworld run tp @p 8600.5 304.5 -8.5 0 14"
    ],
    "wait": 90,
-   "caption": "Galosphere's three cave biomes side by side. Left to right: the Berserker and a Preserved on pink salt, a Spectre over lichen moss, and a Sparkle among Allurite and Lumiere. Placed with commands.",
+   "caption": "Galosphere's three cave biomes side by side: pink salt on the left, lichen moss in the middle, Allurite and Lumiere on the right with a Sparkle. The Berserker (back) and a Preserved (front) stand in the middle. Placed with commands.",
    "settle": true
   },
   {
@@ -156,7 +156,7 @@
     "execute in minecraft:overworld run fill 8994 301 3 9006 304 3 minecraft:dark_prismarine",
     "execute in minecraft:overworld run setblock 8999 302 1 minecraft:sea_lantern",
     "execute in minecraft:overworld run setblock 9001 302 1 minecraft:sea_lantern",
-    "execute in minecraft:overworld run tp @p 9000.5 304.5 -7.5 0 12"
+    "execute in minecraft:overworld run tp @p 9000.5 302.6 -4.6 0 10"
    ],
    "wait": 90,
    "caption": "Create: Aquatic Ambitions: an encased fan blows through a Conduit Cage, with two spare cages and a tank beside it. Placed with commands.",
@@ -187,7 +187,7 @@
     "execute in minecraft:overworld run tp @p 9400.5 305.5 -12.5 0 14"
    ],
    "wait": 90,
-   "caption": "The Sift's portal in its reinforced deepslate frame with a Singer, and the Monarch, the boss at the end of the new Ascension quest line. Placed with commands.",
+   "caption": "The Sift's portal in its reinforced deepslate frame, a Stalker on the right, and above them the Monarch, the boss at the end of the new Ascension quest line. In the middle, a Sculkflower on Royal Sculk, the top of its summoning altar. Placed with commands.",
    "settle": true
   },
   {
@@ -211,10 +211,10 @@
     "effect clear @p minecraft:night_vision",
     "execute in the_sift:the_sift run tp @p {x} 250 {z}",
     "sleep 30",
-    "execute in the_sift:the_sift positioned {x} 0 {z} positioned over world_surface run tp @p ~ ~14 ~ -45 18"
+    "execute in the_sift:the_sift positioned {x} 0 {z} positioned over world_surface run tp @p ~ ~40 ~ 10 28"
    ],
    "wait": 70,
-   "caption": "Snow made of Ichor, the Sift's own fluid."
+   "caption": "Red peaks under Ichor snow in The Sift."
   },
   {
    "name": "sift-overgrown-forest",
@@ -239,48 +239,11 @@
     "execute in minecraft:overworld run fill -1152 -34 -1497 -1152 -29 -1478 the_sift:sift_portal[axis=z,active=true]"
    ],
    "wait": 60,
-   "caption": "A real Ancient City, 1,850 blocks from spawn, with The Sift's portal lit by command. The blocks in front hold the note blocks for the Song of the Past. Shot with night vision.",
-   "settle": true
-  },
-  {
-   "name": "sift-portal-b",
-   "title": "New in 0.58.0: the frame in the Ancient City",
-   "commands": [
-    "execute in minecraft:overworld run tp @p -1134 -30 -1487.5 90 4",
-    "sleep 40",
-    "effect give @p minecraft:night_vision infinite 0 true",
-    "execute in minecraft:overworld run fill -1152 -34 -1497 -1152 -29 -1478 the_sift:sift_portal[axis=z,active=true]"
-   ],
-   "wait": 60,
-   "caption": "A real Ancient City, 1,850 blocks from spawn, with The Sift's portal lit by command. The blocks in front hold the note blocks for the Song of the Past. Shot with night vision.",
+   "caption": "A real Ancient City, 1,850 blocks from spawn, with The Sift's portal lit by command. The note blocks for the Song of the Past stand in front of it. Shot with night vision.",
    "settle": true
   },
   {
    "name": "crystal-canyons",
-   "title": "New biome in 0.58.0: the Crystal Canyons",
-   "commands": [
-    "execute in minecraft:overworld run tp @p -700 40 372 180 12",
-    "sleep 30",
-    "effect give @p minecraft:night_vision infinite 0 true"
-   ],
-   "wait": 60,
-   "caption": "Galosphere's Crystal Canyons, 850 blocks from spawn and deep underground. Shot with night vision.",
-   "settle": true
-  },
-  {
-   "name": "crystal-canyons-b",
-   "title": "New biome in 0.58.0: the Crystal Canyons",
-   "commands": [
-    "execute in minecraft:overworld run tp @p -700 40 372 0 12",
-    "sleep 30",
-    "effect give @p minecraft:night_vision infinite 0 true"
-   ],
-   "wait": 60,
-   "caption": "Galosphere's Crystal Canyons, 850 blocks from spawn and deep underground. Shot with night vision.",
-   "settle": true
-  },
-  {
-   "name": "crystal-canyons-c",
    "title": "New biome in 0.58.0: the Crystal Canyons",
    "commands": [
     "execute in minecraft:overworld run tp @p -700 40 372 90 12",
@@ -288,7 +251,7 @@
     "effect give @p minecraft:night_vision infinite 0 true"
    ],
    "wait": 60,
-   "caption": "Galosphere's Crystal Canyons, 850 blocks from spawn and deep underground. Shot with night vision.",
+   "caption": "Galosphere's Crystal Canyons, 850 blocks from spawn and deep underground: Lumiere clusters hang over a sculk valley. Shot with night vision.",
    "settle": true
   },
   {
