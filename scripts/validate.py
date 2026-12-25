@@ -55,7 +55,7 @@ def check_layout(pack_dir):
     return errs
 
 def check_locate(pack_dir):
-    """locate.json: every dimension and structure namespace must be a mod id some jar provides (modids.json)."""
+    """locate.json: every dimension, structure and biome namespace must be a mod id some jar provides (modids.json)."""
     loc, cache = pack_dir / "locate.json", pack_dir / "modids.json"
     if not loc.exists() or not cache.exists():
         return []
@@ -74,17 +74,22 @@ def check_locate(pack_dir):
         if dim.startswith("_"):
             continue
         for rid in [dim] + sids:
-            ns = rid.lstrip("#").split(":")[0]  # "#ns:tag" locates any structure in the tag
+            ns = rid.removeprefix("biome:").lstrip("#").split(":")[0]  # "#ns:tag" locates any structure in the tag
             if ":" not in rid or ns not in ids:
                 errs.append(f"locate.json: {rid} uses namespace {ns!r}, which no jar in the pack provides")
         n += len(sids)
-    # structure quest tasks must be listed here too, so the boot test's /locate proves they generate
+    # structure and biome quest tasks must be listed here too, so the boot test's /locate proves they generate
+    # (biomes as "biome:ns:id")
     listed = {sid for k, v in json.loads(loc.read_text()).items() if not k.startswith("_") for sid in v}
     for qf in sorted((pack_dir / "quests").glob("*.json")):
         for sid in re.findall(r'"structure": "([^"]+)"', qf.read_text()):
             if sid not in listed:
                 errs.append(f"{qf.name}: structure task {sid} is not in locate.json, so no boot checks it exists")
-    print(f"      locate.json: {n} structures in {sum(1 for k in json.loads(loc.read_text()) if not k.startswith('_'))} dimensions")
+        for sid in re.findall(r'"biome": "([^"]+)"', qf.read_text()):
+            if f"biome:{sid}" not in listed:
+                errs.append(f"{qf.name}: biome task {sid} is not in locate.json (as biome:{sid}), "
+                            "so no boot checks it generates")
+    print(f"      locate.json: {n} structures and biomes in {sum(1 for k in json.loads(loc.read_text()) if not k.startswith('_'))} dimensions")
     return errs
 
 # Files rewritten by scripts keep a fixed indent; a reformat (e.g. json.dumps with the default

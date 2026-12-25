@@ -22,11 +22,11 @@ hash = "460846c17888888ee3f560977a924f9204770aee0e2d2bf956f12063716b45d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "d8bdd49efe067baae7922094daa5023c46b09a6a7b389ee2e3c5652f615e1636"
+hash = "274717d520a1b616fe2724c2cc3b544b9752272e8ac1f6f6ec799bfc9adef6a7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
-hash = "b983ba7fd06c2b47c2f4aa5be0857e5dda00f3a44c8f40132b0a36284fefbcf8"
+hash = "ae45a00f4e71847b88d36ec7f950173463c54d1bfdba1c4485cb66c328549110"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/digital_storage.snbt"
@@ -34,7 +34,7 @@ hash = "e10e34b3dc63460ed0bf8396f0f1e1db716c94ce339700b2a4d62629ec1fbd5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "09a0a573c60db9ea4471df2945c353ee216199fc5213d11b98d9e47d057ce1dc"
+hash = "b8d6cf25c9a4edc29bc47b3d816f2d8d399a9b0a6beed9818b32da7d9e51ac33"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -42,7 +42,7 @@ hash = "3435aa4b7cc2c1fc8ddc799a0ce16d0707da322e57ef5b29f06c12c18126a5db"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
-hash = "44fd4b2580de257b2a07839f28b4b75daae58d0020839b111a5a9a7f668c9522"
+hash = "3538effd3e78c01fea51021be90224acd9c52a703e2e35685526bc90b43e4ae8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "948d54a1b5b847794a44dabf700c4d414bdca74140402dc4203ad98745382cc1"
+hash = "366a0d786802c92c2d0c8540c16237fd8ad424ef7150a3ddd8e1249f96fa68be"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -123,6 +123,10 @@ hash = "5c05da0d54da5a91691e9810f4ad169f1a4d78e68f7a56e97d978b2362077c11"
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/cataclysm/worldgen/structure_set/frosted_prison.json"
 hash = "e8d31370539102333c303487943d2180f33c255344736f1ac01d792956b8c9d6"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/galosphere/worldgen/structure_set/pink_salt_shrine.json"
+hash = "556fdb0e189a1cf87b2fd7f782340cb37c4d915ec215639149d0a5eb62a6f733"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/medievalend/worldgen/structure_set/castles.json"
@@ -494,6 +498,11 @@ metafile = true
 [[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "3c2b4dd5b6d8c71154fc4a9b1d5b42c527ea56010266a0a83abf133cf4c00072"
+metafile = true
+
+[[files]]
+file = "mods/create-aquatic-ambitions.pw.toml"
+hash = "ea10e92b2aadbfd1b36c9d12d4f19fb1319f5be68be1018f3b52e1e0d293cecc"
 metafile = true
 
 [[files]]
@@ -907,6 +916,11 @@ hash = "3ac210f1255e9be717f9157ceb73a80bffc032418995b5eeb49d255c64877fa6"
 metafile = true
 
 [[files]]
+file = "mods/galosphere.pw.toml"
+hash = "0d2b78d8d08bec02085695b2c2868c84446d83a671b85ddf68599c6f421d3ea6"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "807ae1ccdd67a0e2d7905e949732cf21cfb12e768e061059a20b0e893f8a84d8"
 metafile = true
@@ -1202,6 +1216,11 @@ hash = "46230020a7cc6c813e903aef1d99ce5c70c336d62d94e8edabdbc43c7549c787"
 metafile = true
 
 [[files]]
+file = "mods/mielons-the-sift.pw.toml"
+hash = "73385729ff9c5b8d4b6b24dc24e26ca9a3b4d9dbd899f085e0e8dbbc67017512"
+metafile = true
+
+[[files]]
 file = "mods/mining-gadgets.pw.toml"
 hash = "47aa4cfbb76b7b16df89294aef68153cda1f4f9fc7f41e2816d2865215c88b81"
 metafile = true
@@ -1223,12 +1242,12 @@ metafile = true
 
 [[files]]
 file = "mods/modonomicon.pw.toml"
-hash = "651bb7c546e78cd7a89e69b3d155fcc0672a79a7350c1a38bb1b921a65f39a8e"
+hash = "f422480df5c22e0fae7708aa8b1b17ec455f5b767a2345c5dc2064688ff6119c"
 metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "6f88cc0eccd1736ca8bad8495e0b76104892de1e941632b8c6bc38b42b00a375"
+hash = "6afe73f604ad18891af61a75359b1fa9cee20458e58c155925359e560024d591"
 metafile = true
 
 [[files]]
@@ -1474,6 +1493,11 @@ metafile = true
 [[files]]
 file = "mods/smartbrainlib.pw.toml"
 hash = "1b36c679602e0916d77080734553b1c7c539de3d07671b57b30f9db8ca59b4e6"
+metafile = true
+
+[[files]]
+file = "mods/snowy-spirit.pw.toml"
+hash = "8dc9c3833e55912892dc9355d81348d6e56a624214c604dd129af09e94d951f2"
 metafile = true
 
 [[files]]

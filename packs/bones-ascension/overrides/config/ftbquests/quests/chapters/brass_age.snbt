@@ -1326,5 +1326,118 @@
 			x: 6.0d
 			y: -4.0d
 		}
+		{
+			dependencies: ["42939F244DDE64FD"]
+			icon: {
+				count: 1
+				id: "create_aquatic_ambitions:prismarine_alloy"
+			}
+			id: "1B132A16B5612A93"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "7F010EBFC4747529"
+					item: {
+						count: 1
+						id: "minecraft:prismarine"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "4799AF24F0D864AA"
+					item: {
+						count: 1
+						id: "create_aquatic_ambitions:prismarine_alloy"
+					}
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "2341679282F17012"
+					item: {
+						count: 1
+						id: "create_aquatic_ambitions:prismarine_alloy_rod"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1B132A16B5612A93"]
+			icon: {
+				count: 1
+				id: "create_aquatic_ambitions:mechanical_conduit"
+			}
+			id: "3C41F08D043B44A3"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "6A67B87615E00199"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "757EA7CE7CEDFE64"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "48A08F56CCF61310"
+					item: {
+						count: 1
+						id: "create_aquatic_ambitions:mechanical_conduit"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C41F08D043B44A3"]
+			icon: {
+				count: 1
+				id: "minecraft:heart_of_the_sea"
+			}
+			id: "6F2D5CCF2676B5A2"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "09BC296C76B509B8"
+					item: {
+						count: 1
+						id: "minecraft:nautilus_shell"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1B6BA11B24ED84DC"
+					item: {
+						count: 1
+						id: "minecraft:heart_of_the_sea"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 6.0d
+		}
 	]
 }

@@ -1226,5 +1226,211 @@
 			x: 14.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["162FFE8AB548D2C6"]
+			icon: {
+				count: 1
+				id: "snowyspirit:wreath"
+			}
+			id: "564C810EF78A12C8"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "194D42B8E3E238FD"
+					item: {
+						count: 1
+						id: "snowyspirit:candy_cane"
+					}
+					type: "item"
+				}
+				{
+					id: "0BC75A7D6CF96A1D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "03EF954A44032C06"
+					item: {
+						count: 1
+						id: "snowyspirit:wreath"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "4257A0237B77958F"
+					item: {
+						count: 1
+						id: "snowyspirit:snow_globe"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0F0C6FB0E1D4CBD2"
+					item: {
+						count: 1
+						id: "snowyspirit:gumdrop_red"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["564C810EF78A12C8"]
+			icon: {
+				count: 1
+				id: "snowyspirit:sled_oak"
+			}
+			id: "65035F5049198562"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "6796917045050640"
+					item: {
+						count: 1
+						id: "minecraft:snow_block"
+					}
+					type: "item"
+				}
+				{
+					id: "0BAF4B5C7BD3CE32"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "238382E90F4F2FDD"
+					item: {
+						count: 1
+						id: "snowyspirit:sled_oak"
+					}
+					type: "item"
+				}
+				{
+					advancement: "snowyspirit:adventure/ride_sled_fast"
+					criterion: ""
+					id: "579096B6E91ADDAE"
+					type: "advancement"
+				}
+			]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["65035F5049198562"]
+			icon: {
+				count: 1
+				id: "minecraft:lead"
+			}
+			id: "242F43FDDB47D41B"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "55A256C86AA47D26"
+					item: {
+						count: 1
+						id: "minecraft:bone"
+					}
+					type: "item"
+				}
+				{
+					id: "3B16FFA57BAEE391"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "snowyspirit:adventure/sled_with_wolf"
+					criterion: ""
+					id: "62C2882DCE2BF7FC"
+					type: "advancement"
+				}
+			]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["564C810EF78A12C8"]
+			icon: {
+				count: 1
+				id: "snowyspirit:gingerbread_cookie"
+			}
+			id: "0AC70D36DA4A9763"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "04A26A1E7905C9F2"
+					item: {
+						count: 1
+						id: "snowyspirit:gingerbread_cookie"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "76012386DC658537"
+					item: {
+						count: 1
+						id: "snowyspirit:gingerbread"
+					}
+					type: "item"
+				}
+				{
+					id: "7DE7F7CAEE369F2B"
+					type: "checkmark"
+				}
+			]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0AC70D36DA4A9763"]
+			icon: {
+				count: 1
+				id: "snowyspirit:gingerbread_door"
+			}
+			id: "3EF9EEE188E2F702"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "5D385385E8649DF3"
+					item: {
+						count: 1
+						id: "snowyspirit:gumdrop_green"
+					}
+					type: "item"
+				}
+				{
+					id: "66E070939C1610DB"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "5475FE09D42C0DFC"
+					structure: "snowyspirit:gingerbread_house"
+					type: "structure"
+				}
+			]
+			x: -6.0d
+			y: 4.0d
+		}
 	]
 }

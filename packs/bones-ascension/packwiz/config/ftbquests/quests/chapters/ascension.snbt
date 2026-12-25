@@ -724,5 +724,176 @@
 			x: 0.0d
 			y: -3.0d
 		}
+		{
+			dependencies: ["6AB0386BBC15A0A8"]
+			icon: {
+				count: 1
+				id: "minecraft:goat_horn"
+			}
+			id: "2F9CEB87D6A2A3B3"
+			optional: true
+			rewards: [
+				{
+					id: "510E41F42FB86D77"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_sift:story/song_of_the_past"
+					criterion: ""
+					id: "5A8F43DEE633DD82"
+					type: "advancement"
+				}
+				{
+					dimension: "the_sift:the_sift"
+					id: "7288AC49815F1BC6"
+					type: "dimension"
+				}
+			]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2F9CEB87D6A2A3B3"]
+			icon: {
+				count: 1
+				id: "the_sift:siftite_sword"
+			}
+			id: "3CDD25B3B3A3042F"
+			optional: true
+			rewards: [
+				{
+					count: 7
+					id: "346F22C146A8A558"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "251EE928C3B926B8"
+					item: {
+						count: 1
+						id: "the_sift:siftite_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "09CBFDAE372722AF"
+					item: {
+						count: 1
+						id: "the_sift:siftite_upgrade_smithing_template"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3CDD25B3B3A3042F"]
+			icon: {
+				count: 1
+				id: "the_sift:royal_sculk"
+			}
+			id: "69F46055A0C26089"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1A9C62288EAE3692"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "459981802EA8F8AB"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "14D7D8FAC4654762"
+					structure: "the_sift:sculkers_lair"
+					type: "structure"
+				}
+				{
+					count: 1L
+					id: "3900B52570BF27E5"
+					item: {
+						count: 1
+						id: "the_sift:royal_sculk"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["69F46055A0C26089"]
+			icon: {
+				count: 1
+				id: "the_sift:monarch_membrane"
+			}
+			id: "7D90E289979564E1"
+			optional: true
+			rewards: [
+				{
+					id: "1958D0C8AC9B56BA"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_sift:the_sift/regicide"
+					criterion: ""
+					id: "34B70768408890CA"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7D90E289979564E1", "6ED664DB561424CE"]
+			icon: {
+				count: 1
+				id: "the_sift:monarch_elytra"
+			}
+			id: "254CC144EE20B4DD"
+			optional: true
+			rewards: [
+				{
+					id: "1D9E19E40E36ED31"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "6927BCCEB099A84F"
+					item: {
+						count: 1
+						id: "the_sift:monarch_elytra"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 9.0d
+		}
 	]
 }

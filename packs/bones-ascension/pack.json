@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.57.0",
+  "version": "0.58.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -837,7 +837,9 @@
       "side": "both",
       "category": "tech",
       "why": "Bulk building blocks and catwalks for Create factories",
-      "chapter": "brass-age"
+      "chapter": "brass-age",
+      "pin": "2.1.3",
+      "pin_reason": "2.2.0 (2026-12) needs NeoForge 21.1.268 and the pack pins 21.1.265, so the game refuses to start. Unpin together with the next loader_version bump."
     },
     {
       "slug": "create-enchantable-machinery",
@@ -2292,6 +2294,35 @@
       "category": "gameplay",
       "chapter": "homestead",
       "why": "Supplementaries Squared: dyed sacks, metal plaques, more lanterns and candle holders on top of Supplementaries, which is already in the pack"
+    },
+    {
+      "slug": "snowy-spirit",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "homestead",
+      "why": "Snowy Spirit: sleds (a wolf can pull one), gumdrops, fairy lights, wreaths, snow globes and gingerbread. The Christmas Day mod, built on Moonlight, which is already in the pack"
+    },
+    {
+      "slug": "mielons-the-sift",
+      "side": "both",
+      "category": "world",
+      "chapter": "ascension",
+      "why": "Mielon's The Sift: a new dimension of 11 biomes behind the Ancient City frame, opened with a goat horn and a song, ending in the Monarch boss. The next step after the Warden",
+      "size_reason": "80.6 MB, of which 60 MB is streamed music and sounds; a whole dimension with its own boss, so it earns the download"
+    },
+    {
+      "slug": "create-aquatic-ambitions",
+      "side": "both",
+      "category": "tech",
+      "chapter": "brass-age",
+      "why": "Create: Aquatic Ambitions: prismarine alloy and a mechanical conduit that adds underwater bulk processing to an encased fan. Gives the ocean monument loot a use in Create"
+    },
+    {
+      "slug": "galosphere",
+      "side": "both",
+      "category": "world",
+      "chapter": "dungeon-delving",
+      "why": "Galosphere: three underground biomes (crystal canyons, lichen caves, pink salt caves), palladium, Pink Salt Shrines and the Berserker miniboss. The pack's caves had little of their own below Terralith"
     }
   ]
 }

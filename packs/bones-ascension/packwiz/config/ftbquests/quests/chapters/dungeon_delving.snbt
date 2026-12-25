@@ -2354,5 +2354,194 @@
 			x: 16.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["2B60B38DB100D7C7"]
+			icon: {
+				count: 1
+				id: "galosphere:allurite_shard"
+			}
+			id: "664CC9C79CF289D6"
+			optional: true
+			rewards: [
+				{
+					id: "77462F3423F15CCD"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					biome: "galosphere:crystal_canyons"
+					id: "13B5452BE310E7C8"
+					type: "biome"
+				}
+				{
+					count: 8L
+					id: "2D7E5B378C509C49"
+					item: {
+						count: 1
+						id: "galosphere:allurite_shard"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "740D2CB63269C010"
+					item: {
+						count: 1
+						id: "galosphere:lumiere_shard"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["664CC9C79CF289D6"]
+			icon: {
+				count: 1
+				id: "galosphere:monstrometer"
+			}
+			id: "7A36883E9F67326D"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "2AACFE9FDBD80956"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "60B57E7D834CE71E"
+					item: {
+						count: 1
+						id: "galosphere:palladium_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "6C4FCD18CAAC701B"
+					item: {
+						count: 1
+						id: "galosphere:monstrometer"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["664CC9C79CF289D6"]
+			icon: {
+				count: 1
+				id: "galosphere:bottle_of_spectre"
+			}
+			id: "1B6BEAF56185AD33"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "1A66F8C4DFA111CE"
+					item: {
+						count: 1
+						id: "minecraft:glass_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "548EC24C4C7D6ECC"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					biome: "galosphere:lichen_caves"
+					id: "20D4BCAC261A5856"
+					type: "biome"
+				}
+				{
+					advancement: "galosphere:adventure/watchfly"
+					criterion: ""
+					id: "53B7009EF7861468"
+					type: "advancement"
+				}
+			]
+			x: -4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1B6BEAF56185AD33"]
+			icon: {
+				count: 1
+				id: "galosphere:pink_salt_bricks"
+			}
+			id: "7BB5327BE0FE865F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "0928796AD4D76900"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "569F4AD9A8388D96"
+					structure: "galosphere:pink_salt_shrine"
+					type: "structure"
+				}
+			]
+			x: -4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7BB5327BE0FE865F"]
+			icon: {
+				count: 1
+				id: "galosphere:saltbound_tablet"
+			}
+			id: "4ADD2363B10192FD"
+			optional: true
+			rewards: [
+				{
+					id: "23F321484462D819"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					entity: "galosphere:berserker"
+					id: "5F1B604069E5D12D"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 1L
+					id: "490267A953C298E4"
+					item: {
+						count: 1
+						id: "galosphere:saltbound_tablet"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 10.0d
+		}
 	]
 }

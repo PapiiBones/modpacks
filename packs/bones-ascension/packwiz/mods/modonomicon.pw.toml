@@ -1,12 +1,12 @@
 name = "modonomicon"
-filename = "modonomicon-1.21.1-neoforge-1.123.4.jar"
+filename = "modonomicon-1.21.1-neoforge-1.124.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/692GClaE/versions/gzucPsJw/modonomicon-1.21.1-neoforge-1.123.4.jar"
+url = "https://cdn.modrinth.com/data/692GClaE/versions/bWLZARYY/modonomicon-1.21.1-neoforge-1.124.0.jar"
 hash-format = "sha512"
-hash = "f86aad0ff27726b0f38087ab28236b720ce4b64cba037ac886330aa1760af07b4b7941a73576a26a1bcadbd4453c13d6da8dc301146e1788def615329a2d9fb3"
+hash = "28b44f782633ab43f78d70729065b7c41baf82f18937a5c822de9e8e94810627115a85c21656ca687632ee7361f6252b1a157617469f8a14fe094cd4c40fa9ba"
 
 [update.modrinth]
 mod-id = "692GClaE"
-version = "gzucPsJw"
+version = "bWLZARYY"

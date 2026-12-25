@@ -44,6 +44,254 @@
    "settle": true
   },
   {
+   "name": "christmas-day",
+   "title": "New in 0.58.0: Christmas Day",
+   "commands": [
+    "effect clear @p minecraft:night_vision",
+    "time set 13200",
+    "weather clear",
+    "gamerule mobGriefing false",
+    "execute in minecraft:overworld run tp @p 8200 306 -14",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 8190 300 -8 8210 300 8 minecraft:snow_block",
+    "execute in minecraft:overworld run fill 8190 301 -8 8210 301 8 minecraft:snow[layers=1]",
+    "execute in minecraft:overworld run fill 8203 301 2 8208 304 6 snowyspirit:gingerbread hollow",
+    "execute in minecraft:overworld run fill 8203 305 2 8208 305 6 snowyspirit:gingerbread_frosted",
+    "execute in minecraft:overworld run fill 8204 306 3 8207 306 5 snowyspirit:gingerbread_frosted",
+    "execute in minecraft:overworld run fill 8205 301 2 8206 302 2 minecraft:air",
+    "execute in minecraft:overworld run setblock 8203 303 1 snowyspirit:gumdrop_red[facing=north]",
+    "execute in minecraft:overworld run setblock 8204 303 1 snowyspirit:gumdrop_green[facing=north]",
+    "execute in minecraft:overworld run setblock 8207 303 1 snowyspirit:gumdrop_yellow[facing=north]",
+    "execute in minecraft:overworld run setblock 8208 303 1 snowyspirit:gumdrop_blue[facing=north]",
+    "execute in minecraft:overworld run setblock 8205 304 1 snowyspirit:wreath[facing=north]",
+    "execute in minecraft:overworld run setblock 8206 304 1 snowyspirit:wreath[facing=north]",
+    "execute in minecraft:overworld run fill 8192 302 1 8196 302 5 snowyspirit:glow_lights_red",
+    "execute in minecraft:overworld run fill 8193 303 1 8195 303 5 snowyspirit:glow_lights_green",
+    "execute in minecraft:overworld run fill 8192 303 2 8196 303 4 snowyspirit:glow_lights_yellow",
+    "execute in minecraft:overworld run fill 8193 304 2 8195 305 4 snowyspirit:glow_lights_prismatic",
+    "execute in minecraft:overworld run setblock 8194 306 3 snowyspirit:glow_lights_white",
+    "execute in minecraft:overworld run setblock 8194 301 3 minecraft:spruce_log",
+    "execute in minecraft:overworld run fill 8199 301 4 8200 303 4 snowyspirit:candy_cane_block",
+    "execute in minecraft:overworld run setblock 8198 301 -2 snowyspirit:snow_globe",
+    "execute in minecraft:overworld run setblock 8197 301 -3 snowyspirit:snow_globe",
+    "execute in minecraft:overworld run summon snowyspirit:sled 8202 301.2 -3 {Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon minecraft:wolf 8203 301.2 -5 {NoAI:1b,PersistenceRequired:1b,CollarColor:14b,Owner:[I;1,2,3,4],Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon snowyspirit:gingerbread_golem 8206 301.2 -1 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon snowyspirit:gingerbread_golem 8199 301.2 0 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run tp @p 8200.5 305.5 -12.5 0 16"
+   ],
+   "wait": 90,
+   "caption": "Snowy Spirit: a gingerbread house with gumdrop trim, a tree of fairy lights, snow globes, a sled with its wolf and two gingerbread golems. Placed with commands. Homestead has five new quests for it.",
+   "settle": true
+  },
+  {
+   "name": "gingerbread-house",
+   "title": "New quest in 0.58.0: Nibble, Nibble",
+   "locate": "snowyspirit:gingerbread_house",
+   "commands": [
+    "effect clear @p minecraft:night_vision",
+    "time set 3000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-10 ~7 ~-10 -45 22"
+   ],
+   "wait": 70,
+   "caption": "A Snowy Spirit gingerbread house in the wild. Gingerbread golems live there, and so does a witch."
+  },
+  {
+   "name": "crystal-deck",
+   "title": "New in 0.58.0: what lives under the world",
+   "commands": [
+    "effect clear @p minecraft:night_vision",
+    "time set 3000",
+    "weather clear",
+    "gamerule mobGriefing false",
+    "execute in minecraft:overworld run tp @p 8600 306 -14",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 8590 300 -8 8610 300 8 minecraft:polished_deepslate",
+    "execute in minecraft:overworld run fill 8590 300 0 8596 300 8 galosphere:allurite_block",
+    "execute in minecraft:overworld run fill 8597 300 0 8603 300 8 galosphere:lichen_moss",
+    "execute in minecraft:overworld run fill 8604 300 0 8610 300 8 galosphere:pink_salt",
+    "execute in minecraft:overworld run fill 8591 301 5 8593 304 7 galosphere:lumiere_block",
+    "execute in minecraft:overworld run fill 8594 301 6 8595 302 7 galosphere:allurite_block",
+    "execute in minecraft:overworld run setblock 8592 305 6 galosphere:lumiere_cluster[facing=up]",
+    "execute in minecraft:overworld run setblock 8595 303 6 galosphere:allurite_cluster[facing=up]",
+    "execute in minecraft:overworld run setblock 8594 301 2 galosphere:allurite_cluster[facing=up]",
+    "execute in minecraft:overworld run setblock 8592 301 2 galosphere:lumiere_cluster[facing=up]",
+    "execute in minecraft:overworld run setblock 8598 301 6 galosphere:bowl_lichen",
+    "execute in minecraft:overworld run setblock 8602 301 5 galosphere:bowl_lichen",
+    "execute in minecraft:overworld run setblock 8600 301 7 galosphere:lichen_roots",
+    "execute in minecraft:overworld run fill 8605 301 7 8609 303 7 galosphere:pink_salt_bricks",
+    "execute in minecraft:overworld run setblock 8609 301 3 galosphere:pink_salt_cluster[facing=up]",
+    "execute in minecraft:overworld run summon galosphere:sparkle 8593.5 301 1.0 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon galosphere:specterpillar 8599.5 301 1.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon galosphere:spectre 8600.5 303 2.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon galosphere:berserker 8607.5 301 3.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon galosphere:preserved 8604.5 301 1.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run tp @p 8600.5 305.5 -12.5 0 14"
+   ],
+   "wait": 90,
+   "caption": "Galosphere's three cave biomes side by side. Left to right: the Berserker and a Preserved on pink salt, a Spectre over lichen moss, and a Sparkle among Allurite and Lumiere. Placed with commands.",
+   "settle": true
+  },
+  {
+   "name": "conduit-deck",
+   "title": "New in 0.58.0: Channel the Tide",
+   "commands": [
+    "effect clear @p minecraft:night_vision",
+    "time set 3000",
+    "weather clear",
+    "gamerule mobGriefing false",
+    "execute in minecraft:overworld run tp @p 9000 306 -14",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 8990 300 -8 9010 300 8 minecraft:prismarine_bricks",
+    "execute in minecraft:overworld run fill 8994 301 0 9006 301 0 create_aquatic_ambitions:prismarine_alloy_block",
+    "execute in minecraft:overworld run setblock 8997 302 0 create:encased_fan[facing=west]",
+    "execute in minecraft:overworld run setblock 8996 302 0 create_aquatic_ambitions:mechanical_conduit",
+    "execute in minecraft:overworld run setblock 8995 302 0 create:depot",
+    "execute in minecraft:overworld run setblock 9000 302 0 create_aquatic_ambitions:mechanical_conduit",
+    "execute in minecraft:overworld run setblock 9003 302 0 create_aquatic_ambitions:mechanical_conduit",
+    "execute in minecraft:overworld run fill 9005 302 0 9006 304 1 create:fluid_tank",
+    "execute in minecraft:overworld run fill 8994 301 3 9006 304 3 minecraft:dark_prismarine",
+    "execute in minecraft:overworld run setblock 8999 302 1 minecraft:sea_lantern",
+    "execute in minecraft:overworld run setblock 9001 302 1 minecraft:sea_lantern",
+    "execute in minecraft:overworld run tp @p 9000.5 304.5 -7.5 0 12"
+   ],
+   "wait": 90,
+   "caption": "Create: Aquatic Ambitions: an encased fan blows through a Conduit Cage, with two spare cages and a tank beside it. Placed with commands.",
+   "settle": true
+  },
+  {
+   "name": "sift-deck",
+   "title": "New in 0.58.0: the Song of the Past and the Monarch",
+   "commands": [
+    "effect clear @p minecraft:night_vision",
+    "time set 3000",
+    "weather clear",
+    "gamerule mobGriefing false",
+    "execute in minecraft:overworld run tp @p 9400 306 -14",
+    "sleep 40",
+    "execute in minecraft:overworld run fill 9390 300 -8 9410 300 8 minecraft:polished_deepslate",
+    "execute in minecraft:overworld run fill 9390 300 -8 9410 300 8 the_sift:soulshale",
+    "execute in minecraft:overworld run fill 9402 301 5 9409 307 5 minecraft:reinforced_deepslate hollow",
+    "execute in minecraft:overworld run fill 9403 302 5 9408 306 5 the_sift:sift_portal[axis=x,active=true]",
+    "execute in minecraft:overworld run summon the_sift:singer 9405.5 301 2.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon the_sift:monarch 9395.5 301 3.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon the_sift:echo_golem 9400.5 301 1.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon the_sift:blub 9398.5 301 -1.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon the_sift:stalker 9391.5 301 1.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run setblock 9401 301 -2 the_sift:royal_sculk",
+    "execute in minecraft:overworld run setblock 9401 302 -2 the_sift:sculkflower",
+    "execute in minecraft:overworld run setblock 9409 301 0 the_sift:soul_block",
+    "execute in minecraft:overworld run tp @p 9400.5 305.5 -12.5 0 14"
+   ],
+   "wait": 90,
+   "caption": "The Sift's portal in its reinforced deepslate frame with a Singer, and the Monarch, the boss at the end of the new Ascension quest line. Placed with commands.",
+   "settle": true
+  },
+  {
+   "name": "sift-coral-forest",
+   "title": "New dimension in 0.58.0: The Sift, the Coral Forest",
+   "locate": "the_sift:the_sift@biome:the_sift:coral_forest",
+   "commands": [
+    "effect clear @p minecraft:night_vision",
+    "execute in the_sift:the_sift run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in the_sift:the_sift positioned {x} 0 {z} positioned over world_surface run tp @p ~ ~14 ~ -45 18"
+   ],
+   "wait": 70,
+   "caption": "Coral grows on land in The Sift, a new dimension of 11 biomes behind the Ancient City frame."
+  },
+  {
+   "name": "sift-ichor-snowy-peaks",
+   "title": "New dimension in 0.58.0: The Sift, the Ichor-Snowy Peaks",
+   "locate": "the_sift:the_sift@biome:the_sift:ichor_snowy_peaks",
+   "commands": [
+    "effect clear @p minecraft:night_vision",
+    "execute in the_sift:the_sift run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in the_sift:the_sift positioned {x} 0 {z} positioned over world_surface run tp @p ~ ~14 ~ -45 18"
+   ],
+   "wait": 70,
+   "caption": "Snow made of Ichor, the Sift's own fluid."
+  },
+  {
+   "name": "sift-overgrown-forest",
+   "title": "New dimension in 0.58.0: The Sift, the Overgrown Forest",
+   "locate": "the_sift:the_sift@biome:the_sift:overgrown_forest",
+   "commands": [
+    "effect clear @p minecraft:night_vision",
+    "execute in the_sift:the_sift run tp @p {x} 250 {z}",
+    "sleep 30",
+    "execute in the_sift:the_sift positioned {x} 0 {z} positioned over world_surface run tp @p ~ ~14 ~ -45 18"
+   ],
+   "wait": 70,
+   "caption": "Overgrown willows, home of the Pollinators and Nuzzles."
+  },
+  {
+   "name": "sift-portal",
+   "title": "New in 0.58.0: the frame in the Ancient City",
+   "commands": [
+    "execute in minecraft:overworld run tp @p -1170 -30 -1487.5 -90 4",
+    "sleep 40",
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:overworld run fill -1152 -34 -1497 -1152 -29 -1478 the_sift:sift_portal[axis=z,active=true]"
+   ],
+   "wait": 60,
+   "caption": "A real Ancient City, 1,850 blocks from spawn, with The Sift's portal lit by command. The blocks in front hold the note blocks for the Song of the Past. Shot with night vision.",
+   "settle": true
+  },
+  {
+   "name": "sift-portal-b",
+   "title": "New in 0.58.0: the frame in the Ancient City",
+   "commands": [
+    "execute in minecraft:overworld run tp @p -1134 -30 -1487.5 90 4",
+    "sleep 40",
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:overworld run fill -1152 -34 -1497 -1152 -29 -1478 the_sift:sift_portal[axis=z,active=true]"
+   ],
+   "wait": 60,
+   "caption": "A real Ancient City, 1,850 blocks from spawn, with The Sift's portal lit by command. The blocks in front hold the note blocks for the Song of the Past. Shot with night vision.",
+   "settle": true
+  },
+  {
+   "name": "crystal-canyons",
+   "title": "New biome in 0.58.0: the Crystal Canyons",
+   "commands": [
+    "execute in minecraft:overworld run tp @p -700 40 372 180 12",
+    "sleep 30",
+    "effect give @p minecraft:night_vision infinite 0 true"
+   ],
+   "wait": 60,
+   "caption": "Galosphere's Crystal Canyons, 850 blocks from spawn and deep underground. Shot with night vision.",
+   "settle": true
+  },
+  {
+   "name": "crystal-canyons-b",
+   "title": "New biome in 0.58.0: the Crystal Canyons",
+   "commands": [
+    "execute in minecraft:overworld run tp @p -700 40 372 0 12",
+    "sleep 30",
+    "effect give @p minecraft:night_vision infinite 0 true"
+   ],
+   "wait": 60,
+   "caption": "Galosphere's Crystal Canyons, 850 blocks from spawn and deep underground. Shot with night vision.",
+   "settle": true
+  },
+  {
+   "name": "crystal-canyons-c",
+   "title": "New biome in 0.58.0: the Crystal Canyons",
+   "commands": [
+    "execute in minecraft:overworld run tp @p -700 40 372 90 12",
+    "sleep 30",
+    "effect give @p minecraft:night_vision infinite 0 true"
+   ],
+   "wait": 60,
+   "caption": "Galosphere's Crystal Canyons, 850 blocks from spawn and deep underground. Shot with night vision.",
+   "settle": true
+  },
+  {
    "name": "christmas-town",
    "title": "New quest in 0.57.0: Christmas Town",
    "locate": "#ctov:village_christmas",

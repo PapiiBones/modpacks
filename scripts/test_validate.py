@@ -42,6 +42,21 @@ class SizeCap(unittest.TestCase):
         self.assertEqual(check_size(pack(("a", {})), {"a": {}}), [])
 
 
+class BiomeTasks(unittest.TestCase):
+    def test_biome_task_must_be_located(self):
+        import contextlib, io, json, pathlib, tempfile
+        from validate import check_locate
+        with tempfile.TemporaryDirectory() as d, contextlib.redirect_stdout(io.StringIO()):
+            pd = pathlib.Path(d)
+            (pd / "quests").mkdir()
+            (pd / "modids.json").write_text(json.dumps({"a": {"provides": {"a": "1"}}}))
+            (pd / "quests" / "01-x.json").write_text('{"tasks": [{"biome": "a:cave"}]}')
+            (pd / "locate.json").write_text('{"minecraft:overworld": []}')
+            self.assertEqual(len(check_locate(pd)), 1)
+            (pd / "locate.json").write_text('{"minecraft:overworld": ["biome:a:cave"]}')
+            self.assertEqual(check_locate(pd), [])
+
+
 class OptionFields(unittest.TestCase):
     def test_default_or_description_without_optional_fails(self):
         # pw_toml only writes [option] for optional mods; these would be silently dropped

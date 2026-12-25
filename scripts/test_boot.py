@@ -99,6 +99,22 @@ class LocateOneAtATime(unittest.TestCase):
         self.assertTrue(q.done)
         self.assertEqual(q.found, {"a:one": "120 blocks", "b:two": "NOT FOUND", "c:three": "UNKNOWN ID"})
 
+    def test_biome_entries_use_locate_biome(self):
+        # 2026-12-25: Terralith ships a fixed biome list, and no check would have seen a quest biome missing from it
+        q = LocateQueue([("minecraft:overworld", "biome:a:cave"), ("minecraft:overworld", "biome:a:gone"),
+                         ("minecraft:overworld", "biome:a:typo")])
+        self.assertEqual(q.next_command(), "execute in minecraft:overworld run locate biome a:cave\ntick sprint 1\n")
+        q.feed("The nearest a:cave is at [1, 2, 3] (42 blocks away)")
+        self.assertTrue(q.feed(SPRINT))
+        q.next_command()
+        q.feed('Could not find a biome of type "a:gone" within reasonable distance')
+        self.assertTrue(q.feed(SPRINT))
+        q.next_command()
+        q.feed('There is no biome with type "a:typo"')
+        self.assertEqual(q.found, {"biome:a:cave": "42 blocks", "biome:a:gone": "NOT FOUND",
+                                   "biome:a:typo": "UNKNOWN ID"})
+        self.assertTrue(q.done)
+
     def test_command_error_answers_the_locate_in_flight(self):
         # code review 2026-12-18: an unknown dimension prints no LOCATE_RE line, which stalled every later locate
         q = LocateQueue(self.LOC)

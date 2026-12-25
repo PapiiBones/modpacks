@@ -161,6 +161,21 @@
      "icon": "create_connected:kinetic_battery",
      "desc": ["Create: Connected adds the parts Create forgot. A &6Kinetic Battery&r soaks up rotation while you have spare, then gives it back when the water wheel stops. An &6Item Silo&r is a vault that stacks upward instead of sideways.", "", "Build an Item Silo, then charge a Kinetic Battery to full."],
      "tasks": [{"item": "create_connected:item_silo"}, {"advancement": "create_connected:kinetic_battery"}],
-     "rewards": [{"item": "create:andesite_alloy", "count": 16}]}
+     "rewards": [{"item": "create:andesite_alloy", "count": 16}]},
+    {"key": "prismarine-alloy", "title": "Alloy of the Deep", "x": 16, "y": 4, "deps": ["brass"], "optional": true,
+     "icon": "create_aquatic_ambitions:prismarine_alloy",
+     "desc": ["&6Create: Aquatic Ambitions&r gives ocean loot a job in the factory.", "", "Two prismarine and two copper nuggets make one &3Prismarine Alloy&r. Two alloy make a rod."],
+     "tasks": [{"item": "create_aquatic_ambitions:prismarine_alloy", "count": 6}, {"item": "create_aquatic_ambitions:prismarine_alloy_rod", "count": 5}],
+     "rewards": [{"item": "minecraft:prismarine", "count": 16}]},
+    {"key": "conduit-cage", "title": "Channel the Tide", "x": 18, "y": 4, "deps": ["prismarine-alloy"], "optional": true,
+     "icon": "create_aquatic_ambitions:mechanical_conduit",
+     "desc": ["The &3Conduit Cage&r wakes a conduit without its prismarine ring. Pump water in through the bottom.", "", "Blow an Encased Fan through it for a new kind of bulk processing: glowstone dust becomes prismarine crystals, dead coral comes back to life and copper ages."],
+     "tasks": [{"item": "create_aquatic_ambitions:mechanical_conduit"}],
+     "rewards": [{"item": "minecraft:glowstone_dust", "count": 32}, {"xp": 200}]},
+    {"key": "heart-factory", "title": "Hearts by the Dozen", "x": 18, "y": 6, "deps": ["conduit-cage"], "optional": true,
+     "icon": "minecraft:heart_of_the_sea",
+     "desc": ["No more treasure maps. Channel an &5Eye of Ender&r and it comes out as a &3Heart of the Sea&r.", "", "The cage gives you one of the two things a conduit needs, so the second cage is much cheaper."],
+     "tasks": [{"item": "minecraft:heart_of_the_sea", "count": 2}],
+     "rewards": [{"item": "minecraft:nautilus_shell", "count": 8}]}
   ]
 }

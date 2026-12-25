@@ -371,8 +371,8 @@ def boot_once(work, a, pack):
 
 LOCATE_RE = re.compile(
     r"The nearest (?P<ok>#?[a-z0-9_.-]+:[a-z0-9_/.-]+)(?: \([^)]*\))? is at .*?\((?P<dist>\d+) blocks away\)"
-    r"|Could not find a structure of type \"(?P<nf>[^\"]+)\""
-    r"|There is no structure with type \"(?P<bad>[^\"]+)\"")
+    r"|Could not find a (?:structure|biome) of type \"(?P<nf>[^\"]+)\""
+    r"|There is no (?:structure|biome) with type \"(?P<bad>[^\"]+)\"")
 
 # Only errors the locate itself can cause: the /give and entity checks are written just before the first locate,
 # so their parse errors ("Incorrect argument", "Unknown item") arrive while it is in flight.
@@ -380,7 +380,7 @@ LOCATE_ERR_RE = re.compile(r"Unknown dimension|An unexpected error occurred tryi
 
 
 class LocateQueue:
-    """Sends the locate.json checks one at a time.
+    """Sends the locate.json checks (structures, and biomes as "biome:ns:id") one at a time.
 
     The server runs every queued console command in the same tick, so writing all of them at once made one
     tick as long as all the locates together. On 2026-12-18 that was 300 s (the Cataclysm cursed pyramid alone
@@ -403,7 +403,8 @@ class LocateQueue:
             return None
         dim, self.current = self.todo.pop(0)
         self.sent, self.cooling = self.now(), False
-        return f"execute in {dim} run locate structure {self.current}\ntick sprint 1\n"
+        kind = "biome" if self.current.startswith("biome:") else "structure"  # "biome:ns:id"
+        return f"execute in {dim} run locate {kind} {self.current.removeprefix('biome:')}\ntick sprint 1\n"
 
     def feed(self, line):
         """Record line if it answers the locate in flight; True when the next command can go out. With one locate in flight, a
@@ -414,7 +415,7 @@ class LocateQueue:
         if self.current is None:
             return False
         if m := LOCATE_RE.search(line):
-            if (m["ok"] or m["nf"] or m["bad"]) != self.current:
+            if (m["ok"] or m["nf"] or m["bad"]) != self.current.removeprefix("biome:"):
                 return False
             self.found[self.current] = (f"{m['dist']} blocks" if m["ok"] else "NOT FOUND" if m["nf"] else "UNKNOWN ID")
         elif LOCATE_ERR_RE.search(line):

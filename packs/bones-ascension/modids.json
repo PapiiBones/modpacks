@@ -7,6 +7,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.186,)"
+  ],
   "size": 401499
  },
  "ad-astra": {
@@ -25,6 +28,7 @@
    "resourcefulconfig": "[3.0.0,)",
    "resourcefullib": "[3.0.0,)"
   },
+  "platform": [],
   "size": 7301791
  },
  "ad-astra-giselle-addon": {
@@ -43,6 +47,9 @@
    "common_storage_lib": "[0.0.9,)",
    "resourcefulconfig": "[3.0.11,)"
   },
+  "platform": [
+   "[21.1.229,)"
+  ],
   "size": 486266
  },
  "advancedae": {
@@ -63,6 +70,11 @@
    "ae2": "[19.2.16,)",
    "geckolib": "[4.8.2,)"
   },
+  "platform": [
+   "*",
+   "[21.1.169,)",
+   "[21.1.203,)"
+  ],
   "size": 4791255
  },
  "advancedperipherals": {
@@ -77,6 +89,9 @@
   "ranges": {
    "computercraft": "[1.119.0,)"
   },
+  "platform": [
+   "[21.1.238,)"
+  ],
   "size": 1681255
  },
  "ae2": {
@@ -91,6 +106,9 @@
   "ranges": {
    "guideme": "[21.1.1,)"
   },
+  "platform": [
+   "[21.1.169,)"
+  ],
   "size": 8242323
  },
  "aerial-hell": {
@@ -101,6 +119,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 74888448
  },
  "aether": {
@@ -114,6 +135,10 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.47,)",
+   "[21.1.72,)"
+  ],
   "size": 40223909
  },
  "aether-protect-your-moa": {
@@ -129,6 +154,10 @@
   "ranges": {
    "aether": "[1.5.1,)"
   },
+  "platform": [
+   "[21.1.47,)",
+   "[21.1.72,)"
+  ],
   "size": 1142472
  },
  "aether-treasure-reforging": {
@@ -143,6 +172,9 @@
   "ranges": {
    "aether": "[1.5.1,)"
   },
+  "platform": [
+   "[21.1.72,)"
+  ],
   "size": 155424
  },
  "aileron": {
@@ -154,6 +186,10 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[20.5,)",
+   "[21.1,)"
+  ],
   "size": 269209
  },
  "akashic-tome": {
@@ -164,6 +200,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 50256
  },
  "almostunified": {
@@ -174,6 +213,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 296592
  },
  "alshanexs-familiars": {
@@ -190,6 +230,9 @@
    "familiarslib": "[1.0.0,)",
    "irons_spellbooks": "[1.21.1-3.14.0,)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 27059287
  },
  "amendments": {
@@ -206,6 +249,9 @@
   "ranges": {
    "moonlight": "[1.21.1-3.8.7,)"
   },
+  "platform": [
+   "*"
+  ],
   "size": 1257256
  },
  "appflux": {
@@ -224,6 +270,9 @@
    "glodium": "[1.21-2.0-neoforge,)",
    "guideme": "*"
   },
+  "platform": [
+   "[21.1.113,)"
+  ],
   "size": 345117
  },
  "appleskin": {
@@ -234,6 +283,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 75804
  },
  "applied-create": {
@@ -252,6 +304,9 @@
    "create": "[6.0,)",
    "kotlinforforge": "[5,)"
   },
+  "platform": [
+   "[21.1,)"
+  ],
   "size": 442774
  },
  "applied-energistics-2-wireless-terminals": {
@@ -271,6 +326,9 @@
   "ranges": {
    "ae2": "[19.2.17,20.0.0)"
   },
+  "platform": [
+   "*"
+  ],
   "size": 254263
  },
  "applied-mekanistics": {
@@ -287,6 +345,9 @@
    "ae2": "[19.2.10,20.0.0)",
    "mekanism": "[10.7.14,11-)"
   },
+  "platform": [
+   "[21.0,)"
+  ],
   "size": 149709
  },
  "applied-pneumatics": {
@@ -303,6 +364,9 @@
    "ae2": "[19.2.8,)",
    "pneumaticcraft": "[8.2.0,)"
   },
+  "platform": [
+   "[21.1.194,)"
+  ],
   "size": 446472
  },
  "aquaculture": {
@@ -313,6 +377,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.75-beta,)"
+  ],
   "size": 608905
  },
  "aquamirae": {
@@ -329,6 +396,9 @@
    "fragmentum": "[5.3.0,)",
    "geckolib": "[4.8.0,)"
   },
+  "platform": [
+   "[21.1.150,)"
+  ],
   "size": 26105694
  },
  "architectury-api": {
@@ -339,6 +409,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.110-beta,)"
+  ],
   "size": 584731
  },
  "ars-additions": {
@@ -355,6 +428,9 @@
    "ars_nouveau": "[5.0.0,)",
    "curios": "[1.21-9.0.0,)"
   },
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 1458261
  },
  "ars-controle": {
@@ -371,6 +447,9 @@
    "ars_nouveau": "[5.13.1,)",
    "curios": "[1.21-9.0.0,)"
   },
+  "platform": [
+   "[21,)"
+  ],
   "size": 313828
  },
  "ars-elemancy": {
@@ -382,6 +461,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.200,)"
+  ],
   "size": 792016
  },
  "ars-elemental": {
@@ -393,6 +475,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.200,)"
+  ],
   "size": 2273778
  },
  "ars-n-spells": {
@@ -407,6 +492,9 @@
   "ranges": {
    "ars_nouveau": "[5.13,6.0)"
   },
+  "platform": [
+   "[21.1.0,21.2)"
+  ],
   "size": 4184410
  },
  "ars-nouveau": {
@@ -426,6 +514,11 @@
    "curios": "[1.19-5.0.7.1,)",
    "geckolib": "[4.2.1,)"
   },
+  "platform": [
+   "[21.0.40-beta,)",
+   "[21.0.86-beta,)",
+   "[21.1.205,)"
+  ],
   "size": 19964709
  },
  "ars-ocultas": {
@@ -442,6 +535,7 @@
    "ars_nouveau": "[5.3,6)",
    "occultism": "[1.220.4,)"
   },
+  "platform": [],
   "size": 82755
  },
  "ars-polymorphia": {
@@ -458,6 +552,9 @@
    "ars_nouveau": "[5.13.4,)",
    "polymorph": "[1.0.7,)"
   },
+  "platform": [
+   "[21.1.228,)"
+  ],
   "size": 21114
  },
  "ars-unification": {
@@ -472,6 +569,9 @@
   "ranges": {
    "ars_nouveau": "[5.12.1,)"
   },
+  "platform": [
+   "[21.1.133,)"
+  ],
   "size": 120451
  },
  "arsdelight": {
@@ -489,6 +589,10 @@
    "ars_nouveau": "[5.13.1,)",
    "farmersdelight": "[1.3,)"
   },
+  "platform": [
+   "[21.1.4,)",
+   "[21.1.61,)"
+  ],
   "size": 1252338
  },
  "artifacts": {
@@ -500,6 +604,10 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[20,)",
+   "[21.0.133-beta,)"
+  ],
   "size": 1086922
  },
  "atlas-api": {
@@ -510,6 +618,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 28419
  },
  "azurelib": {
@@ -520,6 +631,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21,)"
+  ],
   "size": 1434347
  },
  "badoptimizations": {
@@ -530,6 +644,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 122050
  },
  "balm": {
@@ -541,6 +656,10 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21-beta,)",
+   "[21.0.82-beta,)"
+  ],
   "size": 786009
  },
  "better-advanced-tooltips": {
@@ -551,6 +670,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.199,)"
+  ],
   "size": 37653
  },
  "better-advancements": {
@@ -561,6 +683,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 98641
  },
  "better-archeology": {
@@ -577,6 +702,9 @@
    "architectury": "[13.0.2,)",
    "resourcefulconfig": "[3.0.3,)"
   },
+  "platform": [
+   "[21.0,)"
+  ],
   "size": 3106751
  },
  "better-combat": {
@@ -594,6 +722,10 @@
    "cloth_config": "[15.0.0,)",
    "playeranimator": "[1,)"
   },
+  "platform": [
+   "[21,)",
+   "[21.0,)"
+  ],
   "size": 1045389
  },
  "betterp2p": {
@@ -610,6 +742,9 @@
    "ae2": "[19.2.7,)",
    "kotlinforforge": "[5,)"
   },
+  "platform": [
+   "[21.1.209,)"
+  ],
   "size": 332304
  },
  "borninchaos": {
@@ -620,6 +755,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.65,)"
+  ],
   "size": 11842184
  },
  "boss-checklist": {
@@ -630,6 +768,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 919931
  },
  "bosses-of-mass-destruction-forge": {
@@ -648,6 +787,9 @@
    "cloth_config": "[15.0.140,)",
    "geckolib": "[4.5.8,)"
   },
+  "platform": [
+   "[21.0,)"
+  ],
   "size": 1952017
  },
  "brewin-and-chewin": {
@@ -665,6 +807,10 @@
   "ranges": {
    "farmersdelight": "[1.3.2,)"
   },
+  "platform": [
+   "[21.1,)",
+   "[4,)"
+  ],
   "size": 1575450
  },
  "building-gadgets": {
@@ -675,6 +821,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0,)"
+  ],
   "size": 3861286
  },
  "caelus": {
@@ -685,6 +834,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21,)"
+  ],
   "size": 50235
  },
  "carry-on": {
@@ -695,6 +847,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[4,)"
+  ],
   "size": 370879
  },
  "cc-redstone-link-bridge": {
@@ -711,6 +866,9 @@
    "computercraft": "[1.117.1,)",
    "create": "[6.0.0,)"
   },
+  "platform": [
+   "[21.1.226,)"
+  ],
   "size": 22069
  },
  "cc-tweaked": {
@@ -721,6 +879,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.265,21.2)"
+  ],
   "size": 3220921
  },
  "cccbridge": {
@@ -737,6 +898,9 @@
    "computercraft": "[1.119.0,)",
    "create": "[6.0.10,7.0.0)"
   },
+  "platform": [
+   "[21.1.219,)"
+  ],
   "size": 490733
  },
  "cerbons-api": {
@@ -747,6 +911,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0,)"
+  ],
   "size": 250545
  },
  "chefs-delight": {
@@ -761,6 +928,9 @@
   "ranges": {
    "farmersdelight": "[1.3.4,)"
   },
+  "platform": [
+   "[21.1.219,)"
+  ],
   "size": 98747
  },
  "chunky": {
@@ -771,6 +941,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0-beta,)"
+  ],
   "size": 340572
  },
  "cloth-config": {
@@ -781,6 +954,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.110-beta,)"
+  ],
   "size": 1164704
  },
  "clumps": {
@@ -791,6 +967,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[4,)"
+  ],
   "size": 18382
  },
  "comforts": {
@@ -802,6 +981,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.143,)"
+  ],
   "size": 422658
  },
  "common-storage-lib": {
@@ -815,6 +997,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[20,)"
+  ],
   "size": 309860
  },
  "controlling": {
@@ -829,6 +1014,9 @@
   "ranges": {
    "searchables": "[1.0.1,)"
   },
+  "platform": [
+   "[21.1.94,)"
+  ],
   "size": 77540
  },
  "cooking-for-blockheads": {
@@ -843,6 +1031,9 @@
   "ranges": {
    "balm": "[21.0.39,)"
   },
+  "platform": [
+   "[21-beta,)"
+  ],
   "size": 1270630
  },
  "copycats": {
@@ -857,6 +1048,9 @@
   "ranges": {
    "create": "[6.0.8,)"
   },
+  "platform": [
+   "[21.1.200,)"
+  ],
   "size": 1805121
  },
  "cosmetic-armor-reworked": {
@@ -867,6 +1061,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1,)"
+  ],
   "size": 92722
  },
  "crafting-tweaks": {
@@ -881,6 +1078,9 @@
   "ranges": {
    "balm": "[21.0.48,)"
   },
+  "platform": [
+   "[21-beta,)"
+  ],
   "size": 256086
  },
  "create": {
@@ -896,6 +1096,11 @@
    "radium": "*"
   },
   "ranges": {},
+  "platform": [
+   "[21.1.206,)",
+   "[21.1.219,)",
+   "[21.1.66,)"
+  ],
   "size": 19123767
  },
  "create-aeronautics": {
@@ -917,6 +1122,9 @@
    "flywheel": "[1.0.6,)",
    "sable": "[2.0.0,3.0.0)"
   },
+  "platform": [
+   "[21.1.247,)"
+  ],
   "size": 33133981
  },
  "create-aeronautics-transmission-linkage": {
@@ -935,7 +1143,27 @@
    "sable": "[2.0.0,)",
    "simulated": "[1.3.0,)"
   },
+  "platform": [
+   "[21.1.226,)"
+  ],
   "size": 736565
+ },
+ "create-aquatic-ambitions": {
+  "filename": "create_aquatic_ambitions-1.21.1-2.0.4.jar",
+  "provides": {
+   "create_aquatic_ambitions": "2.0.4"
+  },
+  "requires": {
+   "create": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.8,6.1.0)"
+  },
+  "platform": [
+   "[21.1.219,)"
+  ],
+  "size": 1074131
  },
  "create-big-cannons": {
   "filename": "createbigcannons-5.11.7+mc.1.21.1.jar",
@@ -951,6 +1179,9 @@
    "create": "[6.0.7,6.1.0)",
    "ritchiesprojectilelib": "[2.1.2,)"
   },
+  "platform": [
+   "21.1.228"
+  ],
   "size": 3771506
  },
  "create-bitterballen": {
@@ -965,6 +1196,9 @@
   "ranges": {
    "create": "[6.0.10,6.1.0)"
   },
+  "platform": [
+   "[21.1.235,)"
+  ],
   "size": 1156149
  },
  "create-central-kitchen": {
@@ -981,6 +1215,9 @@
    "create": "[6.0.10,)",
    "create_dragons_plus": "[1.11.9,)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 511818
  },
  "create-confectionery": {
@@ -995,6 +1232,9 @@
   "ranges": {
    "create": "[0,)"
   },
+  "platform": [
+   "[21.1.65,)"
+  ],
   "size": 2127265
  },
  "create-connected": {
@@ -1010,6 +1250,10 @@
   "ranges": {
    "create": "[6.0.10,)"
   },
+  "platform": [
+   "[21.1.200,)",
+   "[21.1.80,)"
+  ],
   "size": 6806594
  },
  "create-deco": {
@@ -1024,6 +1268,9 @@
   "ranges": {
    "create": "[6.0.7,6.1.0)"
   },
+  "platform": [
+   "[21.1.209,)"
+  ],
   "size": 3328498
  },
  "create-diesel-generators": {
@@ -1039,6 +1286,10 @@
   "ranges": {
    "create": "[6.0.7,6.1.0)"
   },
+  "platform": [
+   "[21.1.174,)",
+   "[21.1.80,)"
+  ],
   "size": 3155795
  },
  "create-dragons-plus": {
@@ -1054,6 +1305,10 @@
   "ranges": {
    "create": "[6.0.10,)"
   },
+  "platform": [
+   "[20.5,)",
+   "[21.1.0,)"
+  ],
   "size": 1085674
  },
  "create-easy-stock-ticker": {
@@ -1064,6 +1319,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.219,)"
+  ],
   "size": 723787
  },
  "create-enchantable-machinery": {
@@ -1078,6 +1336,9 @@
   "ranges": {
    "create": "[6.0.6,)"
   },
+  "platform": [
+   "[21.1.186,)"
+  ],
   "size": 575739
  },
  "create-enchantment-industry": {
@@ -1095,6 +1356,10 @@
    "create": "[6.0.10,)",
    "create_dragons_plus": "[1.11.1,)"
   },
+  "platform": [
+   "[20.5,)",
+   "[21.1.0,)"
+  ],
   "size": 1283517
  },
  "create-ender-transmission": {
@@ -1109,6 +1374,9 @@
   "ranges": {
    "create": "[0.5.0.e,)"
   },
+  "platform": [
+   "[21.1.125,)"
+  ],
   "size": 84366
  },
  "create-flight-control": {
@@ -1127,6 +1395,9 @@
    "geckolib": "[4.9.3,)",
    "sable": "[2.0.3,2.1.0)"
   },
+  "platform": [
+   "[21.1,)"
+  ],
   "size": 7234799
  },
  "create-garnished": {
@@ -1141,6 +1412,9 @@
   "ranges": {
    "create": "[6.0.7,)"
   },
+  "platform": [
+   "[21.1.213,)"
+  ],
   "size": 3725336
  },
  "create-hangars": {
@@ -1151,6 +1425,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 483973
  },
  "create-jetpack": {
@@ -1168,6 +1443,9 @@
    "create": "[6.0.0,)",
    "kotlinforforge": "[5.8,)"
   },
+  "platform": [
+   "[21,)"
+  ],
   "size": 495109
  },
  "create-mobile-packages": {
@@ -1183,6 +1461,10 @@
   "ranges": {
    "create": "[6.0.7,6.1.0)"
   },
+  "platform": [
+   "[21.1,)",
+   "[21.1.0,)"
+  ],
   "size": 623172
  },
  "create-new-age": {
@@ -1198,6 +1480,10 @@
   "ranges": {
    "create": "[6.0.9,6.1.0)"
   },
+  "platform": [
+   "[21.1.125,)",
+   "[21.1.209,)"
+  ],
   "size": 1644485
  },
  "create-ore-excavation": {
@@ -1212,6 +1498,9 @@
   "ranges": {
    "create": "[6.0.7,)"
   },
+  "platform": [
+   "[21.1,)"
+  ],
   "size": 476990
  },
  "create-power-loader": {
@@ -1227,6 +1516,10 @@
   "ranges": {
    "create": "[6.0.0,)"
   },
+  "platform": [
+   "[21.1.0,)",
+   "[21.1.80,)"
+  ],
   "size": 442369
  },
  "create-propulsion-simulated": {
@@ -1245,6 +1538,9 @@
    "sable": "[2.0.3,)",
    "sablecompanion": "*"
   },
+  "platform": [
+   "[21.1.228,)"
+  ],
   "size": 2185379
  },
  "create-radars": {
@@ -1265,6 +1561,10 @@
    "create": "[6.0.10,6.1.0)",
    "createbigcannons": "[5.11.2,)"
   },
+  "platform": [
+   "[21.1,)",
+   "[21.1.80,)"
+  ],
   "size": 5736688
  },
  "create-railways-navigator": {
@@ -1281,6 +1581,9 @@
    "create": "[6.0.8,)",
    "dragonlib": "[1.21.1-beta-3.0.28,)"
   },
+  "platform": [
+   "[21.0,)"
+  ],
   "size": 4677603
  },
  "create-rockets": {
@@ -1297,6 +1600,9 @@
    "create": "[6.0.0,)",
    "simulated": "[1.0.0,)"
   },
+  "platform": [
+   "[21.1.227,)"
+  ],
   "size": 2220095
  },
  "create-schematic-compute": {
@@ -1307,6 +1613,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 1325305
  },
  "create-sky-village": {
@@ -1317,6 +1624,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.227,)"
+  ],
   "size": 3268910
  },
  "create-steam-n-rails-1.21.1": {
@@ -1331,6 +1641,9 @@
   "ranges": {
    "create": "[6.0.7,)"
   },
+  "platform": [
+   "[21.1.233,)"
+  ],
   "size": 12118736
  },
  "create-stock-bridge": {
@@ -1347,6 +1660,9 @@
    "ae2": "[19.0.0,)",
    "create": "[6.0.0,)"
   },
+  "platform": [
+   "[21.1,)"
+  ],
   "size": 180413
  },
  "create-structures-arise": {
@@ -1361,6 +1677,9 @@
   "ranges": {
    "create": "[6.0.10,6.1.0)"
   },
+  "platform": [
+   "[21.1.229,)"
+  ],
   "size": 1864501
  },
  "create-tweaked-controllers": {
@@ -1375,6 +1694,9 @@
   "ranges": {
    "create": "[6.0.0,)"
   },
+  "platform": [
+   "[21,)"
+  ],
   "size": 303343
  },
  "createaddition": {
@@ -1390,6 +1712,10 @@
   "ranges": {
    "create": "[6.0.7,6.1.0)"
   },
+  "platform": [
+   "[21.1.248,)",
+   "[21.1.80,)"
+  ],
   "size": 1772844
  },
  "ct-overhaul-village": {
@@ -1404,6 +1730,9 @@
   "ranges": {
    "lithostitched": "[1.5,)"
   },
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 7239618
  },
  "cucumber": {
@@ -1414,6 +1743,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 275588
  },
  "curios": {
@@ -1424,6 +1756,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.265,)"
+  ],
   "size": 411934
  },
  "dark-doppelganger": {
@@ -1442,6 +1777,9 @@
    "irons_spellbooks": "[1.21.1-3.15.0,)",
    "playeranimator": "[2.0.1+1.21.1,)"
   },
+  "platform": [
+   "[21,)"
+  ],
   "size": 4798195
  },
  "deep-aether": {
@@ -1458,6 +1796,10 @@
   "ranges": {
    "aether": "[1.2.0,)"
   },
+  "platform": [
+   "[20.4.167,)",
+   "[21.1.72,)"
+  ],
   "size": 46236011
  },
  "deeperdarker": {
@@ -1468,6 +1810,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1,)"
+  ],
   "size": 3906057
  },
  "discerning-the-eldritch": {
@@ -1486,6 +1831,9 @@
    "azurelib": "[3.1.0,)",
    "irons_spellbooks": "[1.21.1-3.14.8,)"
   },
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 22181246
  },
  "distanthorizons": {
@@ -1498,6 +1846,9 @@
    "ssrd": "[*,1.8.6]"
   },
   "ranges": {},
+  "platform": [
+   "[*,)"
+  ],
   "size": 30175105
  },
  "dragonlib": {
@@ -1510,6 +1861,11 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0,)",
+   "[21.0.110-beta,)",
+   "[21.1.0,)"
+  ],
   "size": 3008217
  },
  "drive-by-wire-sable": {
@@ -1526,6 +1882,9 @@
    "create": "[6.0.9,)",
    "sable": "[2.0.0,)"
   },
+  "platform": [
+   "[21.1.228,)"
+  ],
   "size": 273170
  },
  "dungeons-and-taverns": {
@@ -1536,6 +1895,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 24859622
  },
  "dynamic-fps": {
@@ -1546,6 +1906,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 220193
  },
  "easy-villagers": {
@@ -1556,6 +1917,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.161,)"
+  ],
   "size": 456636
  },
  "embers-floating-islands": {
@@ -1566,6 +1930,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.234,)"
+  ],
   "size": 406349
  },
  "emi": {
@@ -1576,6 +1943,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[20.4.72-beta,)"
+  ],
   "size": 1111538
  },
  "emi-loot": {
@@ -1592,6 +1962,9 @@
    "emi": "[1.0.0,)",
    "fzzy_config": "[0.4.1,)"
   },
+  "platform": [
+   "[21.0,)"
+  ],
   "size": 466654
  },
  "emi-ores": {
@@ -1606,6 +1979,9 @@
   "ranges": {
    "emi": "[1.1.20,)"
   },
+  "platform": [
+   "[21,)"
+  ],
   "size": 116663
  },
  "ender-villages": {
@@ -1616,6 +1992,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.185,)"
+  ],
   "size": 204804
  },
  "enderite-mod": {
@@ -1630,6 +2009,9 @@
   "ranges": {
    "architectury": "[13.0.8,)"
   },
+  "platform": [
+   "[21.0,)"
+  ],
   "size": 473007
  },
  "ends-delight": {
@@ -1644,6 +2026,9 @@
   "ranges": {
    "farmersdelight": "[1.3.1,)"
   },
+  "platform": [
+   "[21.1.219,)"
+  ],
   "size": 258124
  },
  "energymeter": {
@@ -1654,6 +2039,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.209,)"
+  ],
   "size": 398803
  },
  "entityculling": {
@@ -1666,6 +2054,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[20.2,)"
+  ],
   "size": 1526850
  },
  "eternal-starlight": {
@@ -1676,6 +2067,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.181,)"
+  ],
   "size": 59963322
  },
  "evolved-mekanism": {
@@ -1686,6 +2080,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 4083024
  },
  "explore-ruins-aether": {
@@ -1696,6 +2091,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.176,)"
+  ],
   "size": 149000
  },
  "explorers-compass": {
@@ -1706,6 +2104,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 174668
  },
  "explorify": {
@@ -1716,6 +2117,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 775401
  },
  "exposure": {
@@ -1726,6 +2128,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 2206630
  },
  "exposure-space": {
@@ -1742,6 +2145,9 @@
    "architectury": "[13.0.8,)",
    "exposure": "[1.9,)"
   },
+  "platform": [
+   "[21.1,)"
+  ],
   "size": 1430210
  },
  "extended-ae": {
@@ -1763,6 +2169,10 @@
    "glodium": "[1.21-2.0-neoforge,)",
    "guideme": "*"
   },
+  "platform": [
+   "*",
+   "[21.1.194,)"
+  ],
   "size": 5578031
  },
  "familiarslib": {
@@ -1773,6 +2183,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.244,)"
+  ],
   "size": 788562
  },
  "farmers-delight": {
@@ -1783,6 +2196,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.219,)"
+  ],
   "size": 3160490
  },
  "fastworkbench": {
@@ -1797,6 +2213,9 @@
   "ranges": {
    "placebo": "[9.9.0,)"
   },
+  "platform": [
+   "[21.1.187,)"
+  ],
   "size": 28636
  },
  "ferrite-core": {
@@ -1807,6 +2226,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.218,)"
+  ],
   "size": 121559
  },
  "fishermens-trap": {
@@ -1817,6 +2239,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.128,)"
+  ],
   "size": 87447
  },
  "forbidden-arcanus": {
@@ -1831,6 +2256,9 @@
   "ranges": {
    "valhelsia_core": "[1.1.4,)"
   },
+  "platform": [
+   "[21.1,)"
+  ],
   "size": 3402083
  },
  "fragmentum": {
@@ -1842,6 +2270,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[1,)"
+  ],
   "size": 8066262
  },
  "framedblocks": {
@@ -1852,6 +2283,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.205,)"
+  ],
   "size": 4306766
  },
  "friends-and-foes-forge": {
@@ -1862,6 +2296,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "*"
+  ],
   "size": 5294996
  },
  "ftb-chunks": {
@@ -1880,6 +2317,9 @@
    "ftblibrary": "[2101.1.41,)",
    "ftbteams": "[2101.1.9,)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 671428
  },
  "ftb-essentials": {
@@ -1894,6 +2334,9 @@
   "ranges": {
    "ftblibrary": "[2101.1.4,)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 217288
  },
  "ftb-library": {
@@ -1908,6 +2351,9 @@
   "ranges": {
    "architectury": "[13.0.11,)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 1709635
  },
  "ftb-quests": {
@@ -1926,6 +2372,9 @@
    "ftblibrary": "[2101.1.41,)",
    "ftbteams": "[2101.1.9,)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 1748879
  },
  "ftb-ranks": {
@@ -1942,6 +2391,9 @@
    "architectury": "[13.0.6,)",
    "ftblibrary": "[2101.1.12,)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 89561
  },
  "ftb-teams": {
@@ -1958,6 +2410,9 @@
    "architectury": "[13.0.8,)",
    "ftblibrary": "[2101.1.37,)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 308430
  },
  "ftb-ultimine": {
@@ -1974,6 +2429,9 @@
    "architectury": "[13.0.11,)",
    "ftblibrary": "[2101.1.41,)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 188562
  },
  "ftb-xmod-compat": {
@@ -1990,6 +2448,9 @@
    "architectury": "[13.0.8,)",
    "ftblibrary": "[2101.1.41,)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 156168
  },
  "functional-storage": {
@@ -2004,6 +2465,9 @@
   "ranges": {
    "titanium": "[1.20.4-4,)"
   },
+  "platform": [
+   "[21,)"
+  ],
   "size": 810628
  },
  "fusion-connected-textures": {
@@ -2014,6 +2478,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.78-beta,)"
+  ],
   "size": 950132
  },
  "fzzy-config": {
@@ -2028,7 +2495,23 @@
   "ranges": {
    "kotlinforforge": "[5.3.0,)"
   },
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 2392720
+ },
+ "galosphere": {
+  "filename": "Galosphere-1.21.1-1.5.5-NeoForge.jar",
+  "provides": {
+   "galosphere": "1.5.5"
+  },
+  "requires": {},
+  "incompatible": {},
+  "ranges": {},
+  "platform": [
+   "[21.1.213,)"
+  ],
+  "size": 35545869
  },
  "geckolib": {
   "filename": "geckolib-neoforge-1.21.1-4.9.6.jar",
@@ -2040,6 +2523,9 @@
    "geckoanimfix": "*"
   },
   "ranges": {},
+  "platform": [
+   "[21.1.150,)"
+  ],
   "size": 639024
  },
  "glodium": {
@@ -2050,6 +2536,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.1,)"
+  ],
   "size": 61377
  },
  "goety": {
@@ -2064,6 +2553,9 @@
   "ranges": {
    "curios": "[9.5.1,)"
   },
+  "platform": [
+   "${neo_version_range}"
+  ],
   "size": 98654829
  },
  "gravestone-mod": {
@@ -2074,6 +2566,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 322082
  },
  "guard-villagers": {
@@ -2084,6 +2579,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[20.4,)"
+  ],
   "size": 286295
  },
  "guideme": {
@@ -2094,6 +2592,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.1,)"
+  ],
   "size": 9332340
  },
  "handcrafted": {
@@ -2108,6 +2609,9 @@
   "ranges": {
    "resourcefullib": "[3.0.0,)"
   },
+  "platform": [
+   "[21,)"
+  ],
   "size": 7132842
  },
  "hexalia": {
@@ -2124,6 +2628,9 @@
    "architectury": "[13.0.8,)",
    "geckolib": "[4.7.6,)"
   },
+  "platform": [
+   "[21.1,)"
+  ],
   "size": 3250067
  },
  "hostile-neural-networks": {
@@ -2138,6 +2645,9 @@
   "ranges": {
    "placebo": "[9.9.0,)"
   },
+  "platform": [
+   "[21.1.187,)"
+  ],
   "size": 495224
  },
  "hypertube": {
@@ -2152,6 +2662,9 @@
   "ranges": {
    "create": "[6.0.4,6.1.0)"
   },
+  "platform": [
+   "[21,)"
+  ],
   "size": 551681
  },
  "iglee-library": {
@@ -2162,6 +2675,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21,)"
+  ],
   "size": 235777
  },
  "immediatelyfast": {
@@ -2172,6 +2688,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 368896
  },
  "immersive-aircraft": {
@@ -2182,6 +2699,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[1,)"
+  ],
   "size": 2543237
  },
  "immersiveengineering": {
@@ -2192,6 +2712,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.164,)"
+  ],
   "size": 14232121
  },
  "immersivepetroleum": {
@@ -2206,6 +2729,9 @@
   "ranges": {
    "immersiveengineering": "[1.21.1-12.4.2-194,)"
   },
+  "platform": [
+   "[21.1.164,)"
+  ],
   "size": 2005502
  },
  "industrial-foregoing": {
@@ -2220,6 +2746,9 @@
   "ranges": {
    "titanium": "[3.2.8,)"
   },
+  "platform": [
+   "[21,)"
+  ],
   "size": 4723736
  },
  "inventory-profiles-next": {
@@ -2234,6 +2763,9 @@
   "ranges": {
    "libipn": "[6.6.3, 6.7)"
   },
+  "platform": [
+   "[21, 22.2)"
+  ],
   "size": 1295466
  },
  "iris": {
@@ -2250,6 +2782,11 @@
    "embeddium": "[0.0.1,)"
   },
   "ranges": {},
+  "platform": [
+   "[21.1.115,)",
+   "[21.1.219,)",
+   "[21.1.57,)"
+  ],
   "size": 2540723
  },
  "irons-jewelry": {
@@ -2268,6 +2805,9 @@
    "curios": "[9.0.5+1.21.0,)",
    "irons_lib": "[1.21.1-2,1.21.1-3)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 733232
  },
  "irons-lib": {
@@ -2284,6 +2824,9 @@
   "ranges": {
    "geckolib": "4.9.3"
   },
+  "platform": [
+   "[21.1.221,)"
+  ],
   "size": 515870
  },
  "irons-spells-n-spellbooks": {
@@ -2304,6 +2847,9 @@
    "irons_lib": "[1.21.1-2,1.21.1-3)",
    "playeranimator": "[2.0.1+1.21.1,)"
   },
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 14079219
  },
  "jade": {
@@ -2314,6 +2860,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.143, )"
+  ],
   "size": 726853
  },
  "jade-addons-forge": {
@@ -2328,6 +2877,7 @@
   "ranges": {
    "jade": "[15.10, )"
   },
+  "platform": [],
   "size": 82315
  },
  "kotlin-for-forge": {
@@ -2338,6 +2888,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 7364729
  },
  "kubejs": {
@@ -2353,6 +2904,9 @@
   "ranges": {
    "rhino": "[2101.2.7-build.81,)"
   },
+  "platform": [
+   "[21.1.199,)"
+  ],
   "size": 2295092
  },
  "l_enders-cataclysm": {
@@ -2369,6 +2923,9 @@
    "curios": "[9.2.2+1.21.1,)",
    "lionfishapi": "3.1"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 73375667
  },
  "laserio": {
@@ -2379,6 +2936,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0,)"
+  ],
   "size": 1305285
  },
  "legendary-monsters": {
@@ -2389,6 +2949,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "1.20.1,1.21.1"
+  ],
   "size": 44757511
  },
  "libipn": {
@@ -2399,6 +2962,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1,)"
+  ],
   "size": 626146
  },
  "lionfish-api": {
@@ -2409,6 +2975,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.219,)"
+  ],
   "size": 91596
  },
  "lithium": {
@@ -2419,6 +2988,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 774220
  },
  "lithostitched": {
@@ -2430,6 +3000,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 1023751
  },
  "lodestonelib": {
@@ -2440,6 +3011,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 818829
  },
  "lootr": {
@@ -2450,6 +3024,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.195,)"
+  ],
   "size": 1177461
  },
  "macaws-bridges": {
@@ -2460,6 +3037,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 661387
  },
  "macaws-doors": {
@@ -2470,6 +3048,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 1190404
  },
  "macaws-fences-and-walls": {
@@ -2480,6 +3059,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 673871
  },
  "macaws-lights-and-lamps": {
@@ -2490,6 +3070,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 525744
  },
  "macaws-paths-and-pavings": {
@@ -2500,6 +3081,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 777742
  },
  "macaws-roofs": {
@@ -2510,6 +3092,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 1784829
  },
  "macaws-windows": {
@@ -2520,6 +3103,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 1261268
  },
  "malstone": {
@@ -2530,6 +3114,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.217,)"
+  ],
   "size": 225499
  },
  "malum": {
@@ -2546,6 +3133,9 @@
    "curios": "[9,)",
    "lodestone": "[1.8.2,)"
   },
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 33585331
  },
  "map-atlases-forge": {
@@ -2560,6 +3150,9 @@
   "ranges": {
    "moonlight": "[1.21.1-3.6.10,)"
   },
+  "platform": [
+   "*"
+  ],
   "size": 679756
  },
  "me-placement-tool": {
@@ -2574,6 +3167,9 @@
   "ranges": {
    "ae2": "[19.0.0,20.0.0)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 1128423
  },
  "medieval-buildings-end-edition": {
@@ -2584,6 +3180,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 438618
  },
  "mega": {
@@ -2594,6 +3193,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 1137276
  },
  "mekanism": {
@@ -2610,6 +3210,9 @@
    "laserio": "[,1.9.9]"
   },
   "ranges": {},
+  "platform": [
+   "[21.1.194,)"
+  ],
   "size": 12206554
  },
  "mekanism-ad-astra-ores": {
@@ -2624,6 +3227,9 @@
   "ranges": {
    "mekanism": "[10.7.15.81,)"
   },
+  "platform": [
+   "[21.1,)"
+  ],
   "size": 134483
  },
  "mekanism-additions": {
@@ -2638,6 +3244,7 @@
   "ranges": {
    "mekanism": "[10.7.20]"
   },
+  "platform": [],
   "size": 1173220
  },
  "mekanism-curios": {
@@ -2654,6 +3261,9 @@
    "curios": "[9,)",
    "mekanism": "[10,)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 99159
  },
  "mekanism-elements": {
@@ -2672,6 +3282,9 @@
    "mekanismgenerators": "10.7.19.85",
    "patchouli": "[1.21.1-93-NEOFORGE,)"
   },
+  "platform": [
+   "[4,)"
+  ],
   "size": 3390901
  },
  "mekanism-generators": {
@@ -2686,6 +3299,7 @@
   "ranges": {
    "mekanism": "[10.7.20]"
   },
+  "platform": [],
   "size": 1151100
  },
  "mekanism-ponders": {
@@ -2702,6 +3316,11 @@
   "ranges": {
    "mekanism": "[10.7.9,)"
   },
+  "platform": [
+   "[21.1.194,)",
+   "[21.1.206,)",
+   "[21.1.66,)"
+  ],
   "size": 1699512
  },
  "mekanism-tools": {
@@ -2716,6 +3335,7 @@
   "ranges": {
    "mekanism": "[10.7.20]"
   },
+  "platform": [],
   "size": 567399
  },
  "mekanism-turrets": {
@@ -2732,6 +3352,9 @@
    "geckolib": "[4.8,)",
    "mekanism": "[10.7.18,)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 151358
  },
  "mekanism-weapons": {
@@ -2746,6 +3369,9 @@
   "ranges": {
    "mekanism": "10.7.19.85"
   },
+  "platform": [
+   "[21.1.55,)"
+  ],
   "size": 159399
  },
  "mekanismmoremachine": {
@@ -2760,6 +3386,9 @@
   "ranges": {
    "mekanism": "[10.7.19,)"
   },
+  "platform": [
+   "[21.1,)"
+  ],
   "size": 3721605
  },
  "merequester": {
@@ -2774,7 +3403,27 @@
   "ranges": {
    "ae2": "[19.2.13,)"
   },
+  "platform": [
+   "[21.1.169,)"
+  ],
   "size": 187816
+ },
+ "mielons-the-sift": {
+  "filename": "mielon's-the-sift-2.0.7-mc1.21.1-neo.jar",
+  "provides": {
+   "the_sift": "2.0.7"
+  },
+  "requires": {
+   "geckolib": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "geckolib": "[4.5.8,5)"
+  },
+  "platform": [
+   "[21.1.1,21.2)"
+  ],
+  "size": 80623185
  },
  "mining-gadgets": {
   "filename": "mininggadgets-1.18.8.jar",
@@ -2784,6 +3433,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.40,)"
+  ],
   "size": 664111
  },
  "mmmmmmmmmmmm": {
@@ -2798,6 +3450,9 @@
   "ranges": {
    "moonlight": "[1.21-3.2.3,)"
   },
+  "platform": [
+   "*"
+  ],
   "size": 215883
  },
  "mobs-of-mythology": {
@@ -2816,6 +3471,9 @@
    "azurelib": "[3.1.10,)",
    "smartbrainlib": "[1.16.11,)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 1104772
  },
  "modernfix": {
@@ -2826,29 +3484,38 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.111-beta,)"
+  ],
   "size": 633020
  },
  "modonomicon": {
-  "filename": "modonomicon-1.21.1-neoforge-1.123.4.jar",
+  "filename": "modonomicon-1.21.1-neoforge-1.124.0.jar",
   "provides": {
-   "modonomicon": "1.123.4"
+   "modonomicon": "1.124.0"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
-  "size": 2434121
+  "platform": [
+   "[21.1.0,)"
+  ],
+  "size": 2442247
  },
  "moonlight": {
-  "filename": "moonlight-1.21.1-3.9.6-neoforge.jar",
+  "filename": "moonlight-1.21.1-3.9.7-neoforge.jar",
   "provides": {
    "codecui": "1.21.1-1.4.13",
-   "moonlight": "1.21.1-3.9.6",
+   "moonlight": "1.21.1-3.9.7",
    "sablecompanion": "1.6.0"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
-  "size": 2394413
+  "platform": [
+   "[21.1.80,)"
+  ],
+  "size": 2394080
  },
  "morethermalevaporation": {
   "filename": "morethermalevaporation-3.2.2-1.21.1.jar",
@@ -2862,6 +3529,9 @@
   "ranges": {
    "mekanism": "[10.7.17,]"
   },
+  "platform": [
+   "[21,)"
+  ],
   "size": 414272
  },
  "mouse-tweaks": {
@@ -2872,6 +3542,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 73938
  },
  "mowzies-mobs": {
@@ -2886,6 +3557,9 @@
   "ranges": {
    "geckolib": "[4.8.3,)"
   },
+  "platform": [
+   "[21.1.1,21.2)"
+  ],
   "size": 36042925
  },
  "my-nethers-delight": {
@@ -2900,6 +3574,9 @@
   "ranges": {
    "farmersdelight": "[1.3.2,)"
   },
+  "platform": [
+   "[21.1.4,)"
+  ],
   "size": 905059
  },
  "mystical-agradditions": {
@@ -2916,6 +3593,9 @@
    "cucumber": "[8.0.0,)",
    "mysticalagriculture": "[8.0.0,)"
   },
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 318984
  },
  "mystical-agriculture": {
@@ -2930,6 +3610,9 @@
   "ranges": {
    "cucumber": "[8.0.16,)"
   },
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 2328395
  },
  "mystical-automation": {
@@ -2946,6 +3629,9 @@
    "cucumber": "[8.0.16,)",
    "mysticalagriculture": "[8.0.19,)"
   },
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 281665
  },
  "naturalist": {
@@ -2956,6 +3642,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.234,)"
+  ],
   "size": 11347884
  },
  "natures-compass": {
@@ -2966,6 +3655,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 224657
  },
  "nether-depths-upgrade": {
@@ -2976,6 +3668,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.248,)"
+  ],
   "size": 590699
  },
  "netherportalfix": {
@@ -2990,6 +3685,9 @@
   "ranges": {
    "balm": "[21.0.0,)"
   },
+  "platform": [
+   "[21-beta,)"
+  ],
   "size": 211972
  },
  "not-enough-animations": {
@@ -3002,6 +3700,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[20.2,)"
+  ],
   "size": 1870785
  },
  "nullscape": {
@@ -3012,6 +3713,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 355748
  },
  "numismatics": {
@@ -3026,6 +3728,9 @@
   "ranges": {
    "create": "[6.0.10,6.1.0)"
   },
+  "platform": [
+   "[21.1.228,)"
+  ],
   "size": 1894517
  },
  "nyctophobia": {
@@ -3040,6 +3745,9 @@
   "ranges": {
    "terrablender": "[4.1.0.8,)"
   },
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 332019
  },
  "occultism": {
@@ -3060,6 +3768,9 @@
    "modonomicon": "[1.117.2,)",
    "smartbrainlib": "[1.14.5,)"
   },
+  "platform": [
+   "[21.0.110-beta,)"
+  ],
   "size": 6963111
  },
  "oceans-delight": {
@@ -3070,6 +3781,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.4,)"
+  ],
   "size": 117108
  },
  "owo-lib": {
@@ -3081,6 +3795,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.160,)"
+  ],
   "size": 1223197
  },
  "packet-fixer": {
@@ -3091,6 +3808,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 46623
  },
  "particle-rain": {
@@ -3101,6 +3819,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 626924
  },
  "patchouli": {
@@ -3111,6 +3830,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.31-beta,)"
+  ],
   "size": 646777
  },
  "paxi": {
@@ -3125,6 +3847,9 @@
   "ranges": {
    "yungsapi": "[1.21.1-NeoForge-5.1.4,)"
   },
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 102980
  },
  "pipez": {
@@ -3135,6 +3860,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.8-beta,)"
+  ],
   "size": 456599
  },
  "placebo": {
@@ -3145,6 +3873,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.187,)"
+  ],
   "size": 326063
  },
  "playeranimator": {
@@ -3155,6 +3886,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 203149
  },
  "pneumaticcraft-repressurized": {
@@ -3165,6 +3897,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.181,)"
+  ],
   "size": 11885688
  },
  "polymorph": {
@@ -3175,6 +3910,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.67,)"
+  ],
   "size": 174972
  },
  "powah": {
@@ -3191,6 +3929,9 @@
    "cloth_config": "*",
    "guideme": "[21.1.7,)"
   },
+  "platform": [
+   "[21.1.1,)"
+  ],
   "size": 2737991
  },
  "productivebees": {
@@ -3202,6 +3943,10 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.193,)",
+   "[21.1.214,)"
+  ],
   "size": 5377508
  },
  "rechiseled": {
@@ -3220,6 +3965,9 @@
    "supermartijn642configlib": "[1.1.6,)",
    "supermartijn642corelib": "[1.1.20,1.2.0)"
   },
+  "platform": [
+   "[21.0.78-beta,)"
+  ],
   "size": 13882705
  },
  "rechiseled-create": {
@@ -3238,6 +3986,9 @@
    "rechiseled": ">=1.2.0",
    "supermartijn642corelib": ">=1.1.20 <1.2.0"
   },
+  "platform": [
+   "[21.0.78-beta,)"
+  ],
   "size": 983177
  },
  "reeses-sodium-options": {
@@ -3254,6 +4005,7 @@
   "ranges": {
    "sodium": "[0.8.15+mc1.21.1]"
   },
+  "platform": [],
   "size": 266884
  },
  "repurposed-structures-forge": {
@@ -3264,6 +4016,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 8246760
  },
  "resourceful-config": {
@@ -3274,6 +4027,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[20.5,)"
+  ],
   "size": 341009
  },
  "resourceful-lib": {
@@ -3284,6 +4040,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 484332
  },
  "rhino": {
@@ -3294,6 +4053,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 882075
  },
  "ribbits": {
@@ -3310,6 +4070,9 @@
    "geckolib": "[4.7.5.1,)",
    "yungsapi": "[1.21.1-NeoForge-5.1.5,)"
   },
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 2215572
  },
  "rpl": {
@@ -3320,6 +4083,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.206,)"
+  ],
   "size": 76369
  },
  "rustic-delight": {
@@ -3334,6 +4100,9 @@
   "ranges": {
    "farmersdelight": "[1.3.1,)"
   },
+  "platform": [
+   "[21.1.219,)"
+  ],
   "size": 1031957
  },
  "sable": {
@@ -3353,6 +4122,10 @@
    "sodium": "(,0.8.14-beta.3+mc1.21.1)"
   },
   "ranges": {},
+  "platform": [
+   "[21.1.228,)",
+   "[21.1.80,)"
+  ],
   "size": 13035732
  },
  "schematic-energistics": {
@@ -3369,6 +4142,9 @@
    "ae2": "[19.0.24,)",
    "create": "[6.0.0,)"
   },
+  "platform": [
+   "[21.1.235,)"
+  ],
   "size": 243359
  },
  "searchables": {
@@ -3379,6 +4155,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[4,)"
+  ],
   "size": 77326
  },
  "shoulder-surfing-reloaded": {
@@ -3395,6 +4174,9 @@
    "valkyrienskies": "(,2.4.11]"
   },
   "ranges": {},
+  "platform": [
+   "[21.0.143,)"
+  ],
   "size": 453520
  },
  "simple-backups": {
@@ -3405,6 +4187,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.115,)"
+  ],
   "size": 48608
  },
  "simply-swords": {
@@ -3423,6 +4208,9 @@
    "fzzy_config": "[0.6.6,)",
    "simplytooltips": "[0.1,)"
   },
+  "platform": [
+   "[4,)"
+  ],
   "size": 16282660
  },
  "simply-tooltips": {
@@ -3439,6 +4227,9 @@
    "architectury": "[13.0.8,)",
    "fzzy_config": "[0.6.6,)"
   },
+  "platform": [
+   "[21,)"
+  ],
   "size": 5512986
  },
  "sky-whale-ship": {
@@ -3449,6 +4240,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21,)"
+  ],
   "size": 722602
  },
  "sliceanddice": {
@@ -3466,6 +4260,11 @@
   "ranges": {
    "flywheel": "[1.0.0,2.0)"
   },
+  "platform": [
+   "[21,)",
+   "[21.1.206,)",
+   "[21.1.80,)"
+  ],
   "size": 1356389
  },
  "smartbrainlib": {
@@ -3476,7 +4275,27 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 391053
+ },
+ "snowy-spirit": {
+  "filename": "snowyspirit-1.21.1-3.2.3-neoforge.jar",
+  "provides": {
+   "snowyspirit": "1.21.1-3.2.3"
+  },
+  "requires": {
+   "moonlight": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "moonlight": "[1.21.1-3.7.2,)"
+  },
+  "platform": [
+   "*"
+  ],
+  "size": 5357494
  },
  "sodium": {
   "filename": "sodium-neoforge-0.8.15+mc1.21.1.jar",
@@ -3496,6 +4315,10 @@
    "veil": "(,4.5.3)"
   },
   "ranges": {},
+  "platform": [
+   "[21.1.115,)",
+   "[21.1.262,)"
+  ],
   "size": 1298426
  },
  "sodium-extra": {
@@ -3510,6 +4333,7 @@
   "ranges": {
    "sodium": "[0.8.15+mc1.21.1]"
   },
+  "platform": [],
   "size": 483383
  },
  "sophisticated-backpacks": {
@@ -3524,6 +4348,9 @@
   "ranges": {
    "sophisticatedcore": "[1.5.47,)"
   },
+  "platform": [
+   "[21.1.229,)"
+  ],
   "size": 1377347
  },
  "sophisticated-backpacks-create-integration": {
@@ -3540,6 +4367,9 @@
    "create": "[6.0.7,)",
    "sophisticatedbackpacks": "[3.26.10,)"
   },
+  "platform": [
+   "[21.1.229,)"
+  ],
   "size": 94059
  },
  "sophisticated-core": {
@@ -3550,6 +4380,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.229,)"
+  ],
   "size": 1888177
  },
  "sophisticated-storage": {
@@ -3564,6 +4397,9 @@
   "ranges": {
    "sophisticatedcore": "[1.5.45,)"
   },
+  "platform": [
+   "[21.1.229,)"
+  ],
   "size": 2120828
  },
  "sophisticated-storage-create-integration": {
@@ -3580,6 +4416,9 @@
    "create": "[6.0.7,)",
    "sophisticatedstorage": "[1.6.23,)"
   },
+  "platform": [
+   "[21.1.229,)"
+  ],
   "size": 182041
  },
  "sophisticated-storage-in-motion": {
@@ -3594,6 +4433,9 @@
   "ranges": {
    "sophisticatedstorage": "[1.6.23,)"
   },
+  "platform": [
+   "[21.1.229,)"
+  ],
   "size": 439542
  },
  "sound-physics-remastered": {
@@ -3604,6 +4446,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 207659
  },
  "spark": {
@@ -3614,6 +4459,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[20,)"
+  ],
   "size": 3642581
  },
  "spelunkery": {
@@ -3628,6 +4476,9 @@
   "ranges": {
    "moonlight": "[1.20-2.12.21,]"
   },
+  "platform": [
+   "[21,)"
+  ],
   "size": 2080979
  },
  "stellarview": {
@@ -3638,6 +4489,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.0,)"
+  ],
   "size": 566497
  },
  "structory": {
@@ -3648,6 +4502,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 1261346
  },
  "subtle-effects": {
@@ -3662,6 +4517,9 @@
   "ranges": {
    "fzzy_config": "[0.7.7+1.21,)"
   },
+  "platform": [
+   "[21.1.200,)"
+  ],
   "size": 3477966
  },
  "super-factory-manager": {
@@ -3672,6 +4530,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 1597623
  },
  "supermartijn642s-config-lib": {
@@ -3682,6 +4543,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.78-beta,)"
+  ],
   "size": 207514
  },
  "supermartijn642s-core-lib": {
@@ -3692,6 +4556,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.102-beta,)"
+  ],
   "size": 595500
  },
  "supplementaries": {
@@ -3711,6 +4578,10 @@
   "ranges": {
    "moonlight": "[1.21.1-3.9.0,]"
   },
+  "platform": [
+   "[21.1.247,]",
+   "[21.1.80,)"
+  ],
   "size": 13948218
  },
  "supplementaries-squared": {
@@ -3727,6 +4598,9 @@
    "moonlight": "[1.21-2.29.17,)",
    "supplementaries": "[1.21-2.9.0,)"
   },
+  "platform": [
+   "*"
+  ],
   "size": 752062
  },
  "tectonic": {
@@ -3738,6 +4612,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 451757
  },
  "terrablender": {
@@ -3748,6 +4623,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 120365
  },
  "terralith": {
@@ -3762,6 +4638,7 @@
   "ranges": {
    "lithostitched": "[1.7.7,)"
   },
+  "platform": [],
   "size": 2814865
  },
  "the-bumblezone": {
@@ -3776,6 +4653,10 @@
    "structureessentials": "[4.5]"
   },
   "ranges": {},
+  "platform": [
+   "[21.0.0-beta,)",
+   "[21.1.0,)"
+  ],
   "size": 83653150
  },
  "the-twilight-forest": {
@@ -3786,6 +4667,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.209,)"
+  ],
   "size": 27154121
  },
  "theurgy": {
@@ -3802,6 +4686,9 @@
    "geckolib": "[4.5.5,)",
    "modonomicon": "[1.105.0,)"
   },
+  "platform": [
+   "[21.0.110-beta,)"
+  ],
   "size": 5326179
  },
  "titanium": {
@@ -3812,6 +4699,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0,)"
+  ],
   "size": 613262
  },
  "toms-peripherals": {
@@ -3826,6 +4716,9 @@
   "ranges": {
    "computercraft": "*"
   },
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 1339642
  },
  "torchmaster": {
@@ -3836,6 +4729,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.1.41,)"
+  ],
   "size": 161205
  },
  "totw-modded": {
@@ -3846,6 +4742,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 289642
  },
  "trashslot": {
@@ -3860,6 +4759,9 @@
   "ranges": {
    "balm": "[21.0.39,)"
   },
+  "platform": [
+   "[21-beta,)"
+  ],
   "size": 77535
  },
  "travelers-titles": {
@@ -3874,6 +4776,9 @@
   "ranges": {
    "yungsapi": "[1.21.1-NeoForge-5.1.2,)"
   },
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 235345
  },
  "valhelsia-core": {
@@ -3884,6 +4789,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0,)"
+  ],
   "size": 181220
  },
  "waystones": {
@@ -3898,6 +4806,9 @@
   "ranges": {
    "balm": "[21.0.59,)"
   },
+  "platform": [
+   "[21-beta,)"
+  ],
   "size": 1254655
  },
  "when-dungeons-arise": {
@@ -3908,6 +4819,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.0-beta,)"
+  ],
   "size": 11842679
  },
  "when-dungeons-arise-seven-seas": {
@@ -3918,6 +4832,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21,)"
+  ],
   "size": 244981
  },
  "witherswrath": {
@@ -3928,6 +4845,7 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [],
   "size": 10841585
  },
  "xaeros-minimap": {
@@ -3939,6 +4857,10 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.110-beta,)",
+   "[21.0.110-beta,21.2.0)"
+  ],
   "size": 2186351
  },
  "xaeros-world-map": {
@@ -3950,6 +4872,10 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.110-beta, 21.2.0)",
+   "[21.0.110-beta,)"
+  ],
   "size": 1427078
  },
  "yungs-api": {
@@ -3960,6 +4886,9 @@
   "requires": {},
   "incompatible": {},
   "ranges": {},
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 413763
  },
  "yungs-better-desert-temples": {
@@ -3974,6 +4903,9 @@
   "ranges": {
    "yungsapi": "[1.21.1-NeoForge-5.1.4,)"
   },
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 905839
  },
  "yungs-better-dungeons": {
@@ -3988,6 +4920,9 @@
   "ranges": {
    "yungsapi": "[1.21.1-NeoForge-5.1.3,)"
   },
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 782160
  },
  "yungs-better-end-island": {
@@ -4002,6 +4937,9 @@
   "ranges": {
    "yungsapi": "[1.21.1-NeoForge-5.1.4,)"
   },
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 398130
  },
  "yungs-better-jungle-temples": {
@@ -4016,6 +4954,9 @@
   "ranges": {
    "yungsapi": "[1.21.1-NeoForge-5.1.3,)"
   },
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 795839
  },
  "yungs-better-mineshafts": {
@@ -4030,6 +4971,9 @@
   "ranges": {
    "yungsapi": "[1.21.1-NeoForge-5.1.2,)"
   },
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 493967
  },
  "yungs-better-nether-fortresses": {
@@ -4044,6 +4988,9 @@
   "ranges": {
    "yungsapi": "[1.21.1-NeoForge-5.1.4,)"
   },
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 609639
  },
  "yungs-better-ocean-monuments": {
@@ -4058,6 +5005,9 @@
   "ranges": {
    "yungsapi": "[1.21.1-NeoForge-5.1.3,)"
   },
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 1025571
  },
  "yungs-better-strongholds": {
@@ -4072,6 +5022,9 @@
   "ranges": {
    "yungsapi": "[1.21.1-NeoForge-5.1.4,)"
   },
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 461244
  },
  "yungs-better-witch-huts": {
@@ -4086,6 +5039,9 @@
   "ranges": {
    "yungsapi": "[1.21.1-NeoForge-5.1.2,)"
   },
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 174789
  },
  "yungs-bridges": {
@@ -4100,6 +5056,9 @@
   "ranges": {
    "yungsapi": "[1.21.1-NeoForge-5.1.2,)"
   },
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 136820
  },
  "yungs-extras": {
@@ -4114,6 +5073,9 @@
   "ranges": {
    "yungsapi": "[1.21.1-NeoForge-5.1.2,)"
   },
+  "platform": [
+   "[21.0.0,)"
+  ],
   "size": 198183
  }
 }

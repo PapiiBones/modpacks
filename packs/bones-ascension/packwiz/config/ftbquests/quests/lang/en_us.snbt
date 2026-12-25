@@ -76,6 +76,8 @@
 	quest.0A05561E1E85D668.title: "Over the River"
 	quest.0A8392A80E03741E.quest_desc: ["The Explorer's Compass points to any structure. With Terralith, YUNG's and When Dungeons Arise there are a lot to find."]
 	quest.0A8392A80E03741E.title: "Treasure Hunter"
+	quest.0AC70D36DA4A9763.quest_desc: ["&6Wild Ginger&r grows in jungles. One ginger and three wheat make two blocks of gingerbread.", "", "Stick a gumdrop on the side of a gingerbread block and put a carved pumpkin on top: a &6Gingerbread Golem&r walks off with the gumdrop's colour."]
+	quest.0AC70D36DA4A9763.title: "Run, Run, as Fast as You Can"
 	quest.0AEE947DDB557745.quest_desc: ["Supplementaries adds dozens of small blocks that make a base feel lived in.", "", "A &6Jar&r (glass around a wooden slab lid) holds cookies, potions, buckets of fish and even small mobs. &6Rope&r is three flax in a column: climb it, tie it to fences, or pull things up with a pulley. Flax grows from Flax Seeds."]
 	quest.0AEE947DDB557745.title: "Odds and Ends"
 	quest.0B57DF2B4CD19D7D.quest_desc: ["The &7Redstone Link Bridge&r makes every Create Redstone Link frequency a ComputerCraft peripheral. Call &7getLinkSignal&r and &7sendLinkSignal&r with the two frequency items to read and drive links across your base from Lua."]
@@ -191,6 +193,10 @@
 	quest.199BDEF8D81625A6.title: "Imbuement"
 	quest.19A68566F9F5BE1F.quest_desc: ["Mekanism Additions brings glow panels for lighting, balloons that lift mobs, walkie-talkies and plastic blocks."]
 	quest.19A68566F9F5BE1F.title: "Glow Panels and Balloons"
+	quest.1B132A16B5612A93.quest_desc: ["&6Create: Aquatic Ambitions&r gives ocean loot a job in the factory.", "", "Two prismarine and two copper nuggets make one &3Prismarine Alloy&r. Two alloy make a rod."]
+	quest.1B132A16B5612A93.title: "Alloy of the Deep"
+	quest.1B6BEAF56185AD33.quest_desc: ["The &aLichen Caves&r glow under your boots. &bSpectres&r drift between the mushrooms there.", "", "Catch one with a glass bottle. Over a palladium ingot, the bottle becomes a Spectre Flare."]
+	quest.1B6BEAF56185AD33.title: "Light in a Bottle"
 	quest.1BA926C70EDFC02D.quest_desc: ["The main island is only the start. Past 1000 blocks out, Nullscape breaks the End into floating continents, crystal spires and canyons that drop into the void.", "Glide out with the elytra, and bring Ender Pearls: the gaps are wider than they look."]
 	quest.1BA926C70EDFC02D.title: "Beyond the Islands"
 	quest.1C6F74F54C8A6A2B.quest_desc: ["Step into a hypertube entrance and get shot along a glass tube to wherever it ends. Rotational power keeps it running.", "Faster than a train for short hops between bases."]
@@ -235,6 +241,8 @@
 	quest.236CE1C2F00FD447.title: "Somebody's Hangar"
 	quest.2396BB6407FE78E3.quest_desc: ["455 objects are out there. Catalog half of them. Aurora storms, meteor showers and deep-sky nights (the &6Night Analyzer&r forecasts them) show the rare ones."]
 	quest.2396BB6407FE78E3.title: "Half the Sky"
+	quest.242F43FDDB47D41B.quest_desc: ["A sled can carry a chest, and a tamed wolf can pull it.", "", "Put a chest on the sled, put your wolf on a lead, then right-click the sled. A fox that trusts you works too."]
+	quest.242F43FDDB47D41B.title: "The Wolf of Haul Street"
 	quest.246959CB5E77DBE9.quest_desc: ["Create Aeronautics turns any glued Create build into a physics contraption that can move and fly.", "Get a Physics Assembler, the heart of every flying build, then place and power a Propeller to feel the thrust."]
 	quest.246959CB5E77DBE9.title: "Up, Up and Away"
 	quest.246C20E9E59596D3.quest_desc: ["The Chemical Injection Chamber uses hydrogen chloride to make four shards per ore.", "Shards go into the Purification Chamber and follow the 3x line."]
@@ -247,6 +255,8 @@
 	quest.24EC16AA3257C277.title: "Laser Mining"
 	quest.25076F385F15330B.quest_desc: ["Evolved Mekanism adds tiers past Ultimate: overclocked, quantum, dense and multiversal. Each starts with a new circuit and alloy from its Alloyer."]
 	quest.25076F385F15330B.title: "Beyond Ultimate"
+	quest.254CC144EE20B4DD.quest_desc: ["The Monarch drops a &5Membrane&r. With the template from its lair, a smithing table turns your Elytra into a &5Monarch Elytra&r.", "", "Hold jump while gliding and they lift you up to 18 blocks. No rockets."]
+	quest.254CC144EE20B4DD.title: "Sky's No Longer a Limit"
 	quest.257B11B5ECD76C7A.quest_desc: ["You don't need a portal for every sky. &7Create: Sky Village&r floats brass-and-propeller towns at Y 150 to 250 over the overworld.", "Find a &7Sky Village&r and land on it. Bring a glider, or a Waystone home."]
 	quest.257B11B5ECD76C7A.title: "Village in the Clouds"
 	quest.25D15EFB3FF74997.quest_desc: ["Finish every Queen's Desire task, then right-click the Bee Queen for her final gift: &6Essence of the Bees&r.", "Productive Bees hives and Create honey lines make the honey-heavy tasks a lot faster."]
@@ -319,6 +329,8 @@
 	quest.2F906CAAD04BB56C.title: "The Obsidilith"
 	quest.2F924AB1960B693D.quest_desc: ["Arcane Core on the floor, Apparatus on top, Arcane Pedestals around it. Most Ars gear is made here."]
 	quest.2F924AB1960B693D.title: "Enchanting Apparatus"
+	quest.2F9CEB87D6A2A3B3.quest_desc: ["The Otherside is not the only place behind that frame. Blow a &6Goat Horn&r at the empty portal of an Ancient City and a &3Singer&r appears.", "", "Watch and listen: it teaches you eight notes. Tune the note blocks on the glowing deepslate with right-click and play them in order with left-click. The frame holds one portal at a time, so close the Otherside first, or play the song backwards to close this one."]
+	quest.2F9CEB87D6A2A3B3.title: "Song of the Past"
 	quest.3002BD9433F47726.quest_desc: ["Some nights the dead come back stranger: pumpkin spirits, dread hounds, barrel zombies and bone imps. Skeleton thrashers, fallen chaos knights and missioners drop &6piles of dark metal&r; blast them into ingots.", "Dark metal plates upgrade netherite armor on a smithing table."]
 	quest.3002BD9433F47726.title: "Born in Chaos"
 	quest.3029E594B2C3E54F.quest_desc: ["A proper bedroom: a fancy bed and a nightstand. Your respawn point never looked this good."]
@@ -405,6 +417,10 @@
 	quest.3BF500A946B5288F.title: "Brass Logistics"
 	quest.3C3E5C2B80EF2DCA.quest_desc: ["A side chapter for builders. Nothing here is needed to progress, and every reward is a building block, not power.", "", "Most decor in this chapter comes in every wood and stone type. The quests ask for oak to keep things simple; craft the oak version once, then build in whatever you like."]
 	quest.3C3E5C2B80EF2DCA.title: "Put Down Roots"
+	quest.3C41F08D043B44A3.quest_desc: ["The &3Conduit Cage&r wakes a conduit without its prismarine ring. Pump water in through the bottom.", "", "Blow an Encased Fan through it for a new kind of bulk processing: glowstone dust becomes prismarine crystals, dead coral comes back to life and copper ages."]
+	quest.3C41F08D043B44A3.title: "Channel the Tide"
+	quest.3CDD25B3B3A3042F.quest_desc: ["Under &3The Sift&r lies &3Siftite&r. Nine nuggets make an ingot.", "", "Look for the upgrade template in abandoned portals and in the hidden chests of abandoned camps, then upgrade a netherite tool. Camps also hold maps: one of them leads to the &5Sculkers' Lair&r."]
+	quest.3CDD25B3B3A3042F.title: "Beyond Netherite"
 	quest.3DC65C6F6BBD660B.quest_desc: ["At the top of the Dark Tower, carminite reactors guard a giant ghast. Find the tower keys on the way up.", "Its trophy finishes the main Twilight ladder in this book."]
 	quest.3DC65C6F6BBD660B.title: "The Ur-Ghast"
 	quest.3DE6DFB2EEFFA8C4.quest_desc: ["Ars Elemental adds a focus for each element. Wearing one boosts every spell of that school and makes you immune to its harm.", "Collect the other foci (water, earth, air) to cover every school."]
@@ -413,6 +429,8 @@
 	quest.3E6374510CE1F83D.title: "Blast Furnace"
 	quest.3E8F14AD9C81D582.quest_desc: ["Immersive Aircraft are simple planes and airships you build at a crafting table. A biplane is fast and cheap to fuel.", "Fly over the map long before you have an elytra."]
 	quest.3E8F14AD9C81D582.title: "Take Off"
+	quest.3EF9EEE188E2F702.quest_desc: ["Somewhere in the snow stands a house you can eat. Golems live there. So does a &5witch&r.", "", "Find a &6Gingerbread House&r. Explorer's Compass knows the way."]
+	quest.3EF9EEE188E2F702.title: "Nibble, Nibble"
 	quest.3F9C7F04272BBC95.quest_desc: ["&7Nyctophobia&r adds dark, foggy lands to the Overworld: Haunted Forests, Marshlands, Burnt Forests and more.", "", "Walk into a &7Haunted Forest&r with Nature's Compass as your guide. Then walk out again, if you can still see the way."]
 	quest.3F9C7F04272BBC95.title: "Something in the Fog"
 	quest.3FA1755119FCAE80.quest_desc: ["A &7Flux Accessor&r pulls power from the network into the machine next to it, or pushes it back. Hang one off your cells and Mekanism, Create: New Age and Powah machines can all share one ME-backed battery."]
@@ -497,6 +515,8 @@
 	quest.4A87416997A20687.title: "Pack Mule"
 	quest.4A96EEF953E52531.quest_desc: ["A windmill or watermill turns a kinetic dynamo. That is free FE for your LV grid."]
 	quest.4A96EEF953E52531.title: "Wind and Water"
+	quest.4ADD2363B10192FD.quest_desc: ["The &cBerserker&r waits in the shrine's arena. It smashes the ground and raises pillars of salt under you, so keep moving.", "", "It drops Preserved Flesh and two Preserved Templates. With pink salt shards they make a &dSaltbound Tablet&r, and then the pillars are yours."]
+	quest.4ADD2363B10192FD.title: "Reign of Terror"
 	quest.4B42226B6277990E.quest_desc: ["Tier installers turn a machine into a factory that works on 3, 5, 7 or 9 items at once. Speed and energy upgrades stack on top."]
 	quest.4B42226B6277990E.title: "Factories"
 	quest.4B6AE49AE123882A.quest_desc: ["Spelunkery hides &cmagnetite geodes&r in the Nether. Four raw magnetite around redstone make a magnetic compass, which points at the nearest magnetite: your way to the next geode."]
@@ -565,6 +585,8 @@
 	quest.563AA6FFEABCC1B6.title: "Twice the Spirits"
 	quest.5643509F4CE2DC8A.quest_desc: ["The Fuel Refinery turns oil into rocket fuel. Find oil wells in the oceans, pump it with a Fluid Laser Drill (see Black Gold), or bring it from a Mekanism or Create setup.", "A Tier 1 rocket needs 3 buckets."]
 	quest.5643509F4CE2DC8A.title: "Rocket Fuel"
+	quest.564C810EF78A12C8.quest_desc: ["&6Snowy Spirit&r brings Christmas to the pack: &agumdrops&r, fairy lights, wreaths and snow globes.", "", "A wreath is four leaves around an empty slot. A snow globe is glass on a smooth stone slab. A gumdrop is sugar and a dye. From December 20 to January 30, villagers decorate their own doors and throw snowballs."]
+	quest.564C810EF78A12C8.title: "Deck the Halls"
 	quest.56BE8B7B4146EDD9.quest_desc: ["Somewhere in the snow there is a village where it is always &cChristmas&r, with lights on every roof.", "", "Find it. Explorer's Compass knows the way if you search for &evillage_christmas&r. Merry Christmas!"]
 	quest.56BE8B7B4146EDD9.title: "Christmas Town"
 	quest.56DD3BD7EC2E7101.quest_desc: ["&7My Nether's Delight&r brings Farmer's Delight to the Nether. Build a &6Nether Stove&r and cook hoglin loin over soul fire.", "Resurgent soil grows bullet peppers and Nether crops."]
@@ -666,6 +688,8 @@
 	quest.64081914F724F772.title: "Proper Thrust"
 	quest.645E6C2074270F6C.quest_desc: ["The &3Trident Trial Monument&r is a trial chamber at the bottom of the deep ocean, guarded by an &cAncient Guardian&r.", "", "Its boss vaults can hold a Trident or a Heart of the Sea. Take a deep breath."]
 	quest.645E6C2074270F6C.title: "Abysmally Ancient"
+	quest.65035F5049198562.quest_desc: ["Two planks and four sticks make a &6Sled&r. Put it on snow, sit down and steer.", "", "Take it down a slope, fast."]
+	quest.65035F5049198562.title: "All Downhill From Here"
 	quest.652C6B54FD9400EC.quest_desc: ["When you die, a gravestone keeps your items. Find it with the death waypoint on your minimap."]
 	quest.652C6B54FD9400EC.title: "Death Insurance"
 	quest.65803F63821132BC.quest_desc: ["Summon an &cunbound Afrit&r in the Nether and defeat it. Its essence powers the strongest rituals."]
@@ -678,6 +702,8 @@
 	quest.660D465EB101A075.title: "Talking to the Network"
 	quest.663B00C63C0AC3BB.quest_desc: ["Advanced Peripherals gives computers new senses. A Player Detector sees who is nearby; an Environment Detector reads time, weather and biome.", "Wrap one with `peripheral.wrap(\"left\")` and print what it reports."]
 	quest.663B00C63C0AC3BB.title: "Peripheral Vision"
+	quest.664CC9C79CF289D6.quest_desc: ["&6Galosphere&r adds three biomes under your feet. The &dCrystal Canyons&r glitter with blue Allurite and yellow Lumiere.", "", "Nature's Compass can find them. Break the clusters for shards."]
+	quest.664CC9C79CF289D6.title: "Underneath It All"
 	quest.665EC9196C375F94.quest_desc: ["Ars Controle adds the Warp Scroll Holder and the Remote, for teleport networks and remote turrets."]
 	quest.665EC9196C375F94.title: "Warp Logistics"
 	quest.66F97C7BE479262D.quest_desc: ["Mixer + basin + heat makes alloys. Next stop: brass."]
@@ -706,6 +732,8 @@
 	quest.69EBF27AE3D7E4C6.title: "The Leviathan"
 	quest.69ECF5A959FA8DE5.quest_desc: ["Guards the Ruined Citadel in the End (Void Eye). Its gravity attacks pull you off edges, so fight in the middle."]
 	quest.69ECF5A959FA8DE5.title: "The Ender Guardian"
+	quest.69F46055A0C26089.quest_desc: ["A sealed dungeon under The Sift, patrolled by &3Stalkers&r and &3Scavengers&r.", "", "Find it. The last room shows how to call the king: take the &5Royal Sculk&r home with you."]
+	quest.69F46055A0C26089.title: "The Sculkers' Lair"
 	quest.6A0A18EC142AD35F.quest_desc: ["Theurgy splits matter into three principles. The calcination oven burns items into &7alchemical salt&r, and the liquefaction cauldron draws out &7alchemical sulfur&r.", "Later, reformation pedestals rebuild that sulfur into a different ore, which turns iron you have into the gold you need."]
 	quest.6A0A18EC142AD35F.title: "Sulfur, Salt and Mercury"
 	quest.6A291CD4EEFC9590.quest_desc: ["P2P tunnels get messy. The &6Advanced Memory Card&r lists every tunnel on the network: rename, relink and change type from one screen."]
@@ -762,6 +790,8 @@
 	quest.6ECC58FCBA436763.title: "Into the Dark"
 	quest.6ED664DB561424CE.quest_desc: ["End Cities float past the outer islands. The ships carry an Elytra."]
 	quest.6ED664DB561424CE.title: "Wings"
+	quest.6F2D5CCF2676B5A2.quest_desc: ["No more treasure maps. Channel an &5Eye of Ender&r and it comes out as a &3Heart of the Sea&r.", "", "The cage gives you one of the two things a conduit needs, so the second cage is much cheaper."]
+	quest.6F2D5CCF2676B5A2.title: "Hearts by the Dozen"
 	quest.6F2E5487D4AB732F.quest_desc: ["Put blocks in a Rechiseled Chisel to pick a variant. Many variants connect their textures across large walls and floors."]
 	quest.6F2E5487D4AB732F.title: "A Finer Finish"
 	quest.6F776AC1A22018D5.quest_desc: ["Deep in the Golem Forge, the Starlight Golem wakes up. Shut down its energy blocks to stop it healing."]
@@ -822,12 +852,16 @@
 	quest.797979949C0DF7C9.title: "Neighbours on Venus"
 	quest.7A1F70315C305F5B.quest_desc: ["One frigate is a raid. A fleet is a career. Board the two biggest ships still at sea: a &6Unicorn Galleon&r and a &cCorsair Corvette&r.", "Galleons sail warm oceans; corvettes hunt farther out. Bring a spyglass and a boat full of blocks."]
 	quest.7A1F70315C305F5B.title: "Admiral of the Fleet"
+	quest.7A36883E9F67326D.quest_desc: ["&7Palladium&r ore turns up anywhere under the Overworld, and in big veins under the Crystal Canyons.", "", "Four ingots around a Lumiere shard make a &6Monstrometer&r. Feed it more Lumiere: it marks every spot dark enough to spawn monsters and makes the ones nearby glow."]
+	quest.7A36883E9F67326D.title: "Where Monsters Come From"
 	quest.7A9D89E41A72F83D.quest_desc: ["64k cells hold a whole base. Add fluid cells so tanks of lava, diesel and sulfuric acid live on the network too."]
 	quest.7A9D89E41A72F83D.title: "64k Storage"
 	quest.7B3F462B7FF93407.quest_desc: ["Universal cables carry FE from your Industrial Revolution grid into Mekanism. An energy cube buffers it."]
 	quest.7B3F462B7FF93407.title: "Universal Cables"
 	quest.7B9B7DC16DB594B3.quest_desc: ["The masked chief of the Umvuthana village in savannas."]
 	quest.7B9B7DC16DB594B3.title: "Umvuthi, the Sunbird"
+	quest.7BB5327BE0FE865F.quest_desc: ["The &dPink Salt Caves&r hide shrines where something was kept from rotting. It should have rotted.", "", "Find a &dPink Salt Shrine&r. Bring food, armor and a shield: its master is at the end."]
+	quest.7BB5327BE0FE865F.title: "Preserved"
 	quest.7C36EA9D5528FD62.quest_desc: ["&7Mystical Agradditions&r adds a sixth tier above supremium. Insanium essence makes insanium farmland, and cruxes under seeds grow nether star and dragon egg crops."]
 	quest.7C36EA9D5528FD62.title: "Tier Six: Insanium"
 	quest.7C40619B32F0ECF0.quest_desc: ["Craft a Novice Spell Book. Open the Worn Notebook for the Ars guide."]
@@ -845,6 +879,8 @@
 	quest.7CB0AB62B05403BE.quest_desc: ["Place it on a campfire or stove. Meals give long-lasting buffs; check AppleSkin's bar to see how much they restore."]
 	quest.7CB0AB62B05403BE.title: "Home Cooking"
 	quest.7CF912AAF74EDD8B.title: "Burn It All"
+	quest.7D90E289979564E1.quest_desc: ["Stack a &bSoul Block&r, a Soulshale Totem and Royal Sculk. Fill all eight spaces around the Soul Block with &6Ichor&r, then plant a Sculkflower on top.", "", "The &5Monarch&r answers. Kill it."]
+	quest.7D90E289979564E1.title: "Regicide"
 	quest.7DF4AAA5926A4399.quest_desc: ["Honey Crystals grow all over the hive. Turn them into a &eHoney Crystal Shield&r: it gets tougher every time you repair it with more crystal."]
 	quest.7DF4AAA5926A4399.title: "Crystal Clear"
 	quest.7E0A87C64725E92E.quest_desc: ["Phoenix armor from the Gold Dungeon makes you immune to fire. Wear it in water and it cools into obsidian armor."]
@@ -886,4 +922,5 @@
 	task.76664EE13F66A3FB.title: "Opened the world map and claimed a chunk"
 	task.791DD7FECC0828E6.title: "Cook a meal with no hands on the pot"
 	task.7935877A7F9B94D3.title: "Hire a Chef and a Cook"
+	task.7DE7F7CAEE369F2B.title: "Build a Gingerbread Golem"
 }

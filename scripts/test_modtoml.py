@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Tests for modtoml.in_range (the exporter's mods.toml version-range check)."""
-import unittest
+"""Tests for modtoml: in_range, and the exporter's mods.toml check of the NeoForge version."""
+import contextlib, io, json, pathlib, tempfile, unittest, zipfile
 
-from modtoml import in_range
+from modtoml import check, in_range
 
 
 class InRange(unittest.TestCase):
@@ -46,6 +46,59 @@ class InRange(unittest.TestCase):
         self.assertIs(in_range("1.21.1-b45", "[1.21.1,)"), True)
         self.assertIs(in_range("1.0-final", "(1.0,)"), False)
         self.assertIs(in_range("1.0-final", "[1.0,)"), True)
+
+
+def jar(toml, inner=None):
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        z.writestr("META-INF/neoforge.mods.toml", toml)
+        if inner:
+            z.writestr("META-INF/jarjar/metadata.json", json.dumps({"jars": [{"path": "META-INF/jarjar/in.jar"}]}))
+            z.writestr("META-INF/jarjar/in.jar", inner)
+    return buf.getvalue()
+
+
+def toml(mod, dep, rng, kind="required"):
+    return (f'[[mods]]\nmodId="{mod}"\nversion="1.0"\n'
+            f'[[dependencies.{mod}]]\nmodId="{dep}"\ntype="{kind}"\nversionRange="{rng}"\n')
+
+
+class LoaderRange(unittest.TestCase):
+    """2026-12-25: Create Deco 2.2.0 needs NeoForge 21.1.268, the pack pins 21.1.265. The export passed and
+    the game refused to start."""
+
+    def errors(self, data, cache=None):
+        with tempfile.TemporaryDirectory() as d, contextlib.redirect_stdout(io.StringIO()):
+            pack_dir = pathlib.Path(d) / "packs" / "p"
+            pack_dir.mkdir(parents=True)
+            if cache is not None:
+                (pack_dir / "modids.json").write_text(json.dumps(cache))
+            pack = {"minecraft": "1.21.1", "loader": "neoforge", "loader_version": "21.1.265",
+                    "mods": [{"slug": "deco", "side": "both"}]}
+            lock = {"deco": {"filename": "deco.jar", "url": "https://example.invalid/deco.jar"}}
+            return check(pack_dir, pack, lock, lambda url, raw=False: data)
+
+    def test_newer_loader_required_fails(self):
+        errs = self.errors(jar(toml("deco", "neoforge", "[21.1.268,)")))
+        self.assertEqual(len(errs), 1)
+        self.assertIn("21.1.268", errs[0])
+        self.assertIn("21.1.265", errs[0])
+
+    def test_satisfied_optional_and_any_ranges(self):
+        self.assertEqual(self.errors(jar(toml("deco", "neoforge", "[21.1.1,21.2)"))), [])
+        self.assertEqual(self.errors(jar(toml("deco", "neoforge", "[21.1.268,)", "optional"))), [])
+        self.assertEqual(self.errors(jar(toml("deco", "neoforge", "[*,)"))), [])
+        # sloppy but harmless: cucumber, malum, iris and 14 others say this and load on 1.21.1
+        self.assertEqual(self.errors(jar(toml("deco", "minecraft", "[1.21,1.21.1)"))), [])
+
+    def test_embedded_jar_counts(self):
+        inner = jar(toml("lib", "neoforge", "[21.1.268,)"))
+        self.assertEqual(len(self.errors(jar(toml("deco", "neoforge", "[21.1.1,)"), inner))), 1)
+
+    def test_cache_written_before_this_check_is_read_again(self):
+        old = {"deco": {"filename": "deco.jar", "provides": {"deco": "1.0"}, "requires": {}, "incompatible": {},
+                        "ranges": {}, "size": 1}}
+        self.assertEqual(len(self.errors(jar(toml("deco", "neoforge", "[21.1.268,)")), old)), 1)
 
 
 if __name__ == "__main__":
