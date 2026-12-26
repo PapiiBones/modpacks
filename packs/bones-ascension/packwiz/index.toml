@@ -34,7 +34,7 @@ hash = "e10e34b3dc63460ed0bf8396f0f1e1db716c94ce339700b2a4d62629ec1fbd5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "99f62094360a12ee1e864db237dfbe0a8b372a5b716fadd1049494c6bcee6ad8"
+hash = "daed18e54a4e1456e056876eb203c4f85e9f57ed28963df84db2f4f0e397a9dc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a8c5fa28d7a701ba419a16159a1a8558f8ec703d640534a91d75199fab932eb8"
+hash = "65ff8a4bccb8282db34ff12b006d59315a9236d979aa6ca10bc3a0dcd03c6b63"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -87,6 +87,14 @@ hash = "654f2e6ced26c731414407dfe1e664162f444b764761d943b8a4b5857404707b"
 [[files]]
 file = "config/modernfix-mixins.properties"
 hash = "09f6632d2a937bf24ad2ad7babdca89c9a12cd5f71870677d9347ce3b5497b5a"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/betterwitchhuts/tags/worldgen/biome/has_structure/better_witch_hut.json"
+hash = "3bb41cb23419bd847474f9a10e594ec606691dbe95cd0d67041b9b3af32292f6"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/betterwitchhuts/tags/worldgen/biome/has_structure/witch_circle.json"
+hash = "3bb41cb23419bd847474f9a10e594ec606691dbe95cd0d67041b9b3af32292f6"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bones/lithostitched/biome_injector/more_pink_salt_caves.json"
@@ -137,6 +145,14 @@ file = "config/paxi/datapacks/bones-worldgen/data/medievalend/worldgen/structure
 hash = "398d429df6712ab506dd1ea9a513d4e248bacaeae519551eb2e50649f5648dbe"
 
 [[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/mynethersdelight/loot_modifiers/add_loot_bastion_hoglin_stable.json"
+hash = "2ca6a8c428d5bc964f68a1fd0a9ec125168fb7a04710c230fbe05b25a502690a"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/mynethersdelight/loot_modifiers/add_loot_bastion_treasure.json"
+hash = "d42d8060adf1daf267990ce9f752a7f26275cd6433283372a06c49763c2d5705"
+
+[[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/nova_structures/worldgen/structure_set/stray_fort.json"
 hash = "ff1bbb5a5127289f6f6734283d7bd3e8dad3e4d444660cc2c767099799d7f1fc"
 
@@ -151,6 +167,10 @@ hash = "6b7de907dfe208bac35b32c9bb4edfee5290f6baca5f68f040fe745106db157d"
 [[files]]
 file = "kubejs/server_scripts/ascension.js"
 hash = "bcc0cf01261be825f230ec02b13b997f5411a399f095a3c50160a150e6fd6047"
+
+[[files]]
+file = "kubejs/server_scripts/fixes.js"
+hash = "abd01ff88bd206e96fac904a06450836dd36f485477966966c0c03438af5a92d"
 
 [[files]]
 file = "kubejs/server_scripts/gates.js"

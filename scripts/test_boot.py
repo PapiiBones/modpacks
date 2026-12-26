@@ -32,6 +32,24 @@ class RegistryCheck(unittest.TestCase):
         self.assertIsNone(unknown_item("[16:30:43] [Server thread/INFO] [minecraft/MinecraftServer]: No player was found"))
 
 
+class FreshWorld(unittest.TestCase):
+    def test_a_boot_never_reuses_the_last_runs_world(self):
+        # 2026-12-26: a --no-locate run left a random-seed world; the next run pinned level-seed but loaded that world,
+        # so every /locate distance was measured in the wrong one.
+        from boot_test import fresh_world
+        with tempfile.TemporaryDirectory() as d:
+            work = pathlib.Path(d)
+            (work / "world").mkdir()
+            (work / "world" / "level.dat").write_text("another seed")
+            props = work / "server.properties"
+            props.write_text("level-seed=old\nmax-players=1\n")
+            fresh_world(work, props, "bones")
+            self.assertFalse((work / "world").exists())
+            self.assertEqual(props.read_text(), "max-players=1\nlevel-seed=bones\n")
+            fresh_world(work, props, None)
+            self.assertEqual(props.read_text(), "max-players=1\n")
+
+
 class EntityCheck(unittest.TestCase):
     def test_quest_entity_ids_reads_kill_tasks(self):
         from boot_test import quest_entity_ids

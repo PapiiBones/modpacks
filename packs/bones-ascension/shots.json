@@ -124,13 +124,13 @@
    "commands": [
     "time set 6000",
     "weather clear",
-    "execute in minecraft:overworld run tp @p 8600 306 0",
+    "execute in minecraft:overworld run tp @p 12000 306 0",
     "sleep 30",
-    "execute in minecraft:overworld run fill 8590 300 -10 8610 300 10 minecraft:smooth_quartz",
+    "execute in minecraft:overworld run fill 11990 300 -10 12010 300 10 minecraft:smooth_quartz",
     "gamerule doImmediateRespawn true",
     "clear @p",
-    "execute in minecraft:overworld run spawnpoint @p 8600 301 0 -45",
-    "execute in minecraft:overworld run tp @p 8600 301 0 -45 5",
+    "execute in minecraft:overworld run spawnpoint @p 12000 301 0 -45",
+    "execute in minecraft:overworld run tp @p 12000 301 0 -45 5",
     "gamemode survival @p",
     "sleep 3",
     "give @p the_sift:siftite_sword",
@@ -142,7 +142,7 @@
     "kill @p"
    ],
    "wait": 4,
-   "caption": "Placeholder",
+   "caption": "Seconds after dying on purpose with Siftite in the inventory: the player is back at the spawn point with nothing. The Ascension quest 'You Can Take It with You' asks for exactly this.",
    "settle": false
   },
   {
@@ -151,11 +151,11 @@
    "commands": [
     "sleep 6",
     "data get entity @p Inventory",
-    "execute as @e[type=minecraft:item,x=8600,y=301,z=0,distance=..20] run data get entity @s Item",
+    "execute as @e[type=minecraft:item,x=12000,y=301,z=0,distance=..20] run data get entity @s Item",
     "execute if entity @p[advancements={the_sift:the_sift/keep_inventory=true}]"
    ],
    "wait": 2,
-   "caption": "Placeholder",
+   "caption": "The same platform a few seconds later. The Siftite sword, chestplate and ingots came back through a small rift; the diamonds stayed behind.",
    "settle": false,
    "gamemode": "survival"
   },

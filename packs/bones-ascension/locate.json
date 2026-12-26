@@ -17,7 +17,7 @@
     "betterarcheology:catacombs", "betterarcheology:light_temple", "betterarcheology:temple_jungle", "mobs_of_mythology:automaton_structure",
     "#ctov:village_christmas", "betterdeserttemples:desert_temple", "betteroceanmonuments:ocean_monument",
     "nova_structures:illager_manor", "nova_structures:lone_citadel", "nova_structures:toxic_lair", "nova_structures:trident_trial_monument",
-    "snowyspirit:gingerbread_house", "#minecraft:mineshaft", "betterjungletemples:jungle_temple", "betterwitchhuts:witch_circle", "structory:old_manor", "betterstrongholds:stronghold",
+    "snowyspirit:gingerbread_house", "#bettermineshafts:better_mineshafts", "betterjungletemples:jungle_temple", "betterwitchhuts:witch_circle", "structory:old_manor", "betterstrongholds:stronghold",
     "galosphere:pink_salt_shrine",
     "biome:galosphere:crystal_canyons", "biome:galosphere:lichen_caves", "biome:nyctophobia:haunted_forest"
   ],

@@ -720,7 +720,7 @@
 	quest.665EC9196C375F94.title: "Warp Logistics"
 	quest.66F97C7BE479262D.quest_desc: ["Mixer + basin + heat makes alloys. Next stop: brass."]
 	quest.66F97C7BE479262D.title: "Mix It Up"
-	quest.66FA7BBDB16FB5A2.quest_desc: ["Deep in dark forests and old taigas stands &7Structory's&r Old Manor, long empty and full of cobwebs.", "Find it and check the cellar."]
+	quest.66FA7BBDB16FB5A2.quest_desc: ["Deep in dark forests and old taigas stands &7Structory's&r Old Manor. Its owners are gone. The &5witches&r who moved in are not.", "Find it, and work your way up: the best chest is upstairs."]
 	quest.66FA7BBDB16FB5A2.title: "The Old Manor"
 	quest.68112B8BACA61EED.quest_desc: ["The &eMechanical Chisel&r turns Rechiseled from a hand tool into a factory step. Pick a pattern, feed it a belt of stone or planks, and every block comes out carved.", "Pair it with a Mechanical Saw and a Depot and a whole build's worth of decor makes itself."]
 	quest.68112B8BACA61EED.title: "Chisel on a Belt"

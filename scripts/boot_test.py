@@ -163,9 +163,8 @@ def main():
     for n in range(1, a.boots + 1):
         if a.boots > 1:
             print(f"--- boot {n}/{a.boots} ---")
-            shutil.rmtree(work / "world", ignore_errors=True)
         a.locate_now = n == 1  # locating once is enough; later boots only look for intermittent crashes
-        set_seed(props, locate_seed(a) if a.locate_now and load_locate(a) else None)
+        fresh_world(work, props, locate_seed(a) if a.locate_now and load_locate(a) else None)
         if rc := boot_once(work, a, pack):
             return rc
     return 0
@@ -595,6 +594,12 @@ def load_locate(a):
 def locate_seed(a):
     f = ROOT / "packs" / a.pack / "locate.json"
     return json.loads(f.read_text()).get("_seed") if f.exists() else None
+
+
+def fresh_world(work, props, seed):
+    """Delete the last run's world and set the seed for the next one: level-seed only counts when a world is created."""
+    shutil.rmtree(work / "world", ignore_errors=True)
+    set_seed(props, seed)
 
 
 def set_seed(props, seed):

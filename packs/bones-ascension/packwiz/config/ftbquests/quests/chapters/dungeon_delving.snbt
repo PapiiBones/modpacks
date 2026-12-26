@@ -2574,7 +2574,7 @@
 			tasks: [
 				{
 					id: "1A0DF1106D878EA7"
-					structure: "#minecraft:mineshaft"
+					structure: "#bettermineshafts:better_mineshafts"
 					type: "structure"
 				}
 			]
