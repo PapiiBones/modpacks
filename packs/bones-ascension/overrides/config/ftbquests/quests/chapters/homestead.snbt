@@ -319,7 +319,7 @@
 					id: "27EB373CB97E3013"
 					item: {
 						count: 1
-						id: "cookingforblockheads:fridge"
+						id: "cookingforblockheads:white_fridge"
 					}
 					type: "item"
 				}
@@ -578,6 +578,52 @@
 			y: 2.0d
 		}
 		{
+			dependencies: ["53A3F0DBCE5A0E05"]
+			icon: {
+				count: 1
+				id: "farmersdelight:skillet"
+			}
+			id: "761F8A1DC1A5BFB7"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "7C0B33E9DFCF4060"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "186CDF152F5CF023"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "64740093C97D4D62"
+					item: {
+						count: 1
+						id: "farmersdelight:skillet"
+					}
+					type: "item"
+				}
+				{
+					id: "7935877A7F9B94D3"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
 			dependencies: ["45D2A7AC438F9D17"]
 			id: "1FB259B970A688B5"
 			optional: true
@@ -614,6 +660,39 @@
 			]
 			x: 10.0d
 			y: 2.0d
+		}
+		{
+			dependencies: ["1FB259B970A688B5"]
+			icon: {
+				count: 1
+				id: "fishermens_trap:fishtrap"
+			}
+			id: "70DD22C9BD9F809A"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "5D62C96822EE6A65"
+					item: {
+						count: 1
+						id: "minecraft:sweet_berries"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "52324B732AF6A5A5"
+					item: {
+						count: 1
+						id: "fishermens_trap:fishtrap"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["1FB259B970A688B5", "60520DD9C1F7AE75"]
@@ -675,7 +754,7 @@
 					id: "0F1A74E036D5F244"
 					item: {
 						count: 1
-						id: "mynethersdelight:nether_stove"
+						id: "mynethersdelight:nether_bricks_stove"
 					}
 					type: "item"
 				}
@@ -690,6 +769,667 @@
 				}
 			]
 			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C3E5C2B80EF2DCA"]
+			id: "162FFE8AB548D2C6"
+			optional: true
+			rewards: [
+				{
+					id: "3FA63B5B7F8BDFBC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3348832F060C8017"
+					item: {
+						count: 1
+						id: "mcwdoors:oak_barn_door"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "5E049CC4CD19F866"
+					item: {
+						count: 1
+						id: "mcwlights:classic_street_lamp"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "474554A90852A53B"
+					item: {
+						count: 1
+						id: "mcwpaths:andesite_basket_weave_paving"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C3E5C2B80EF2DCA"]
+			icon: {
+				count: 1
+				id: "naturalist:capture_net"
+			}
+			id: "26BE9EDAABC4A41D"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "1831C099D9481D8E"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5CDFDBFCA2A26CC8"
+					item: {
+						count: 1
+						id: "naturalist:capture_net"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["26BE9EDAABC4A41D"]
+			icon: {
+				count: 1
+				id: "naturalist:butterfly"
+			}
+			id: "4C2A85F3A9ACDCF6"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "1E9AA29DA081C858"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "54161E848D83E82E"
+					item: {
+						count: 1
+						id: "naturalist:butterfly"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "4C92EE13FED7E178"
+					item: {
+						count: 1
+						id: "naturalist:firefly"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["26BE9EDAABC4A41D"]
+			icon: {
+				count: 1
+				id: "naturalist:cooked_venison"
+			}
+			id: "4ECE0C96D3C04075"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "7C95071E439DB1A5"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4E2D2D5275418A8A"
+					item: {
+						count: 1
+						id: "naturalist:cooked_venison"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7FEA233B936C6804"
+					item: {
+						count: 1
+						id: "naturalist:knapsack"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4ECE0C96D3C04075"]
+			icon: {
+				count: 1
+				id: "naturalist:antler"
+			}
+			id: "5DD5EB27C6A95C43"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1B03E41CC6789277"
+					item: {
+						count: 1
+						id: "minecraft:item_frame"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5A5CD547855679DA"
+					item: {
+						count: 1
+						id: "naturalist:antler"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3D2F930DED3E317A"
+					item: {
+						count: 1
+						id: "naturalist:fur"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4ECE0C96D3C04075"]
+			icon: {
+				count: 1
+				id: "minecraft:honeycomb"
+			}
+			id: "6E84BECCDB3866B8"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "04B72750FD2F6BCF"
+					item: {
+						count: 1
+						id: "minecraft:honey_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "naturalist:husbandry/feed_bear_honeycomb"
+					criterion: ""
+					id: "755606AE217C1447"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["26BE9EDAABC4A41D"]
+			icon: {
+				count: 1
+				id: "naturalist:whistle"
+			}
+			id: "3A5A1A87D2BD50B4"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "56A625BBC6FA79C4"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5FFB43BACB52E09A"
+					item: {
+						count: 1
+						id: "naturalist:whistle"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C3E5C2B80EF2DCA"]
+			icon: {
+				count: 1
+				id: "supplementaries:jar"
+			}
+			id: "0AEE947DDB557745"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "21820F57ADBC6135"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "37FDCC6618320561"
+					item: {
+						count: 1
+						id: "supplementaries:jar"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7ACAADF6AB896EA3"
+					item: {
+						count: 1
+						id: "supplementaries:rope"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["162FFE8AB548D2C6"]
+			icon: {
+				count: 1
+				id: "mcwfences:oak_picket_fence"
+			}
+			id: "1682775CC0EC544F"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "0B85B114AFD0B3B7"
+					item: {
+						count: 1
+						id: "minecraft:oak_sapling"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4BD97A7586A37C84"
+					item: {
+						count: 1
+						id: "mcwfences:oak_picket_fence"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "07DA79E74B65D3C4"
+					item: {
+						count: 1
+						id: "mcwfences:oak_hedge"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7004E16E33271CF7"
+					item: {
+						count: 1
+						id: "mcwfences:oak_highley_gate"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0AEE947DDB557745"]
+			icon: {
+				count: 1
+				id: "suppsquared:sack_blue"
+			}
+			id: "7FBBD1A1533BEF55"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "40DC7CBEA64ABA75"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5F9AD6B3230CEE9C"
+					item: {
+						count: 1
+						id: "suppsquared:sack_blue"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "2BBF33B9D9E4AF2B"
+					item: {
+						count: 1
+						id: "suppsquared:sack_red"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "6945F22686363952"
+					item: {
+						count: 1
+						id: "suppsquared:copper_plaque"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["53A3F0DBCE5A0E05"]
+			icon: {
+				count: 1
+				id: "minecraft:iron_sword"
+			}
+			id: "42115F3E0F3D0170"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "52CE5022A7FA6437"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "56BE7882895B7BB7"
+					item: {
+						count: 1
+						id: "minecraft:iron_sword"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7F3C93CFD065820F"
+					item: {
+						count: 1
+						id: "minecraft:shield"
+					}
+					type: "item"
+				}
+				{
+					id: "0C2B17AF0EB46D59"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["162FFE8AB548D2C6"]
+			icon: {
+				count: 1
+				id: "snowyspirit:wreath"
+			}
+			id: "564C810EF78A12C8"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "194D42B8E3E238FD"
+					item: {
+						count: 1
+						id: "snowyspirit:candy_cane"
+					}
+					type: "item"
+				}
+				{
+					id: "0BC75A7D6CF96A1D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "03EF954A44032C06"
+					item: {
+						count: 1
+						id: "snowyspirit:wreath"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "4257A0237B77958F"
+					item: {
+						count: 1
+						id: "snowyspirit:snow_globe"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0F0C6FB0E1D4CBD2"
+					item: {
+						count: 1
+						id: "snowyspirit:gumdrop_red"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["564C810EF78A12C8"]
+			icon: {
+				count: 1
+				id: "snowyspirit:sled_oak"
+			}
+			id: "65035F5049198562"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "6796917045050640"
+					item: {
+						count: 1
+						id: "minecraft:snow_block"
+					}
+					type: "item"
+				}
+				{
+					id: "0BAF4B5C7BD3CE32"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "238382E90F4F2FDD"
+					item: {
+						count: 1
+						id: "snowyspirit:sled_oak"
+					}
+					type: "item"
+				}
+				{
+					advancement: "snowyspirit:adventure/ride_sled_fast"
+					criterion: ""
+					id: "579096B6E91ADDAE"
+					type: "advancement"
+				}
+			]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["65035F5049198562"]
+			icon: {
+				count: 1
+				id: "minecraft:lead"
+			}
+			id: "242F43FDDB47D41B"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "55A256C86AA47D26"
+					item: {
+						count: 1
+						id: "minecraft:bone"
+					}
+					type: "item"
+				}
+				{
+					id: "3B16FFA57BAEE391"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "snowyspirit:adventure/sled_with_wolf"
+					criterion: ""
+					id: "62C2882DCE2BF7FC"
+					type: "advancement"
+				}
+			]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["564C810EF78A12C8"]
+			icon: {
+				count: 1
+				id: "snowyspirit:gingerbread_cookie"
+			}
+			id: "0AC70D36DA4A9763"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "04A26A1E7905C9F2"
+					item: {
+						count: 1
+						id: "snowyspirit:gingerbread_cookie"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "76012386DC658537"
+					item: {
+						count: 1
+						id: "snowyspirit:gingerbread"
+					}
+					type: "item"
+				}
+				{
+					id: "7DE7F7CAEE369F2B"
+					type: "checkmark"
+				}
+			]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0AC70D36DA4A9763"]
+			icon: {
+				count: 1
+				id: "snowyspirit:gingerbread_door"
+			}
+			id: "3EF9EEE188E2F702"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "5D385385E8649DF3"
+					item: {
+						count: 1
+						id: "snowyspirit:gumdrop_green"
+					}
+					type: "item"
+				}
+				{
+					id: "66E070939C1610DB"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "5475FE09D42C0DFC"
+					structure: "snowyspirit:gingerbread_house"
+					type: "structure"
+				}
+			]
+			x: -6.0d
 			y: 4.0d
 		}
 	]

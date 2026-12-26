@@ -1,12 +1,12 @@
 name = "mekanism-tools"
-filename = "MekanismTools-1.21.1-10.7.19.85.jar"
+filename = "MekanismTools-1.21.1-10.7.20.86.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/tqQpq1lt/versions/v5zlSE9s/MekanismTools-1.21.1-10.7.19.85.jar"
+url = "https://cdn.modrinth.com/data/tqQpq1lt/versions/ew3G6fMv/MekanismTools-1.21.1-10.7.20.86.jar"
 hash-format = "sha512"
-hash = "0dccc47efbb9e3bf3b7df886cefff4a6b9a3f683bf0df3e54409dc3a4c6459eef95ce0af93adf345b868e5b7dcb7a2bb0af68f0a94acfa69975bfbb278e4902f"
+hash = "9305b9be7bebbe2305484e4b11d3c6f559becccb4e2ff32f1bff0a9f6386c9d102e518f13d81ab533c39ef41b93baa7210d4c0a5566133e6b47c8b28d77bdcc1"
 
 [update.modrinth]
 mod-id = "tqQpq1lt"
-version = "v5zlSE9s"
+version = "ew3G6fMv"
