@@ -1439,5 +1439,42 @@
 			x: 18.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["590B44088A9F0B10"]
+			icon: {
+				count: 1
+				id: "minecraft:enchanting_table"
+			}
+			id: "479D929C62B24CBE"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "4F3711A790FB01AD"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "01BFC9F720CE3707"
+					item: {
+						count: 1
+						id: "create:crushing_wheel"
+					}
+					type: "item"
+				}
+				{
+					id: "79A0799732B5C761"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
 	]
 }

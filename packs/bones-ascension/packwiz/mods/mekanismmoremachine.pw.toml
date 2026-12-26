@@ -1,12 +1,12 @@
 name = "mekanismmoremachine"
-filename = "mekmm-1.21.1-1.4.2.jar"
+filename = "mekmm-1.21.1-1.4.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/qDJXZJTz/versions/l1cANyIJ/mekmm-1.21.1-1.4.2.jar"
+url = "https://cdn.modrinth.com/data/qDJXZJTz/versions/EmJ97umJ/mekmm-1.21.1-1.4.3.jar"
 hash-format = "sha512"
-hash = "3e5ecd1cbdb43d60af6b25db6b1ba7313307e87f558e70981c5415bfbff9e81f695221c884171478121d69c39b0c8081d267576db20d9b8ad123c65b8438625d"
+hash = "803695e7b941ddd191da2012a489245503ad0b5471bd3ef345bc2a24a4c0bc402c803446a293b265f55c7a1497a0a4496049302b0da75eab643584d680de2530"
 
 [update.modrinth]
 mod-id = "qDJXZJTz"
-version = "l1cANyIJ"
+version = "EmJ97umJ"

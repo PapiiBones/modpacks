@@ -895,5 +895,107 @@
 			x: 10.0d
 			y: 9.0d
 		}
+		{
+			dependencies: ["40AD333B82680165"]
+			icon: {
+				count: 1
+				id: "minecraft:ender_eye"
+			}
+			id: "2204DCC393BCCA27"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "454463257152DBA7"
+					item: {
+						count: 1
+						id: "minecraft:ender_eye"
+					}
+					type: "item"
+				}
+				{
+					id: "414E0A062D2AB914"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "60B9E236920D642C"
+					structure: "betterstrongholds:stronghold"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1BA926C70EDFC02D"]
+			icon: {
+				count: 1
+				id: "minecraft:purpur_pillar"
+			}
+			id: "3CA1F7394DCA2996"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5EF4256DC2F6FCC7"
+					item: {
+						count: 1
+						id: "minecraft:shulker_shell"
+					}
+					type: "item"
+				}
+				{
+					id: "2D13E05E71775815"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "0FC5DD57974FD4B3"
+					structure: "explorify:end_shipwreck"
+					type: "structure"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3CDD25B3B3A3042F"]
+			icon: {
+				count: 1
+				id: "the_sift:siftite_chestplate"
+			}
+			id: "770BD924CB4453A2"
+			optional: true
+			rewards: [
+				{
+					id: "028A6C025911E048"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+				}
+				{
+					id: "34B177029BD5C744"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_sift:the_sift/keep_inventory"
+					criterion: ""
+					id: "1141FEB48D436C40"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 11.0d
+		}
 	]
 }

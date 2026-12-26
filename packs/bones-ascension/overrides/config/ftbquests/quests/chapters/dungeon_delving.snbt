@@ -2543,5 +2543,179 @@
 			x: -6.0d
 			y: 10.0d
 		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			icon: {
+				count: 1
+				id: "minecraft:rail"
+			}
+			id: "2A23503007020427"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "23FB71475A9B9404"
+					item: {
+						count: 1
+						id: "minecraft:rail"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "0F06FE01CC80A737"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1A0DF1106D878EA7"
+					structure: "#minecraft:mineshaft"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			icon: {
+				count: 1
+				id: "minecraft:mossy_cobblestone"
+			}
+			id: "3C45463E21A435C5"
+			optional: true
+			rewards: [
+				{
+					count: 12
+					id: "51A1B85E7231A9AD"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "23B022B274FA4ECF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "0EFDDF58C1580934"
+					structure: "betterjungletemples:jungle_temple"
+					type: "structure"
+				}
+			]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			icon: {
+				count: 1
+				id: "minecraft:cauldron"
+			}
+			id: "7ACDBDA1FB3D555D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "4A693026404C735C"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "48B7A1E70B08773E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1E989C8D6650B0D2"
+					structure: "betterwitchhuts:witch_circle"
+					type: "structure"
+				}
+			]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["13B3DFAC31233332"]
+			icon: {
+				count: 1
+				id: "minecraft:dark_oak_door"
+			}
+			id: "66FA7BBDB16FB5A2"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "52624DABF59F14BB"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+				{
+					id: "530BAB0436EE30C9"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "6F1E90BDA29576C4"
+					structure: "structory:old_manor"
+					type: "structure"
+				}
+			]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["273194639F2EAC06"]
+			icon: {
+				count: 1
+				id: "minecraft:gilded_blackstone"
+			}
+			id: "530AA9CDD6E2AD32"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "5D2FCF844A5E935F"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "4FAB016D72BD894A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "3C34E9C9ABBDDF9B"
+					structure: "explorify:black_spiral"
+					type: "structure"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
+		}
 	]
 }

@@ -102,7 +102,7 @@
 	quest.0F0AB70F3FD711D7.title: "Vectored Flight"
 	quest.0F3E1944D3EF271F.quest_desc: ["A drawer full of paper maps gets messy. Craft a Map Atlas: it holds a stack of maps, fills in new ones as you walk, and shows them all stitched together.", "Add empty maps and paper to keep it growing. Each dimension gets its own atlas."]
 	quest.0F3E1944D3EF271F.title: "Atlas of the World"
-	quest.0F8D142F0510DFA1.quest_desc: ["&7Enderite ore&r hides inside End islands between Y 8 and 32; mine in, since it never touches air. Blast it to scrap, then combine 4 scrap with 4 diamonds for an ingot.", "The Enderite Upgrade Smithing Template turns netherite gear into enderite. It's found in End loot."]
+	quest.0F8D142F0510DFA1.quest_desc: ["&7Enderite ore&r hides inside End islands between Y 8 and 32; mine in, since it never touches air. Blast it to scrap, then combine 4 scrap with 4 diamonds for an ingot.", "The Enderite Upgrade Smithing Template turns netherite gear into enderite. It's found in End loot.", "", "On raw numbers it beats &3Siftite&r: tougher armor and twice the durability of netherite. Siftite's edge is that you keep it when you die."]
 	quest.0F8D142F0510DFA1.title: "Beyond Netherite"
 	quest.1034BAAC3C49DD1E.quest_desc: ["&6Applied Pneumatics&r lets the ME network store compressed air from PneumaticCraft: air cells hold it, and an ME Pressure Interface moves it in and out.", "Build the interface and your pneumatic machines draw from storage."]
 	quest.1034BAAC3C49DD1E.title: "Pressure on the Network"
@@ -227,6 +227,8 @@
 	quest.2186B9E58C4C8EB5.title: "Scylla"
 	quest.21B1AFB181F0F770.quest_desc: ["Skyroot tools double the drops of Aether wood and dirt, holystone tools sometimes drop ambrosium, and zanite tools get faster as they wear down.", "Mine your first zanite gemstone."]
 	quest.21B1AFB181F0F770.title: "Exotic Hardware"
+	quest.2204DCC393BCCA27.quest_desc: ["Throw Eyes of Ender and follow them down. &bYUNG's Better Strongholds&r turned the old corridors into a fortress with armouries, prisons, crypts and a grand library.", "Loot it before you jump in the portal. The first ring starts about 1,300 blocks out."]
+	quest.2204DCC393BCCA27.title: "Eye Spy"
 	quest.2234CEF7ED507D4E.quest_desc: ["The Altar is the Aether's furnace for enchanting. It runs on ambrosium shards.", "Use it to turn gravitite ore into enchanted gravitite, the metal that falls upwards."]
 	quest.2234CEF7ED507D4E.title: "Do You Believe in Magic?"
 	quest.224C93D92F146C5F.quest_desc: ["A multiblock turbine turns steam into a lot of power. Pair it with the fission reactor's heated coolant or a boiler."]
@@ -295,6 +297,8 @@
 	quest.29A45167646CC040.title: "Suit Up, Upgraded"
 	quest.29B19A525BFAABD7.quest_desc: ["Heat, wind, solar and gas-burning generators. Burning ethylene or hydrogen in a gas generator powers the early factory line."]
 	quest.29B19A525BFAABD7.title: "Mekanism Generators"
+	quest.2A23503007020427.quest_desc: ["YUNG's rebuilt the mineshaft for thirteen kinds of ground: icy, sandy, lush, overgrown, dripstone, mushroom and more.", "Find any one of them. Follow the sound of cave spiders, or don't."]
+	quest.2A23503007020427.title: "Shaft Happens"
 	quest.2A623993B284E687.quest_desc: ["A Comforts hammock skips the day instead of the night. Hang one on the porch."]
 	quest.2A623993B284E687.title: "Porch Life"
 	quest.2B60B38DB100D7C7.quest_desc: ["Terralith adds nearly 100 biomes. Nature's Compass finds any of them; pair it with the Explorer's Compass for structures."]
@@ -419,8 +423,12 @@
 	quest.3C3E5C2B80EF2DCA.title: "Put Down Roots"
 	quest.3C41F08D043B44A3.quest_desc: ["The &3Conduit Cage&r wakes a conduit without its prismarine ring. Pump water in through the bottom.", "", "Blow an Encased Fan through it for a new kind of bulk processing: glowstone dust becomes prismarine crystals, dead coral comes back to life and copper ages."]
 	quest.3C41F08D043B44A3.title: "Channel the Tide"
-	quest.3CDD25B3B3A3042F.quest_desc: ["Under &3The Sift&r lies &3Siftite&r. Nine nuggets make an ingot.", "", "Look for the upgrade template in abandoned portals and in the hidden chests of abandoned camps, then upgrade a netherite tool. Camps also hold maps: one of them leads to the &5Sculkers' Lair&r."]
-	quest.3CDD25B3B3A3042F.title: "Beyond Netherite"
+	quest.3C45463E21A435C5.quest_desc: ["The two-lever jungle temple is gone. &aYUNG's Better Jungle Temples&r is a real dungeon with challenge rooms: water parkour, a stone serpent and a statue that wants a trade.", "", "Find one. Bring a brush: some of its gravel is suspicious."]
+	quest.3C45463E21A435C5.title: "Temple Run"
+	quest.3CA1F7394DCA2996.quest_desc: ["Not every End ship is still flying. &5End Shipwrecks&r lie on their side or upside down on the outer islands.", "There's no Elytra on board, but the chests hold the same treasure as an End City."]
+	quest.3CA1F7394DCA2996.title: "Lost with All Hands"
+	quest.3CDD25B3B3A3042F.quest_desc: ["Under &3The Sift&r lies &3Siftite&r. Nine nuggets make an ingot. Tools are a little faster and stronger than netherite, and Siftite comes back to you when you die.", "", "Look for the upgrade template in abandoned portals and in the hidden chests of abandoned camps, then upgrade a netherite tool. Camps also hold maps: one of them leads to the &5Sculkers' Lair&r."]
+	quest.3CDD25B3B3A3042F.title: "Sifted, Not Stirred"
 	quest.3DC65C6F6BBD660B.quest_desc: ["At the top of the Dark Tower, carminite reactors guard a giant ghast. Find the tower keys on the way up.", "Its trophy finishes the main Twilight ladder in this book."]
 	quest.3DC65C6F6BBD660B.title: "The Ur-Ghast"
 	quest.3DE6DFB2EEFFA8C4.quest_desc: ["Ars Elemental adds a focus for each element. Wearing one boosts every spell of that school and makes you immune to its harm.", "Collect the other foci (water, earth, air) to cover every school."]
@@ -497,6 +505,8 @@
 	quest.4739A958D55E5D97.title: "Mother of the Maze"
 	quest.4798DBFFC613E6EE.quest_desc: ["A rare &fPegasus&r sometimes grazes in the mountains by day.", "", "Tame it like a horse: climb on with an empty hand until it accepts you. It needs no saddle. Press &ejump&r to leap and &ejump again&r in the air to fly. You can't get off until you land, which is probably for the best."]
 	quest.4798DBFFC613E6EE.title: "On White Wings"
+	quest.479D929C62B24CBE.quest_desc: ["Create machines take enchantments. Put &dEfficiency&r on a Crushing Wheel, Millstone, Press, Fan, Roller or Spout, at an enchanting table or an anvil, and it works faster.", "", "Crushing Wheels add up the levels of &eboth&r wheels, so enchant the pair. Engineers' Goggles show what a placed machine carries."]
+	quest.479D929C62B24CBE.title: "Overclocked"
 	quest.4898ADC8AE7CBDB9.quest_desc: ["Iron nuggets (or zinc) plus andesite. This is the backbone of every Create machine.", "Press &eW&r while hovering a Create item for its Ponder scene."]
 	quest.4898ADC8AE7CBDB9.title: "Andesite Alloy"
 	quest.49E4471248007E1F.quest_desc: ["With the Essence of the Bees in you, the &dSempiternal Sanctums&r open. Each colour holds a trial and an Essence: Raging, Knowing, Calming, Life, Radiance or Continuity.", "Enter any Sanctum. The trials inside are the Bumblezone's real boss fights."]
@@ -561,6 +571,8 @@
 	quest.52F7FBE872B99CF5.title: "Slay the Dragon"
 	quest.52FE09D272CDCE1D.quest_desc: ["Mercury is a scorched rock right next to the sun. A Tier 3 rocket reaches it too."]
 	quest.52FE09D272CDCE1D.title: "Close to the Sun"
+	quest.530AA9CDD6E2AD32.quest_desc: ["Bastions aren't the only thing piglins built. &8Explorify's&r Black Spiral is a cluster of blackstone towers joined by bridges.", "Some towers end in a treasure room: gold, ancient debris or a bastion's best chest. Others end in a blaze spawner."]
+	quest.530AA9CDD6E2AD32.title: "The Black Spiral"
 	quest.53A3F0DBCE5A0E05.quest_desc: ["Sneak and right-click a villager to pick it up as an item. Put it in a Trader block with a workstation and it trades from one block instead of a hall full of pens.", "Breeders, Farmers and Iron Farms fit in a room the same way. Sell the results through your Numismatics vendors."]
 	quest.53A3F0DBCE5A0E05.title: "Trading Hall in a Box"
 	quest.53B609683AE8FDE7.quest_desc: ["Burn Demon's Dream (datura) to light Spiritfire, then throw a diamond into it for a Spirit Attuned Gem."]
@@ -708,6 +720,8 @@
 	quest.665EC9196C375F94.title: "Warp Logistics"
 	quest.66F97C7BE479262D.quest_desc: ["Mixer + basin + heat makes alloys. Next stop: brass."]
 	quest.66F97C7BE479262D.title: "Mix It Up"
+	quest.66FA7BBDB16FB5A2.quest_desc: ["Deep in dark forests and old taigas stands &7Structory's&r Old Manor, long empty and full of cobwebs.", "Find it and check the cellar."]
+	quest.66FA7BBDB16FB5A2.title: "The Old Manor"
 	quest.68112B8BACA61EED.quest_desc: ["The &eMechanical Chisel&r turns Rechiseled from a hand tool into a factory step. Pick a pattern, feed it a belt of stone or planks, and every block comes out carved.", "Pair it with a Mechanical Saw and a Depot and a whole build's worth of decor makes itself."]
 	quest.68112B8BACA61EED.title: "Chisel on a Belt"
 	quest.682DBC3C8931A6C4.quest_desc: ["An ME Drive holds 10 storage cells. Start with 4k cells, then upgrade.", "Each cell holds up to 63 item types."]
@@ -842,6 +856,8 @@
 	quest.761F8A1DC1A5BFB7.title: "Kitchen Staff"
 	quest.76AE19465CA8A9AE.quest_desc: ["The &7ME Placement Tool&r places blocks, fluids and AE2 parts straight from your network. Link it to a wireless access point, pick a block and click. The cable tool lays whole cable runs."]
 	quest.76AE19465CA8A9AE.title: "Build From the Network"
+	quest.770BD924CB4453A2.quest_desc: ["&3Siftite&r follows its owner. Die with some in your inventory and it doesn't drop: a small rift opens near you after you respawn and throws it back.", "", "Test it on purpose, with a nugget and somewhere cheap to die."]
+	quest.770BD924CB4453A2.title: "You Can Take It with You"
 	quest.79028A715CCA311C.title: "Gears and Shafts"
 	quest.790FBF9BFD6DDD67.quest_desc: ["The Jet Suit is a calorite space suit with thrusters: flight in any dimension, powered from your grid."]
 	quest.790FBF9BFD6DDD67.title: "Jet Setter"
@@ -856,6 +872,8 @@
 	quest.7A36883E9F67326D.title: "Where Monsters Come From"
 	quest.7A9D89E41A72F83D.quest_desc: ["64k cells hold a whole base. Add fluid cells so tanks of lava, diesel and sulfuric acid live on the network too."]
 	quest.7A9D89E41A72F83D.title: "64k Storage"
+	quest.7ACDBDA1FB3D555D.quest_desc: ["Some swamp witches gave up on huts. They meet at a &5Witch Circle&r: stone bricks around a campfire, with cauldrons and black cats.", "Find one, but maybe not at night. Witches keep coming."]
+	quest.7ACDBDA1FB3D555D.title: "Double, Double"
 	quest.7B3F462B7FF93407.quest_desc: ["Universal cables carry FE from your Industrial Revolution grid into Mekanism. An energy cube buffers it."]
 	quest.7B3F462B7FF93407.title: "Universal Cables"
 	quest.7B9B7DC16DB594B3.quest_desc: ["The masked chief of the Umvuthana village in savannas."]
@@ -922,5 +940,6 @@
 	task.76664EE13F66A3FB.title: "Opened the world map and claimed a chunk"
 	task.791DD7FECC0828E6.title: "Cook a meal with no hands on the pot"
 	task.7935877A7F9B94D3.title: "Hire a Chef and a Cook"
+	task.79A0799732B5C761.title: "Both wheels have Efficiency"
 	task.7DE7F7CAEE369F2B.title: "Build a Gingerbread Golem"
 }

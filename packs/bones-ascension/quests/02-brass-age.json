@@ -176,6 +176,11 @@
      "icon": "minecraft:heart_of_the_sea",
      "desc": ["No more treasure maps. Channel an &5Eye of Ender&r and it comes out as a &3Heart of the Sea&r.", "", "The cage gives you one of the two things a conduit needs, so the second cage is much cheaper."],
      "tasks": [{"item": "minecraft:heart_of_the_sea", "count": 2}],
-     "rewards": [{"item": "minecraft:nautilus_shell", "count": 8}]}
+     "rewards": [{"item": "minecraft:nautilus_shell", "count": 8}]},
+    {"key": "enchanted-machines", "title": "Overclocked", "x": 4, "y": 4, "deps": ["crushing"], "optional": true,
+     "icon": "minecraft:enchanting_table",
+     "desc": ["Create machines take enchantments. Put &dEfficiency&r on a Crushing Wheel, Millstone, Press, Fan, Roller or Spout, at an enchanting table or an anvil, and it works faster.", "", "Crushing Wheels add up the levels of &eboth&r wheels, so enchant the pair. Engineers' Goggles show what a placed machine carries."],
+     "tasks": [{"item": "create:crushing_wheel", "count": 2}, {"checkmark": "Both wheels have Efficiency"}],
+     "rewards": [{"item": "minecraft:experience_bottle", "count": 16}]}
   ]
 }

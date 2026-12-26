@@ -22,11 +22,11 @@ hash = "460846c17888888ee3f560977a924f9204770aee0e2d2bf956f12063716b45d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "274717d520a1b616fe2724c2cc3b544b9752272e8ac1f6f6ec799bfc9adef6a7"
+hash = "e9b7f780d46cff98c8769eb53a1b6d14a96fd89ece0df9b3c71d85db9942b493"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
-hash = "ae45a00f4e71847b88d36ec7f950173463c54d1bfdba1c4485cb66c328549110"
+hash = "162d45dc91eaf590c5c5c4ae256e204d906b75f1e427de9234698d3912e784b9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/digital_storage.snbt"
@@ -34,7 +34,7 @@ hash = "e10e34b3dc63460ed0bf8396f0f1e1db716c94ce339700b2a4d62629ec1fbd5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "b8d6cf25c9a4edc29bc47b3d816f2d8d399a9b0a6beed9818b32da7d9e51ac33"
+hash = "99f62094360a12ee1e864db237dfbe0a8b372a5b716fadd1049494c6bcee6ad8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d218a427e51f34e4fd1741b41507395d9d06432902422c654f9214d1c0e7cbe7"
+hash = "a8c5fa28d7a701ba419a16159a1a8558f8ec703d640534a91d75199fab932eb8"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -702,12 +702,12 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "5ab670947ec980ebae3163459c8536ad8f1cd1c2d8bc04642c6796588d1d3409"
+hash = "ffff199a5c1619a1b5e309268c6d83798f0c6727ea64dca67d1608f467194903"
 metafile = true
 
 [[files]]
 file = "mods/dragonlib.pw.toml"
-hash = "5f205940d69d5f52fbcb23c5009ea36d9364f0c05cc6fb96f7d7620864c1e3a0"
+hash = "63db23ecbe30f3f949831552199af0864ea7baf1e6a7e4f04aacff98f65f3a31"
 metafile = true
 
 [[files]]
@@ -907,7 +907,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "61ddcb0cec90ea914ab6447da0e880ad11596768dfb296984914b66a42dcba05"
+hash = "9656a5686420333fd0ff9cb1646400ac04232a413744ccf148b9bd4dd5705e90"
 metafile = true
 
 [[files]]
@@ -1207,7 +1207,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanismmoremachine.pw.toml"
-hash = "a2b89d76a2ef9e9bd8efc0c5b6e83eba62cc44e7fafd1014d9ce25cc4e21d530"
+hash = "8bf0aa7ab25c975e0fcafadae75a30de4731dcab1e376d8e12596305e7bd79a0"
 metafile = true
 
 [[files]]
@@ -1237,12 +1237,12 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "df7af03e09f1e689c5564b7c85cc851993937180fa0745128f32c3810916f8ec"
+hash = "019b4019bfda6b2008b6d82985a153f876ba0712e5e16865e4aeb20b1ae8de35"
 metafile = true
 
 [[files]]
 file = "mods/modonomicon.pw.toml"
-hash = "f422480df5c22e0fae7708aa8b1b17ec455f5b767a2345c5dc2064688ff6119c"
+hash = "12783099dd5bdc717eb42c3d0f89ad0643b551534d48ab199ebc9eb9c217cd42"
 metafile = true
 
 [[files]]

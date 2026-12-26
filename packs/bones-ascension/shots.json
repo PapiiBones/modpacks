@@ -44,6 +44,122 @@
    "settle": true
   },
   {
+   "name": "jungle-temple",
+   "title": "New quest in 0.59.0: Temple Run",
+   "locate": "betterjungletemples:jungle_temple",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~24 ~-28 -45.0 28.0"
+   ],
+   "wait": 45,
+   "caption": "YUNG's Better Jungle Temple from above. The challenge rooms are below.",
+   "settle": true
+  },
+  {
+   "name": "witch-circle",
+   "title": "New quest in 0.59.0: Double, Double",
+   "locate": "betterwitchhuts:witch_circle",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-10 ~8 ~-10 -45.0 28.0"
+   ],
+   "wait": 45,
+   "caption": "A Witch Circle in a swamp.",
+   "settle": true
+  },
+  {
+   "name": "old-manor",
+   "title": "New quest in 0.59.0: The Old Manor",
+   "locate": "structory:old_manor",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~18 ~-28 -45.0 24.0"
+   ],
+   "wait": 45,
+   "caption": "Structory's Old Manor.",
+   "settle": true
+  },
+  {
+   "name": "black-spiral",
+   "title": "New quest in 0.59.0: The Black Spiral",
+   "locate": "minecraft:the_nether@explorify:black_spiral",
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_nether run tp @p {x} 90 {z}",
+    "sleep 30",
+    "execute in minecraft:the_nether positioned {x} 78 {z} run tp @p ~-32 ~ ~-32 -45.0 24.0"
+   ],
+   "wait": 45,
+   "caption": "Explorify's Black Spiral in the Nether.",
+   "settle": true
+  },
+  {
+   "name": "end-shipwreck",
+   "title": "New quest in 0.59.0: Lost with All Hands",
+   "locate": "minecraft:the_end@explorify:end_shipwreck",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_end run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:the_end positioned {x} 0 {z} positioned over world_surface run tp @p ~-22 ~16 ~-22 -45.0 28.0"
+   ],
+   "wait": 45,
+   "caption": "An End Shipwreck on the outer islands.",
+   "settle": true
+  },
+  {
+   "name": "siftite-return",
+   "title": "New quest in 0.59.0: You Can Take It with You",
+   "commands": [
+    "time set 6000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 8600 306 0",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 8590 300 -10 8610 300 10 minecraft:smooth_quartz",
+    "gamerule doImmediateRespawn true",
+    "clear @p",
+    "execute in minecraft:overworld run spawnpoint @p 8600 301 0 -45",
+    "execute in minecraft:overworld run tp @p 8600 301 0 -45 5",
+    "gamemode survival @p",
+    "sleep 3",
+    "give @p the_sift:siftite_sword",
+    "give @p the_sift:siftite_ingot 5",
+    "item replace entity @p armor.chest with the_sift:siftite_chestplate",
+    "give @p minecraft:diamond 7",
+    "sleep 3",
+    "data get entity @p Inventory",
+    "kill @p"
+   ],
+   "wait": 4,
+   "caption": "Placeholder",
+   "settle": false
+  },
+  {
+   "name": "siftite-back",
+   "title": "New quest in 0.59.0: the Siftite is back",
+   "commands": [
+    "sleep 6",
+    "data get entity @p Inventory",
+    "execute as @e[type=minecraft:item,x=8600,y=301,z=0,distance=..20] run data get entity @s Item",
+    "execute if entity @p[advancements={the_sift:the_sift/keep_inventory=true}]"
+   ],
+   "wait": 2,
+   "caption": "Placeholder",
+   "settle": false,
+   "gamemode": "survival"
+  },
+  {
    "name": "christmas-day",
    "title": "New in 0.58.0: Christmas Day",
    "commands": [
