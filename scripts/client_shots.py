@@ -22,7 +22,7 @@ already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
    of the 24 highest columns that floats (air 20-40 blocks below; then solid just below, then height). A floating structure's /locate point is a corner at an unknown height; aim its camera at this.
    "probe_offset": [dx, dz] moves the probe's centre from the /locate point (a structure placed from its
    corner, like Sky Village, has its middle half the template away).
-   Every stop starts in spectator mode; "gamemode": "survival" on a stop overrides that.
+   Every stop starts in spectator mode.
    Probe results are kept in packs/<pack>/probe-cache.json (commit it); --reprobe ignores it.
    The client restarts every --batch stops, and once more if it dies at a stop, so a long tour fits in RAM.
 5. Saves <out>/NN-name.jpg and <out>/index.md (caption per shot).
@@ -540,7 +540,7 @@ def main():
                     break
             taken += 1
             srv.send(f"effect clear {PLAYER}")  # night vision from an End stop must not wash out the next one
-            srv.send(f"gamemode {s.get('gamemode', 'spectator')} {PLAYER}")  # a stop may switch to survival (siftite-return)
+            srv.send(f"gamemode spectator {PLAYER}")  # a stop may have switched to survival (siftite-return)
             mark, ok = len(srv.lines), True
             loc = s.get("locate")
             if loc:

@@ -55,7 +55,7 @@
     "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~24 ~-28 -45.0 28.0"
    ],
    "wait": 45,
-   "caption": "YUNG's Better Jungle Temple from above. The challenge rooms are below.",
+   "caption": "YUNG's Better Jungle Temple on its hill, 1,685 blocks from spawn on the test seed. The challenge rooms are inside and below. The minimap shows a Sky Whale passing overhead.",
    "settle": true
   },
   {
@@ -67,10 +67,10 @@
     "weather clear",
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-10 ~8 ~-10 -45.0 28.0"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-4 ~5 ~-4 -45.0 38.0"
    ],
    "wait": 45,
-   "caption": "A Witch Circle in a swamp.",
+   "caption": "A Witch Circle in a blue Cascading Forest, an Ars Elemental swamp. Before today's fix circles only knew the vanilla swamp, and the nearest one was 10,356 blocks out. This one is at 1,846. The camera sits inside the hillside, so the ground in front is cut away.",
    "settle": true
   },
   {
@@ -82,10 +82,10 @@
     "weather clear",
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-28 ~18 ~-28 -45.0 24.0"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-6 ~34 ~-6 -45.0 34.0"
    ],
    "wait": 45,
-   "caption": "Structory's Old Manor.",
+   "caption": "Structory's Old Manor under its copper roofs, 1,068 blocks from spawn, where the spruce forest ends.",
    "settle": true
   },
   {
@@ -99,7 +99,7 @@
     "execute in minecraft:the_nether positioned {x} 78 {z} run tp @p ~-32 ~ ~-32 -45.0 24.0"
    ],
    "wait": 45,
-   "caption": "Explorify's Black Spiral in the Nether.",
+   "caption": "A bridge of Explorify's Black Spiral over the Nether's lava, guarded by piglins. Gold blocks mark the bridge.",
    "settle": true
   },
   {
@@ -115,7 +115,7 @@
     "execute in minecraft:the_end positioned {x} 0 {z} positioned over world_surface run tp @p ~-22 ~16 ~-22 -45.0 28.0"
    ],
    "wait": 45,
-   "caption": "An End Shipwreck on the outer islands.",
+   "caption": "A purpur End ship on its side among the crystal spires of the outer End. The chests on board hold End City treasure.",
    "settle": true
   },
   {
@@ -124,13 +124,13 @@
    "commands": [
     "time set 6000",
     "weather clear",
-    "execute in minecraft:overworld run tp @p 12000 306 0",
+    "execute in minecraft:overworld run tp @p 100 306 100",
     "sleep 30",
-    "execute in minecraft:overworld run fill 11990 300 -10 12010 300 10 minecraft:smooth_quartz",
+    "execute in minecraft:overworld run fill 90 300 90 110 300 110 minecraft:smooth_quartz",
     "gamerule doImmediateRespawn true",
     "clear @p",
-    "execute in minecraft:overworld run spawnpoint @p 12000 301 0 -45",
-    "execute in minecraft:overworld run tp @p 12000 301 0 -45 5",
+    "execute in minecraft:overworld run spawnpoint @p 100 301 100 -45",
+    "execute in minecraft:overworld run tp @p 100 301 100 -45 5",
     "gamemode survival @p",
     "sleep 3",
     "give @p the_sift:siftite_sword",
@@ -142,22 +142,8 @@
     "kill @p"
    ],
    "wait": 4,
-   "caption": "Seconds after dying on purpose with Siftite in the inventory: the player is back at the spawn point with nothing. The Ascension quest 'You Can Take It with You' asks for exactly this.",
+   "caption": "Three seconds after dying on purpose, back at the world spawn with a full set of hearts: the Siftite sword, chestplate and five ingots are already in the hotbar again. Seven diamonds stayed in the grave; the paper is the gravestone's obituary.",
    "settle": false
-  },
-  {
-   "name": "siftite-back",
-   "title": "New quest in 0.59.0: the Siftite is back",
-   "commands": [
-    "sleep 6",
-    "data get entity @p Inventory",
-    "execute as @e[type=minecraft:item,x=12000,y=301,z=0,distance=..20] run data get entity @s Item",
-    "execute if entity @p[advancements={the_sift:the_sift/keep_inventory=true}]"
-   ],
-   "wait": 2,
-   "caption": "The same platform a few seconds later. The Siftite sword, chestplate and ingots came back through a small rift; the diamonds stayed behind.",
-   "settle": false,
-   "gamemode": "survival"
   },
   {
    "name": "christmas-day",
