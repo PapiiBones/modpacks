@@ -396,8 +396,10 @@ def main():
     shutil.rmtree(server / "world", ignore_errors=True)
     props = server / "server.properties"
     kv = dict(l.split("=", 1) for l in props.read_text().splitlines() if "=" in l and not l.startswith("#"))
+    # no watchdog: it counts all the lag the locates and probes left behind as one tick and killed a healthy server
+    # after five minutes of it (2026-12-27, as in boot_test on 2026-12-24). alive() notices a real hang.
     kv.update({"online-mode": "false", "view-distance": "5", "simulation-distance": "4", "spawn-protection": "0",
-               "level-seed": str(pack.get("screenshot_seed", "bones-ascension")), "max-tick-time": "300000",
+               "level-seed": str(pack.get("screenshot_seed", "bones-ascension")), "max-tick-time": "-1",
                "enforce-secure-profile": "false", "broadcast-console-to-ops": "false"})
     props.write_text("".join(f"{k}={v}\n" for k, v in kv.items()))
     # both JVMs share one box: each JVM uses ~3 GB on top of its heap (seen: 6 GB heap -> 7.6 GB RSS), so keep the heaps at 4 + 4 GB (3 GB ran out generating the End) on a 16 GB box so the kernel doesn't kill one

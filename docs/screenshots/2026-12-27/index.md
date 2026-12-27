@@ -1,5 +1,5 @@
 # Bones Ascension 0.60.0: screenshot tour
-Taken 2026-12-27 by `scripts/client_shots.py` (software rendering, 1280x720, render distance 5). Newest places first, then the seven milestones, then the rest of the Sunday tour. 50 shots.
+Taken 2026-12-27 by `scripts/client_shots.py` (software rendering, 1280x720, render distance 5). Newest places first, then the seven milestones, then the rest of the Sunday tour. 60 shots.
 
 ## 01. Loading
 ![loading](01-loading.jpg)
@@ -250,3 +250,53 @@ Chef's Delight villagers: a Cook at a Farmer's Delight skillet (middle) and a Ch
 ![christmas-deck](50-christmas-deck.jpg)
 
 Born in Chaos's Krampus (right) and a Krampus henchman (left) on a snow deck, in front of a wall of Create: Confectionery gingerbread bricks with a row of gingerbread blocks and candy cane blocks at the corners. In the middle is Hexalia's ritual table. The item frames on the wall hold this update's quest items. Left to right: a gingerbread man, a Spelunkery parachute and depth gauge, and a Hexalia Sage Pendant. Krampus hides the Brew of Daybloom. Retaken once: on the first try the server was 48 s behind and the deck chunks hadn't drawn.
+
+## 51. New quest in 0.51.0: a When Dungeons Arise monastery
+![monastery](51-monastery.jpg)
+
+A monastery from When Dungeons Arise, 1754 blocks from spawn on the test seed. The new Dungeon Delving quest 'When Dungeons Arise' sends players here.
+
+## 52. New quest in 0.51.0: bones in the void
+![dragon-skeleton](52-dragon-skeleton.jpg)
+
+A Nullscape dragon skeleton in the outer End. The Ascension quest 'Bones in the Void' asks players to find one.
+
+## 53. New in 0.50.0: Born in Chaos and the new machines
+![chaos-deck](53-chaos-deck.jpg)
+
+Back row: Mystical Automation's farmer, infuser and crafter, Applied Pneumatics' ME pressure and temperature interfaces, an Ender Villages composter and a dark metal deposit. Front row: a skeleton thrasher, Born in Chaos's Lord Pumpkinhead (on foot; the felsteed is a separate mob) and a dread hound (frozen for the photo), between an infernal pumpkin and a dark metal block.
+
+## 54. New in 0.50.0: a fortress in the jungle
+![jungle-fortress](54-jungle-fortress.jpg)
+
+Repurposed Structures' Jungle Fortress: a Nether fortress rebuilt in mossy stone for the jungle. The Dungeon Delving quest 'Every Biome a Fortress' sends players here.
+
+## 55. New in 0.50.0: a village in the End
+![ender-village](55-ender-village.jpg)
+
+Ender Villages: purpur houses, ender wheat fields and ender villagers on the End highlands. The Ascension quest 'Villages in the Void' points here.
+
+## 56. New in 0.50.0: a Born in Chaos dark tower
+![dark-tower](56-dark-tower.jpg)
+
+A Born in Chaos dark tower in a forest, one of the mod's haunted structures.
+
+## 57. Polish in 0.49.0: blocks that finally have quests
+![quest-deck](57-quest-deck.jpg)
+
+Blocks from today's new and fixed quests. Back row: Functional Storage drawer and controller, the Cooking for Blockheads fridge, the Nether Stove, the Hephaestus Forge and the Iron's Jewelry jewelcrafting station, then an Aquaculture tackle box. Front row: an Industrial Foregoing pity frame and fluid extractor, a PneumaticCraft air compressor, a Productive Bees centrifuge and advanced hive, an Evolved Mekanism alloyer and a hypertube entrance. The fridge, stove and forge quests were uncompletable until today.
+
+## 58. New in 0.47.0: a tower on the Moon
+![moon-tower](58-moon-tower.jpg)
+
+Towers of the Wild: Modded puts a tower with a Waystone on the Moon, Mars, Venus, Mercury and Glacio. The Space Race quest 'A Tower on the Moon' sends players here.
+
+## 59. New in 0.47.0: an abandoned airship hangar
+![hangar](59-hangar.jpg)
+
+Create: Hangars scatters airship hangars across the overworld, with Aeronautics parts in the chests. The Skyward quest 'Somebody's Hangar' points here.
+
+## 60. New in 0.47.0: thrusters, radar and drive-by-wire
+![flight-deck](60-flight-deck.jpg)
+
+Today's machines on one deck: Create Propulsion thrusters (fuel, ion, vector, RCS) and wings, a Create Radars bearing, fire controller and monitor, a Drive By Wire controller hub, a brass universal joint and a Nether stove.
