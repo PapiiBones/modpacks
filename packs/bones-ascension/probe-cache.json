@@ -1,6 +1,10 @@
 {
   "bones-ascension minecraft:overworld@create_sky_village:skyvillage at -944,-2992 offset 79,94 r64": [-889, 254, -2874],
+  "bones-ascension minecraft:overworld@create_structures_arise:windmill at 816,-1264 offset 0,0 r32": [784, 99, -1256],
+  "bones-ascension minecraft:overworld@dungeons_arise:monastery at -1568,-784 offset 0,0 r48": [-1608, 197, -832],
   "bones-ascension minecraft:overworld@hexalia:herbalist_hut at -1456,3168 offset 0,0 r24": [-1448, 84, 3160],
   "bones-ascension minecraft:overworld@nova_structures:lone_citadel at -2208,3184 offset 0,0 r64": [-2184, 179, 3200],
-  "bones-ascension minecraft:the_end@nova_structures:end_lighthouse at -448,-1168 offset 0,0 r32": [-472, 75, -1176]
+  "bones-ascension minecraft:overworld@repurposed_structures:fortress_jungle at -4640,-6192 offset 0,0 r32": [-4624, 90, -6160],
+  "bones-ascension minecraft:the_end@nova_structures:end_lighthouse at -448,-1168 offset 0,0 r32": [-472, 75, -1176],
+  "bones-ascension minecraft:the_end@nullscape:dragon_skeleton at 1536,-2000 offset 0,0 r32": [1512, 47, -1984]
 }
