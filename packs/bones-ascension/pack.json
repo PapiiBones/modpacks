@@ -1976,7 +1976,9 @@
       "side": "client",
       "category": "ui",
       "why": "Boss Checklist: an in-game boss roster with models, drops and kill state; 50 of its bosses come from pack mods, the Ascension 'slay the roster' tracker",
-      "chapter": "ascension"
+      "chapter": "ascension",
+      "pin": "5.4.0",
+      "pin_reason": "5.5.0 (2026-12-24) bundles yo_telemetry, which sends analytics to yori3o.com from every player's client unless they opt out, and its changelog does not say so. Unpin only if the owner accepts that, or ship config/yori3o-telemetry/mode.txt with 'off'."
     },
     {
       "slug": "appflux",

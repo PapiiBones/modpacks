@@ -18,6 +18,12 @@ class DataErrors(unittest.TestCase):
         self.assertIsNone(data_error(CONSOLE.replace("RecipeManager", "ItemStack")))
         self.assertIsNone(data_error("no log line\n"))
 
+    def test_broken_loot_modifier_is_logged_as_a_warning(self):
+        line = ("[16:26:11] [Server thread/WARN] [ne.ne.ne.co.lo.LootModifierManager/]: Could not decode "
+                "GlobalLootModifier with json id mynethersdelight:add_loot_bastion_treasure - error: No key table\n")
+        self.assertTrue(data_error(line).startswith("Could not decode GlobalLootModifier"))
+        self.assertIsNone(data_error(line.replace("Could not decode GlobalLootModifier", "Something else")))
+
     def test_new_known_and_gone(self):
         known = [(re.compile(m), {"match": m, "why": "x"}) for m in ("recipe a:", "recipe z:")]
         new, gone = split_errors(["recipe a:b", "recipe c:d", "recipe c:d"], known)

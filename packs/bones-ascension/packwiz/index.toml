@@ -407,7 +407,7 @@ metafile = true
 
 [[files]]
 file = "mods/boss-checklist.pw.toml"
-hash = "5152bdf8efc07f0fccc828f5bc6201a0551d26e7239f9469c510c05ef03cc1b8"
+hash = "4295c4b5dafe06f37ff50a35f9c48a5568e1bc9101d31216d328897b46343c22"
 metafile = true
 
 [[files]]

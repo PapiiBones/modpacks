@@ -9,10 +9,13 @@ harmless noise as errors, which would fail the boot at random.
 import json, re
 
 DATA_LOGGERS = {"RecipeManager", "LootDataType", "TagLoader", "AdvancementTree", "ServerAdvancementManager",
-                "SimpleJsonResourceReloadListener"}
+                "SimpleJsonResourceReloadListener", "LootModifierManager"}
 
 # both the console's "[minecraft/RecipeManager]" and latest.log's "[net.minecraft...RecipeManager/]"
-LINE_RE = re.compile(r"/(?:ERROR|FATAL)\] \[([^\]]*)\]: (.*)")
+LINE_RE = re.compile(r"/(ERROR|FATAL|WARN)\] \[([^\]]*)\]: (.*)")
+
+# NeoForge only warns when it drops a loot modifier
+WARN_RE = re.compile(r"Could not decode GlobalLootModifier ")
 
 
 def data_error(line):
@@ -20,8 +23,10 @@ def data_error(line):
     m = LINE_RE.search(line)
     if not m:
         return None
-    logger = re.split(r"[./]", m[1].rstrip("/"))[-1]
-    return m[2].rstrip() if logger in DATA_LOGGERS else None
+    level, logger, msg = m[1], re.split(r"[./]", m[2].rstrip("/"))[-1], m[3].rstrip()
+    if level == "WARN":
+        return msg if WARN_RE.match(msg) else None
+    return msg if logger in DATA_LOGGERS else None
 
 
 def load_known(path):
