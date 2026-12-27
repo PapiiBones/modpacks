@@ -55,7 +55,7 @@
     "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-9 ~34 ~-9 -45.0 62.0"
    ],
    "wait": 45,
-   "caption": "A Structory graveyard.",
+   "caption": "A Structory graveyard, 1,678 blocks from spawn on the test seed.",
    "settle": true
   },
   {
@@ -70,7 +70,7 @@
     "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-9 ~20 ~-9 -45.0 52.0"
    ],
    "wait": 45,
-   "caption": "An Explorify Mausoleum in the woods.",
+   "caption": "An Explorify Mausoleum in the woods, 1,236 blocks from spawn on the test seed.",
    "settle": true
   },
   {
@@ -85,7 +85,7 @@
     "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-40 ~40 ~-40 -45.0 28.0"
    ],
    "wait": 45,
-   "caption": "A Repurposed Structures city.",
+   "caption": "A Repurposed Structures city: towers and bridges above the jungle canopy. The nearest one was 14,444 blocks from spawn; today's datapack change brings it to 3,062.",
    "settle": true
   },
   {
@@ -99,7 +99,7 @@
     "execute in minecraft:the_nether positioned {x} 48 {z} run tp @p ~-16 ~ ~-16 -45.0 20.0"
    ],
    "wait": 45,
-   "caption": "The Nether Port on the lava shore.",
+   "caption": "A Dungeons and Taverns Nether Port, 2,684 blocks from the Nether's centre on the test seed.",
    "settle": true
   },
   {
@@ -113,7 +113,7 @@
     "execute in minecraft:the_nether positioned {x} 92 {z} run tp @p ~-36 ~ ~-36 -45.0 24.0"
    ],
    "wait": 45,
-   "caption": "A Nether Keep.",
+   "caption": "The brick halls of a Nether Keep, only 334 blocks from the Nether's centre on the test seed.",
    "settle": true
   },
   {
@@ -127,7 +127,7 @@
     "execute in minecraft:the_nether positioned {x} 85 {z} run tp @p ~-44 ~ ~-44 -45.0 24.0"
    ],
    "wait": 45,
-   "caption": "A Nether City: towers joined by bridges.",
+   "caption": "One tower of a Repurposed Structures Nether City above the lava sea, with bridges reaching out from it. Blazes spawn all over it.",
    "settle": true
   },
   {
@@ -142,7 +142,7 @@
     "execute in minecraft:the_end positioned {tx} {ty} {tz} run tp @p ~-30 ~10 ~-30 -45.0 18.0"
    ],
    "wait": 45,
-   "caption": "A Dungeons and Taverns End Lighthouse.",
+   "caption": "A Dungeons and Taverns End Lighthouse on the outer islands, 1,203 blocks from the centre of the End. Shulkers guard it and the vault is inside.",
    "settle": true
   },
   {
