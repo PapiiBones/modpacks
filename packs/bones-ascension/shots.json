@@ -99,7 +99,7 @@
     "execute in minecraft:the_nether positioned {x} 48 {z} run tp @p ~-16 ~ ~-16 -45.0 20.0"
    ],
    "wait": 45,
-   "caption": "A Dungeons and Taverns Nether Port, 2,684 blocks from the Nether's centre on the test seed.",
+   "caption": "A Dungeons and Taverns Nether Port behind a basalt outcrop: crimson wood on the left, nether brick on the right. 2,684 blocks from the Nether's centre on the test seed.",
    "settle": true
   },
   {
