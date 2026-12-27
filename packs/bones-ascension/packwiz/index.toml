@@ -326,7 +326,7 @@ metafile = true
 
 [[files]]
 file = "mods/ars-n-spells.pw.toml"
-hash = "45623475e2816e4d428ca2922dab9d5b68ab737b1311c8a060e3ccdd31573f9f"
+hash = "422f3d6b0ce76b75e8b45fd94eccf8e33a7f1602a74085b867c92c8309dd0a91"
 metafile = true
 
 [[files]]
@@ -446,7 +446,7 @@ metafile = true
 
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
-hash = "cb6cb7b3f30a6e31d238d745ad99d15dfce1e0ff8f178b556d94fc389220b636"
+hash = "7f9ea9b90a5fba707198f223dcc5919aa38b51e30aaa3960865890ee941d50de"
 metafile = true
 
 [[files]]
