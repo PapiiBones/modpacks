@@ -1,0 +1,21 @@
+{
+  "_comment": "Recipes, loot tables and advancements that fail to load and that we chose to leave. scripts/boot_test.py fails on any other. Regexes, matched against the log message.",
+  "errors": [
+    {"match": "loot_table\\]:railways:blocks/track_(biomesoplenty|blue_skies|byg|create_dd|hexcasting|natures_spirit|quark|tfc)_", "why": "Steam 'n' Rails tracks for wood types of mods we don't have."},
+    {"match": "loot_table\\]:create_connected:blocks/dye_depot_", "why": "Fan catalysts for Dye Depot, which we don't have."},
+    {"match": "loot_table\\]:create_enchantment_industry:blocks/(affix_augmentor|brass_bookshelf|creative_bookshelf|ender_woven_bag|gem_cutter|infuser) ", "why": "Blocks for Apothic mods, which the owner declined."},
+    {"match": "loot_table\\]:discerning_the_eldritch:spawners/cultist_base/apothic_ominous_items ", "why": "Loot for the Apothic mods, which the owner declined."},
+    {"match": "loot_table\\]:wares:chests/village/", "why": "Village warehouses for Wares, which we don't have."},
+    {"match": "loot_table\\]:createdieselgenerators:blocks/andesite_girder_strut ", "why": "Compat with Strut Your Stuff, which we don't have."},
+    {"match": "loot_table\\]:extendedae:blocks/ex_emc_interface ", "why": "Compat with ProjectE's EMC, which we don't have."},
+    {"match": "loot_table\\]:irons_jewelry:generate_jewelry_test_materials ", "why": "The mod author's test table."},
+    {"match": "loot_table\\]:sfm:blocks/buffer ", "why": "The block is not registered in this version."},
+    {"match": "recipe create:(smelting|blasting)/silver_ingot_compat_galosphere:", "why": "Galosphere renamed its silver to palladium; palladium has its own smelting recipes."},
+    {"match": "recipe discerning_the_eldritch:alchemist_cauldron/(empty|fill)_liquid_malice_bucket:", "why": "The bucket is not registered in this version."},
+    {"match": "recipe malum:malum/spirit_repair/occultism/(white|gold|purple|red)_chalk:", "why": "Repaired in kubejs/server_scripts/fixes.js."},
+    {"match": "recipe malum:create/milling/grim_talc:", "why": "Repaired in kubejs/server_scripts/fixes.js."},
+    {"match": "recipe createdeco:placard:", "why": "Repaired in kubejs/server_scripts/fixes.js."},
+    {"match": "recipe mekaweapons:bow_limb:", "why": "Repaired in kubejs/server_scripts/fixes.js."},
+    {"match": "^Couldn't load advancements: \\[(?:(?:minecraft:wander_add_map|dungeons_arise:find_thornborn_towers|dungeons_arise:find_fishing_hut|minecraft:give_quest_trader_trade)(?:, )?)+\\]", "why": "Their parent advancements don't exist. No quest uses them."}
+  ]
+}

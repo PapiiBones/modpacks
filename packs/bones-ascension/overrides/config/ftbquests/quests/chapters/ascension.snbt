@@ -997,5 +997,40 @@
 			x: 4.0d
 			y: 11.0d
 		}
+		{
+			dependencies: ["3CA1F7394DCA2996"]
+			icon: {
+				count: 1
+				id: "minecraft:end_rod"
+			}
+			id: "1B94E2AADD4F18D6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7A0C05D6B247EFDC"
+					item: {
+						count: 1
+						id: "minecraft:shulker_shell"
+					}
+					type: "item"
+				}
+				{
+					id: "270E9B7CAEA7D438"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:end/find_end_lighthouse"
+					criterion: ""
+					id: "3A7C8971E1AB0A72"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 4.0d
+		}
 	]
 }

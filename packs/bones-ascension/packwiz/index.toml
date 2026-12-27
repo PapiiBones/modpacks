@@ -22,7 +22,7 @@ hash = "460846c17888888ee3f560977a924f9204770aee0e2d2bf956f12063716b45d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "e9b7f780d46cff98c8769eb53a1b6d14a96fd89ece0df9b3c71d85db9942b493"
+hash = "3b2d51d11a85a64c4a23ced790611864fc816467ac291b73d1e83d69669482a2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
@@ -34,7 +34,7 @@ hash = "e10e34b3dc63460ed0bf8396f0f1e1db716c94ce339700b2a4d62629ec1fbd5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "daed18e54a4e1456e056876eb203c4f85e9f57ed28963df84db2f4f0e397a9dc"
+hash = "726c092bb2167b84281e78d400f53af1ff64b194425c6e3cd339b937e6b9acca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "65ff8a4bccb8282db34ff12b006d59315a9236d979aa6ca10bc3a0dcd03c6b63"
+hash = "e2c4fb3b08f823da5b39341c4145c620a3f3815c09ce18ae43a1b4596e2a1ae2"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -170,7 +170,7 @@ hash = "bcc0cf01261be825f230ec02b13b997f5411a399f095a3c50160a150e6fd6047"
 
 [[files]]
 file = "kubejs/server_scripts/fixes.js"
-hash = "abd01ff88bd206e96fac904a06450836dd36f485477966966c0c03438af5a92d"
+hash = "bfb6d9e8cfa89ec3dacc62bcc826192825a75a49de5fbb12f375ad418438b0a8"
 
 [[files]]
 file = "kubejs/server_scripts/gates.js"
@@ -407,7 +407,7 @@ metafile = true
 
 [[files]]
 file = "mods/boss-checklist.pw.toml"
-hash = "4295c4b5dafe06f37ff50a35f9c48a5568e1bc9101d31216d328897b46343c22"
+hash = "5152bdf8efc07f0fccc828f5bc6201a0551d26e7239f9469c510c05ef03cc1b8"
 metafile = true
 
 [[files]]
@@ -637,7 +637,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-railways-navigator.pw.toml"
-hash = "09e75459ce7da81a6b735d18fa1f2ca1e72893ec8e54338a94b366c0f3ed8115"
+hash = "9ee97f4559aa5c373235cdcde3ab2bef6ae8d3ec88a40be1261e3adb6390770c"
 metafile = true
 
 [[files]]
@@ -1632,7 +1632,7 @@ metafile = true
 
 [[files]]
 file = "mods/the-bumblezone.pw.toml"
-hash = "d8bb2504115ae72a783ec95744f1f42c47f6c8bc4c942e8f6091dfe8960137f5"
+hash = "caac7043dd450f55d3b09a763c598a334225f8409f39a5cb41ed042839455d4c"
 metafile = true
 
 [[files]]

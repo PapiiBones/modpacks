@@ -18,12 +18,13 @@ test (boss arenas that never generate are invisible to a plain boot). Every boot
 also sends "give @a <id>" for each questbook item id and fails on "Unknown item",
 and "execute if entity @e[type=<id>,limit=1]" for each kill-task entity id (fails on an unknown type),
 which catches ids the jar scan can't (a model or lang key with no registered item). The last log lines, any crash report, and mod-loading errors are printed.
-If packs/<name>/live.json exists, its in-game checks (see LiveChecks) run before the locates.
+A recipe, loot table, tag or advancement that fails to load also fails the test, unless packs/<name>/known_errors.json
+lists it (see log_errors.py). If packs/<name>/live.json exists, its in-game checks (see LiveChecks) run before the locates.
 Needs Java 21 on PATH.
 """
 import argparse, atexit, fcntl, hashlib, json, os, pathlib, re, shutil, signal, subprocess, sys, threading, time, tomllib, urllib.parse, urllib.request, zipfile
 
-import ids
+import ids, log_errors
 
 UA = {"User-Agent": "PapiiBones/modpacks boot_test"}
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -277,8 +278,11 @@ def boot_once(work, a, pack):
         proc.stdin.flush()
 
     pat = re.compile(r"(ERROR|FATAL|Exception|Missing or unsupported mandatory dependencies|Mod loading error)")
-    quest_lines, unknown, unknown_ents, fixes = [], set(), set(), []
+    quest_lines, unknown, unknown_ents, fixes, data_errors = [], set(), set(), [], []
+    known_errors = log_errors.load_known(ROOT / "packs" / a.pack / "known_errors.json")
     for line in proc.stdout:
+        if msg := log_errors.data_error(line):
+            data_errors.append(msg)
         if "is not correct. Correcting" in line:
             fixes.append(line)
         if bad := unknown_item(line):
@@ -341,6 +345,7 @@ def boot_once(work, a, pack):
         if notable:
             print(f"  ({len(notable)} ERROR/Exception lines logged; see {work}/logs/latest.log)")
         loop_fail = report_config_loops(fixes)
+        data_fail = log_errors.report(data_errors, known_errors)
         items, ents = quest_item_ids(ROOT / "packs" / a.pack), quest_entity_ids(ROOT / "packs" / a.pack)
         bad_items, bad_ents = quest_item_failures(unknown, items), quest_item_failures(unknown_ents, ents)
         if bad_items:
@@ -349,7 +354,7 @@ def boot_once(work, a, pack):
         if bad_ents:
             print("QUEST ID FAIL (the live entity registry says unknown entity type; kill tasks):\n  "
                   + "\n  ".join(bad_ents))
-        if bad_items or bad_ents or loop_fail:
+        if bad_items or bad_ents or loop_fail or data_fail:
             return 1
         print(f"  items: all {len(items)} questbook item ids are registered")
         print(f"  entities: all {len(ents)} questbook kill-task entity ids are registered")

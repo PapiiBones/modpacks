@@ -2717,5 +2717,247 @@
 			x: 16.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			icon: {
+				count: 1
+				id: "minecraft:skeleton_skull"
+			}
+			id: "4137F2FFD8CBE715"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "61D70D04B690CAA1"
+					item: {
+						count: 1
+						id: "minecraft:candle"
+					}
+					type: "item"
+				}
+				{
+					id: "32A2C7F8ADDABCF8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "26AD09C55BA4CC92"
+					structure: "structory:graveyard"
+					type: "structure"
+				}
+			]
+			x: -2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4137F2FFD8CBE715"]
+			icon: {
+				count: 1
+				id: "minecraft:mossy_stone_bricks"
+			}
+			id: "03F4203D9F9D9E05"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "6967F8C93BBB5766"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "01D231412BA2B120"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "61F901F5368EBC60"
+					structure: "explorify:mausoleum"
+					type: "structure"
+				}
+			]
+			x: -4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["03F4203D9F9D9E05"]
+			icon: {
+				count: 1
+				id: "minecraft:chiseled_deepslate"
+			}
+			id: "0385CE8CBBA05C32"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "0637875F1230385D"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "5D3CFBBA6D297587"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "06E772EA79B7D260"
+					structure: "nova_structures:undead_crypt"
+					type: "structure"
+				}
+			]
+			x: -6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2A23503007020427"]
+			icon: {
+				count: 1
+				id: "minecraft:brown_banner"
+			}
+			id: "401771C3001064FB"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "2F736C79D4CAF246"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "041D145DEF5AE8F5"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "repurposed_structures:city_overworld"
+					criterion: ""
+					id: "0A13AA4FA938C485"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["530AA9CDD6E2AD32"]
+			icon: {
+				count: 1
+				id: "minecraft:red_nether_bricks"
+			}
+			id: "1D7A75F5AC27893B"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "50B4EFA257676D07"
+					item: {
+						count: 1
+						id: "minecraft:magma_cream"
+					}
+					type: "item"
+				}
+				{
+					id: "15E939D2BCAAA19E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:nether/find_port"
+					criterion: ""
+					id: "0D8354715E9A4C37"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1D7A75F5AC27893B"]
+			icon: {
+				count: 1
+				id: "minecraft:chiseled_nether_bricks"
+			}
+			id: "184AD0D559E2CFC1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "07021C7A5B5F6E3E"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "2FC0CEADFCDF4DA8"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "nova_structures:nether/find_keep"
+					criterion: ""
+					id: "286F1D12EFA18BDD"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1D7A75F5AC27893B"]
+			icon: {
+				count: 1
+				id: "minecraft:red_banner"
+			}
+			id: "1C432FD08AF4ED87"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "58EF0DAF90034F0D"
+					item: {
+						count: 1
+						id: "minecraft:blaze_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "71572AB5B452D66F"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "repurposed_structures:city_nether"
+					criterion: ""
+					id: "5A04B0048DDA51BB"
+					type: "advancement"
+				}
+			]
+			x: 20.0d
+			y: -2.0d
+		}
 	]
 }

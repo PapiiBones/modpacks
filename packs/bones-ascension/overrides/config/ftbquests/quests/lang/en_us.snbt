@@ -46,8 +46,12 @@
 	quest.01D649A8DA6DDA9B.title: "Seasoned Looter"
 	quest.034B70CA9DA1FDE1.quest_desc: ["The chapter capstone: a wall of advanced monitors showing your base at a glance.", "Put a wired modem on an AE2 ME Interface or a Mekanism energy cube and display item counts, power and machine status. Tick it when the wall is live."]
 	quest.034B70CA9DA1FDE1.title: "Base Dashboard"
+	quest.0385CE8CBBA05C32.quest_desc: ["Far below the churchyards, Dungeons and Taverns buried an &cUndead Crypt&r: rows of graves with zombie, skeleton and spider spawners between them.", "", "Almost every grave holds a chest. Explorer's Compass can lead you to a crypt."]
+	quest.0385CE8CBBA05C32.title: "The Undead Crypt"
 	quest.03D4239A4FB936F0.quest_desc: ["A full set of gravitite armor gives you a much higher jump and no fall damage. Very handy in a dimension made of floating islands."]
 	quest.03D4239A4FB936F0.title: "Defying Gravity"
+	quest.03F4203D9F9D9E05.quest_desc: ["Some families could afford more than a headstone. &8Explorify's&r Mausoleums stand in forests and taigas.", "", "Zombies still spawn in them. Bring torches as well as a sword."]
+	quest.03F4203D9F9D9E05.title: "Family Plot"
 	quest.04065116B8523840.quest_desc: ["Immersive Petroleum hides oil reservoirs underground. Use a Seismic Survey Tool to find one before you build."]
 	quest.04065116B8523840.title: "Black Gold"
 	quest.0445D151E4BEA270.quest_desc: ["Mine Starlit Diamond in Eternal Starlight. The final recipe needs two."]
@@ -173,6 +177,8 @@
 	quest.17C3AA2460B77923.title: "How Deep?"
 	quest.17D46F954C8CD0C2.quest_desc: ["You have power from Immersive Engineering, Powah, Create and Mekanism, and no idea how much is flowing. Put an &7Energy Meter&r in a cable line: it shows FE/t, can cap the rate, and works as a redstone switch.", "A CC: Tweaked computer can read it as a peripheral."]
 	quest.17D46F954C8CD0C2.title: "Read the Meter"
+	quest.184AD0D559E2CFC1.quest_desc: ["A &cNether Keep&r is a fortress that took its job seriously. Wither skeletons walk its halls in packs of five.", "", "Its trial spawners drop &6Nether Keep Keys&r, the only keys its vaults take. Inside: a Netherite Upgrade, ancient debris or even an ingot, with luck."]
+	quest.184AD0D559E2CFC1.title: "Keep Out"
 	quest.18851188C895C0E0.quest_desc: ["Mekanism More Machine adds a CNC line: the Stamper, Lathe and Rolling Mill turn ingots into plates, rods and wire without Create or IE.", "Every new machine also has basic to ultimate factory tiers, so upgrade them the same way as your enrichment chambers."]
 	quest.18851188C895C0E0.title: "Machine Shop"
 	quest.18A542FFA50BD3D9.quest_desc: ["The Gold Dungeon sits on a golden island at the edge of the Aether. The Sun Spirit has kept the Aether in eternal day.", "Fire resistance and ice accessories help. Bounce its fireballs and ice crystals back at it. When it falls, night comes back to the Aether and you can finally sleep there."]
@@ -197,8 +203,12 @@
 	quest.1B132A16B5612A93.title: "Alloy of the Deep"
 	quest.1B6BEAF56185AD33.quest_desc: ["The &aLichen Caves&r glow under your boots. &bSpectres&r drift between the mushrooms there.", "", "Catch one with a glass bottle. Over a palladium ingot, the bottle becomes a Spectre Flare."]
 	quest.1B6BEAF56185AD33.title: "Light in a Bottle"
+	quest.1B94E2AADD4F18D6.quest_desc: ["If the End has shipwrecks, it also has &dlighthouses&r. Shulkers keep this one.", "", "Its trial spawners can drop the &6End Ship Key&r that opens the vault. Look for one on the outer islands."]
+	quest.1B94E2AADD4F18D6.title: "The Light at the End"
 	quest.1BA926C70EDFC02D.quest_desc: ["The main island is only the start. Past 1000 blocks out, Nullscape breaks the End into floating continents, crystal spires and canyons that drop into the void.", "Glide out with the elytra, and bring Ender Pearls: the gaps are wider than they look."]
 	quest.1BA926C70EDFC02D.title: "Beyond the Islands"
+	quest.1C432FD08AF4ED87.quest_desc: ["The Nether has a skyline. Repurposed Structures' &cNether Cities&r are towers joined by bridges, and nearly everyone who lives there is a &6blaze&r.", "", "The chests run to gold, and now and then netherite."]
+	quest.1C432FD08AF4ED87.title: "Blazing City"
 	quest.1C6F74F54C8A6A2B.quest_desc: ["Step into a hypertube entrance and get shot along a glass tube to wherever it ends. Rotational power keeps it running.", "Faster than a train for short hops between bases."]
 	quest.1C6F74F54C8A6A2B.title: "Hypertubes"
 	quest.1C76A4D9F9A81425.quest_desc: ["Irradiate the right elements to make a neutron source pellet, the first step toward refined californium."]
@@ -213,6 +223,8 @@
 	quest.1D33CE1E16324C2C.title: "Certus Farm"
 	quest.1D5D5F762EC6DCD8.quest_desc: ["Advanced computers, turtles and monitors are made of gold. They show colour and take mouse clicks, so you can build touchscreen menus."]
 	quest.1D5D5F762EC6DCD8.title: "Golden Hardware"
+	quest.1D7A75F5AC27893B.quest_desc: ["Someone used to ship goods across the lava. The &cNether Port&r is still stacked with supplies, and blazes and wither skeletons guard the docks.", "", "Fire resistance first, looting second."]
+	quest.1D7A75F5AC27893B.title: "Any Port in a Firestorm"
 	quest.1DE5666A403EDEC7.quest_desc: ["The Gatekeeper guards the way into the Golem Forge. Challenge it at its arena."]
 	quest.1DE5666A403EDEC7.title: "The Gatekeeper"
 	quest.1F51F0D9827FCB00.quest_desc: ["Create: Central Kitchen lets Create run a Farmer's Delight kitchen. A Mechanical Arm loads a Cutting Board, a Deployer holding a knife or a Mechanical Saw cuts on it, a Blaze Burner heats a Cooking Pot, and a funnel takes the cooked meals out.", "", "Put it together: a Fisherman's Trap feeds a hopper, a belt carries the fish to the cutting board, and the pot cooks Ocean's Delight meals without you."]
@@ -445,6 +457,8 @@
 	quest.3FA1755119FCAE80.title: "Power Where It's Needed"
 	quest.3FF02F2842C6C224.quest_desc: ["The quantum computer is a crafting CPU multiblock with huge storage and multi-threading.", "It is the chapter capstone: one machine that crafts any pattern on the network, many at a time."]
 	quest.3FF02F2842C6C224.title: "Quantum Computer"
+	quest.401771C3001064FB.quest_desc: ["Among the giant trees of the old growth taigas stands a whole &6city&r of towers and bridges, built by Repurposed Structures.", "", "They are rare, so take the Explorer's Compass. Loot the houses from the ground up."]
+	quest.401771C3001064FB.title: "Skyward City"
 	quest.40201F58EA9F67B2.quest_desc: ["It's December. &6Create: Confectionery&r mixes sugar, a slime ball and a mundane potion over a heated basin into candy canes.", "Four per batch. You can make tools out of them, too, if you insist."]
 	quest.40201F58EA9F67B2.title: "Candy Canes"
 	quest.4066EC5E3339D855.quest_desc: ["&7Create Radars&r adds a &6Radar Bearing&r that sweeps the sky and a &6Fire Controller&r that aims Create Big Cannons at what it sees.", "Every part is also a CC peripheral: write your own targeting rules in Lua."]
@@ -453,6 +467,8 @@
 	quest.40AD333B82680165.title: "The Ascension"
 	quest.4102F541030B2F0C.quest_desc: ["Robo Bees carry Create packages from a Bee Port straight to a player. Bind a Portable Stock Ticker to your network and order from the factory wherever you are."]
 	quest.4102F541030B2F0C.title: "Special Delivery"
+	quest.4137F2FFD8CBE715.quest_desc: ["&7Structory's&r graveyards lie in plains, forests and old taigas. Nobody has visited in a while.", "", "Find one and dig out the chests. Nobody here will complain."]
+	quest.4137F2FFD8CBE715.title: "Rest in Pieces"
 	quest.41478B6016BC1A47.quest_desc: ["Three wither skeleton skulls on soul sand. Fight it somewhere you don't mind losing.", "&6Wither's Wrath&r makes it a real fight: it gains phases, dashes, skull barrages and minions as its health drops.", "Keep the Nether Star: the final recipe needs one."]
 	quest.41478B6016BC1A47.title: "Summon the Wither"
 	quest.41741BA9051794A4.quest_desc: ["Find Iron's Catacombs, home of the Dead King."]

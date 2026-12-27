@@ -1,12 +1,12 @@
 name = "boss-checklist"
-filename = "boss_checklist-neoforge-5.4.0+1.21.1.jar"
+filename = "boss_checklist-neoforge-5.5.0+1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/z1Dv56jq/versions/uLMcV8n5/boss_checklist-neoforge-5.4.0%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/z1Dv56jq/versions/n2yAlzI7/boss_checklist-neoforge-5.5.0%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "268a90d5ea77daa6bb8a9409d30849e2fd4617109b73bbb428c2c897d7976c7c882bb47e53cabaa695d5fb23b23b013e287888b0461a9b0feb9232d866d7946d"
+hash = "17f3af6cd38ed26c43d6b51bf729bfa2180aefebc079c639c059f8c545a744b9a43cd060b533bceeb813d1af27453532c4eba9f379517c31686fe19a8a339219"
 
 [update.modrinth]
 mod-id = "z1Dv56jq"
-version = "uLMcV8n5"
+version = "n2yAlzI7"

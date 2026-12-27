@@ -158,6 +158,11 @@
      "icon": "the_sift:siftite_chestplate",
      "desc": ["&3Siftite&r follows its owner. Die with some in your inventory and it doesn't drop: a small rift opens near you after you respawn and throws it back.", "", "Test it on purpose, with a nugget and somewhere cheap to die."],
      "tasks": [{"advancement": "the_sift:the_sift/keep_inventory"}],
-     "rewards": [{"item": "minecraft:totem_of_undying"}, {"xp": 300}]}
+     "rewards": [{"item": "minecraft:totem_of_undying"}, {"xp": 300}]},
+    {"key": "end-lighthouse", "title": "The Light at the End", "x": 14, "y": 4, "deps": ["end-shipwreck"], "optional": true,
+     "icon": "minecraft:end_rod",
+     "desc": ["If the End has shipwrecks, it also has &dlighthouses&r. Shulkers keep this one.", "", "Its trial spawners can drop the &6End Ship Key&r that opens the vault. Look for one on the outer islands."],
+     "tasks": [{"advancement": "nova_structures:end/find_end_lighthouse"}],
+     "rewards": [{"item": "minecraft:shulker_shell", "count": 2}, {"xp": 300}]}
   ]
 }

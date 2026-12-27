@@ -44,6 +44,108 @@
    "settle": true
   },
   {
+   "name": "graveyard",
+   "title": "New quest in 0.60.0: Rest in Pieces",
+   "locate": "structory:graveyard",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-22 ~18 ~-22 -45.0 30.0"
+   ],
+   "wait": 45,
+   "caption": "A Structory graveyard.",
+   "settle": true
+  },
+  {
+   "name": "mausoleum",
+   "title": "New quest in 0.60.0: Family Plot",
+   "locate": "explorify:mausoleum",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-18 ~14 ~-18 -45.0 28.0"
+   ],
+   "wait": 45,
+   "caption": "An Explorify Mausoleum in the woods.",
+   "settle": true
+  },
+  {
+   "name": "overworld-city",
+   "title": "New quest in 0.60.0: Skyward City",
+   "locate": "repurposed_structures:city_overworld",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-40 ~40 ~-40 -45.0 28.0"
+   ],
+   "wait": 45,
+   "caption": "A Repurposed Structures city.",
+   "settle": true
+  },
+  {
+   "name": "nether-port",
+   "title": "New quest in 0.60.0: Any Port in a Firestorm",
+   "locate": "minecraft:the_nether@nova_structures:nether_port",
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_nether run tp @p {x} 90 {z}",
+    "sleep 30",
+    "execute in minecraft:the_nether positioned {x} 62 {z} run tp @p ~-36 ~ ~-36 -45.0 24.0"
+   ],
+   "wait": 45,
+   "caption": "The Nether Port on the lava shore.",
+   "settle": true
+  },
+  {
+   "name": "nether-keep",
+   "title": "New quest in 0.60.0: Keep Out",
+   "locate": "minecraft:the_nether@nova_structures:nether_keep",
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_nether run tp @p {x} 90 {z}",
+    "sleep 30",
+    "execute in minecraft:the_nether positioned {x} 92 {z} run tp @p ~-36 ~ ~-36 -45.0 24.0"
+   ],
+   "wait": 45,
+   "caption": "A Nether Keep.",
+   "settle": true
+  },
+  {
+   "name": "nether-city",
+   "title": "New quest in 0.60.0: Blazing City",
+   "locate": "minecraft:the_nether@repurposed_structures:city_nether",
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_nether run tp @p {x} 90 {z}",
+    "sleep 30",
+    "execute in minecraft:the_nether positioned {x} 85 {z} run tp @p ~-44 ~ ~-44 -45.0 24.0"
+   ],
+   "wait": 45,
+   "caption": "A Nether City: towers joined by bridges.",
+   "settle": true
+  },
+  {
+   "name": "end-lighthouse",
+   "title": "New quest in 0.60.0: The Light at the End",
+   "locate": "minecraft:the_end@nova_structures:end_lighthouse",
+   "probe": 32,
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_end run tp @p {tx} 200 {tz}",
+    "sleep 30",
+    "execute in minecraft:the_end positioned {tx} {ty} {tz} run tp @p ~-30 ~10 ~-30 -45.0 18.0"
+   ],
+   "wait": 45,
+   "caption": "A Dungeons and Taverns End Lighthouse.",
+   "settle": true
+  },
+  {
    "name": "jungle-temple",
    "title": "New quest in 0.59.0: Temple Run",
    "locate": "betterjungletemples:jungle_temple",
