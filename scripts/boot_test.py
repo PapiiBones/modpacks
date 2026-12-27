@@ -18,13 +18,14 @@ test (boss arenas that never generate are invisible to a plain boot). Every boot
 also sends "give @a <id>" for each questbook item id and fails on "Unknown item",
 and "execute if entity @e[type=<id>,limit=1]" for each kill-task entity id (fails on an unknown type),
 which catches ids the jar scan can't (a model or lang key with no registered item). The last log lines, any crash report, and mod-loading errors are printed.
+A call into Create, Mekanism or AE2 that no longer resolves fails the test before the boot (see link_check.py).
 A recipe, loot table, tag or advancement that fails to load also fails the test, unless packs/<name>/known_errors.json
 lists it (see log_errors.py). If packs/<name>/live.json exists, its in-game checks (see LiveChecks) run before the locates.
 Needs Java 21 on PATH.
 """
 import argparse, atexit, fcntl, hashlib, json, os, pathlib, re, shutil, signal, subprocess, sys, threading, time, tomllib, urllib.parse, urllib.request, zipfile
 
-import ids, log_errors
+import ids, link_check, log_errors
 
 UA = {"User-Agent": "PapiiBones/modpacks boot_test"}
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -133,6 +134,16 @@ def main():
     if bad := missing_quest_ids(pack_dir, mods):
         print("QUEST ID FAIL (item/entity/advancement not defined by any server-side mod):\n  " + "\n  ".join(bad))
         return 1
+
+    # a call into Create, Mekanism or AE2 that no longer resolves boots fine and crashes when a player gets there
+    known_links = log_errors.load_known(pack_dir / "known_errors.json", "links")
+    bad, gone = log_errors.split_errors(link_check.check_dir(mods), known_links)
+    for e in gone:
+        print(f"  known broken link is gone, remove it from known_errors.json: {e['match']}")
+    if bad:
+        print("LINK FAIL (these crash when the code runs; see link_check.py):\n  " + "\n  ".join(b[:300] for b in bad))
+        return 1
+    print(f"links: every call into a parent mod resolves, except {len(known_links) - len(gone)} known")
 
     # 2b. overrides (config/, questbook): copy every non-mod index entry, as packwiz-installer would
     pw = pack_dir / "packwiz"

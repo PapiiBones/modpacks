@@ -3212,9 +3212,9 @@
   "size": 1137276
  },
  "mekanism": {
-  "filename": "Mekanism-1.21.1-10.7.20.86.jar",
+  "filename": "Mekanism-1.21.1-10.7.19.85.jar",
   "provides": {
-   "mekanism": "10.7.20"
+   "mekanism": "10.7.19"
   },
   "requires": {},
   "incompatible": {
@@ -3228,7 +3228,7 @@
   "platform": {
    "mekanism": "[21.1.194,)"
   },
-  "size": 12206554
+  "size": 11976009
  },
  "mekanism-ad-astra-ores": {
   "filename": "mekanism-ad-astra-ores-neoforge-1.21.1-1.1.0.jar",
@@ -3248,19 +3248,19 @@
   "size": 134483
  },
  "mekanism-additions": {
-  "filename": "MekanismAdditions-1.21.1-10.7.20.86.jar",
+  "filename": "MekanismAdditions-1.21.1-10.7.19.85.jar",
   "provides": {
-   "mekanismadditions": "10.7.20"
+   "mekanismadditions": "10.7.19"
   },
   "requires": {
    "mekanism": "BOTH"
   },
   "incompatible": {},
   "ranges": {
-   "mekanism": "[10.7.20]"
+   "mekanism": "[10.7.19]"
   },
   "platform": {},
-  "size": 1173220
+  "size": 1162551
  },
  "mekanism-curios": {
   "filename": "mekanismcurios-1.21.1-1.2.1.jar",
@@ -3303,19 +3303,19 @@
   "size": 3390901
  },
  "mekanism-generators": {
-  "filename": "MekanismGenerators-1.21.1-10.7.20.86.jar",
+  "filename": "MekanismGenerators-1.21.1-10.7.19.85.jar",
   "provides": {
-   "mekanismgenerators": "10.7.20"
+   "mekanismgenerators": "10.7.19"
   },
   "requires": {
    "mekanism": "BOTH"
   },
   "incompatible": {},
   "ranges": {
-   "mekanism": "[10.7.20]"
+   "mekanism": "[10.7.19]"
   },
   "platform": {},
-  "size": 1151100
+  "size": 1114598
  },
  "mekanism-ponders": {
   "filename": "mekanism_ponders-1.0.4-1.21.1.jar",
@@ -3339,19 +3339,19 @@
   "size": 1699512
  },
  "mekanism-tools": {
-  "filename": "MekanismTools-1.21.1-10.7.20.86.jar",
+  "filename": "MekanismTools-1.21.1-10.7.19.85.jar",
   "provides": {
-   "mekanismtools": "10.7.20"
+   "mekanismtools": "10.7.19"
   },
   "requires": {
    "mekanism": "BOTH"
   },
   "incompatible": {},
   "ranges": {
-   "mekanism": "[10.7.20]"
+   "mekanism": "[10.7.19]"
   },
   "platform": {},
-  "size": 567399
+  "size": 526620
  },
  "mekanism-turrets": {
   "filename": "mekanism_turrets-2.2.2.jar",
@@ -3390,21 +3390,21 @@
   "size": 159399
  },
  "mekanismmoremachine": {
-  "filename": "mekmm-1.21.1-1.4.3.jar",
+  "filename": "mekmm-1.21.1-1.4.2.jar",
   "provides": {
-   "mekmm": "1.4.3"
+   "mekmm": "1.4.2"
   },
   "requires": {
    "mekanism": "BOTH"
   },
   "incompatible": {},
   "ranges": {
-   "mekanism": "[10.7.20,)"
+   "mekanism": "[10.7.19,)"
   },
   "platform": {
    "mekmm": "[21.1,)"
   },
-  "size": 3677829
+  "size": 3721605
  },
  "merequester": {
   "filename": "merequester-neoforge-1.21.1-1.5.1.jar",

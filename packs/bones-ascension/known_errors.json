@@ -1,5 +1,10 @@
 {
   "_comment": "Recipes, loot tables and advancements that fail to load and that we chose to leave. scripts/boot_test.py fails on any other. Regexes, matched against the log message.",
+  "_links": "Calls into a parent mod that no longer resolve (scripts/link_check.py). Each one crashes when that code runs.",
+  "links": [
+    {"match": "^appliedcreate-.*BlockHelper\\.prepareBlockEntityData ", "why": "The ME Blueprint Cannon, when it prints a block that has contents. No fixed release yet (2026-12-27)."},
+    {"match": "^pneumaticcraft-repressurized-.*BeltSlicer\\.useWrench ", "why": "A Pneumatic Wrench used on a Create belt. No fixed release yet (2026-12-27)."}
+  ],
   "errors": [
     {"match": "loot_table\\]:railways:blocks/track_(biomesoplenty|blue_skies|byg|create_dd|hexcasting|natures_spirit|quark|tfc)_", "why": "Steam 'n' Rails tracks for wood types of mods we don't have."},
     {"match": "loot_table\\]:create_connected:blocks/dye_depot_", "why": "Fan catalysts for Dye Depot, which we don't have."},

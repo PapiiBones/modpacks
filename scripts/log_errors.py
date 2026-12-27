@@ -29,11 +29,11 @@ def data_error(line):
     return msg if logger in DATA_LOGGERS else None
 
 
-def load_known(path):
-    """[(compiled regex, entry)] from known_errors.json; every entry needs a match and a why."""
+def load_known(path, key="errors"):
+    """[(compiled regex, entry)] from a list in known_errors.json; every entry needs a match and a why."""
     if not path.exists():
         return []
-    entries = json.loads(path.read_text())["errors"]
+    entries = json.loads(path.read_text()).get(key, [])
     for e in entries:
         if not e.get("match") or not e.get("why"):
             raise ValueError(f"{path.name}: entry needs both match and why: {e}")

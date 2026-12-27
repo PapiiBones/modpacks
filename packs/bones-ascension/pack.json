@@ -103,21 +103,27 @@
       "side": "both",
       "category": "tech",
       "why": "Late-game machines, ore processing, reactors",
-      "chapter": "mekanism"
+      "chapter": "mekanism",
+      "pin": "10.7.19.85",
+      "pin_reason": "10.7.20.86 (2026-12-20) changed TileComponentEjector.setCanTankEject; Mekanism Elements 3.0.30, Evolved Mekanism 1.3.0-fix3 and More Thermal Evaporation 3.2.2 still call the old one, so placing their machines crashes the server (2026-12-27). Unpin all four Mekanism jars together once scripts/link_check.py passes."
     },
     {
       "slug": "mekanism-generators",
       "side": "both",
       "category": "tech",
       "why": "Fission and fusion power",
-      "chapter": "mekanism"
+      "chapter": "mekanism",
+      "pin": "10.7.19.85",
+      "pin_reason": "10.7.20.86 (2026-12-20) changed TileComponentEjector.setCanTankEject; Mekanism Elements 3.0.30, Evolved Mekanism 1.3.0-fix3 and More Thermal Evaporation 3.2.2 still call the old one, so placing their machines crashes the server (2026-12-27). Unpin all four Mekanism jars together once scripts/link_check.py passes."
     },
     {
       "slug": "mekanism-tools",
       "side": "both",
       "category": "tech",
       "why": "Mekanism tools and armour",
-      "chapter": "mekanism"
+      "chapter": "mekanism",
+      "pin": "10.7.19.85",
+      "pin_reason": "10.7.20.86 (2026-12-20) changed TileComponentEjector.setCanTankEject; Mekanism Elements 3.0.30, Evolved Mekanism 1.3.0-fix3 and More Thermal Evaporation 3.2.2 still call the old one, so placing their machines crashes the server (2026-12-27). Unpin all four Mekanism jars together once scripts/link_check.py passes."
     },
     {
       "slug": "ae2",
@@ -897,7 +903,9 @@
       "side": "both",
       "category": "tech",
       "why": "Mekanism Additions: extra mobs, balloons and obsidian TNT to round out the Mekanism chapter",
-      "chapter": "mekanism"
+      "chapter": "mekanism",
+      "pin": "10.7.19.85",
+      "pin_reason": "10.7.20.86 (2026-12-20) changed TileComponentEjector.setCanTankEject; Mekanism Elements 3.0.30, Evolved Mekanism 1.3.0-fix3 and More Thermal Evaporation 3.2.2 still call the old one, so placing their machines crashes the server (2026-12-27). Unpin all four Mekanism jars together once scripts/link_check.py passes."
     },
     {
       "slug": "mowzies-mobs",
@@ -1482,7 +1490,9 @@
       "side": "both",
       "category": "tech",
       "why": "Mekanism More Machine: extra machines and factory tiers (recycler, planting station, CNC lathe etc.) so the Mekanism chapter has more than ore processing",
-      "chapter": "mekanism"
+      "chapter": "mekanism",
+      "pin": "1.21.1-1.4.2",
+      "pin_reason": "1.4.3 (2026-12-23) needs Mekanism 10.7.20, which is held back (see mekanism). Unpin them together."
     },
     {
       "slug": "create-railways-navigator",
