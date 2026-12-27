@@ -161,6 +161,10 @@ file = "config/paxi/datapacks/bones-worldgen/data/nova_structures/worldgen/struc
 hash = "d2ce179cfc3a916e63fe3a5ab43414e9fab8726722633672e7b78a1349a54cac"
 
 [[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/repurposed_structures/worldgen/structure_set/cities_overworld.json"
+hash = "b516b36adc12ccd3886e054d92f31c8d626c9e508547a4a1f370b91d166de220"
+
+[[files]]
 file = "config/paxi/datapacks/bones-worldgen/pack.mcmeta"
 hash = "6b7de907dfe208bac35b32c9bb4edfee5290f6baca5f68f040fe745106db157d"
 
