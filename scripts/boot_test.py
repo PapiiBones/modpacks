@@ -538,7 +538,10 @@ class LiveChecks:
                 return self._finish("chunk never loaded") if self.tries >= self.LOAD_TRIES else "tick sprint 20\n"
             if self.state == "load":
                 self.state = "sand"
-                return f"setblock {self._canary()} minecraft:sand\n" + self._fell()
+                # a random world can have a mountain or a floating ship right under it (CI, 2026-12-27)
+                x = self._x() - 4
+                return (f"fill {x} 250 4 {x} 257 4 minecraft:air\nsetblock {self._canary()} minecraft:sand\n"
+                        + self._fell())
             self.state, self.tries = "stock" if "craft" in c else "sprint", 0
             return self._build()
         elif self.state in ("load", "sand") and "Sprint completed" in line:

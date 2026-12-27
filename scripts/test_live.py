@@ -44,7 +44,7 @@ class Commands(unittest.TestCase):
         self.assertNotIn("setblock", again)
         self.assertIn("if loaded", q.feed(SPRINT))
         sand = q.feed(P + "Test passed")
-        self.assertEqual(sand, "setblock 4 258 4 minecraft:sand\nexecute if block 4 258 4 minecraft:air\n")
+        self.assertEqual(sand, "fill 4 250 4 4 257 4 minecraft:air\nsetblock 4 258 4 minecraft:sand\nexecute if block 4 258 4 minecraft:air\n")
 
     def test_builds_only_after_the_sand_fell(self):
         # 2026-12-24: "if loaded" said yes, yet a crafter's block tick had not run after 400 sprinted ticks (2.5 s)
@@ -167,6 +167,16 @@ class Answers(unittest.TestCase):
         q = LiveChecks([BUILD])
         q.start()
         self.assertEqual(live_errors(q), ["golem: no answer"])
+
+
+class CanaryColumn(unittest.TestCase):
+    def test_the_column_under_the_sand_is_cleared_first(self):
+        """A random world can have a mountain or a floating ship at Y 250: the sand then never falls (CI, 2026-12-27)."""
+        q = LiveChecks([{"name": "a", "commands": ["setblock {x} 251 {z} minecraft:stone"], "test": "if entity @a"}])
+        q.start()
+        q.feed(P + "[Not Secure] [Server] bones-live start a")
+        cmds = q.feed(P + "Test passed").splitlines()
+        self.assertEqual(cmds[:2], ["fill 4 250 4 4 257 4 minecraft:air", "setblock 4 258 4 minecraft:sand"])
 
 
 if __name__ == "__main__":

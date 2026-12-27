@@ -6,6 +6,7 @@
   "bones-ascension minecraft:overworld@hexalia:herbalist_hut at -1456,3168 offset 0,0 r24": [-1448, 84, 3160],
   "bones-ascension minecraft:overworld@nova_structures:lone_citadel at -2208,3184 offset 0,0 r64": [-2184, 179, 3200],
   "bones-ascension minecraft:overworld@repurposed_structures:fortress_jungle at -4640,-6192 offset 0,0 r32": [-4624, 90, -6160],
+  "bones-ascension minecraft:overworld@sky_whale_ship:whale at 2080,-896 offset 0,0 r64": [2040, 237, -960],
   "bones-ascension minecraft:the_end@endervillages:village_end at 352,-1520 offset 0,0 r32": [336, 166, -1512],
   "bones-ascension minecraft:the_end@legendary_monsters:space_station at 240,-1760 offset 0,0 r48": [232, 147, -1760],
   "bones-ascension minecraft:the_end@nova_structures:end_lighthouse at -448,-1168 offset 0,0 r32": [-472, 75, -1176],
