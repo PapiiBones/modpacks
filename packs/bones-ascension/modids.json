@@ -3828,6 +3828,19 @@
   "platform": {},
   "size": 46623
  },
+ "papyrus-config-lib": {
+  "filename": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+  "provides": {
+   "supermartijn642configlib": "1.1.8"
+  },
+  "requires": {},
+  "incompatible": {},
+  "ranges": {},
+  "platform": {
+   "supermartijn642configlib": "[21.0.78-beta,)"
+  },
+  "size": 207514
+ },
  "particle-rain": {
   "filename": "particlerain-4.0.5+1.21.1-neoforge.jar",
   "provides": {
@@ -4555,19 +4568,6 @@
    "sfm": "[21.0.0-beta,)"
   },
   "size": 1597623
- },
- "supermartijn642s-config-lib": {
-  "filename": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
-  "provides": {
-   "supermartijn642configlib": "1.1.8"
-  },
-  "requires": {},
-  "incompatible": {},
-  "ranges": {},
-  "platform": {
-   "supermartijn642configlib": "[21.0.78-beta,)"
-  },
-  "size": 207514
  },
  "supermartijn642s-core-lib": {
   "filename": "supermartijn642corelib-1.1.29.1-neoforge-mc1.21.jar",

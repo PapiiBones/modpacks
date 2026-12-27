@@ -1370,6 +1370,11 @@ hash = "b245457151f650d7e0c99a9f505fd8cf87da0163c17b5ce73ddbcbed3b77e76c"
 metafile = true
 
 [[files]]
+file = "mods/papyrus-config-lib.pw.toml"
+hash = "84e213053a6940210eecc6487b5918da9e491658502858e8f665025167a9db98"
+metafile = true
+
+[[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "7037f1680353691691141bdd11f86ac2a663c4f6605c3647e952e80913ad0fbf"
 metafile = true
@@ -1597,11 +1602,6 @@ metafile = true
 [[files]]
 file = "mods/super-factory-manager.pw.toml"
 hash = "387c496396a5c1267a15c9e4336f66ac412f97027d9cd4b7553ca9433f51d6be"
-metafile = true
-
-[[files]]
-file = "mods/supermartijn642s-config-lib.pw.toml"
-hash = "76b981a5525f8b2aa02e8d7c4ba276f94f61a5f697564682e7f14cd9de017e8e"
 metafile = true
 
 [[files]]
