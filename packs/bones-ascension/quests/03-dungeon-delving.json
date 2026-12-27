@@ -422,7 +422,7 @@
      "rewards": [{"item": "minecraft:torch", "count": 64}, {"xp": 200}]},
     {"key": "overworld-city", "title": "Skyward City", "x": 0, "y": -8, "deps": ["mineshaft"], "optional": true,
      "icon": "minecraft:brown_banner",
-     "desc": ["Among the giant trees of the old growth taigas stands a whole &6city&r of towers and bridges, built by Repurposed Structures.", "", "They are rare, so take the Explorer's Compass. Loot the houses from the ground up."],
+     "desc": ["Among the giant trees of jungles and old growth taigas stands a whole &6city&r of towers and bridges, built by Repurposed Structures.", "", "They are rare, so take the Explorer's Compass. Loot the houses from the ground up."],
      "tasks": [{"advancement": "repurposed_structures:city_overworld"}],
      "rewards": [{"item": "minecraft:emerald", "count": 16}, {"xp": 300}]},
     {"key": "nether-port", "title": "Any Port in a Firestorm", "x": 18, "y": -2, "deps": ["black-spiral"], "optional": true,

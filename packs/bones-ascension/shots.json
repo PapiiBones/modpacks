@@ -52,7 +52,7 @@
     "weather clear",
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-22 ~18 ~-22 -45.0 30.0"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-9 ~34 ~-9 -45.0 62.0"
    ],
    "wait": 45,
    "caption": "A Structory graveyard.",
@@ -67,7 +67,7 @@
     "weather clear",
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-18 ~14 ~-18 -45.0 28.0"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-9 ~20 ~-9 -45.0 52.0"
    ],
    "wait": 45,
    "caption": "An Explorify Mausoleum in the woods.",
@@ -96,7 +96,7 @@
     "effect give @p minecraft:night_vision infinite 0 true",
     "execute in minecraft:the_nether run tp @p {x} 90 {z}",
     "sleep 30",
-    "execute in minecraft:the_nether positioned {x} 62 {z} run tp @p ~-36 ~ ~-36 -45.0 24.0"
+    "execute in minecraft:the_nether positioned {x} 48 {z} run tp @p ~-16 ~ ~-16 -45.0 20.0"
    ],
    "wait": 45,
    "caption": "The Nether Port on the lava shore.",

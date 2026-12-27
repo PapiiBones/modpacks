@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "e2c4fb3b08f823da5b39341c4145c620a3f3815c09ce18ae43a1b4596e2a1ae2"
+hash = "8f3b37171e69efa1c874f38f22f5b7404cc5fcfc022cfbcf32bc2ee07fb7e7f4"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
