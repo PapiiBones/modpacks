@@ -1,0 +1,12 @@
+name = "guard-villagers"
+filename = "guardvillagers-2.4.14-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/H1sntfo8/versions/QsyeOCGv/guardvillagers-2.4.14-1.21.1.jar"
+hash-format = "sha512"
+hash = "e12e68247c4dbc3e6c1b89869b3c95f7115a1ed04a3fe14f3d9a25c7cfa99552e9091a420bb314132c5bf33d257a52291f32c807303b3175b0d9827acd3b4edd"
+
+[update.modrinth]
+mod-id = "H1sntfo8"
+version = "QsyeOCGv"

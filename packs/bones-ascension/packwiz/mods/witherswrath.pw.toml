@@ -1,0 +1,12 @@
+name = "witherswrath"
+filename = "[1.21-1.21.1]witherswrath-1.17.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qqIrLnDt/versions/frzQvaZN/%5B1.21-1.21.1%5Dwitherswrath-1.17.1.jar"
+hash-format = "sha512"
+hash = "69d40de76788a85e6498b9544f341e509f5d96b752ac1ae4cb3f1c75bb650b9534b7b1c470614869e62a59e049c7f5b9db8e8886900f1b26868e516a1a1ded33"
+
+[update.modrinth]
+mod-id = "qqIrLnDt"
+version = "frzQvaZN"
