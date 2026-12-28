@@ -680,7 +680,7 @@ def quest_resave_check(work, pack_name):
 
 
 def kubejs_check(work):
-    """Fail if our KubeJS server scripts errored or any recipe they add failed to build."""
+    """Fail if our KubeJS server scripts errored, while loading or later in an event, or any recipe they add failed to build."""
     log = work / "logs" / "kubejs" / "server.log"
     if not log.exists():
         return 0
@@ -691,6 +691,9 @@ def kubejs_check(work):
         if m or r:
             print(f"  kubejs: {line.split('] ', 2)[-1]}")
             bad += int((m or r).group(1))
+        elif "] [ERROR] " in line:  # an error inside an event is not in the "Loaded" count
+            print(f"  kubejs: {line[:300]}")
+            bad += 1
     if bad:
         print(f"KUBEJS FAIL: {bad} script errors or failed recipes; see {log}")
         return 1

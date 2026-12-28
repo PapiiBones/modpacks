@@ -2,9 +2,9 @@
 
 Run: python3 -m unittest discover -s scripts -p 'test_*.py'
 """
-import pathlib, tempfile, unittest
+import contextlib, io, pathlib, tempfile, unittest
 
-from boot_test import LocateQueue, quest_item_failures, quest_item_ids, unknown_item
+from boot_test import LocateQueue, kubejs_check, quest_item_failures, quest_item_ids, unknown_item
 
 SPRINT = "[Server thread/INFO]: Sprint completed with 900 ticks per second, or 1.1 ms per tick"
 
@@ -167,6 +167,25 @@ class LocateTag(unittest.TestCase):
         q.next_command()
         self.assertTrue(q.feed("[x]: The nearest #ctov:village_christmas (ctov:small/village_christmas) is at [-1296, ~, 3040] (3376 blocks away)"))
         self.assertEqual(q.found, {"#ctov:village_christmas": "3376 blocks"})
+
+
+class KubeJSCheck(unittest.TestCase):
+    """2026-12-28: reservoirs.js calls a mod's method on every new chunk; if a mod update breaks that call, the script
+    still loads "with 0 errors" and only the event logs one."""
+
+    def check(self, *lines):
+        with tempfile.TemporaryDirectory() as d, contextlib.redirect_stdout(io.StringIO()):
+            log = pathlib.Path(d) / "logs" / "kubejs" / "server.log"
+            log.parent.mkdir(parents=True)
+            log.write_text("\n".join(("[16:35:13] [INFO] Loaded 5/5 KubeJS server scripts in 0.2 s with 0 errors and 0 warnings",)
+                                     + lines) + "\n")
+            return kubejs_check(pathlib.Path(d))
+
+    def test_clean_log_passes(self):
+        self.assertEqual(self.check("[16:35:38] [INFO] KubeJS modifications to recipe manager finished in 86.22 ms"), 0)
+
+    def test_error_in_an_event_fails(self):
+        self.assertEqual(self.check("[16:36:00] [ERROR] server_scripts:reservoirs.js#32: Error in 'ServerEvents.tick': x"), 1)
 
 
 if __name__ == "__main__":

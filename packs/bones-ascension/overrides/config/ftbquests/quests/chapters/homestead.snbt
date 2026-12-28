@@ -1432,5 +1432,102 @@
 			x: -6.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["0AEE947DDB557745"]
+			icon: {
+				count: 1
+				id: "immersive_melodies:lute"
+			}
+			id: "097062011C3DBA8C"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "79AE33E93868BD5E"
+					item: {
+						count: 1
+						id: "minecraft:note_block"
+					}
+					type: "item"
+				}
+				{
+					id: "1E7308CE2CBCA112"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "773690FE167232EF"
+					item: {
+						count: 1
+						id: "immersive_melodies:lute"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "369732936D52BD11"
+					item: {
+						count: 1
+						id: "immersive_melodies:flute"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "768DD83356E3CC34"
+					item: {
+						count: 1
+						id: "immersive_melodies:tiny_drum"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["097062011C3DBA8C"]
+			icon: {
+				count: 1
+				id: "immersive_melodies:piano"
+			}
+			id: "75DFF7AC7B6CD49F"
+			optional: true
+			rewards: [
+				{
+					id: "14A0D60329E09A14"
+					item: {
+						count: 1
+						id: "minecraft:jukebox"
+					}
+					type: "item"
+				}
+				{
+					id: "5A919A3247E40556"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "21719770D0677254"
+					item: {
+						count: 1
+						id: "immersive_melodies:piano"
+					}
+					type: "item"
+				}
+				{
+					id: "3CDB473892215768"
+					type: "checkmark"
+				}
+			]
+			x: -6.0d
+			y: -2.0d
+		}
 	]
 }

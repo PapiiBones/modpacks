@@ -1,12 +1,12 @@
 name = "the-bumblezone"
-filename = "the_bumblezone-7.20.4+1.21.1-neoforge.jar"
+filename = "the_bumblezone-7.20.5+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/38tpSycf/versions/dwJQjSP7/the_bumblezone-7.20.4%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/38tpSycf/versions/vFO7yT81/the_bumblezone-7.20.5%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "7321d761d940f53d170ab8a0f483a81cbfe54baac6a77a74d29bbbcc85be87ac8539bc972f257f298ed27f4859eb436e4568c43cf350c1013202a6db5a0b78a0"
+hash = "417a56ebe7a812fc3ad6149f3b24f8d07b188871d29c4fdca5767c57da68b6def1b3b27d94e7987f0ac7ac11642a46f6bd158137c53674f6c26830f2bd8a8b91"
 
 [update.modrinth]
 mod-id = "38tpSycf"
-version = "dwJQjSP7"
+version = "vFO7yT81"

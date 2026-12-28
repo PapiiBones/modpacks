@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.60.0",
+  "version": "0.61.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -2335,6 +2335,50 @@
       "category": "world",
       "chapter": "dungeon-delving",
       "why": "Galosphere: three underground biomes (crystal canyons, lichen caves, pink salt caves), palladium, Pink Salt Shrines and the Berserker miniboss. The pack's caves had little of their own below Terralith"
+    },
+    {
+      "slug": "bygone-nether",
+      "side": "both",
+      "category": "world",
+      "chapter": "dungeon-delving",
+      "why": "Bygone Nether: a catacomb, citadel, manor, bunker and port, each in its own Nether biome, with skeleton horses and a piglin to rescue. A second reason to go down after the fortress"
+    },
+    {
+      "slug": "structory-towers",
+      "side": "both",
+      "category": "world",
+      "chapter": "dungeon-delving",
+      "why": "Structory: Towers: 21 lookout towers built for the biome they stand in. Small landmarks between the big dungeons, from the makers of Terralith and Structory",
+      "pin": "1.0.16",
+      "pin_reason": "1.0.17 (2026-07-08) ships a neoforge.mods.toml without its modLoader line, so NeoForge calls the jar invalid and the game refuses to start (2026-12-28). Unpin when a newer 1.21.1 build exports cleanly."
+    },
+    {
+      "slug": "elytra-slot",
+      "side": "both",
+      "category": "travel",
+      "chapter": "ascension",
+      "why": "Elytra Slot: wear an Elytra in a Curios back slot and keep your chestplate, so flying in the late game does not mean fighting without armour"
+    },
+    {
+      "slug": "structure-layout-optimizer",
+      "side": "both",
+      "category": "performance",
+      "chapter": "core",
+      "why": "Structure Layout Optimizer: lays out jigsaw structures faster. The pack has several hundred of them, and building them is what makes new chunks stutter"
+    },
+    {
+      "slug": "immersive-melodies",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "homestead",
+      "why": "Immersive Melodies: eleven instruments that play MIDI songs, alone or together. Something to do at a base worth coming home to"
+    },
+    {
+      "slug": "immersive-armors",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "getting-started",
+      "why": "Immersive Armors: ten cheap armour sets with small powers. The pack had many weapons and little to wear between iron and diamond"
     }
   ]
 }

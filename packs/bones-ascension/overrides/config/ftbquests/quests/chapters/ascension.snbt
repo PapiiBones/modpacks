@@ -1032,5 +1032,38 @@
 			x: 14.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["6ED664DB561424CE"]
+			icon: {
+				count: 1
+				id: "minecraft:elytra"
+			}
+			id: "5C20B718D3C94AB5"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "70760137D19A6381"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7E35FC03F8A850B3"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "17EA4F783411D9BE"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: -7.0d
+		}
 	]
 }

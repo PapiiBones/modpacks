@@ -60,6 +60,8 @@
 	quest.04995304DA7C8B51.title: "Automated Essence"
 	quest.050D5DD18C93FAC4.quest_desc: ["Create Big Cannons casts barrels from molten metal and fires them with Create rotation. Start with a cast iron barrel on a Cannon Mount.", "Mount one on an airship for a flying fortress, or use autocannons against Aether whirlwinds and raids."]
 	quest.050D5DD18C93FAC4.title: "Heavier Artillery"
+	quest.054E566DCD5C652F.quest_desc: ["Bygone Nether left one ruin in each kind of Nether: a Catacomb, a Citadel, a Piglin Manor, a &8Bunker&r in the basalt deltas and a &6Portlet&r.", "", "Stand in all five. Explorer's Compass knows every one of them. The bunker's treasury is worth the basalt."]
+	quest.054E566DCD5C652F.title: "Hotter Tourist Destinations"
 	quest.063D215D8050D9F9.quest_desc: ["Create Diesel Generators burns any #c:diesel fuel, Immersive Petroleum's included, for heavy rotation. Pipe it into Create or an alternator."]
 	quest.063D215D8050D9F9.title: "Diesel Power"
 	quest.064F22D95384DEA4.quest_desc: ["Put a summoned familiar into a Familiar Ring and wear it as a Curio."]
@@ -74,12 +76,16 @@
 	quest.08DAE3E7F953BFA8.title: "Somebody Else's Windmill"
 	quest.094B91F35AB59FF3.quest_desc: ["Something is eating the livestock. &cChupacabras&r prowl temperate and hot biomes after dark and go for you or any animal they see. Fence and light the farm.", "", "Hunt three and cook the meat. Raw, it makes you hungry. Cooked, drakes love it."]
 	quest.094B91F35AB59FF3.title: "The Goatsucker"
+	quest.097062011C3DBA8C.quest_desc: ["&6Immersive Melodies&r adds eleven instruments you can really play. Hold one and right-click to pick a song, or play it with your own keyboard.", "", "Friends with other instruments can play along. You can even upload your own MIDI files."]
+	quest.097062011C3DBA8C.title: "House Band"
 	quest.09D6BDA32B0523CE.quest_desc: ["Forbidden & Arcanus hides &dArcane Crystal&r ore deep underground, near bedrock. It is the base of every ritual in the mod.", "Grind some into dust; you will need a lot of it."]
 	quest.09D6BDA32B0523CE.title: "Forbidden Knowledge"
 	quest.0A05561E1E85D668.quest_desc: ["Macaw's Bridges: rope, log, rail and stone bridges with railings. Lay them in a line and the railings join up."]
 	quest.0A05561E1E85D668.title: "Over the River"
 	quest.0A8392A80E03741E.quest_desc: ["The Explorer's Compass points to any structure. With Terralith, YUNG's and When Dungeons Arise there are a lot to find."]
 	quest.0A8392A80E03741E.title: "Treasure Hunter"
+	quest.0A8F05EF4E09893E.quest_desc: ["&6Portlets&r are little piglin harbours in the nether wastes and crimson forests. Some have a stable, and one kind of stable holds a &8Wither Skeleton Horse&r.", "", "It needs no taming, and it walks on lava. Bring a saddle to steer it."]
+	quest.0A8F05EF4E09893E.title: "Dark Horse"
 	quest.0AC70D36DA4A9763.quest_desc: ["&6Wild Ginger&r grows in jungles. One ginger and three wheat make two blocks of gingerbread.", "", "Stick a gumdrop on the side of a gingerbread block and put a carved pumpkin on top: a &6Gingerbread Golem&r walks off with the gumdrop's colour."]
 	quest.0AC70D36DA4A9763.title: "Run, Run, as Fast as You Can"
 	quest.0AEE947DDB557745.quest_desc: ["Supplementaries adds dozens of small blocks that make a base feel lived in.", "", "A &6Jar&r (glass around a wooden slab lid) holds cookies, potions, buckets of fish and even small mobs. &6Rope&r is three flax in a column: climb it, tie it to fences, or pull things up with a pulley. Flax grows from Flax Seeds."]
@@ -179,6 +185,8 @@
 	quest.17D46F954C8CD0C2.title: "Read the Meter"
 	quest.184AD0D559E2CFC1.quest_desc: ["A &cNether Keep&r is a fortress that took its job seriously. Wither skeletons walk its halls in packs of five.", "", "Its trial spawners drop &6Nether Keep Keys&r, the only keys its vaults take. Inside: a Netherite Upgrade, ancient debris or even an ingot, with luck."]
 	quest.184AD0D559E2CFC1.title: "Keep Out"
+	quest.187E0D04752B628F.quest_desc: ["&6Immersive Armors&r fills the gap between iron and diamond. Each set has its own trick.", "", "The &6Warrior&r set is leather armour reinforced with iron. The more you are hurt, the harder you hit, and axes hit harder still. Bone, slime and prismarine sets are worth a look in EMI too."]
+	quest.187E0D04752B628F.title: "Dressed for the Job"
 	quest.18851188C895C0E0.quest_desc: ["Mekanism More Machine adds a CNC line: the Stamper, Lathe and Rolling Mill turn ingots into plates, rods and wire without Create or IE.", "Every new machine also has basic to ultimate factory tiers, so upgrade them the same way as your enrichment chambers."]
 	quest.18851188C895C0E0.title: "Machine Shop"
 	quest.18A542FFA50BD3D9.quest_desc: ["The Gold Dungeon sits on a golden island at the edge of the Aether. The Sun Spirit has kept the Aether in eternal day.", "Fire resistance and ice accessories help. Bounce its fireballs and ice crystals back at it. When it falls, night comes back to the Aether and you can finally sleep there."]
@@ -269,7 +277,7 @@
 	quest.24EC16AA3257C277.title: "Laser Mining"
 	quest.25076F385F15330B.quest_desc: ["Evolved Mekanism adds tiers past Ultimate: overclocked, quantum, dense and multiversal. Each starts with a new circuit and alloy from its Alloyer."]
 	quest.25076F385F15330B.title: "Beyond Ultimate"
-	quest.254CC144EE20B4DD.quest_desc: ["The Monarch drops a &5Membrane&r. With the template from its lair, a smithing table turns your Elytra into a &5Monarch Elytra&r.", "", "Hold jump while gliding and they lift you up to 18 blocks. No rockets."]
+	quest.254CC144EE20B4DD.quest_desc: ["The Monarch drops a &5Membrane&r. With the template from its lair, a smithing table turns your Elytra into a &5Monarch Elytra&r.", "", "Hold jump while gliding and they lift you up to 18 blocks. No rockets. Wear them as a chestplate: the lift does not work from a back slot."]
 	quest.254CC144EE20B4DD.title: "Sky's No Longer a Limit"
 	quest.257B11B5ECD76C7A.quest_desc: ["You don't need a portal for every sky. &7Create: Sky Village&r floats brass-and-propeller towns at Y 150 to 250 over the overworld.", "Find a &7Sky Village&r and land on it. Bring a glider, or a Waystone home."]
 	quest.257B11B5ECD76C7A.title: "Village in the Clouds"
@@ -293,6 +301,8 @@
 	quest.276528818D5EB200.title: "Practice Swing"
 	quest.27A651FF14278718.quest_desc: ["Hold the &eUltimine&r key (default &e`&r) while chopping to fell a whole tree.", "It costs hunger per block, so keep food on you."]
 	quest.27A651FF14278718.title: "Punch a Tree"
+	quest.280880AE77DB009D.quest_desc: ["In the warped forests stands a &3Citadel&r. Its endermen have been there so long that the forest grows on them.", "", "Take &6shears&r. A trimmed Warped Enderman turns back into a plain one. Kill it untrimmed instead and it can drop a Warped Ender Pearl."]
+	quest.280880AE77DB009D.title: "A Little Off the Top"
 	quest.28207C8944CEBD67.quest_desc: ["The Hydra lifts the Dark Forest's blindness. Its Goblin Stronghold hides six ghostly knights.", "Beat them to open the Dark Tower. Their knightmetal makes tough armour."]
 	quest.28207C8944CEBD67.title: "The Knight Phantoms"
 	quest.282DAE5D063B69DB.quest_desc: ["A &bLone Citadel&r stands in the snow, its rooms full of trial spawners. The last one wakes a &bfrozen Breeze&r far stronger than the ones in trial chambers.", "", "Its key opens the boss vault. Explorer's Compass can point you to a citadel."]
@@ -479,6 +489,8 @@
 	quest.422F6E480871A26F.title: "Three Processors"
 	quest.42587D456CC63BFB.quest_desc: ["Super Factory Manager moves items, fluids and power with a tiny script written on a disk.", "Cable your machines to a Factory Manager, label them with the label gun, and write `EVERY 20 TICKS DO INPUT FROM a OUTPUT TO b END`."]
 	quest.42587D456CC63BFB.title: "Factory Manager"
+	quest.426F8614A631006A.quest_desc: ["&8Catacombs&r under the soul sand valleys have cells, and some cells hold a &6Piglin Prisoner&r. Give it a gold ingot so it trusts you, then ring a &6Netherite Bell&r close by.", "", "Piglin Manors in the crimson forests have a bell: mine one and carry it down. The rescued piglin dances and throws you a &6Gilded Netherite Shield&r."]
+	quest.426F8614A631006A.title: "Saving Private Swine"
 	quest.42939F244DDE64FD.quest_desc: ["Copper + zinc, mixed with heat. Brass gates logistics, trains and the next chapters."]
 	quest.42939F244DDE64FD.title: "The Brass Age"
 	quest.42A64AA691D7D5A5.quest_desc: ["A cursed warlord in the Frosted Prison (Cursed Eye). Bring Fire Resistance and a strong shield."]
@@ -495,6 +507,8 @@
 	quest.444DC04317804DE9.title: "Fishing in Lava"
 	quest.448A1EC221F5CFC0.quest_desc: ["&7Towers of the Wild&r built on other worlds too. Find the &6Moon Tower&r: its top holds loot and a &6Waystone&r, so your next trip is one click away.", "Mars, Venus, Mercury and Glacio each have their own."]
 	quest.448A1EC221F5CFC0.title: "A Tower on the Moon"
+	quest.44D013D250266F85.quest_desc: ["Gold, pistons, a clock and a compass make the &6Steampunk&r set.", "", "The helmet is a small radar for nearby mobs. The leggings give you a &6double jump&r. The boots fire steam jets before you hit the ground."]
+	quest.44D013D250266F85.title: "Full Steam Ahead"
 	quest.44EDA0B3D23C2B21.quest_desc: ["A teleporter frame and a portable teleporter link any two bases, across dimensions."]
 	quest.44EDA0B3D23C2B21.title: "Teleporter"
 	quest.44F0C69044B9D4AA.quest_desc: ["Item pipes with colour-coded routing. Feed the ore line, and let AE2 take the output when you get there."]
@@ -661,6 +675,8 @@
 	quest.5BA85FD9B98F5D48.title: "Legendary Ink"
 	quest.5BE2B5EB7598863B.quest_desc: ["Handcrafted adds tables, chairs, couches, shelves, counters and more. Right-click a chair, bench or couch to sit.", "Put a sheet or cushion on furniture to change its color."]
 	quest.5BE2B5EB7598863B.title: "Pull Up a Chair"
+	quest.5C20B718D3C94AB5.quest_desc: ["Tired of choosing between wings and a chestplate? Open your inventory, click the Curios button and put the Elytra in a &6back slot&r. There are two, so a backpack fits as well.", "", "The &5Monarch Elytra&r's lift is the exception: it only works from the chestplate slot."]
+	quest.5C20B718D3C94AB5.title: "Dressed to Fly"
 	quest.5C2994ACFB441BF0.quest_desc: ["Small fossil sites hold &6Fossiliferous Dirt&r. Brush it for a skull or a body, then craft the two halves together.", "", "A finished fossil is more than a trophy. A &awolf&r fossil scares skeletons away, an &aocelot&r fossil scares creepers, and a &achicken&r fossil gives nearby players Slow Falling."]
 	quest.5C2994ACFB441BF0.title: "Old Bones"
 	quest.5C79E2087FD02F84.quest_desc: ["Illager hideouts hide a vault of loot under a camp. Clear the guards and take it."]
@@ -716,6 +732,8 @@
 	quest.64081914F724F772.title: "Proper Thrust"
 	quest.645E6C2074270F6C.quest_desc: ["The &3Trident Trial Monument&r is a trial chamber at the bottom of the deep ocean, guarded by an &cAncient Guardian&r.", "", "Its boss vaults can hold a Trident or a Heart of the Sea. Take a deep breath."]
 	quest.645E6C2074270F6C.title: "Abysmally Ancient"
+	quest.649042617A4532F2.quest_desc: ["&6Structory: Towers&r puts a lookout in almost every biome: a firetower in the birches, a lighthouse on the beach, a wizard's tower in the deep woods.", "", "Climb any one of them. Most have a chest at the top."]
+	quest.649042617A4532F2.title: "Room with a View"
 	quest.65035F5049198562.quest_desc: ["Two planks and four sticks make a &6Sled&r. Put it on snow, sit down and steer.", "", "Take it down a slope, fast."]
 	quest.65035F5049198562.title: "All Downhill From Here"
 	quest.652C6B54FD9400EC.quest_desc: ["When you die, a gravestone keeps your items. Find it with the death waypoint on your minimap."]
@@ -868,6 +886,8 @@
 	quest.7558886BF4182863.title: "Free Power"
 	quest.7560D71EAAD9D599.quest_desc: ["The Lunatic Temple floats among crystal forests. Its priest fights with moonlight.", "Defeat the &7Lunar Priest&r."]
 	quest.7560D71EAAD9D599.title: "The Lunar Priest"
+	quest.75DFF7AC7B6CD49F.quest_desc: ["Three note blocks and three bones, the ivory kind, make a &6Piano&r. It rides on your arm, so the concert goes where you go."]
+	quest.75DFF7AC7B6CD49F.title: "Grand Finale"
 	quest.761F8A1DC1A5BFB7.quest_desc: ["Chef's Delight adds two villager jobs. A villager next to a Cooking Pot becomes a Chef; one next to a Skillet becomes a Cook. Both trade Farmer's Delight meals and ingredients for emeralds.", "", "Look for their houses in plains, desert, taiga, savanna and snowy villages, or put both job blocks in your trading hall."]
 	quest.761F8A1DC1A5BFB7.title: "Kitchen Staff"
 	quest.76AE19465CA8A9AE.quest_desc: ["The &7ME Placement Tool&r places blocks, fluids and AE2 parts straight from your network. Link it to a wireless access point, pick a block and click. The cable tool lays whole cable runs."]
@@ -941,6 +961,7 @@
 	task.0C2B17AF0EB46D59.title: "Hire a guard"
 	task.10D994051F8E4BD5.title: "My Lua sorter moved items between chests"
 	task.16B8CF14FC524198.title: "Visited an overhauled village"
+	task.17EA4F783411D9BE.title: "Glide in a chestplate"
 	task.223EA996037232C1.title: "A turtle ran excavate"
 	task.24FB3BFD47F6A39E.title: "Pick a spot for your base"
 	task.27F25BF72076E4E9.title: "I'm ready to ascend"
@@ -950,6 +971,7 @@
 	task.34ECA3983903EDE8.title: "Gained height from a campfire updraft"
 	task.36804DEE255085B6.title: "Begin"
 	task.388033A47FB52864.title: "I have beaten every boss in the End"
+	task.3CDB473892215768.title: "Play a song for someone"
 	task.443EC6416469784B.title: "Build and tame an Automaton"
 	task.535243E1EF1F6174.title: "My dashboard shows live base data"
 	task.593F6B44F4409130.title: "Read me"

@@ -44,6 +44,142 @@
    "settle": true
   },
   {
+   "name": "armor-deck",
+   "title": "New in 0.61.0: Immersive Armors",
+   "commands": [
+    "item replace entity @p armor.chest with minecraft:air",
+    "effect clear @p minecraft:night_vision",
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 155 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 143 300 -77 167 300 -67 minecraft:polished_andesite",
+    "execute in minecraft:overworld run fill 143 301 -67 167 305 -67 minecraft:stone_bricks",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 164.5 301 -71.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],ArmorItems:[{id:\"immersive_armors:wooden_boots\",count:1},{id:\"immersive_armors:wooden_leggings\",count:1},{id:\"immersive_armors:wooden_chestplate\",count:1},{id:\"immersive_armors:wooden_helmet\",count:1}]}",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 162.4 301 -71.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],ArmorItems:[{id:\"immersive_armors:bone_boots\",count:1},{id:\"immersive_armors:bone_leggings\",count:1},{id:\"immersive_armors:bone_chestplate\",count:1},{id:\"immersive_armors:bone_helmet\",count:1}]}",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 160.3 301 -71.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],ArmorItems:[{id:\"immersive_armors:warrior_boots\",count:1},{id:\"immersive_armors:warrior_leggings\",count:1},{id:\"immersive_armors:warrior_chestplate\",count:1},{id:\"immersive_armors:warrior_helmet\",count:1}]}",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 158.2 301 -71.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],ArmorItems:[{id:\"immersive_armors:heavy_boots\",count:1},{id:\"immersive_armors:heavy_leggings\",count:1},{id:\"immersive_armors:heavy_chestplate\",count:1},{id:\"immersive_armors:heavy_helmet\",count:1}]}",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 156.1 301 -71.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],ArmorItems:[{id:\"immersive_armors:slime_boots\",count:1},{id:\"immersive_armors:slime_leggings\",count:1},{id:\"immersive_armors:slime_chestplate\",count:1},{id:\"immersive_armors:slime_helmet\",count:1}]}",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 154.0 301 -71.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],ArmorItems:[{id:\"immersive_armors:steampunk_boots\",count:1},{id:\"immersive_armors:steampunk_leggings\",count:1},{id:\"immersive_armors:steampunk_chestplate\",count:1},{id:\"immersive_armors:steampunk_helmet\",count:1}]}",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 151.9 301 -71.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],ArmorItems:[{id:\"immersive_armors:robe_boots\",count:1},{id:\"immersive_armors:robe_leggings\",count:1},{id:\"immersive_armors:robe_chestplate\",count:1},{id:\"immersive_armors:robe_helmet\",count:1}]}",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 149.8 301 -71.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],ArmorItems:[{id:\"immersive_armors:divine_boots\",count:1},{id:\"immersive_armors:divine_leggings\",count:1},{id:\"immersive_armors:divine_chestplate\",count:1},{id:\"immersive_armors:divine_helmet\",count:1}]}",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 147.7 301 -71.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],ArmorItems:[{id:\"immersive_armors:prismarine_boots\",count:1},{id:\"immersive_armors:prismarine_leggings\",count:1},{id:\"immersive_armors:prismarine_chestplate\",count:1},{id:\"immersive_armors:prismarine_helmet\",count:1}]}",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 145.6 301 -71.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],ArmorItems:[{id:\"immersive_armors:wither_boots\",count:1},{id:\"immersive_armors:wither_leggings\",count:1},{id:\"immersive_armors:wither_chestplate\",count:1},{id:\"immersive_armors:wither_helmet\",count:1}]}",
+    "execute in minecraft:overworld run tp @p 155 304.5 -81 0 12"
+   ],
+   "wait": 45,
+   "caption": "All ten Immersive Armors sets, left to right: wooden, bone, warrior, heavy, slime, steampunk, robe, divine, prismarine and wither. Steampunk leggings double-jump; divine deflects one hit a minute.",
+   "settle": true
+  },
+  {
+   "name": "house-band",
+   "title": "New in 0.61.0: Immersive Melodies",
+   "commands": [
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 195 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 187 300 -77 203 300 -67 minecraft:spruce_planks",
+    "execute in minecraft:overworld run fill 187 301 -67 203 305 -67 minecraft:red_wool",
+    "execute in minecraft:overworld run fill 187 301 -72 203 301 -68 minecraft:dark_oak_planks",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 201.5 302 -70.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],HandItems:[{id:\"immersive_melodies:lute\",count:1},{}]}",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 199.0 302 -70.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],HandItems:[{id:\"immersive_melodies:flute\",count:1},{}]}",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 196.5 302 -70.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],HandItems:[{id:\"immersive_melodies:trumpet\",count:1},{}]}",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 194.0 302 -70.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],HandItems:[{id:\"immersive_melodies:tiny_drum\",count:1},{}]}",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 191.5 302 -70.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],HandItems:[{id:\"immersive_melodies:bagpipe\",count:1},{}]}",
+    "execute in minecraft:overworld run summon minecraft:armor_stand 189.0 302 -70.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],HandItems:[{id:\"immersive_melodies:vielle\",count:1},{}]}",
+    "execute in minecraft:overworld run tp @p 195 304.5 -80 0 10"
+   ],
+   "wait": 45,
+   "caption": "Six of the eleven playable instruments, left to right: lute, flute, trumpet, drum, bagpipe and vielle. They play MIDI songs, or your own keyboard.",
+   "settle": true
+  },
+  {
+   "name": "structory-tower",
+   "title": "New in 0.61.0: Structory Towers",
+   "locate": "#structory_towers:any_tower",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-22 ~4 ~-22 -45.0 14.0"
+   ],
+   "wait": 45,
+   "caption": "The tower nearest to spawn on the test seed.",
+   "settle": true
+  },
+  {
+   "name": "bygone-citadel",
+   "title": "New in 0.61.0: the Citadel",
+   "locate": "minecraft:the_nether@bygonenether:citadel",
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_nether run tp @p {x} 90 {z}",
+    "sleep 30",
+    "execute in minecraft:the_nether positioned {x} 80 {z} run tp @p ~-24 ~ ~-24 -45.0 18.0"
+   ],
+   "wait": 45,
+   "caption": "A Bygone Nether Citadel in a warped forest, home of the overgrown Warped Endermen.",
+   "settle": true
+  },
+  {
+   "name": "bygone-manor",
+   "title": "New in 0.61.0: a Piglin Manor",
+   "locate": "minecraft:the_nether@bygonenether:piglin_manor",
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_nether run tp @p {x} 90 {z}",
+    "sleep 30",
+    "execute in minecraft:the_nether positioned {x} 80 {z} run tp @p ~-24 ~ ~-24 -45.0 18.0"
+   ],
+   "wait": 45,
+   "caption": "A Bygone Nether Piglin Manor in a crimson forest. Its bell frees the prisoners in the Catacombs.",
+   "settle": true
+  },
+  {
+   "name": "bygone-portlet",
+   "title": "New in 0.61.0: a Portlet",
+   "locate": "minecraft:the_nether@bygonenether:portlet",
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_nether run tp @p {x} 90 {z}",
+    "sleep 30",
+    "execute in minecraft:the_nether positioned {x} 56 {z} run tp @p ~-24 ~ ~-24 -45.0 18.0"
+   ],
+   "wait": 45,
+   "caption": "A Portlet, the small piglin harbour. Some have a stable with a Wither Skeleton Horse.",
+   "settle": true
+  },
+  {
+   "name": "bygone-bunker",
+   "title": "New in 0.61.0: a Piglin Bunker",
+   "locate": "minecraft:the_nether@bygonenether:bunker",
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_nether run tp @p {x} 90 {z}",
+    "sleep 30",
+    "execute in minecraft:the_nether positioned {x} 60 {z} run tp @p ~-24 ~ ~-24 -45.0 18.0"
+   ],
+   "wait": 45,
+   "caption": "A Piglin Bunker between the basalt columns.",
+   "settle": true
+  },
+  {
+   "name": "bygone-catacomb",
+   "title": "New in 0.61.0: a Catacomb",
+   "locate": "minecraft:the_nether@bygonenether:catacomb",
+   "commands": [
+    "effect give @p minecraft:night_vision infinite 0 true",
+    "execute in minecraft:the_nether run tp @p {x} 90 {z}",
+    "sleep 30",
+    "execute in minecraft:the_nether positioned {x} 80 {z} run tp @p ~-24 ~ ~-24 -45.0 18.0"
+   ],
+   "wait": 45,
+   "caption": "A Catacomb under a soul sand valley, shaped like the skeleton it was built around.",
+   "settle": true
+  },
+  {
    "name": "graveyard",
    "title": "New quest in 0.60.0: Rest in Pieces",
    "locate": "structory:graveyard",

@@ -174,6 +174,16 @@
      "icon": "snowyspirit:gingerbread_door",
      "desc": ["Somewhere in the snow stands a house you can eat. Golems live there. So does a &5witch&r.", "", "Find a &6Gingerbread House&r. Explorer's Compass knows the way."],
      "tasks": [{"structure": "snowyspirit:gingerbread_house"}],
-     "rewards": [{"item": "snowyspirit:gumdrop_green", "count": 16}, {"xp": 150}]}
+     "rewards": [{"item": "snowyspirit:gumdrop_green", "count": 16}, {"xp": 150}]},
+    {"key": "house-band", "title": "House Band", "x": -4, "y": -2, "deps": ["odds-and-ends"], "optional": true,
+     "icon": "immersive_melodies:lute",
+     "desc": ["&6Immersive Melodies&r adds eleven instruments you can really play. Hold one and right-click to pick a song, or play it with your own keyboard.", "", "Friends with other instruments can play along. You can even upload your own MIDI files."],
+     "tasks": [{"item": "immersive_melodies:lute"}, {"item": "immersive_melodies:flute"}, {"item": "immersive_melodies:tiny_drum"}],
+     "rewards": [{"item": "minecraft:note_block", "count": 4}, {"xp": 50}]},
+    {"key": "piano", "title": "Grand Finale", "x": -6, "y": -2, "deps": ["house-band"], "optional": true,
+     "icon": "immersive_melodies:piano",
+     "desc": ["Three note blocks and three bones, the ivory kind, make a &6Piano&r. It rides on your arm, so the concert goes where you go."],
+     "tasks": [{"item": "immersive_melodies:piano"}, {"checkmark": "Play a song for someone"}],
+     "rewards": [{"item": "minecraft:jukebox"}, {"xp": 100}]}
   ]
 }

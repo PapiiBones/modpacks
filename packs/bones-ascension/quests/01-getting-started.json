@@ -125,6 +125,21 @@
      "icon": "minecraft:spruce_sapling",
      "desc": ["Somewhere in the snow there is a village where it is always &cChristmas&r, with lights on every roof.", "", "Find it. Explorer's Compass knows the way if you search for &evillage_christmas&r. Merry Christmas!"],
      "tasks": [{"structure": "#ctov:village_christmas"}],
-     "rewards": [{"item": "minecraft:cookie", "count": 16}, {"item": "minecraft:cake"}, {"xp": 100}]}
+     "rewards": [{"item": "minecraft:cookie", "count": 16}, {"item": "minecraft:cake"}, {"xp": 100}]},
+    {"key": "towers", "title": "Room with a View", "x": 12, "y": -2, "deps": ["compass"], "optional": true,
+     "icon": "minecraft:spyglass",
+     "desc": ["&6Structory: Towers&r puts a lookout in almost every biome: a firetower in the birches, a lighthouse on the beach, a wizard's tower in the deep woods.", "", "Climb any one of them. Most have a chest at the top."],
+     "tasks": [{"structure": "#structory_towers:any_tower"}],
+     "rewards": [{"item": "minecraft:spyglass"}, {"xp": 50}]},
+    {"key": "warrior", "title": "Dressed for the Job", "x": 8, "y": -6, "deps": ["iron"], "optional": true,
+     "icon": "immersive_armors:warrior_chestplate",
+     "desc": ["&6Immersive Armors&r fills the gap between iron and diamond. Each set has its own trick.", "", "The &6Warrior&r set is leather armour reinforced with iron. The more you are hurt, the harder you hit, and axes hit harder still. Bone, slime and prismarine sets are worth a look in EMI too."],
+     "tasks": [{"item": "immersive_armors:warrior_helmet"}, {"item": "immersive_armors:warrior_chestplate"}],
+     "rewards": [{"item": "minecraft:leather", "count": 8}, {"xp": 50}]},
+    {"key": "steampunk", "title": "Full Steam Ahead", "x": 10, "y": -6, "deps": ["warrior"], "optional": true,
+     "icon": "immersive_armors:steampunk_helmet",
+     "desc": ["Gold, pistons, a clock and a compass make the &6Steampunk&r set.", "", "The helmet is a small radar for nearby mobs. The leggings give you a &6double jump&r. The boots fire steam jets before you hit the ground."],
+     "tasks": [{"item": "immersive_armors:steampunk_leggings"}, {"item": "immersive_armors:steampunk_boots"}],
+     "rewards": [{"item": "minecraft:gold_ingot", "count": 8}, {"xp": 100}]}
   ]
 }

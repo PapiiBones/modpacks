@@ -2959,5 +2959,165 @@
 			x: 20.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["530AA9CDD6E2AD32"]
+			icon: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "0A8F05EF4E09893E"
+			optional: true
+			rewards: [
+				{
+					id: "2D10D6C75F5B1E50"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+				{
+					id: "7F4D4E8198FD03F1"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "bygonenether:portlet"
+					criterion: ""
+					id: "7BDC2EA412B209EF"
+					type: "advancement"
+				}
+				{
+					advancement: "bygonenether:ride_wither_skeleton_horse"
+					criterion: ""
+					id: "237C2A4D4EABE584"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0A8F05EF4E09893E"]
+			icon: {
+				count: 1
+				id: "minecraft:shears"
+			}
+			id: "280880AE77DB009D"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "127A0D5A7662881E"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "5649E923ED235719"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "bygonenether:citadel"
+					criterion: ""
+					id: "638EDDDFF190533A"
+					type: "advancement"
+				}
+				{
+					advancement: "bygonenether:summon_enderman"
+					criterion: ""
+					id: "6DD1023AF4E118C6"
+					type: "advancement"
+				}
+			]
+			x: 20.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0A8F05EF4E09893E"]
+			icon: {
+				count: 1
+				id: "bygonenether:netherite_bell"
+			}
+			id: "426F8614A631006A"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "266CB689ED53BEBF"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1442074A8B5F3A33"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "bygonenether:rescue_piglin_prisoner"
+					criterion: ""
+					id: "588D632D3C03AA86"
+					type: "advancement"
+				}
+				{
+					count: 1L
+					id: "7911D39758671B23"
+					item: {
+						count: 1
+						id: "bygonenether:gilded_netherite_shield"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["426F8614A631006A", "280880AE77DB009D"]
+			icon: {
+				count: 1
+				id: "minecraft:netherite_scrap"
+			}
+			id: "054E566DCD5C652F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "17DA86D2084A3B57"
+					item: {
+						count: 1
+						id: "minecraft:ancient_debris"
+					}
+					type: "item"
+				}
+				{
+					id: "5104CD93F2CF6372"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					advancement: "bygonenether:explore_structures"
+					criterion: ""
+					id: "3799511327212E29"
+					type: "advancement"
+				}
+			]
+			x: 22.0d
+			y: 0.0d
+		}
 	]
 }

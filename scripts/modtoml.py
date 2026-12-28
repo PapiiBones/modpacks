@@ -96,6 +96,9 @@ def _scan_jar(data, depth=0):
                 text = z.read(meta).decode("utf-8", "replace")
                 t = _parse_toml(text)
                 if t is not None:
+                    if not depth and not t.get("modLoader"):
+                        # NeoForge: "is not a valid mod file ... Missing ModLoader" (2026-12-28: Structory Towers 1.0.17)
+                        raise ValueError(f"{meta} has no modLoader line, so NeoForge refuses to start; pin an older build")
                     for m in t.get("mods", []):
                         if m.get("modId"):
                             ver = str(m.get("version", ""))

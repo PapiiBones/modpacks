@@ -1,0 +1,28 @@
+// Bones Ascension: looks for Immersive Petroleum's oil outside of land generation.
+// Quests: industrial-revolution "Black Gold" and "Strike Oil".
+//
+// Immersive Petroleum 4.5.0-39 searches for reservoirs while a chunk generates: a worker thread takes a
+// lock and then asks the main thread for a biome. When the main thread is waiting for that same land, the
+// world freezes for good (2026-12-27). The bones-worldgen datapack takes that step out of generation
+// (data/immersivepetroleum/neoforge/biome_modifier/reservoir.json), and this script runs the mod's own search
+// on the main thread, once for every new chunk. Remove both when the mod fixes it.
+
+const $ChunkLoad = Java.loadClass('net.neoforged.neoforge.event.level.ChunkEvent$Load')
+const $ServerLevel = Java.loadClass('net.minecraft.server.level.ServerLevel')
+const $ReservoirSearch = Java.loadClass('flaxbeard.immersivepetroleum.common.world.FeatureReservoir')
+
+// A chunk can finish while the main thread is in the middle of waiting for another one, so only note it here.
+let newChunks = []
+
+NativeEvents.onEvent($ChunkLoad, event => {
+  if (event.isNewChunk() && event.level instanceof $ServerLevel) {
+    newChunks.push([event.level, event.chunk.pos])
+  }
+})
+
+ServerEvents.tick(event => {
+  if (newChunks.length == 0) return
+  const batch = newChunks
+  newChunks = []
+  batch.forEach(([level, pos]) => $ReservoirSearch.scanChunkForNewReservoirs(level, pos, level.random))
+})

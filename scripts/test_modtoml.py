@@ -59,7 +59,7 @@ def jar(toml, inner=None):
 
 
 def toml(mod, dep, rng, kind="required"):
-    return (f'[[mods]]\nmodId="{mod}"\nversion="1.0"\n'
+    return (f'modLoader="javafml"\n[[mods]]\nmodId="{mod}"\nversion="1.0"\n'
             f'[[dependencies.{mod}]]\nmodId="{dep}"\ntype="{kind}"\nversionRange="{rng}"\n')
 
 
@@ -107,6 +107,12 @@ class LoaderRange(unittest.TestCase):
                     "mods": [{"slug": "a", "side": "both"}, {"slug": "b", "side": "both"}]}
             lock = {s: {"filename": f"{s}.jar", "url": s} for s in "ab"}
             self.assertEqual(check(pack_dir, pack, lock, lambda url, raw=False: {"a": a, "b": b}[url]), [])
+
+    def test_missing_mod_loader_line_fails(self):
+        # 2026-12-28: Structory Towers 1.0.17 lost the modLoader line; NeoForge calls it "not a valid mod file" and stops
+        errs = self.errors(jar(toml("deco", "neoforge", "[21.1.1,)").replace('modLoader="javafml"\n', "")))
+        self.assertEqual(len(errs), 1)
+        self.assertIn("modLoader", errs[0])
 
     def test_cache_written_before_this_check_is_read_again(self):
         old = {"deco": {"filename": "deco.jar", "provides": {"deco": "1.0"}, "requires": {}, "incompatible": {},

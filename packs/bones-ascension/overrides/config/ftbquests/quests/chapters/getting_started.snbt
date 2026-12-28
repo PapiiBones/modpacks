@@ -877,5 +877,132 @@
 			x: 12.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["0A8392A80E03741E"]
+			icon: {
+				count: 1
+				id: "minecraft:spyglass"
+			}
+			id: "649042617A4532F2"
+			optional: true
+			rewards: [
+				{
+					id: "44903D1CE16D2852"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+					type: "item"
+				}
+				{
+					id: "75A661243268DCE8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5298B81359F18BB3"
+					structure: "#structory_towers:any_tower"
+					type: "structure"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3315B74B38DAD001"]
+			icon: {
+				count: 1
+				id: "immersive_armors:warrior_chestplate"
+			}
+			id: "187E0D04752B628F"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "2137D5EF1E825109"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "06935E29AA6C0089"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "52482CBACA3988C3"
+					item: {
+						count: 1
+						id: "immersive_armors:warrior_helmet"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7DC7FC8785751F55"
+					item: {
+						count: 1
+						id: "immersive_armors:warrior_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["187E0D04752B628F"]
+			icon: {
+				count: 1
+				id: "immersive_armors:steampunk_helmet"
+			}
+			id: "44D013D250266F85"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "1968EF694B2387A1"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "4F19F784BC540205"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "453E9534A57F7EEB"
+					item: {
+						count: 1
+						id: "immersive_armors:steampunk_leggings"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "64FDA7294C959072"
+					item: {
+						count: 1
+						id: "immersive_armors:steampunk_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -6.0d
+		}
 	]
 }

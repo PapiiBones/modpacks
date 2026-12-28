@@ -439,6 +439,26 @@
      "icon": "minecraft:red_banner",
      "desc": ["The Nether has a skyline. Repurposed Structures' &cNether Cities&r are towers joined by bridges, and nearly everyone who lives there is a &6blaze&r.", "", "The chests run to gold, and now and then netherite."],
      "tasks": [{"advancement": "repurposed_structures:city_nether"}],
-     "rewards": [{"item": "minecraft:blaze_rod", "count": 8}, {"xp": 300}]}
+     "rewards": [{"item": "minecraft:blaze_rod", "count": 8}, {"xp": 300}]},
+    {"key": "dark-horse", "title": "Dark Horse", "x": 18, "y": 2, "deps": ["black-spiral"], "optional": true,
+     "icon": "minecraft:wither_skeleton_skull",
+     "desc": ["&6Portlets&r are little piglin harbours in the nether wastes and crimson forests. Some have a stable, and one kind of stable holds a &8Wither Skeleton Horse&r.", "", "It needs no taming, and it walks on lava. Bring a saddle to steer it."],
+     "tasks": [{"advancement": "bygonenether:portlet"}, {"advancement": "bygonenether:ride_wither_skeleton_horse"}],
+     "rewards": [{"item": "minecraft:saddle"}, {"xp": 200}]},
+    {"key": "warped-enderman", "title": "A Little Off the Top", "x": 20, "y": 2, "deps": ["dark-horse"], "optional": true,
+     "icon": "minecraft:shears",
+     "desc": ["In the warped forests stands a &3Citadel&r. Its endermen have been there so long that the forest grows on them.", "", "Take &6shears&r. A trimmed Warped Enderman turns back into a plain one. Kill it untrimmed instead and it can drop a Warped Ender Pearl."],
+     "tasks": [{"advancement": "bygonenether:citadel"}, {"advancement": "bygonenether:summon_enderman"}],
+     "rewards": [{"item": "minecraft:ender_pearl", "count": 8}, {"xp": 200}]},
+    {"key": "saving-private-swine", "title": "Saving Private Swine", "x": 20, "y": 0, "deps": ["dark-horse"], "optional": true,
+     "icon": "bygonenether:netherite_bell",
+     "desc": ["&8Catacombs&r under the soul sand valleys have cells, and some cells hold a &6Piglin Prisoner&r. Give it a gold ingot so it trusts you, then ring a &6Netherite Bell&r close by.", "", "Piglin Manors in the crimson forests have a bell: mine one and carry it down. The rescued piglin dances and throws you a &6Gilded Netherite Shield&r."],
+     "tasks": [{"advancement": "bygonenether:rescue_piglin_prisoner"}, {"item": "bygonenether:gilded_netherite_shield"}],
+     "rewards": [{"item": "minecraft:gold_ingot", "count": 16}, {"xp": 300}]},
+    {"key": "bygone-tour", "title": "Hotter Tourist Destinations", "x": 22, "y": 0, "deps": ["saving-private-swine", "warped-enderman"], "optional": true,
+     "icon": "minecraft:netherite_scrap",
+     "desc": ["Bygone Nether left one ruin in each kind of Nether: a Catacomb, a Citadel, a Piglin Manor, a &8Bunker&r in the basalt deltas and a &6Portlet&r.", "", "Stand in all five. Explorer's Compass knows every one of them. The bunker's treasury is worth the basalt."],
+     "tasks": [{"advancement": "bygonenether:explore_structures"}],
+     "rewards": [{"item": "minecraft:ancient_debris", "count": 2}, {"levels": 10}]}
   ]
 }
