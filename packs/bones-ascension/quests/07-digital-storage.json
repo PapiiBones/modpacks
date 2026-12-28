@@ -98,6 +98,10 @@
     {"key": "p2p-manager", "title": "Tunnel Vision", "x": 6, "y": 2, "deps": ["controller"], "optional": true,
      "desc": ["P2P tunnels get messy. The &6Advanced Memory Card&r lists every tunnel on the network: rename, relink and change type from one screen."],
      "tasks": [{"item": "betterp2p:advanced_memory_card"}],
+     "rewards": [{"xp": 150}]},
+    {"key": "me-pressure", "title": "Pressure on the Network", "x": 4, "y": 4, "deps": ["controller"], "optional": true,
+     "desc": ["&6Applied Pneumatics&r lets the ME network store compressed air from PneumaticCraft: air cells hold it, and an ME Pressure Interface moves it in and out.", "Build the interface and your pneumatic machines draw from storage."],
+     "tasks": [{"item": "appliedpneumatics:me_pressure_interface_block"}],
      "rewards": [{"xp": 150}]}
   ]
 }
