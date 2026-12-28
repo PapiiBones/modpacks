@@ -110,7 +110,11 @@ hash = "6c82411e04d635e0e65b648d06174d1df0935047368bd36483a78d2b93f3925f"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bones/tags/worldgen/structure_set/bygone_nether_avoid.json"
-hash = "20bd80b8bac62944adb8259da61b6f0cd61e47c9426d1ce651ea5095fc8fbe42"
+hash = "fe61c0870b014a03b2c67c49840f81059e02ff8202e935c23b31ddef2e2bb24b"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bones/tags/worldgen/structure_set/bygone_portlet_avoid.json"
+hash = "cc16f26ef0a65fddfb3829b71877dfe4f52317c8e51b2467adf6d2300b421cfc"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bosses_of_mass_destruction/worldgen/structure_set/lich_tower.json"
@@ -134,7 +138,7 @@ hash = "75e99839a6b9d2b7d59b2691999a971b7b3305cfe9fe9ef64f9b63baff2e3046"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bygonenether/worldgen/structure_set/portlet.json"
-hash = "d6b5116e5192aa3a5047e68f7b11ee905dca6e9be5352b5d70e6b9d66bfd12cb"
+hash = "adbe553a230e2b0a5336bde711512a894f70e7e0f16885f9818e8e69a30f0470"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/c/tags/block/bronze_blocks.json"
@@ -214,7 +218,7 @@ hash = "ec3c23d69479d7c614991263de21faaec3b62b03ea0846d14d0288bd8db67532"
 
 [[files]]
 file = "kubejs/server_scripts/reservoirs.js"
-hash = "9e0e6074e5bdb4fff90006ff381533d04376a2f4177caf80c5035d3904b765b8"
+hash = "07e65cbd52084a896bfe1b93243d07d7bde3e28530aa41109c2d14d81340a82e"
 
 [[files]]
 file = "kubejs/server_scripts/spawns.js"

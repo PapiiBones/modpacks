@@ -21,10 +21,12 @@ NativeEvents.onEvent($ChunkLoad, event => {
 })
 
 // A chunk counts as new only once, so one that is skipped here never gets oil: search each on its own, and
-// finish the list before the world closes.
-function searchNewChunks() {
+// finish the list before the world closes. A chunk that completes while the server is already saving can still slip in
+// after that; it belongs to a closed world, so it is dropped rather than searched in the next world's oil data.
+function searchNewChunks(server) {
   if (global.bonesNewChunks.length == 0) return
   global.bonesNewChunks.splice(0).forEach(([level, pos]) => {
+    if (level.server != server) return
     try {
       $ReservoirSearch.scanChunkForNewReservoirs(level, pos, level.random)
     } catch (e) {
@@ -33,5 +35,5 @@ function searchNewChunks() {
   })
 }
 
-ServerEvents.tick(event => searchNewChunks())
-ServerEvents.unloaded(event => searchNewChunks())
+ServerEvents.tick(event => searchNewChunks(event.server))
+ServerEvents.unloaded(event => searchNewChunks(event.server))

@@ -93,7 +93,7 @@
     "execute in minecraft:overworld run summon minecraft:item_display 195 302.9 -70.0 {billboard:\"center\",item_display:\"gui\",item:{id:\"immersive_melodies:vielle\",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.7f,1.7f,1.7f]}}",
     "execute in minecraft:overworld run summon minecraft:item_display 193 302.9 -70.0 {billboard:\"center\",item_display:\"gui\",item:{id:\"immersive_melodies:ender_bass\",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.7f,1.7f,1.7f]}}",
     "execute in minecraft:overworld run summon minecraft:item_display 191 302.9 -70.0 {billboard:\"center\",item_display:\"gui\",item:{id:\"immersive_melodies:handpan\",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.7f,1.7f,1.7f]}}",
-    "execute in minecraft:overworld run tp @p 195 302.4 -77.5 0 0"
+    "execute in minecraft:overworld run tp @p 195 302.3 -74.8 0 -4"
    ],
    "wait": 45,
    "caption": "All eleven playable instruments. Top: bagpipe, didgeridoo, flute, lute, piano, triangle. Bottom: trumpet, tiny drum, vielle, ender bass, handpan. They play MIDI songs, or your own keyboard.",
