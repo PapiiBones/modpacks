@@ -109,28 +109,32 @@ file = "config/paxi/datapacks/bones-worldgen/data/bones/neoforge/biome_modifier/
 hash = "6c82411e04d635e0e65b648d06174d1df0935047368bd36483a78d2b93f3925f"
 
 [[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bones/tags/worldgen/structure_set/bygone_nether_avoid.json"
+hash = "20bd80b8bac62944adb8259da61b6f0cd61e47c9426d1ce651ea5095fc8fbe42"
+
+[[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bosses_of_mass_destruction/worldgen/structure_set/lich_tower.json"
 hash = "2260d3fa807d5cd91807c530cc588f2f51b28d451692261f3229359a3ce7660c"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bygonenether/worldgen/structure_set/bunker.json"
-hash = "bb4fc2c903e0847b45662c7e95c1f070604a449cb499dfa16466c60c09c956e3"
+hash = "6e7ec0e43357bcefa9e5961ac7ae5ef3640145d3ef05d5c2de8e3e7bacd56315"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bygonenether/worldgen/structure_set/catacomb.json"
-hash = "9de6e4c5b7e2c96a8178c3cf8d406f2ac1d1ea2a79040840cb147fb511601f27"
+hash = "4ab1f5063dfe53cde6887bb0a1247410093f56716ec1353dbf8adb55faaf619f"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bygonenether/worldgen/structure_set/citadel.json"
-hash = "049da11f9cd2a081a82dee8c3214c3e80439b4162ab93d791a93c7a673406658"
+hash = "223245318cb6c78633e1ffa10cf0231975859ab09367e7404dc08a8955751040"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bygonenether/worldgen/structure_set/piglin_manor.json"
-hash = "9296bca11b12ade6d2c07460d5a8e293ecada4e2c870a2745aed8f3bf88ef261"
+hash = "75e99839a6b9d2b7d59b2691999a971b7b3305cfe9fe9ef64f9b63baff2e3046"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bygonenether/worldgen/structure_set/portlet.json"
-hash = "15cf92ad0aa183305cb52b7b375577f57ee8c51f99c3fd32967f8209c6bff879"
+hash = "d6b5116e5192aa3a5047e68f7b11ee905dca6e9be5352b5d70e6b9d66bfd12cb"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/c/tags/block/bronze_blocks.json"
@@ -210,11 +214,15 @@ hash = "ec3c23d69479d7c614991263de21faaec3b62b03ea0846d14d0288bd8db67532"
 
 [[files]]
 file = "kubejs/server_scripts/reservoirs.js"
-hash = "5225e37827a915f854c5a9dbb22fe32d53ee330fcbd5e8722d2200431ba0c86a"
+hash = "9e0e6074e5bdb4fff90006ff381533d04376a2f4177caf80c5035d3904b765b8"
 
 [[files]]
 file = "kubejs/server_scripts/spawns.js"
 hash = "18f467e412c0182a340eae2caf2d12ec4e7fd119ae8fd6ecd5eec4d418f02a53"
+
+[[files]]
+file = "kubejs/startup_scripts/reservoirs.js"
+hash = "bddc87cafb8143ba0a436a19817bf74c9d4b6074779158b06d66ab5a968c48f5"
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"

@@ -12,17 +12,26 @@ const $ServerLevel = Java.loadClass('net.minecraft.server.level.ServerLevel')
 const $ReservoirSearch = Java.loadClass('flaxbeard.immersivepetroleum.common.world.FeatureReservoir')
 
 // A chunk can finish while the main thread is in the middle of waiting for another one, so only note it here.
-let newChunks = []
+// The list lives in global (startup_scripts/reservoirs.js), so a /reload keeps it.
 
 NativeEvents.onEvent($ChunkLoad, event => {
   if (event.isNewChunk() && event.level instanceof $ServerLevel) {
-    newChunks.push([event.level, event.chunk.pos])
+    global.bonesNewChunks.push([event.level, event.chunk.pos])
   }
 })
 
-ServerEvents.tick(event => {
-  if (newChunks.length == 0) return
-  const batch = newChunks
-  newChunks = []
-  batch.forEach(([level, pos]) => $ReservoirSearch.scanChunkForNewReservoirs(level, pos, level.random))
-})
+// A chunk counts as new only once, so one that is skipped here never gets oil: search each on its own, and
+// finish the list before the world closes.
+function searchNewChunks() {
+  if (global.bonesNewChunks.length == 0) return
+  global.bonesNewChunks.splice(0).forEach(([level, pos]) => {
+    try {
+      $ReservoirSearch.scanChunkForNewReservoirs(level, pos, level.random)
+    } catch (e) {
+      console.error(`Oil search failed in chunk ${pos}: ${e}`)
+    }
+  })
+}
+
+ServerEvents.tick(event => searchNewChunks())
+ServerEvents.unloaded(event => searchNewChunks())

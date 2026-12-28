@@ -65,7 +65,7 @@
     "execute in minecraft:overworld run summon minecraft:armor_stand 149.8 301 -71.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],ArmorItems:[{id:\"immersive_armors:divine_boots\",count:1},{id:\"immersive_armors:divine_leggings\",count:1},{id:\"immersive_armors:divine_chestplate\",count:1},{id:\"immersive_armors:divine_helmet\",count:1}]}",
     "execute in minecraft:overworld run summon minecraft:armor_stand 147.7 301 -71.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],ArmorItems:[{id:\"immersive_armors:prismarine_boots\",count:1},{id:\"immersive_armors:prismarine_leggings\",count:1},{id:\"immersive_armors:prismarine_chestplate\",count:1},{id:\"immersive_armors:prismarine_helmet\",count:1}]}",
     "execute in minecraft:overworld run summon minecraft:armor_stand 145.6 301 -71.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],ArmorItems:[{id:\"immersive_armors:wither_boots\",count:1},{id:\"immersive_armors:wither_leggings\",count:1},{id:\"immersive_armors:wither_chestplate\",count:1},{id:\"immersive_armors:wither_helmet\",count:1}]}",
-    "execute in minecraft:overworld run tp @p 155 304.5 -81 0 12"
+    "execute in minecraft:overworld run tp @p 154.9 303.2 -78.2 0 9"
    ],
    "wait": 45,
    "caption": "All ten Immersive Armors sets, left to right: wooden, bone, warrior, heavy, slime, steampunk, robe, divine, prismarine and wither. Steampunk leggings double-jump; divine deflects one hit a minute.",
@@ -82,16 +82,21 @@
     "execute in minecraft:overworld run fill 187 300 -77 203 300 -67 minecraft:spruce_planks",
     "execute in minecraft:overworld run fill 187 301 -67 203 305 -67 minecraft:red_wool",
     "execute in minecraft:overworld run fill 187 301 -72 203 301 -68 minecraft:dark_oak_planks",
-    "execute in minecraft:overworld run summon minecraft:armor_stand 201.5 302 -70.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],HandItems:[{id:\"immersive_melodies:lute\",count:1},{}]}",
-    "execute in minecraft:overworld run summon minecraft:armor_stand 199.0 302 -70.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],HandItems:[{id:\"immersive_melodies:flute\",count:1},{}]}",
-    "execute in minecraft:overworld run summon minecraft:armor_stand 196.5 302 -70.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],HandItems:[{id:\"immersive_melodies:trumpet\",count:1},{}]}",
-    "execute in minecraft:overworld run summon minecraft:armor_stand 194.0 302 -70.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],HandItems:[{id:\"immersive_melodies:tiny_drum\",count:1},{}]}",
-    "execute in minecraft:overworld run summon minecraft:armor_stand 191.5 302 -70.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],HandItems:[{id:\"immersive_melodies:bagpipe\",count:1},{}]}",
-    "execute in minecraft:overworld run summon minecraft:armor_stand 189.0 302 -70.5 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],HandItems:[{id:\"immersive_melodies:vielle\",count:1},{}]}",
-    "execute in minecraft:overworld run tp @p 195 304.5 -80 0 10"
+    "execute in minecraft:overworld run summon minecraft:item_display 200 304.8 -70.0 {billboard:\"center\",item_display:\"gui\",item:{id:\"immersive_melodies:bagpipe\",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.7f,1.7f,1.7f]}}",
+    "execute in minecraft:overworld run summon minecraft:item_display 198 304.8 -70.0 {billboard:\"center\",item_display:\"gui\",item:{id:\"immersive_melodies:didgeridoo\",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.7f,1.7f,1.7f]}}",
+    "execute in minecraft:overworld run summon minecraft:item_display 196 304.8 -70.0 {billboard:\"center\",item_display:\"gui\",item:{id:\"immersive_melodies:flute\",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.7f,1.7f,1.7f]}}",
+    "execute in minecraft:overworld run summon minecraft:item_display 194 304.8 -70.0 {billboard:\"center\",item_display:\"gui\",item:{id:\"immersive_melodies:lute\",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.7f,1.7f,1.7f]}}",
+    "execute in minecraft:overworld run summon minecraft:item_display 192 304.8 -70.0 {billboard:\"center\",item_display:\"gui\",item:{id:\"immersive_melodies:piano\",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.7f,1.7f,1.7f]}}",
+    "execute in minecraft:overworld run summon minecraft:item_display 190 304.8 -70.0 {billboard:\"center\",item_display:\"gui\",item:{id:\"immersive_melodies:triangle\",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.7f,1.7f,1.7f]}}",
+    "execute in minecraft:overworld run summon minecraft:item_display 199 302.9 -70.0 {billboard:\"center\",item_display:\"gui\",item:{id:\"immersive_melodies:trumpet\",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.7f,1.7f,1.7f]}}",
+    "execute in minecraft:overworld run summon minecraft:item_display 197 302.9 -70.0 {billboard:\"center\",item_display:\"gui\",item:{id:\"immersive_melodies:tiny_drum\",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.7f,1.7f,1.7f]}}",
+    "execute in minecraft:overworld run summon minecraft:item_display 195 302.9 -70.0 {billboard:\"center\",item_display:\"gui\",item:{id:\"immersive_melodies:vielle\",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.7f,1.7f,1.7f]}}",
+    "execute in minecraft:overworld run summon minecraft:item_display 193 302.9 -70.0 {billboard:\"center\",item_display:\"gui\",item:{id:\"immersive_melodies:ender_bass\",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.7f,1.7f,1.7f]}}",
+    "execute in minecraft:overworld run summon minecraft:item_display 191 302.9 -70.0 {billboard:\"center\",item_display:\"gui\",item:{id:\"immersive_melodies:handpan\",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.7f,1.7f,1.7f]}}",
+    "execute in minecraft:overworld run tp @p 195 302.4 -77.5 0 0"
    ],
    "wait": 45,
-   "caption": "Six of the eleven playable instruments, left to right: lute, flute, trumpet, drum, bagpipe and vielle. They play MIDI songs, or your own keyboard.",
+   "caption": "All eleven playable instruments. Top: bagpipe, didgeridoo, flute, lute, piano, triangle. Bottom: trumpet, tiny drum, vielle, ender bass, handpan. They play MIDI songs, or your own keyboard.",
    "settle": true
   },
   {
@@ -103,7 +108,7 @@
     "weather clear",
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
     "sleep 30",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-22 ~4 ~-22 -45.0 14.0"
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over world_surface run tp @p ~-24 ~34 ~-24 -45.0 28.0"
    ],
    "wait": 45,
    "caption": "The tower nearest to spawn on the test seed.",

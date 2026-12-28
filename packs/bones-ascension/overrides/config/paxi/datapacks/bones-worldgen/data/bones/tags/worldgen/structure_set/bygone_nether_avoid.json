@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:nether_complexes",
+    "betterfortresses:fortress",
+    "friendsandfoes:citadel",
+    "nova_structures:nether_structures",
+    "repurposed_structures:cities_nether"
+  ]
+}
