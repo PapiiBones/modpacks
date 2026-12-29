@@ -327,6 +327,11 @@ def part_of(stops, part):
     return stops[len(stops) * (n - 1) // of:len(stops) * n // of]
 
 
+def default_out(shots_dir, day, part=None):
+    """The folder of a day's tour. Each part has its own: they all number from 01 and write an index.md."""
+    return shots_dir / day.isoformat() / (f"part-{part.replace('/', '-of-')}" if part else "")
+
+
 def passes(srv, condition, tries=10, gap=2):
     """True once the execute condition ("if entity ...") holds on the server; asked up to `tries` times."""
     for i in range(tries):
@@ -429,7 +434,7 @@ def main():
     if needs_xlib(shots):
         print("MISSING TOOLS\n  a stop sends input, but python-xlib is not installed (pip install python-xlib)")
         return 1
-    out = pathlib.Path(a.out or ROOT / "docs" / "screenshots" / datetime.date.today().isoformat())
+    out = pathlib.Path(a.out or default_out(ROOT / "docs" / "screenshots", datetime.date.today(), a.part))
     out.mkdir(parents=True, exist_ok=True)
     server = (ROOT / "build" / f"{a.pack}-server").resolve()
     client = (ROOT / "build" / f"{a.pack}-client").resolve()
@@ -476,6 +481,8 @@ def main():
     srv.send("gamerule doDaylightCycle false")
     srv.send("gamerule doWeatherCycle false")
     srv.send("gamerule doMobSpawning true")
+    srv.send("gamerule fallDamage false")  # a "click" stop is in survival; a dead player can't play (2026-12-29)
+    srv.send("gamerule doImmediateRespawn true")
 
     # /locate blocks the server thread, sometimes for over 30 s; with the client connected that trips
     # its keep-alive ("Timed out"). So find every structure now, before anyone joins.
@@ -526,6 +533,7 @@ def main():
 
     def launch():
         """Start a client process."""
+        copy_overrides(pack_dir, client)  # Shoulder Surfing saves its last view there; a click needs first person
         return Proc(cmd, ROOT / "build", env=env, log=ROOT / "build" / "client_shots-client.log")
 
     def join(cli, mark):
@@ -564,7 +572,7 @@ def main():
         raise
     index = [f"# {pack['name']} {pack['version']}: screenshot tour\n",
              f"Taken {datetime.date.today().isoformat()} by `scripts/client_shots.py` (software rendering, 1280x720, render distance 5).\n"]
-    n, prev, stopped, unmet = 0, None, None, []
+    n, prev, stopped, unmet, third = 0, None, None, [], False
     try:
         # loading screen while mods initialise
         time.sleep(90)
@@ -596,11 +604,16 @@ def main():
                 continue
             if needs_restart(taken, a.batch):
                 print(f"  {taken} stops done; restarting the client")
-                cli, taken = restart(cli) or cli, 0
+                cli, taken, third = restart(cli) or cli, 0, False
                 if cli.p.poll() is not None:
                     stopped = s["name"]
                     break
+            if third:  # with Shoulder Surfing, F5 goes behind, in front, over the shoulder, first person
+                for _ in range(3):
+                    press(disp, "F5")
+                third = False
             taken += 1
+            srv.send("tick unfreeze")  # a stop may end with "tick freeze" to hold its animals still
             srv.send(f"effect clear {PLAYER}")  # night vision from an End stop must not wash out the next one
             srv.send(f"gamemode spectator {PLAYER}")  # a stop may have switched to survival (siftite-return)
             mark, ok = len(srv.lines), True
@@ -631,14 +644,14 @@ def main():
                     time.sleep(1)
             if not ok:
                 continue
+            missed = []  # counts only once the client has survived the stop: a retry gets a clean slate
             for cond in s.get("expect", []):
-                if passes(srv, cond.replace("@p", PLAYER)):
-                    print(f"  {s['name']}: ok, {cond}")
-                else:
-                    print(f"  {s['name']}: FAILED, never true: {cond}")
-                    unmet.append(s["name"])
+                met = passes(srv, cond.replace("@p", PLAYER))
+                print(f"  {s['name']}: {'ok' if met else 'FAILED, never true'}: {cond}")
+                missed += [] if met else [s["name"]]
             if s.get("third_person"):
                 press(disp, "F5")
+                third = True  # until every grab of this stop is done
             time.sleep(s.get("wait", 40))
             if loc:
                 srv.send(f"execute in {dim} run forceload remove {fx} {fz}")
@@ -649,16 +662,13 @@ def main():
                 break
             if gone(cli, mark):
                 if fresh := again(cli, s):
-                    cli, taken = fresh, 0
+                    cli, taken, third = fresh, 0, False
                     continue
                 stopped = s["name"]
                 break
             n += 1
             fn = f"{n:02d}-{s['name']}.jpg"
             grab(disp, out / fn)
-            if s.get("third_person"):  # F5 goes behind, in front, first person
-                press(disp, "F5")
-                press(disp, "F5")
             # structure stops: chunks may still be arriving, so wait until two grabs agree
             if s.get("settle", bool(loc)):
                 diffs = settle(disp, out / fn)
@@ -669,10 +679,11 @@ def main():
                 (out / fn).unlink()
                 n -= 1
                 if fresh := again(cli, s):
-                    cli, taken = fresh, 0
+                    cli, taken, third = fresh, 0, False
                     continue
                 stopped = s["name"]
                 break
+            unmet += missed
             # an undrawn world settles too: two empty-sky frames agree (jungle fortress, 2026-12-14)
             if s.get("settle", bool(loc)) and looks_blank(edges := edge_mean(out / fn)):
                 print(f"  {fn} is blank (edges {edges:.4f}); waiting 45 s and retaking")

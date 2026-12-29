@@ -34,7 +34,7 @@ hash = "e10e34b3dc63460ed0bf8396f0f1e1db716c94ce339700b2a4d62629ec1fbd5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "f22e65955e2ff13475f08cc43c67fbd111005ec53993ed8044b0c18d2eafc6c8"
+hash = "f945c34641d5b4f70f86835c5d370c2a97ff1c0763abb498a5ea1debe5f97bfd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d04be0dd0dea4e81951eb198d30b5c6b6e912d5d1445ff62dfd8303c6c931e69"
+hash = "c19e0430ad3038ee2ae7eace7120177f0626cc5f5411e4aa22c31868bb714fc1"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -213,6 +213,10 @@ file = "config/paxi/datapacks/bones-worldgen/pack.mcmeta"
 hash = "6b7de907dfe208bac35b32c9bb4edfee5290f6baca5f68f040fe745106db157d"
 
 [[files]]
+file = "config/shouldersurfing-client.toml"
+hash = "a5c0bab45b4c36f75c46de5f5617485fa24934d7a2066b6937e795aedd04ab6d"
+
+[[files]]
 file = "kubejs/server_scripts/ascension.js"
 hash = "bcc0cf01261be825f230ec02b13b997f5411a399f095a3c50160a150e6fd6047"
 
@@ -302,7 +306,7 @@ metafile = true
 
 [[files]]
 file = "mods/almostunified.pw.toml"
-hash = "b3ac9c23743b9a08c150918752a1c2ed9aeaa1ff3103134871f6a2989973c76c"
+hash = "ab9b79a13a9fce0dd095d768ef4bd9bc94ac351bca923c26616e469a2f9357a6"
 metafile = true
 
 [[files]]
@@ -792,7 +796,7 @@ metafile = true
 
 [[files]]
 file = "mods/dragonlib.pw.toml"
-hash = "63db23ecbe30f3f949831552199af0864ea7baf1e6a7e4f04aacff98f65f3a31"
+hash = "3b647eda81dbceae800b676f42ec4bbad177b3338aff5aa7a66c0eaad6b0e991"
 metafile = true
 
 [[files]]
@@ -1137,7 +1141,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "afd0a37d32c00587a2eca1399e1092a16add647e3166edfd3ffe93e5e88e8562"
+hash = "c6c42db66222b928a5003f828761bca8c190a4d8334f838d47bd6f1c882400a7"
 metafile = true
 
 [[files]]

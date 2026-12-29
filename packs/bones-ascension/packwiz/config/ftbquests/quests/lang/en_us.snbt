@@ -309,7 +309,7 @@
 	quest.276528818D5EB200.title: "Practice Swing"
 	quest.27A651FF14278718.quest_desc: ["Hold the &eUltimine&r key (default &e`&r) while chopping to fell a whole tree.", "It costs hunger per block, so keep food on you."]
 	quest.27A651FF14278718.title: "Punch a Tree"
-	quest.280880AE77DB009D.quest_desc: ["In the warped forests stands a &3Citadel&r. Its endermen have been there so long that the forest grows on them.", "", "Take &6shears&r. A trimmed Warped Enderman turns back into a plain one. Kill it untrimmed instead and it can drop a Warped Ender Pearl."]
+	quest.280880AE77DB009D.quest_desc: ["In the warped forests stands a &3Citadel&r. Its endermen have been there so long that the forest grows on them.", "", "Take &6shears&r and good armour. Three snips, a second apart, turn a Warped Enderman back into a plain one. Kill it untrimmed instead and it can drop a Warped Ender Pearl."]
 	quest.280880AE77DB009D.title: "A Little Off the Top"
 	quest.28207C8944CEBD67.quest_desc: ["The Hydra lifts the Dark Forest's blindness. Its Goblin Stronghold hides six ghostly knights.", "Beat them to open the Dark Tower. Their knightmetal makes tough armour."]
 	quest.28207C8944CEBD67.title: "The Knight Phantoms"
@@ -501,7 +501,7 @@
 	quest.422F6E480871A26F.title: "Three Processors"
 	quest.42587D456CC63BFB.quest_desc: ["Super Factory Manager moves items, fluids and power with a tiny script written on a disk.", "Cable your machines to a Factory Manager, label them with the label gun, and write `EVERY 20 TICKS DO INPUT FROM a OUTPUT TO b END`."]
 	quest.42587D456CC63BFB.title: "Factory Manager"
-	quest.426F8614A631006A.quest_desc: ["&8Catacombs&r under the soul sand valleys have cells, and some cells hold a &6Piglin Prisoner&r. Give it a gold ingot so it trusts you, then ring a &6Netherite Bell&r close by.", "", "Piglin Manors in the crimson forests have a bell: mine one and carry it down. The rescued piglin dances and throws you a &6Gilded Netherite Shield&r."]
+	quest.426F8614A631006A.quest_desc: ["&8Catacombs&r under the soul sand valleys have cells, and some cells hold a &6Piglin Prisoner&r. Give it a gold ingot so it trusts you, then ring a &6Netherite Bell&r close by.", "", "Piglin Manors in the crimson forests have a bell: mine one and carry it down. The rescued piglin dances and throws you a &6Gilded Netherite Shield&r. Stand close and grab it: piglins love gold, and it may well take the shield back.", "", "&cWear a piece of gold armour.&r Once free it is an ordinary piglin again, sometimes even a Brute, and it does not do gratitude."]
 	quest.426F8614A631006A.title: "Saving Private Swine"
 	quest.42939F244DDE64FD.quest_desc: ["Copper + zinc, mixed with heat. Brass gates logistics, trains and the next chapters."]
 	quest.42939F244DDE64FD.title: "The Brass Age"

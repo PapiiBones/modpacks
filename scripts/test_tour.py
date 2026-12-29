@@ -3,9 +3,9 @@
 A full tour never finished in one run: probing 28 structures took 51 minutes, and the client's native
 memory grew until the kernel killed it (2026-12-13, 12-20, 12-23).
 """
-import pathlib, re, tempfile, unittest
+import datetime, pathlib, re, tempfile, unittest
 
-from client_shots import load_cache, needs_restart, part_of, passes, probe_key, save_cache
+from client_shots import default_out, load_cache, needs_restart, part_of, passes, probe_key, save_cache
 
 
 class ProbeCache(unittest.TestCase):
@@ -39,6 +39,11 @@ class Parts(unittest.TestCase):
         parts = [part_of(stops, f"{n}/4") for n in range(1, 5)]
         self.assertEqual(sum(parts, []), stops)
         self.assertLessEqual(max(map(len, parts)) - min(map(len, parts)), 1)
+
+    def test_parts_of_one_day_do_not_overwrite_each_other(self):
+        day, root = datetime.date(2026, 12, 29), pathlib.Path("shots")
+        self.assertEqual(default_out(root, day), root / "2026-12-29")
+        self.assertEqual(len({default_out(root, day, f"{n}/3") for n in (1, 2, 3)}), 3)
 
     def test_a_part_that_does_not_exist_is_refused(self):
         for bad in ("0/4", "5/4", "x", "1"):

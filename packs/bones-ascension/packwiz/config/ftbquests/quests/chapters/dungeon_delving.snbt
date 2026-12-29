@@ -3071,15 +3071,6 @@
 					id: "588D632D3C03AA86"
 					type: "advancement"
 				}
-				{
-					count: 1L
-					id: "7911D39758671B23"
-					item: {
-						count: 1
-						id: "bygonenether:gilded_netherite_shield"
-					}
-					type: "item"
-				}
 			]
 			x: 20.0d
 			y: 0.0d
