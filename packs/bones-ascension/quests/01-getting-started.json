@@ -140,6 +140,11 @@
      "icon": "immersive_armors:steampunk_helmet",
      "desc": ["Gold, pistons, a clock and a compass make the &6Steampunk&r set.", "", "The helmet is a small radar for nearby mobs. The leggings give you a &6double jump&r. The boots fire steam jets before you hit the ground."],
      "tasks": [{"item": "immersive_armors:steampunk_leggings"}, {"item": "immersive_armors:steampunk_boots"}],
-     "rewards": [{"item": "minecraft:gold_ingot", "count": 8}, {"xp": 100}]}
+     "rewards": [{"item": "minecraft:gold_ingot", "count": 8}, {"xp": 100}]},
+    {"key": "divine", "title": "Divine Intervention", "x": 12, "y": -6, "deps": ["steampunk"], "optional": true,
+     "icon": "immersive_armors:divine_chestplate",
+     "desc": ["The top of the &6Immersive Armors&r ladder starts with wool and blaze powder: the &6Robe&r set. Gold turns it into the &eDivine&r set, and the chestplate also wants a Totem of Undying.", "", "Wear all four pieces and once a minute a hit simply does nothing. You will hear an anvil."],
+     "tasks": [{"item": "immersive_armors:divine_helmet"}, {"item": "immersive_armors:divine_chestplate"}, {"item": "immersive_armors:divine_leggings"}, {"item": "immersive_armors:divine_boots"}],
+     "rewards": [{"item": "minecraft:totem_of_undying"}, {"xp": 300}]}
   ]
 }

@@ -207,6 +207,8 @@
 	quest.199BDEF8D81625A6.title: "Imbuement"
 	quest.19A68566F9F5BE1F.quest_desc: ["Mekanism Additions brings glow panels for lighting, balloons that lift mobs, walkie-talkies and plastic blocks."]
 	quest.19A68566F9F5BE1F.title: "Glow Panels and Balloons"
+	quest.19FBBFA316899B0F.quest_desc: ["Four pieces of Fur around one block of wool make a &6Plush Bear&r.", "", "It sits on a shelf, a bed or a chest. It is the only bear in the pack that will not chase you."]
+	quest.19FBBFA316899B0F.title: "Bear Necessities"
 	quest.1B132A16B5612A93.quest_desc: ["&6Create: Aquatic Ambitions&r gives ocean loot a job in the factory.", "", "Two prismarine and two copper nuggets make one &3Prismarine Alloy&r. Two alloy make a rod."]
 	quest.1B132A16B5612A93.title: "Alloy of the Deep"
 	quest.1B6BEAF56185AD33.quest_desc: ["The &aLichen Caves&r glow under your boots. &bSpectres&r drift between the mushrooms there.", "", "Catch one with a glass bottle. Over a palladium ingot, the bottle becomes a Spectre Flare."]
@@ -233,14 +235,20 @@
 	quest.1D5D5F762EC6DCD8.title: "Golden Hardware"
 	quest.1D7A75F5AC27893B.quest_desc: ["Someone used to ship goods across the lava. The &cNether Port&r is still stacked with supplies, and blazes and wither skeletons guard the docks.", "", "Fire resistance first, looting second."]
 	quest.1D7A75F5AC27893B.title: "Any Port in a Firestorm"
+	quest.1D9F43828E46FAED.quest_desc: ["Moose roam taigas, groves and snowy plains. A wild adult fights back, so leave it alone.", "", "A &6calf&r is different: feed it an &aapple&r and it is yours. No calf around? Feed two adults an apple each. Once it has grown up, put a saddle on it and climb on. Only its owner can ride it."]
+	quest.1D9F43828E46FAED.title: "Moose on the Loose"
 	quest.1DE5666A403EDEC7.quest_desc: ["The Gatekeeper guards the way into the Golem Forge. Challenge it at its arena."]
 	quest.1DE5666A403EDEC7.title: "The Gatekeeper"
+	quest.1E9790263D6C5A8A.quest_desc: ["Skunks live in forests and on plains. Use &6shears&r on one for a &2Stinky Gland&r. No need to hurt it, and it will not spray once shorn.", "", "One gland and a water bottle make a &2Stinky Balloon&r. Four glands around a water bucket make four. Throw one: the cloud poisons everything within three blocks for ten seconds. That includes you."]
+	quest.1E9790263D6C5A8A.title: "Stink Bomb"
 	quest.1F51F0D9827FCB00.quest_desc: ["Create: Central Kitchen lets Create run a Farmer's Delight kitchen. A Mechanical Arm loads a Cutting Board, a Deployer holding a knife or a Mechanical Saw cuts on it, a Blaze Burner heats a Cooking Pot, and a funnel takes the cooked meals out.", "", "Put it together: a Fisherman's Trap feeds a hopper, a belt carries the fish to the cutting board, and the pot cooks Ocean's Delight meals without you."]
 	quest.1F51F0D9827FCB00.title: "The Automated Kitchen"
 	quest.1FB259B970A688B5.quest_desc: ["Ocean's Delight turns squid, cod, pufferfish and even guardians into proper meals in the Cooking Pot and on the Cutting Board.", "Fry up some squid rings, then roll a fugu with rice. The Aquaculture fishing trip finally pays off at the dinner table."]
 	quest.1FB259B970A688B5.title: "Catch of the Day"
 	quest.205631A177A14759.quest_desc: ["A Moa is fast, but it has no armour of its own. &7Aether: Protect Your Moa&r adds six tiers of Moa armour, from leather to gravitite.", "Craft zanite Moa armour and put it on your mount."]
 	quest.205631A177A14759.title: "Barded Bird"
+	quest.209F6DFEFAD4FB62.quest_desc: ["Something undead scuttles along the dark ocean floor: the &2Zobster&r.", "", "One in four drops its &2claw&r. Whatever you hit with it can hardly move for two seconds. Rotten flesh repairs it."]
+	quest.209F6DFEFAD4FB62.title: "Claw and Order"
 	quest.20F77C2D0FB7B0F4.quest_desc: ["Productive Bees breed into ore bees that make combs of iron, gold, diamond and more. A centrifuge spins the combs into resources.", "An advanced hive holds more bees and fits upgrades."]
 	quest.20F77C2D0FB7B0F4.title: "Productive Bees"
 	quest.2186B9E58C4C8EB5.quest_desc: ["The storm queen of the Sea Sanctuary (Storm Eye). Lightning follows her; don't fight in full metal on open water."]
@@ -289,7 +297,7 @@
 	quest.2645E5B4C43D5D66.title: "Shape Anything"
 	quest.264F9AD173742BC6.quest_desc: ["Build a &6Portable QIO Dashboard&r. With &6Mekanism Curios&r it gets its own Curios slot and a key to open your QIO grid anywhere, and the Portable Teleporter gets a slot and a quick-teleport key too."]
 	quest.264F9AD173742BC6.title: "Pocket Network"
-	quest.26BE9EDAABC4A41D.quest_desc: ["Naturalist fills the land with real animals: deer, boar and bears in forests, bears in taiga too, ducks and alligators in swamps, and lions, zebras and elephants in savannas. Pigs no longer spawn in forests, so look for them on the plains.", "", "Craft a Capture Net: bamboo along the diagonal and string under it. Swing it at a butterfly, firefly, dragonfly, bee or caterpillar to catch it as an item."]
+	quest.26BE9EDAABC4A41D.quest_desc: ["Naturalist fills the land with real animals: deer, boar and bears in forests, bears and moose in taiga, ducks and alligators in swamps, and lions, zebras, elephants and kangaroos in savannas. Pigs no longer spawn in forests, so look for them on the plains.", "", "Craft a Capture Net: bamboo along the diagonal and string under it. Swing it at a butterfly, firefly, dragonfly, bee or caterpillar to catch it as an item."]
 	quest.26BE9EDAABC4A41D.title: "Wild Neighbours"
 	quest.270A3DFD2E1AC7A2.quest_desc: ["The Moon hides &7dungeons&r below its craters, guarded by Lunarians gone wrong. Find one and step inside."]
 	quest.270A3DFD2E1AC7A2.title: "Under the Regolith"
@@ -341,6 +349,8 @@
 	quest.2CB49D7A55E9B7B9.title: "Strike Oil"
 	quest.2D85D8DCA25E8135.quest_desc: ["&7Schematic Energistics&r: put a &7Cannon Interface&r next to a Create Schematicannon and it pulls every block for the print straight from ME storage. Big builds without filling chests first."]
 	quest.2D85D8DCA25E8135.title: "Print From Storage"
+	quest.2D90BC092C12DA6C.quest_desc: ["Scoop a &clobster&r off the sea floor with a water bucket.", "", "Light a campfire, put a cauldron on top and pour the lobster in. Five seconds later dinner is served. A furnace works too, but where is the fun in that?"]
+	quest.2D90BC092C12DA6C.title: "Rock Lobster"
 	quest.2DFAD8DF3FD04540.quest_desc: ["The Dead King rules the Catacombs. Bring healing and fire resistance."]
 	quest.2DFAD8DF3FD04540.title: "Long Live the King"
 	quest.2E4134A530E1CB07.quest_desc: ["The Replicator copies items from UU-Matter. It is the most powerful machine in the pack, so in Bones Ascension its recipe takes an antimatter pellet from the SPS.", "Feed it a scan target and a lot of power."]
@@ -408,6 +418,8 @@
 	quest.35F291C8F7A8D6EA.title: "Archmage"
 	quest.3636C9C1DF1366DD.quest_desc: ["Moving house? With both hands empty, sneak and right-click a chest to pick it up with everything inside, then right-click to put it down.", "It works on small animals too. Spawners, boss altars, loot chests, graves and networked machines (Mekanism, AE2, LaserIO, Ad Astra, Occultism) can't be picked up, so nothing breaks."]
 	quest.3636C9C1DF1366DD.title: "Heavy Lifting"
+	quest.367113CC70A7937C.quest_desc: ["&bGiant clams&r sit on the ocean floor. Wait until one opens, then right-click to take what it holds. Be quick, it bites.", "", "Most hold nothing yet. An empty clam grows a &bPearl Block&r in 10 to 15 minutes, and a few hide a Golden Apple or even a Heart of the Sea. Feed an open, empty clam a Moss Block and it gives you a seed to farm your own."]
+	quest.367113CC70A7937C.title: "The World Is Your Clam"
 	quest.37725FACE4F930A1.quest_desc: ["A &6Controller Hub&r and &6Wire&r connect one seat, gamepad or computer to every control surface on a ship. One pilot, the whole ship."]
 	quest.37725FACE4F930A1.title: "Drive by Wire"
 	quest.37A795F47E5F5127.quest_desc: ["Build a &7Shadow Altar&r and a &7Shadow Orb&r (a nether star, echo shard, dragon's breath and ghast tear). The altar only wakes in the End.", "The Dark Doppelganger copies your armour, weapons and Iron's spells. Win, and its ring and two new spells are yours."]
@@ -509,6 +521,8 @@
 	quest.448A1EC221F5CFC0.title: "A Tower on the Moon"
 	quest.44D013D250266F85.quest_desc: ["Gold, pistons, a clock and a compass make the &6Steampunk&r set.", "", "The helmet is a small radar for nearby mobs. The leggings give you a &6double jump&r. The boots fire steam jets before you hit the ground."]
 	quest.44D013D250266F85.title: "Full Steam Ahead"
+	quest.44D2591B8F35D204.quest_desc: ["A city on the ground, a city in the fire, a village in the clouds and a village in the void. You have stood in all four.", "", "Bones Ascension has no bigger sights than these. Send the postcards."]
+	quest.44D2591B8F35D204.title: "The Grand Tour"
 	quest.44EDA0B3D23C2B21.quest_desc: ["A teleporter frame and a portable teleporter link any two bases, across dimensions."]
 	quest.44EDA0B3D23C2B21.title: "Teleporter"
 	quest.44F0C69044B9D4AA.quest_desc: ["Item pipes with colour-coded routing. Feed the ore line, and let AE2 take the output when you get there."]
@@ -565,6 +579,8 @@
 	quest.4BD0FFA18A4E4DE6.title: "Perimeter Defense"
 	quest.4BDA6B41982A566D.quest_desc: ["Above the Aether there is a worse sky. Mine &7Stellar Portal Frame Ore&r deep in the overworld, build the frame and light it with a Stellar Lighter.", "Step through into &7Aerial Hell&r."]
 	quest.4BDA6B41982A566D.title: "Stellar Portal"
+	quest.4BE60755584E470F.quest_desc: ["Tame a &6giraffe calf&r on the savanna with an apple. When it has grown up, right-click it with an empty hand to climb on. A saddle lets you steer.", "", "Then hold a filled map up there. Best seat on the savanna."]
+	quest.4BE60755584E470F.title: "A Whole New World"
 	quest.4C2A85F3A9ACDCF6.quest_desc: ["Butterflies live in forests, plains and swamps. Fireflies live there too (and on mushroom islands); they light up after dark.", "", "Catch one of each with the Capture Net."]
 	quest.4C2A85F3A9ACDCF6.title: "Bug Collector"
 	quest.4CA21EB2ECA87645.quest_desc: ["&6Repurposed Structures&r rebuilds vanilla structures for every biome: birch and desert mansions, icy and badlands outposts, an End mineshaft, even a Nether ancient city.", "Start with the &2Jungle Fortress&r: a Nether fortress grown over with vines, guarded by skeletons and full of loot."]
@@ -687,14 +703,18 @@
 	quest.5CAADD6D28DFB2A7.title: "The Harbinger"
 	quest.5D28063DCC577A9A.quest_desc: ["A disk drive and floppy disks carry programs between computers.", "A program saved as `startup.lua` runs every time the computer boots."]
 	quest.5D28063DCC577A9A.title: "Save to Floppy"
-	quest.5DD5EB27C6A95C43.quest_desc: ["Deer sometimes drop an Antler with their venison. Bears (brown in forests, black in taiga) drop Fur.", "", "Neither is crafted into anything. They are trophies: hang them in item frames over the fireplace."]
+	quest.5DD5EB27C6A95C43.quest_desc: ["Deer sometimes drop an Antler with their venison, and moose can too. Bears (brown in forests, black in taiga) drop Fur.", "", "An Antler is only good for showing off: hang it in an item frame over the fireplace. Keep the Fur, it has a use."]
 	quest.5DD5EB27C6A95C43.title: "Trophy Wall"
 	quest.5DF36BFC549DD846.quest_desc: ["Alshanex's Familiars: small spellcasters (mages, clerics, druids, hunters, necromancers and more) live all over the world.", "", "Right-click one with &6Arcane Essence&r to tame it. Each try uses one essence and works 40% of the time: hearts mean success, smoke means try again. You can keep up to 10."]
 	quest.5DF36BFC549DD846.title: "A Familiar Face"
 	quest.5E1A0C725D4503AE.quest_desc: ["An Oxygen Distributor fills a sealed room with breathable air. Build a moon base you can walk around in without the helmet."]
 	quest.5E1A0C725D4503AE.title: "A Breath of Fresh Air"
+	quest.5E5644FCB37B8DB4.quest_desc: ["The top of the &6Immersive Armors&r ladder starts with wool and blaze powder: the &6Robe&r set. Gold turns it into the &eDivine&r set, and the chestplate also wants a Totem of Undying.", "", "Wear all four pieces and once a minute a hit simply does nothing. You will hear an anvil."]
+	quest.5E5644FCB37B8DB4.title: "Divine Intervention"
 	quest.5E58BA919E75A7B8.quest_desc: ["A turtle is a computer that moves. Craft one with a diamond pickaxe to make a mining turtle.", "Fuel it with coal (`refuel`), then run `excavate 8` and watch it dig an 8 by 8 shaft for you."]
 	quest.5E58BA919E75A7B8.title: "Turtle Power"
+	quest.5EA0B0EE36FFB36F.quest_desc: ["Hippos wallow in jungles, savannas and warm rivers. By day they leave you alone. In the dark they come after you, on land too.", "", "Offer an adult a whole &amelon&r, not a slice. Slices are how you tame a calf."]
+	quest.5EA0B0EE36FFB36F.title: "Hungry Hungry Hippos"
 	quest.5EB075AD39BB19F7.quest_desc: ["Nine Artifact Shards make an &6Unidentified Artifact&r. Put it in an &6Archeology Table&r (a brush, a shard and four planks) with a brush to learn what it was.", "", "The result is a book with one of three enchantments you can't get from an enchanting table:", "&bTunneling&r also breaks the block below the one you mine.", "&bSoaring Winds&r gives an Elytra a boost at take-off.", "&bPenetrating Strike&r partly ignores Protection."]
 	quest.5EB075AD39BB19F7.title: "It Belongs in a Museum"
 	quest.5EC98D3FEE23B007.quest_desc: ["&7Theurgy&r is alchemy from the author of Occultism. Its divination rod is tuned to one block and points to the nearest one.", "Look for sal ammoniac ore first: every Theurgy machine needs it."]
@@ -802,6 +822,8 @@
 	quest.6AE4722E6BF2D844.title: "Lights Out for Mobs"
 	quest.6AE5DD1D9997F6B4.quest_desc: ["Immersive Engineering builds big multiblocks. Lay out the blocks, then hit the centre with the Engineer's Hammer.", "The Engineer's Manual shows every structure, layer by layer."]
 	quest.6AE5DD1D9997F6B4.title: "Immersive Engineering"
+	quest.6B1BAFE19C6A3E8C.quest_desc: ["No ocean has &cgiant lobsters&r in it. You have to make one.", "", "Hit a &2Zobster&r with a Splash Potion of Weakness, then feed it a &6Golden Apple&r, just like a zombie villager. After 15 seconds it is cured. Saddle it and ride it along the sea floor."]
+	quest.6B1BAFE19C6A3E8C.title: "Lobster Thermidor"
 	quest.6B2C7BC16554E10C.quest_desc: ["Packagers wrap items in parcels, stock links share a network and the stock ticker orders from it. Create's own storage network, years before AE2."]
 	quest.6B2C7BC16554E10C.title: "The Factory Floor"
 	quest.6B367AE058ACD957.quest_desc: ["&6Create: Ender Transmission&r sends items, fluids and energy between paired transmitters, across any distance.", "The item transmitter comes off the mechanical crafter. Pair two and the far outpost is wired to the main base."]
@@ -970,6 +992,7 @@
 	task.332A2E862B65B8D9.title: "Ready"
 	task.34ECA3983903EDE8.title: "Gained height from a campfire updraft"
 	task.36804DEE255085B6.title: "Begin"
+	task.3705F888B577D9AA.title: "I have seen it all"
 	task.388033A47FB52864.title: "I have beaten every boss in the End"
 	task.3CDB473892215768.title: "Play a song for someone"
 	task.443EC6416469784B.title: "Build and tame an Automaton"

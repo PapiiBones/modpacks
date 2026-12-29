@@ -1529,5 +1529,330 @@
 			x: -6.0d
 			y: -2.0d
 		}
+		{
+			dependencies: ["5DD5EB27C6A95C43"]
+			icon: {
+				count: 1
+				id: "naturalist:plush_bear"
+			}
+			id: "19FBBFA316899B0F"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "569868F49D61F393"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
+					id: "0DC25B336841B6B9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3F0B2C83CD261CEA"
+					item: {
+						count: 1
+						id: "naturalist:plush_bear"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4ECE0C96D3C04075"]
+			icon: {
+				count: 1
+				id: "minecraft:saddle"
+			}
+			id: "1D9F43828E46FAED"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "215124491E0C6393"
+					item: {
+						count: 1
+						id: "minecraft:apple"
+					}
+					type: "item"
+				}
+				{
+					id: "4BC661A3738EC98E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "bones:ride_moose"
+					criterion: ""
+					id: "598D7C474FC51B50"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["26BE9EDAABC4A41D"]
+			icon: {
+				count: 1
+				id: "minecraft:melon"
+			}
+			id: "5EA0B0EE36FFB36F"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "1E0589806B670338"
+					item: {
+						count: 1
+						id: "minecraft:melon_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "4C2E5DCE616DBBE6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "naturalist:husbandry/feed_hippo_melon"
+					criterion: ""
+					id: "00B338C6D96416FD"
+					type: "advancement"
+				}
+			]
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5EA0B0EE36FFB36F"]
+			icon: {
+				count: 1
+				id: "minecraft:filled_map"
+			}
+			id: "4BE60755584E470F"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "370A64CC0BDF7CBE"
+					item: {
+						count: 1
+						id: "minecraft:map"
+					}
+					type: "item"
+				}
+				{
+					id: "6E2833BF37AE1E97"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "naturalist:husbandry/ride_giraffe_with_map"
+					criterion: ""
+					id: "5EAFCAA7731BAAB5"
+					type: "advancement"
+				}
+			]
+			x: -2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3A5A1A87D2BD50B4"]
+			icon: {
+				count: 1
+				id: "naturalist:stinky_balloon"
+			}
+			id: "1E9790263D6C5A8A"
+			optional: true
+			rewards: [
+				{
+					id: "324CA9CB3C9557E6"
+					item: {
+						count: 1
+						id: "minecraft:milk_bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "4E851ADC98BD001D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "2D178A7FCD5B2883"
+					item: {
+						count: 1
+						id: "naturalist:stinky_balloon"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1FB259B970A688B5"]
+			icon: {
+				count: 1
+				id: "naturalist:pearl_block"
+			}
+			id: "367113CC70A7937C"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "11343E1C3841EA90"
+					item: {
+						count: 1
+						id: "minecraft:moss_block"
+					}
+					type: "item"
+				}
+				{
+					id: "4CBCBD20E751AE14"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "2B4E4DA7E3E2AD8C"
+					item: {
+						count: 1
+						id: "naturalist:pearl_block"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["70DD22C9BD9F809A"]
+			icon: {
+				count: 1
+				id: "naturalist:cooked_lobster"
+			}
+			id: "2D90BC092C12DA6C"
+			optional: true
+			rewards: [
+				{
+					id: "2AE54B300DE40CFC"
+					item: {
+						count: 1
+						id: "minecraft:campfire"
+					}
+					type: "item"
+				}
+				{
+					id: "5AE2C57E7F5361AE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "15337B2C84490A09"
+					item: {
+						count: 1
+						id: "naturalist:cooked_lobster"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2D90BC092C12DA6C"]
+			icon: {
+				count: 1
+				id: "naturalist:zobster_claw"
+			}
+			id: "209F6DFEFAD4FB62"
+			optional: true
+			rewards: [
+				{
+					id: "089667E3B3A777F9"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					entity: "naturalist:zobster"
+					id: "4013BABD4630CFDA"
+					type: "kill"
+					value: 3L
+				}
+				{
+					count: 1L
+					id: "00B3821E4DDBC21A"
+					item: {
+						count: 1
+						id: "naturalist:zobster_claw"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["209F6DFEFAD4FB62"]
+			icon: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			id: "6B1BAFE19C6A3E8C"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5973278A51AB0B80"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "4D5E25D2462EE9C3"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "bones:ride_giant_lobster"
+					criterion: ""
+					id: "057A395E8934E78B"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 6.0d
+		}
 	]
 }

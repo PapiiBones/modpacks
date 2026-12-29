@@ -4,7 +4,7 @@ Run: python3 -m unittest discover -s scripts -p 'test_*.py'
 """
 import contextlib, io, pathlib, tempfile, unittest
 
-from boot_test import LocateQueue, kubejs_check, quest_item_failures, quest_item_ids, unknown_item
+from boot_test import LocateQueue, kubejs_check, missing_quest_ids, quest_item_failures, quest_item_ids, unknown_item
 
 SPRINT = "[Server thread/INFO]: Sprint completed with 900 ticks per second, or 1.1 ms per tick"
 
@@ -18,6 +18,18 @@ class RegistryCheck(unittest.TestCase):
         (d / "quests" / "01-a.json").write_text('{"icon": "m:a", "quests": [{"tasks": [{"item": "m:b", "count": 2}]}]}')
         (d / "quests" / "tables" / "t.json").write_text('{"rewards": [{"item": "minecraft:stone"}]}')
         self.assertEqual(quest_item_ids(d), ["m:a", "m:b", "minecraft:stone"])
+
+    def test_advancements_from_the_packs_own_datapack_count(self):
+        # 2026-12-29: bones:ride_moose lives in overrides/, not in a jar
+        with tempfile.TemporaryDirectory() as tmp:
+            d = pathlib.Path(tmp)
+            (d / "quests").mkdir()
+            (d / "mods").mkdir()
+            (d / "quests" / "01-a.json").write_text('{"advancement": "bones:ride_moose"}, {"advancement": "bones:typo"}')
+            adv = d / "overrides/config/paxi/datapacks/p/data/bones/advancement"
+            adv.mkdir(parents=True)
+            (adv / "ride_moose.json").write_text("{}")
+            self.assertEqual(missing_quest_ids(d, d / "mods"), ["advancement bones:typo"])
 
     def test_unknown_item_line_is_parsed(self):
         # 2026-12-13: cookingforblockheads:fridge has an item model but no item; only the registry knows.

@@ -168,6 +168,11 @@
      "icon": "minecraft:elytra",
      "desc": ["Tired of choosing between wings and a chestplate? Open your inventory, click the Curios button and put the Elytra in a &6back slot&r. There are two, so a backpack fits as well.", "", "The &5Monarch Elytra&r's lift is the exception: it only works from the chestplate slot."],
      "tasks": [{"checkmark": "Glide in a chestplate"}],
-     "rewards": [{"item": "minecraft:firework_rocket", "count": 32}, {"xp": 200}]}
+     "rewards": [{"item": "minecraft:firework_rocket", "count": 32}, {"xp": 200}]},
+    {"key": "grand-tour", "title": "The Grand Tour", "x": 10, "y": 6, "deps": ["end-village", "dungeon-delving:overworld-city", "dungeon-delving:nether-city", "skyward:sky-village"], "optional": true,
+     "icon": "minecraft:filled_map",
+     "desc": ["A city on the ground, a city in the fire, a village in the clouds and a village in the void. You have stood in all four.", "", "Bones Ascension has no bigger sights than these. Send the postcards."],
+     "tasks": [{"checkmark": "I have seen it all"}],
+     "rewards": [{"table": "major-bounty"}, {"levels": 10}]}
   ]
 }

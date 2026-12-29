@@ -54,7 +54,7 @@ def missing_quest_ids(pack_dir, mods):
     """Modded item, entity and advancement ids used in quests/*.json that no server-side jar defines (tables/ included).
 
     Items: an item model, an item. lang key, or a block. key with a blockstate of the same id. Entities: an entity. lang key.
-    Advancements: a data/<ns>/advancement(s)/<path>.json file. minecraft: ids are skipped.
+    Advancements: a data/<ns>/advancement(s)/<path>.json file, in a jar or in the pack's own datapacks. minecraft: ids are skipped.
     Returns a list of "kind id" strings.
     """
     used = {"item": set(), "entity": set(), "advancement": set()}
@@ -67,6 +67,9 @@ def missing_quest_ids(pack_dir, mods):
     if not any(used.values()):
         return []
     known = ids.scan(mods)  # same scanner as scripts/ids.py, jar-in-jar included
+    for f in (pack_dir / "overrides").glob("config/paxi/datapacks/*/data/*/advancement/**/*.json"):  # our own
+        ns, path = f.relative_to(pack_dir / "overrides").as_posix().split("/data/", 1)[1].split("/advancement/", 1)
+        known["advancement"].add(f"{ns}:{path.removesuffix('.json')}")
     return sorted(f"{k} {i}" for k, v in used.items() for i in v - known[k])
 
 

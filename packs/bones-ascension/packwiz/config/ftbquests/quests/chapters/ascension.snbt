@@ -1065,5 +1065,34 @@
 			x: 8.0d
 			y: -7.0d
 		}
+		{
+			dependencies: ["125DE22D1FDE0F03", "401771C3001064FB", "1C432FD08AF4ED87", "257B11B5ECD76C7A"]
+			icon: {
+				count: 1
+				id: "minecraft:filled_map"
+			}
+			id: "44D2591B8F35D204"
+			optional: true
+			rewards: [
+				{
+					id: "3C2B578B7516A8F8"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+				{
+					id: "6A72FE1461265A19"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3705F888B577D9AA"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
 	]
 }

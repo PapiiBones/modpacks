@@ -1004,5 +1004,69 @@
 			x: 10.0d
 			y: -6.0d
 		}
+		{
+			dependencies: ["44D013D250266F85"]
+			icon: {
+				count: 1
+				id: "immersive_armors:divine_chestplate"
+			}
+			id: "5E5644FCB37B8DB4"
+			optional: true
+			rewards: [
+				{
+					id: "0E47C28749279C4B"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+				}
+				{
+					id: "37E7F15E3C22AE9A"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "18E21219F7217144"
+					item: {
+						count: 1
+						id: "immersive_armors:divine_helmet"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "6A1B0D8F009971F4"
+					item: {
+						count: 1
+						id: "immersive_armors:divine_chestplate"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "0C2CD7C4306EFF25"
+					item: {
+						count: 1
+						id: "immersive_armors:divine_leggings"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "778AD5DF0857EEC0"
+					item: {
+						count: 1
+						id: "immersive_armors:divine_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -6.0d
+		}
 	]
 }

@@ -1,12 +1,12 @@
 name = "naturalist"
-filename = "naturalist-2.0.7-neoforge-1.21.1.jar"
+filename = "naturalist-2.1.1-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/F8BQNPWX/versions/ruyLi912/naturalist-2.1.1-neoforge-1.21.1.jar"
 hash-format = "sha512"
-hash = "5d56ec2d1e5f994c9b63cf7578e9ed1be2cd4f58a055503e32bdd90c80d9802af04d3f6e1eec08394180e196ce32b2c2e71df8ba19d918e77df1694c9007e7e1"
+hash = "b824e9b7df70c4c9f52b315072ab072e6f4b0ac49fbba2a376a96a1fe920008a7adc0f9143b7da64c13a23a4f7cdb46f2586ddf0465d33ffa976c122d5070b5b"
 
 [update.modrinth]
 mod-id = "F8BQNPWX"
-version = "9Yn8ig4c"
+version = "ruyLi912"

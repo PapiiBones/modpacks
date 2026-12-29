@@ -22,7 +22,7 @@ hash = "460846c17888888ee3f560977a924f9204770aee0e2d2bf956f12063716b45d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "bd78b480844812ca00a898c3ce80b28bc417ccd7a804cd478dad0311a1e8adc3"
+hash = "4e2685eda91eef7c6acf6fab40f5ad6184dd81a5687f103c288badf97baa7eb7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
@@ -38,11 +38,11 @@ hash = "f22e65955e2ff13475f08cc43c67fbd111005ec53993ed8044b0c18d2eafc6c8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "2747ad5488201f4632494d2f3e59862710b02f40f501e6dd2d0930d8c35ed0e9"
+hash = "e1e36fa86bd8a0f2dba2dfc427b27465ca69a216b4b43581700fe80ea14bd9c5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
-hash = "96318d3540d1619f7d9b16b8eedb839899e5226ef78838378ea2d9a18432e254"
+hash = "a398aa11de17329f3b62b93508819e47763795845ac3835ff414d1e7c3f5b9f7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "e6273f3537ae1dd8fcb86f0aec3ef7ca8b7de5533bfaa84e2c8d5f840bb92bc7"
+hash = "d04be0dd0dea4e81951eb198d30b5c6b6e912d5d1445ff62dfd8303c6c931e69"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -95,6 +95,14 @@ hash = "3bb41cb23419bd847474f9a10e594ec606691dbe95cd0d67041b9b3af32292f6"
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/betterwitchhuts/tags/worldgen/biome/has_structure/witch_circle.json"
 hash = "3bb41cb23419bd847474f9a10e594ec606691dbe95cd0d67041b9b3af32292f6"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bones/advancement/ride_giant_lobster.json"
+hash = "3fabcedb8684303728823d994f0c665393b27d1abef3b61b5b89b278356061e5"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bones/advancement/ride_moose.json"
+hash = "7ace2c9cd160acd725476ff754ec809b700c635e8e251d17f0d717c8b7a3d9cc"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bones/curios/slots/back.json"
@@ -215,6 +223,10 @@ hash = "bfb6d9e8cfa89ec3dacc62bcc826192825a75a49de5fbb12f375ad418438b0a8"
 [[files]]
 file = "kubejs/server_scripts/gates.js"
 hash = "ec3c23d69479d7c614991263de21faaec3b62b03ea0846d14d0288bd8db67532"
+
+[[files]]
+file = "kubejs/server_scripts/lobster.js"
+hash = "d02e7b3a72269d89d8e50fa019ee3559482d2bc782ebe0135382a3f301d4acc9"
 
 [[files]]
 file = "kubejs/server_scripts/reservoirs.js"
@@ -985,7 +997,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "554ac817e5452f7f7d5ba9a09ca15e31191d43640f559fc6146f78b9a3977034"
+hash = "53708b4eaa901951945ac782879d98013fb9a1d789e393e048c155a30a17ebea"
 metafile = true
 
 [[files]]
@@ -1060,7 +1072,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-aircraft.pw.toml"
-hash = "c3a8f45556ee1c557c6e3a19e3f128739d8733407354bb50c09973f3d058e27c"
+hash = "ed98938a775d676c16391c07ae3baca82f28d10e5870fbe61cfdd0277777e826"
 metafile = true
 
 [[files]]
@@ -1305,7 +1317,7 @@ metafile = true
 
 [[files]]
 file = "mods/mielons-the-sift.pw.toml"
-hash = "73385729ff9c5b8d4b6b24dc24e26ca9a3b4d9dbd899f085e0e8dbbc67017512"
+hash = "d77eaa40ff22c3448df4ad5a0f9e7d2732cb721d4fb11eabaa0f25fda5a6e660"
 metafile = true
 
 [[files]]
@@ -1325,7 +1337,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "019b4019bfda6b2008b6d82985a153f876ba0712e5e16865e4aeb20b1ae8de35"
+hash = "e490086119548e165279631abc96b9f22bf4a7653d35cead5502cdfa82dd31a2"
 metafile = true
 
 [[files]]
@@ -1375,7 +1387,7 @@ metafile = true
 
 [[files]]
 file = "mods/naturalist.pw.toml"
-hash = "24d44998f1f447a46234a3587e76b7feb5ff91591a60274a81c483597a348a20"
+hash = "1cf4a882d866a0115c62c7b68357d590390562dc4ff88e94dba4bff928e65d76"
 metafile = true
 
 [[files]]
@@ -1610,12 +1622,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "7b4e0f13e7f6762c8d0686b1cca5020166303f13edfd09b774c059839a0d3154"
+hash = "01e51f1b319ebbd52f2184e3c3d801e1d55db91f2024a23d8e7e06f1facdb2df"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "d6c5f8d3950858a7190b47cd174394e90e086aa74d02e3cd7aa178596b04db53"
+hash = "3ac320df823321454ba88febdcd96c4aeddb567e13cf0ad8580f4190762d0562"
 metafile = true
 
 [[files]]

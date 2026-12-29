@@ -2,10 +2,12 @@
 """Play the pack for real and screenshot a tour of it.
 
 Usage: python3 scripts/client_shots.py [pack-name] [--out DIR] [--only NAME[,NAME]] [--keep]
-                                       [--batch N] [--reprobe]
+                                       [--batch N] [--reprobe] [--part N/M]
+
+--part 2/3 takes the second third of the tour (the full one runs for hours).
 
 Needs a server dir prepared by scripts/boot_test.py (build/<pack>-server, mods
-already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
+already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc python-xlib`.
 
 1. Installs the NeoForge client with portablemc into build/pmc (cached).
 2. Fills build/<pack>-client/mods with every client and "both" jar from the
@@ -23,6 +25,9 @@ already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
    "probe_offset": [dx, dz] moves the probe's centre from the /locate point (a structure placed from its
    corner, like Sky Village, has its middle half the template away).
    Every stop starts in spectator mode.
+   "click" as a command right-clicks what the player looks at, so a stop can play a quest step: put the player in
+   survival, tp it to face the target, then click. "expect": [conditions] are execute conditions ("if entity ...")
+   that must hold afterwards; one that never does makes the tour exit 1. "third_person": true shows the player.
    Probe results are kept in packs/<pack>/probe-cache.json (commit it); --reprobe ignores it.
    The client restarts every --batch stops, and once more if it dies at a stop, so a long tour fits in RAM.
 5. Saves <out>/NN-name.jpg and <out>/index.md (caption per shot).
@@ -30,10 +35,10 @@ already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc`.
 Memory: client and server together reach 14 GB. A 15 GB container without swap loses the client to the OOM killer
 (2026-12-24); add some first: fallocate -l 6G FILE && chmod 600 FILE && mkswap FILE && swapon FILE.
 
-The tour is driven from the server console, so it needs no input tools; the
+The tour is driven from the server console; only "click" stops send real input. The
 player is in spectator mode so it can't die or fall mid-tour.
 """
-import signal, argparse, datetime, fcntl, hashlib, json, os, pathlib, queue, re, shutil, subprocess, sys, threading, time, tomllib
+import signal, argparse, datetime, fcntl, hashlib, importlib.util, json, os, pathlib, queue, re, shutil, subprocess, sys, threading, time, tomllib
 
 from boot_test import fetch, mod_url
 
@@ -313,6 +318,48 @@ def needs_restart(taken, batch):
     return batch > 0 and taken >= batch
 
 
+def part_of(stops, part):
+    """The Nth of M even, consecutive slices of stops for part "N/M"."""
+    m = re.fullmatch(r"(\d+)/(\d+)", part)
+    if not m or not 1 <= int(m[1]) <= int(m[2]):
+        raise ValueError(f"--part wants N/M with N from 1 to M, not {part!r}")
+    n, of = int(m[1]), int(m[2])
+    return stops[len(stops) * (n - 1) // of:len(stops) * n // of]
+
+
+def passes(srv, condition, tries=10, gap=2):
+    """True once the execute condition ("if entity ...") holds on the server; asked up to `tries` times."""
+    for i in range(tries):
+        mark = len(srv.lines)
+        srv.send(f"execute {condition}")
+        m = srv.wait_for(r"Test (passed|failed)", 20, mark)
+        if m and m.group(1) == "passed":
+            return True
+        time.sleep(gap)
+    return False
+
+
+def press(display, key=None):
+    """One press of a key (an X keysym name such as "F5"), or a right-click without one, in the game window.
+    A real X input event: the server console can't use an item."""
+    from Xlib import X, XK, display as xdisplay
+    from Xlib.ext import xtest
+    d = xdisplay.Display(display)
+    try:
+        # no window manager here, so nobody gives the game the focus it needs to take the mouse
+        wins = [w for w in d.screen().root.query_tree().children if w.get_attributes().map_state == X.IsViewable]
+        if wins:
+            wins[-1].set_input_focus(X.RevertToParent, X.CurrentTime)
+            d.sync()
+        code = d.keysym_to_keycode(XK.string_to_keysym(key)) if key else 3
+        for event in (X.KeyPress, X.KeyRelease) if key else (X.ButtonPress, X.ButtonRelease):
+            xtest.fake_input(d, event, code)
+            d.sync()
+            time.sleep(0.15)
+    finally:
+        d.close()
+
+
 def forceload_xz(x, z, top):
     """The column to force-load before a located stop's teleport: the probe's top when it found one, since
     the stop teleports to {tx} {tz}, else the /locate point."""
@@ -346,11 +393,17 @@ def missing_tools(which=shutil.which):
     return [f"{name} not found ({fix})" for name, fix in TOOLS.items() if not which(name)]
 
 
+def needs_xlib(shots):
+    """True when a stop sends input but python-xlib is not installed (checked up front, like missing_tools)."""
+    return any("click" in s.get("commands", []) or s.get("third_person") for s in shots) and not importlib.util.find_spec("Xlib")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("pack", nargs="?", default="bones-ascension")
     ap.add_argument("--out", default=None)
     ap.add_argument("--only", default=None, help="comma-separated shot names to take (default: all)")
+    ap.add_argument("--part", default=None, metavar="N/M", help="take only the Nth of M even slices of the tour")
     ap.add_argument("--load-timeout", type=int, default=1500)
     ap.add_argument("--client-ram", type=int, default=None, help="client heap in GB (default: min(4, recommended_ram_gb))")
     ap.add_argument("--server-ram", type=int, default=4, help="server heap in GB")
@@ -368,6 +421,14 @@ def main():
     if a.only:
         keep = set(a.only.split(","))
         shots = [s for s in shots if s["name"] in keep or s.get("always")]
+    if a.part:
+        try:
+            shots = part_of(shots, a.part)
+        except ValueError as e:
+            ap.error(str(e))
+    if needs_xlib(shots):
+        print("MISSING TOOLS\n  a stop sends input, but python-xlib is not installed (pip install python-xlib)")
+        return 1
     out = pathlib.Path(a.out or ROOT / "docs" / "screenshots" / datetime.date.today().isoformat())
     out.mkdir(parents=True, exist_ok=True)
     server = (ROOT / "build" / f"{a.pack}-server").resolve()
@@ -503,7 +564,7 @@ def main():
         raise
     index = [f"# {pack['name']} {pack['version']}: screenshot tour\n",
              f"Taken {datetime.date.today().isoformat()} by `scripts/client_shots.py` (software rendering, 1280x720, render distance 5).\n"]
-    n, prev, stopped = 0, None, None
+    n, prev, stopped, unmet = 0, None, None, []
     try:
         # loading screen while mods initialise
         time.sleep(90)
@@ -562,11 +623,22 @@ def main():
                         c = c.replace("{tx}", str(tx)).replace("{ty}", str(ty)).replace("{tz}", str(tz))
                 if c.startswith("sleep "):
                     time.sleep(int(c.split()[1]))
+                elif c == "click":
+                    press(disp)
+                    time.sleep(1)
                 else:
                     srv.send(c.replace("@p", PLAYER))
                     time.sleep(1)
             if not ok:
                 continue
+            for cond in s.get("expect", []):
+                if passes(srv, cond.replace("@p", PLAYER)):
+                    print(f"  {s['name']}: ok, {cond}")
+                else:
+                    print(f"  {s['name']}: FAILED, never true: {cond}")
+                    unmet.append(s["name"])
+            if s.get("third_person"):
+                press(disp, "F5")
             time.sleep(s.get("wait", 40))
             if loc:
                 srv.send(f"execute in {dim} run forceload remove {fx} {fz}")
@@ -584,6 +656,9 @@ def main():
             n += 1
             fn = f"{n:02d}-{s['name']}.jpg"
             grab(disp, out / fn)
+            if s.get("third_person"):  # F5 goes behind, in front, first person
+                press(disp, "F5")
+                press(disp, "F5")
             # structure stops: chunks may still be arriving, so wait until two grabs agree
             if s.get("settle", bool(loc)):
                 diffs = settle(disp, out / fn)
@@ -632,7 +707,7 @@ def main():
     crash = sorted((client / "crash-reports").glob("*.txt")) if (client / "crash-reports").exists() else []
     print(f"{n} screenshots in {out}" + (f"; client crash report: {crash[-1]}" if crash else ""))
     # a tour that stopped early is a failure even with shots saved (2026-12-20: 3 of 53 shots, exit 0)
-    return 0 if n > 1 and not stopped else 1
+    return 0 if n > 1 and not stopped and not unmet else 1
 
 
 if __name__ == "__main__":
