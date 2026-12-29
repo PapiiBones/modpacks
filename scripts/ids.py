@@ -6,7 +6,8 @@ Usage: python3 scripts/ids.py [pack-name] [--dir WORKDIR] [--kind item|entity|ad
 
 Reads the jar cache that scripts/boot_test.py fills (build/<pack>-server/mods),
 so run the boot test once first. Ids are found the same way the boot test's
-quest check finds them (item models, lang keys, advancement JSON), so an id
+quest check finds them (item models, item. lang keys, block. keys with a
+blockstate, advancement JSON), so an id
 listed here passes that check. Use it while writing quests/*.json and KubeJS
 gates, e.g.:
 
@@ -30,7 +31,9 @@ def scan(mods):
 
 
 def scan_zip(z, known, depth=0):
-    for n in z.namelist():
+    names = z.namelist()
+    blockstates = {m[1] + ":" + m[2] for n in names if (m := re.fullmatch(r"assets/([^/]+)/blockstates/([^/]+)\.json", n))}
+    for n in names:
         if m := re.fullmatch(r"assets/([^/]+)/models/item/([^/]+)\.json", n):
             known["item"].add(f"{m[1]}:{m[2]}")
         elif m := re.fullmatch(r"data/([^/]+)/advancements?/(.+)\.json", n):
@@ -40,7 +43,12 @@ def scan_zip(z, known, depth=0):
         elif re.fullmatch(r"assets/[^/]+/lang/en_us\.json", n):
             try:
                 for k in json.loads(z.read(n)):
-                    if m := re.fullmatch(r"(?:item|block)\.([^.]+)\.([^.]+)", k):
+                    # A block. key counts only with a blockstate of the same id: on its own it can name a
+                    # block whose item has another id (hephaestus_forge -> hephaestus_forge_tier_1).
+                    # boot_test's live /give check is the final word either way.
+                    if m := re.fullmatch(r"item\.([^.]+)\.([^.]+)", k):
+                        known["item"].add(f"{m[1]}:{m[2]}")
+                    elif (m := re.fullmatch(r"block\.([^.]+)\.([^.]+)", k)) and f"{m[1]}:{m[2]}" in blockstates:
                         known["item"].add(f"{m[1]}:{m[2]}")
                     elif m := re.fullmatch(r"entity\.([^.]+)\.([^.]+)", k):
                         known["entity"].add(f"{m[1]}:{m[2]}")

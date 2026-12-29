@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "bygonenether:piglin_manor",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "yungsapi:enhanced_random_spread",
+    "spacing": 20,
+    "separation": 7,
+    "salt": 292421824,
+    "enhanced_exclusion_zone": {
+      "other_set": "#bones:bygone_nether_avoid",
+      "chunk_count": 6
+    }
+  }
+}
