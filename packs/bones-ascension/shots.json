@@ -149,7 +149,7 @@
     "sleep 3"
    ],
    "wait": 30,
-   "caption": "Four machines: the Tunnel Digger, the Bamboo Bee that carries items, the Redstone Sheep that harvests crops, and the Copper Fin submarine.",
+   "caption": "Four machines, left to right: the Copper Fin submarine, the Redstone Sheep that harvests crops, the Bamboo Bee that carries items, and the Tunnel Digger.",
    "settle": true
   },
   {
@@ -309,7 +309,7 @@
    ],
    "wait": 30,
    "settle": true,
-   "caption": "The quest Invoke at Your Own Risk: the Invoker as the mansion nearest to spawn generated him."
+   "caption": "The staircase of the mansion nearest to spawn. The yellow bar shows the Invoker is close by, as the mansion itself generated him."
   },
   {
    "name": "autumn-leaves",

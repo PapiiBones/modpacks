@@ -2307,9 +2307,7 @@
       "side": "both",
       "category": "gameplay",
       "chapter": "homestead",
-      "why": "Supplementaries Squared: dyed sacks, metal plaques, more lanterns and candle holders on top of Supplementaries, which is already in the pack",
-      "pin": "1.21-1.2.18",
-      "pin_reason": "1.2.19 (2026-12-28) needs Supplementaries 4.1.10, which came out two hours later and is still in the 48 h hold (2026-12-30). Unpin once Supplementaries 4.1.10 is locked."
+      "why": "Supplementaries Squared: dyed sacks, metal plaques, more lanterns and candle holders on top of Supplementaries, which is already in the pack"
     },
     {
       "slug": "snowy-spirit",

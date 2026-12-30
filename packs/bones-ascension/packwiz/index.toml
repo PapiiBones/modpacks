@@ -1755,12 +1755,12 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries-squared.pw.toml"
-hash = "2c8d2cb603402e9092479e0b292398852eee884d2d5dae45128b5f86b5fee9bb"
+hash = "092e6af1f4143b98c3422ebed84e86791e306641f0dc6f0d4e6cc2fe6b03aaa5"
 metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "ff814121d700a62bb796a632e2c7eca85be81cc111a3804016b4070f38fb34d7"
+hash = "a9285952d4a8c5357b366d190629d3425808ac216805c9b109b20d0b92f877cb"
 metafile = true
 
 [[files]]
