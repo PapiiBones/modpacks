@@ -153,7 +153,10 @@ def read_lock(path):
     m = {k: re.search(rf'^{k} = "?([^"\n]+)"?$', t, re.M) for k in ("filename", "hash", "file-id", "project-id")}
     if not all(m.values()):
         return None
-    return {k: v.group(1) for k, v in m.items()}
+    lock = {k: v.group(1) for k, v in m.items()}
+    if name := re.search(r'^name = "((?:[^"\\]|\\.)*)"$', t, re.M):
+        lock["name"] = json.loads(f'"{name.group(1)}"')
+    return lock
 
 
 def committed_filenames(mods_dir):
@@ -176,7 +179,25 @@ def committed_filenames(mods_dir):
 def curseforge(mod, mc, loader, prev=None):
     if "cf_id" not in mod:
         raise LookupError("curseforge mod needs cf_id in pack.json")
-    d = get(f"https://api.cfwidget.com/{mod['cf_id']}")
+    try:
+        d = get(f"https://api.cfwidget.com/{mod['cf_id']}")
+    except urllib.error.HTTPError as e:
+        # cfwidget can 522 on single project ids for hours (2026-12-19). With a committed lock for
+        # the same project, keep it rather than fail the whole export; with none, there is nothing to keep.
+        if e.code < 500 or not prev or prev["project-id"] != str(mod["cf_id"]):
+            raise
+        if mod.get("pin") and int(mod["pin"]) != int(prev["file-id"]):
+            raise  # a new pin can't be honoured without cfwidget
+        print(f"WARN {mod['slug']}: cfwidget HTTP {e.code}; kept the committed lock {prev['filename']}")
+        return {
+            "filename": prev["filename"],
+            "url": None,
+            "hash-format": "sha1",
+            "hash": prev["hash"],
+            "update": f"[update.curseforge]\nfile-id = {int(prev['file-id'])}\nproject-id = {mod['cf_id']}\n",
+            "version": prev["filename"] + f" (kept: cfwidget unreachable, HTTP {e.code})",
+            "title": prev.get("name"),
+        }, None, []
     lname = {"neoforge": "NeoForge", "forge": "Forge", "fabric": "Fabric", "quilt": "Quilt"}[loader]
     fs = [f for f in d["files"] if mc in f["versions"] and lname in f["versions"]]
     if not fs:
@@ -244,6 +265,51 @@ def drift(mod, meta, mc, loader):
     return None
 
 
+def pw_toml(mod, meta):
+    """The .pw.toml text for one locked mod. A mod with "optional": true gets an [option]
+    block (off unless "default": true), which packwiz-installer shows as a checkbox."""
+    body = f'name = {toml_str(meta.get("title") or mod["slug"])}\nfilename = {toml_str(meta["filename"])}\nside = {toml_str(mod["side"])}\n\n[download]\n'
+    if meta["url"]:
+        body += f'url = {toml_str(meta["url"])}\n'
+    else:
+        body += 'mode = "metadata:curseforge"\n'
+    body += f'hash-format = "{meta["hash-format"]}"\nhash = "{meta["hash"]}"\n'
+    if mod.get("optional"):
+        body += f'\n[option]\noptional = true\ndefault = {"true" if mod.get("default") else "false"}\n'
+        if mod.get("description"):
+            body += f'description = {toml_str(mod["description"])}\n'
+    return body + f'\n{meta["update"]}'
+
+
+def stage_dir(out):
+    """A fresh copy of out/ beside it to write into, so a crash mid-export leaves out/ as it was.
+    (A reader that holds file paths across the swap can still mix old and new files: don't export
+    while boot_test.py or client_shots.py runs.)"""
+    stage = out.with_name(f".{out.name}.staging")
+    if stage.exists():  # left behind by a crashed run
+        shutil.rmtree(stage)
+    old = out.with_name(f".{out.name}.old")
+    if not out.exists() and old.is_dir():  # killed between swap_in's two renames
+        old.rename(out)
+    if out.is_dir():
+        shutil.copytree(out, stage)
+    else:
+        stage.mkdir(parents=True)
+    return stage
+
+
+def swap_in(stage, out):
+    """Replace out/ with stage/: two renames, so out/ is missing only for an instant."""
+    old = out.with_name(f".{out.name}.old")
+    if old.exists():
+        shutil.rmtree(old)
+    if out.exists():
+        out.rename(old)
+    stage.rename(out)
+    if old.exists():
+        shutil.rmtree(old)
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     check_drift = "--drift" in sys.argv
@@ -251,7 +317,8 @@ def main():
     pack_dir = ROOT / "packs" / name
     pack = json.loads((pack_dir / "pack.json").read_text())
     mc, loader = pack["minecraft"], pack["loader"]
-    out = pack_dir / "packwiz"
+    live = pack_dir / "packwiz"
+    out = stage_dir(live)  # written here, swapped in at the end
     mods_dir = out / "mods"
     mods_dir.mkdir(parents=True, exist_ok=True)
     # overrides: rebuild quests, then mirror overrides/ (everything but mods/ and the toml roots)
@@ -274,8 +341,9 @@ def main():
     for old in mods_dir.glob("*.pw.toml"):
         old.unlink()
 
-    committed = committed_filenames(mods_dir)
+    committed = committed_filenames(live / "mods")
     errors, lock, ids, wanted = list(quest_errors), {}, {}, {}
+    lookup_failed = []
     for mod in pack["mods"]:
         slug, src = mod["slug"], mod.get("source", "modrinth")
         try:
@@ -285,18 +353,13 @@ def main():
                 meta, pid, deps = modrinth(mod, mc, loader, committed.get(slug))
         except Exception as e:  # report every bad mod, not just the first
             errors.append(f"{slug}: {e}")
+            lookup_failed.append(slug)
             continue
         if pid:
             ids[pid] = slug
             wanted[slug] = deps
         lock[slug] = meta
-        body = f'name = {toml_str(meta.get("title") or slug)}\nfilename = {toml_str(meta["filename"])}\nside = {toml_str(mod["side"])}\n\n[download]\n'
-        if meta["url"]:
-            body += f'url = {toml_str(meta["url"])}\n'
-        else:
-            body += 'mode = "metadata:curseforge"\n'
-        body += f'hash-format = "{meta["hash-format"]}"\nhash = "{meta["hash"]}"\n\n{meta["update"]}'
-        (mods_dir / f"{slug}.pw.toml").write_text(body)
+        (mods_dir / f"{slug}.pw.toml").write_text(pw_toml(mod, meta))
         if meta.get("held"):
             print(f"HELD {slug:45} {meta['version']}  (newer {meta['held']} is under {QUARANTINE_HOURS}h old)")
         else:
@@ -311,7 +374,9 @@ def main():
             else:  # the dependency's Modrinth project was deleted; nothing to add
                 print(f"WARN {slug}: required dependency {dep} no longer exists on Modrinth")
 
-    if "--no-modtoml" not in sys.argv:
+    if lookup_failed:  # modtoml.check prunes modids.json to this run's lock, which lacks the failed mods
+        print(f"mods.toml check skipped: {len(lookup_failed)} lookup(s) failed")
+    elif "--no-modtoml" not in sys.argv:
         errors += modtoml.check(pack_dir, pack, lock, get)
 
     neo = (pack.get("loader_version") or latest_neoforge(mc)) if loader == "neoforge" else None
@@ -335,7 +400,7 @@ def main():
                     print(f"DRIFT {w}")
 
     if "--diff" in sys.argv:
-        old = committed_filenames(mods_dir)
+        old = committed_filenames(live / "mods")
         for slug in sorted(set(old) | set(lock)):
             new = lock.get(slug, {}).get("filename")
             if slug not in lock:
@@ -345,7 +410,12 @@ def main():
             elif old[slug] != new:
                 print(f"BUMP {slug:45} {old[slug]} -> {new}")
 
-    print(f"\n{len(lock)} mods locked, minecraft {mc}" + (f", neoforge {neo}" if neo else ""))
+    if lookup_failed:  # swapping in would drop those mods' locks (2026-12-19: cfwidget 522s): keep packwiz/ as it was
+        shutil.rmtree(out)
+        print(f"\n{len(lock)} of {len(pack['mods'])} mods resolved; packwiz/ left unchanged")
+    else:
+        swap_in(out, live)
+        print(f"\n{len(lock)} mods locked, minecraft {mc}" + (f", neoforge {neo}" if neo else ""))
     for e in errors:
         print(f"FAIL {e}")
     sys.exit(1 if errors else 0)

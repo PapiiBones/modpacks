@@ -1,0 +1,12 @@
+name = "bygone-nether"
+filename = "bygonenether-1.4.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kt3BLgXB/versions/qFsShuNa/bygonenether-1.4.0-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "924f5f1f1205c06560fd5209912184f2688f86d4d2d2c88c2ba7e59d63f15932da0648eb68dab4c42aedb524b8c289fe7c1ecfab8dbac2547fc23dcc53dc1cef"
+
+[update.modrinth]
+mod-id = "kt3BLgXB"
+version = "qFsShuNa"
