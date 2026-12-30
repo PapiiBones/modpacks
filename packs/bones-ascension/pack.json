@@ -2413,6 +2413,13 @@
       "why": "Rustling Leaves: falling leaves gather in piles you can wade through. Client looks only, works on any server"
     },
     {
+      "slug": "default-options",
+      "side": "client",
+      "category": "ui",
+      "chapter": "core",
+      "why": "Default Options: lets the pack ship better default keys (config/defaultoptions) without touching keys a player has changed. With this many mods, several land on the same key"
+    },
+    {
       "slug": "puzzles-lib",
       "side": "both",
       "category": "library",

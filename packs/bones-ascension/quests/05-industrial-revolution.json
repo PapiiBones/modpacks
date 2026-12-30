@@ -127,7 +127,7 @@
      "rewards": [{"xp": 150}]},
     {"key": "tunnel-digger", "title": "Boring Machine", "x": 12, "y": 6, "deps": ["biplane"], "optional": true,
      "icon": "immersive_machinery:tunnel_digger",
-     "desc": ["The &6Tunnel Digger&r carves a tunnel you can walk through and stores what it digs up. It burns furnace fuel.", "", "Sit in it, switch on the drill and drive at a wall. Amethyst Shards in their slot make it drill faster, and a diamond or netherite drill is an upgrade."],
+     "desc": ["The &6Tunnel Digger&r carves a tunnel you can walk through and stores what it digs up. It burns furnace fuel.", "", "Sit in it and drive at a wall: the drill is already running, and the &eapostrophe&r key switches it off and on. Amethyst Shards in their slot make it drill faster, and a diamond or netherite drill is an upgrade."],
      "tasks": [{"item": "immersive_machinery:tunnel_digger"}],
      "rewards": [{"item": "minecraft:coal_block", "count": 4}, {"item": "minecraft:amethyst_shard", "count": 16}]},
     {"key": "copperfin", "title": "Fin Voyage", "x": 14, "y": 6, "deps": ["biplane"], "optional": true,

@@ -5,7 +5,7 @@ memory grew until the kernel killed it (2026-12-13, 12-20, 12-23).
 """
 import datetime, pathlib, re, tempfile, unittest
 
-from client_shots import default_out, hold_args, load_cache, needs_restart, part_of, passes, probe_key, save_cache
+from client_shots import default_out, for_player, hold_args, load_cache, needs_restart, part_of, passes, probe_key, save_cache
 
 
 class ProbeCache(unittest.TestCase):
@@ -80,8 +80,22 @@ class Console:
         return next((m for l in self.lines[since:] if (m := re.search(pattern, l))), None)
 
 
+class ForPlayer(unittest.TestCase):
+    def test_a_bare_selector_becomes_the_name(self):
+        self.assertEqual(for_player("tp @p ~ ~2 ~"), "tp Bones ~ ~2 ~")
+
+    def test_a_selector_with_arguments_stays(self):
+        """"Bones[y=300]" is a syntax error, and the stop's check could never pass (2026-12-30)."""
+        self.assertEqual(for_player("if entity @p[y=300,dy=9]"), "if entity @p[y=300,dy=9]")
+
+
 class Expect(unittest.TestCase):
     """A stop's "expect" is a test of the quest step it plays."""
+
+    def test_a_syntax_error_fails_at_once(self):
+        srv = Console("if entity Bones[x=1]<--[HERE]", "Test passed")
+        self.assertFalse(passes(srv, "if entity Bones[x=1]", tries=3, gap=0))
+        self.assertEqual(len(srv.sent), 1)
 
     def test_passes_once_the_server_says_so(self):
         c = Console("Test failed", "Test passed")

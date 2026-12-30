@@ -333,14 +333,22 @@ def default_out(shots_dir, day, part=None):
     return shots_dir / day.isoformat() / (f"part-{part.replace('/', '-of-')}" if part else "")
 
 
+def for_player(command):
+    """The command with a bare @p as the tour player's name (the console has no nearest player); @p[...] stays."""
+    return re.sub(r"@p(?!\[)", PLAYER, command)
+
+
 def passes(srv, condition, tries=10, gap=2):
     """True once the execute condition ("if entity ...") holds on the server; asked up to `tries` times."""
     for i in range(tries):
         mark = len(srv.lines)
         srv.send(f"execute {condition}")
-        m = srv.wait_for(r"Test (passed|failed)", 20, mark)
+        m = srv.wait_for(r"Test (passed|failed)|<--\[HERE\]", 20, mark)
         if m and m.group(1) == "passed":
             return True
+        if m and not m.group(1):
+            print(f"  not a valid condition: {m.string.strip()[-120:]}")
+            return False
         time.sleep(gap)
     return False
 
@@ -660,13 +668,13 @@ def main():
                     press(disp, *held)
                     time.sleep(1)
                 else:
-                    srv.send(c.replace("@p", PLAYER))
+                    srv.send(for_player(c))
                     time.sleep(1)
             if not ok:
                 continue
             missed = []  # counts only once the client has survived the stop: a retry gets a clean slate
             for cond in s.get("expect", []):
-                met = passes(srv, cond.replace("@p", PLAYER))
+                met = passes(srv, for_player(cond))
                 print(f"  {s['name']}: {'ok' if met else 'FAILED, never true'}: {cond}")
                 missed += [] if met else [s["name"]]
             if s.get("third_person"):

@@ -613,7 +613,7 @@
 	quest.4EF283FD0E152D45.title: "Forbidden Reading"
 	quest.4EFEA816F2CE6D73.quest_desc: ["Fluid tanks + blaze burners + steam engines: the strongest Create power. Diesel generators come later."]
 	quest.4EFEA816F2CE6D73.title: "Full Steam"
-	quest.4F695C39A8EF9C0F.quest_desc: ["The &6Tunnel Digger&r carves a tunnel you can walk through and stores what it digs up. It burns furnace fuel.", "", "Sit in it, switch on the drill and drive at a wall. Amethyst Shards in their slot make it drill faster, and a diamond or netherite drill is an upgrade."]
+	quest.4F695C39A8EF9C0F.quest_desc: ["The &6Tunnel Digger&r carves a tunnel you can walk through and stores what it digs up. It burns furnace fuel.", "", "Sit in it and drive at a wall: the drill is already running, and the &eapostrophe&r key switches it off and on. Amethyst Shards in their slot make it drill faster, and a diamond or netherite drill is an upgrade."]
 	quest.4F695C39A8EF9C0F.title: "Boring Machine"
 	quest.4F7F3B17D823BE46.quest_desc: ["Hexalia's brews take time: four ingredients simmer in the small cauldron for four minutes.", "The &eBrew of Daybloom&r needs a sunfire tomato, glow berries, witchweed and &dspirit powder&r. Spirit powder is a ground spirit bloom, and a spirit bloom is a blue orchid you right-click with a &dMutavis&r (tree resin, a slime ball and crushed herbs in the mortar). Witchweed comes from mutation too: check EMI's Mutation tab."]
 	quest.4F7F3B17D823BE46.title: "The First Brew"

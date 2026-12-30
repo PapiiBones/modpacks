@@ -58,9 +58,9 @@
     "item replace entity @p weapon.mainhand with paraglider:paraglider",
     "gamemode survival @p",
     "execute in minecraft:overworld run tp @p 600.5 340 -90 0 10",
-    "hold w 5"
+    "hold w 4"
    ],
-   "wait": 0,
+   "wait": 2,
    "caption": "The quest Half a Flight: five seconds after stepping off at Y 340, the test player is still gliding, with the stamina wheel beside them.",
    "third_person": true,
    "expect": [
@@ -85,13 +85,16 @@
     "execute in minecraft:overworld run setblock 650 309 -70 movingelevators:elevator_block[facing=north]",
     "sleep 2",
     "gamemode survival @p",
-    "execute in minecraft:overworld run tp @p 650.5 301 -72.5 0 17.5",
+    "execute in minecraft:overworld run tp @p 650.5 301 -71.5 0 27",
     "sleep 2",
+    "tick rate 6",
+    "sleep 1",
     "click",
-    "sleep 8"
+    "sleep 13",
+    "tick rate 20"
    ],
    "wait": 3,
-   "caption": "The quest Going Up: one click on the top button, and the oak platform carried the test player eight blocks up to the second controller.",
+   "caption": "The quest Going Up: one click on the top button, and the oak platform carried the test player eight blocks up to the second controller. The game runs slowed down here, because the software-rendered client is too slow to keep up with a lift.",
    "third_person": true,
    "expect": [
     "if entity @p[x=648,y=308,z=-75,dx=4,dy=3,dz=5]"
@@ -118,12 +121,10 @@
     "sleep 1",
     "click",
     "sleep 2",
-    "hold h 0.2",
-    "hold w 12"
+    "hold w 14"
    ],
-   "wait": 5,
-   "caption": "The quest Boring Machine: board the Tunnel Digger, switch on the drill, and drive at the rock.",
-   "third_person": true,
+   "wait": 2,
+   "caption": "The quest Boring Machine, played for real: board the Tunnel Digger and drive at the rock. It eats its way in and keeps the cobblestone.",
    "expect": [
     "as @e[type=immersive_machinery:tunnel_digger] on passengers if entity @s[type=player]",
     "unless block 700 302 -69 minecraft:stone"

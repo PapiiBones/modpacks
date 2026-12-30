@@ -13,6 +13,10 @@ file = "config/create_sky_village-common.toml"
 hash = "b0d08efb5a3d599f8bbea39afddf168154b4be9310ff91797e89c6e9c3680a79"
 
 [[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "0ea25f6d3bb735d4247e568235bd3f75d81c6e0c81660256db580cdcde057444"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
@@ -70,7 +74,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4631c17fdf48e14bfae96fec9730c5dba1205c224f23864d534622a4c75d2b2f"
+hash = "84e78b41e0223f77492814ad3d0b016bad6c6b6eb776a0ee43362f2db1ad833c"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -790,6 +794,11 @@ hash = "6733b259c642de4eec1a71b214b28e065d84962eadd05da46d88a2871684d27a"
 metafile = true
 
 [[files]]
+file = "mods/default-options.pw.toml"
+hash = "8ae7a1b53add33cfc97ff9fa3aaf72f7840e2d7061bc960f4d91c82f9a8aa625"
+metafile = true
+
+[[files]]
 file = "mods/discerning-the-eldritch.pw.toml"
 hash = "3e6034fb08acefbe5471b79c99afc8304ac016606094f5f0b954836c359423e6"
 metafile = true
@@ -1376,7 +1385,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "02ab6b99fb279f5701a158ba733db60a92ddcdf92fc0c44d49089c4d7e33b28b"
+hash = "7fbad2aa03d6c3cab58c4008cfbc2e9052345aba97990014be8c037cbff73439"
 metafile = true
 
 [[files]]
