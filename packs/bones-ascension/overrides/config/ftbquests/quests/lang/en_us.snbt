@@ -896,8 +896,8 @@
 	quest.6FDAA86E3FAC74DE.title: "Beneath the Old Stones"
 	quest.6FE2E3DFB1C1A276.quest_desc: ["In this pack the Inscriber is built from five steel plates instead of iron ingots, so digital storage starts after the IE steel age.", "Put a press in the top slot to copy it, or use it to print circuits."]
 	quest.6FE2E3DFB1C1A276.title: "The Inscriber"
-	quest.703618E1E6F3BBE3.quest_desc: ["Raids bring the new illagers too. On Normal or Hard, the fifth wave comes with the &cInvoker&r: he floats, teleports, and calls Vexes and rings of fangs.", "", "Drink an Ominous Bottle near a village you don't mind losing. The Invoker always drops &6Primal Essence&r, for an Imbuing Table that lifts some enchantments one level above their maximum."]
-	quest.703618E1E6F3BBE3.title: "Invoker of the Fifth Wave"
+	quest.703618E1E6F3BBE3.quest_desc: ["The &cInvoker&r runs the &cWoodland Mansions&r now. He waits by the stairs to the top floor: he floats, teleports, and calls Vexes and rings of fangs. Mansions stand in dark forests, and Explorer's Compass finds them as &emansion&r.", "", "He always drops &6Primal Essence&r. It goes into an Imbuing Table, which lifts some enchantments one level above their maximum."]
+	quest.703618E1E6F3BBE3.title: "Invoke at Your Own Risk"
 	quest.7044F67CE1B1E1E1.quest_desc: ["A huge serpent in a stone courtyard. Its scales make the first Twilight armour.", "Killing it lifts the curse on the Lich's tower."]
 	quest.7044F67CE1B1E1E1.title: "The Naga"
 	quest.70586AD5F1F45C5E.quest_desc: ["A Source Jar stores Source. Sourcelinks fill it: the Agronomic one feeds on growing crops next to it."]

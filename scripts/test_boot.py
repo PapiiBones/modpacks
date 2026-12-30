@@ -2,9 +2,9 @@
 
 Run: python3 -m unittest discover -s scripts -p 'test_*.py'
 """
-import contextlib, io, pathlib, tempfile, unittest
+import contextlib, io, pathlib, tempfile, time, unittest
 
-from boot_test import LocateQueue, kubejs_check, missing_quest_ids, quest_item_failures, quest_item_ids, unknown_item
+from boot_test import Deadline, LocateQueue, kubejs_check, missing_quest_ids, quest_item_failures, quest_item_ids, unknown_item
 
 SPRINT = "[Server thread/INFO]: Sprint completed with 900 ticks per second, or 1.1 ms per tick"
 
@@ -171,6 +171,28 @@ class LocateOneAtATime(unittest.TestCase):
         q.expire()
         self.assertTrue(q.done)
         self.assertEqual(q.found, {"a:one": "TIMEOUT", "b:two": "TIMEOUT", "c:three": "TIMEOUT"})
+
+
+class LocatesHaveTheirOwnClock(unittest.TestCase):
+    """2026-12-30: 108 locates on a slow day ran into the 900 s meant for booting, and a healthy server was killed."""
+
+    def test_a_new_phase_replaces_the_old_limit(self):
+        hit = []
+        d = Deadline(lambda what, secs: hit.append(what))
+        d.start("boot", 0.2)
+        d.start("locates", 0.6)
+        time.sleep(0.4)
+        self.assertEqual(hit, [])
+        time.sleep(0.5)
+        self.assertEqual(hit, ["locates"])
+
+    def test_cancel(self):
+        hit = []
+        d = Deadline(lambda what, secs: hit.append(what))
+        d.start("boot", 0.1)
+        d.cancel()
+        time.sleep(0.3)
+        self.assertEqual(hit, [])
 
 
 class LocateTag(unittest.TestCase):

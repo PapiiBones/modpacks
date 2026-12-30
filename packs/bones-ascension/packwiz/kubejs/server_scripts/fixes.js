@@ -2,15 +2,20 @@
 // Checked in-game by live.json, so an upstream fix or change shows up in the boot test.
 
 ServerEvents.recipes(event => {
-  // Mekanism Weapons 4.3: the Bow Limb pattern has rows of different widths
-  // ("   ", "s", " g "), so the recipe never loads and the Meka-Bow can't be made.
-  event.shaped('mekaweapons:bow_limb', [
-    's ',
-    ' g'
-  ], {
-    s: 'minecraft:string',
-    g: '#c:glass_panes'
-  }).id('bonesascension:fixes/bow_limb')
+  // Create: Interiors 0.6.1: these recipes are still in data/interiors/recipes/, which 1.21.1 doesn't read,
+  // so the wall-mounted table, the kelp seats and Seatwood Planks can't be made.
+  const planks = '#minecraft:planks'
+  const slab = '#minecraft:wooden_slabs'
+  const kelp = 'minecraft:dried_kelp'
+  event.shaped('4x interiors:wall_mounted_table', ['#X#'], { '#': planks, X: slab })
+    .id('bonesascension:fixes/wall_mounted_table')
+  event.shaped('3x interiors:seatwood_planks', ['#X', 'X#'], { '#': planks, X: slab })
+    .id('bonesascension:fixes/seatwood_planks')
+  event.shapeless('interiors:kelp_seat', [kelp, slab]).id('bonesascension:fixes/kelp_seat')
+  event.shapeless('interiors:kelp_chair', [kelp, slab, planks]).id('bonesascension:fixes/kelp_chair')
+  event.shapeless('interiors:kelp_chair', ['interiors:kelp_seat', planks]).id('bonesascension:fixes/kelp_chair_from_seat')
+  event.shapeless('interiors:kelp_floor_chair', [slab, slab, kelp]).id('bonesascension:fixes/kelp_floor_chair')
+  event.shapeless('interiors:kelp_floor_chair', [slab, 'interiors:kelp_seat']).id('bonesascension:fixes/kelp_floor_chair_from_seat')
 
   // Create Deco 2.1.3: white dye is written as {"id": ...}, so a dyed placard can't go back to Create's.
   event.shapeless('create:placard', ['#createdeco:placards', 'minecraft:white_dye'])

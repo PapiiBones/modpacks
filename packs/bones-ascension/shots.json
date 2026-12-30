@@ -99,7 +99,7 @@
   },
   {
    "name": "play-digger",
-   "title": "New in 0.63.0: the Tunnel Digger",
+   "title": "New in 0.63.0: digging a tunnel",
    "commands": [
     "clear @p",
     "time set 1500",
@@ -110,20 +110,23 @@
     "execute in minecraft:overworld run kill @e[type=!minecraft:player,x=700,y=302,z=-72,distance=..12]",
     "execute in minecraft:overworld run fill 694 301 -70 706 307 -50 minecraft:stone",
     "execute in minecraft:overworld run fill 694 300 -70 706 300 -50 minecraft:stone",
-    "execute in minecraft:overworld run summon immersive_machinery:tunnel_digger 700.5 301 -73.5 {Rotation:[0f,0f]}",
+    "execute in minecraft:overworld run summon immersive_machinery:tunnel_digger 700.5 301 -73.5 {Rotation:[0f,0f],Inventory:[{Slot:2b,id:\"minecraft:coal_block\",count:16}]}",
     "sleep 2",
     "item replace entity @p weapon.mainhand with minecraft:air",
     "gamemode survival @p",
     "execute in minecraft:overworld run tp @p 700.5 301 -76.5 0 25",
     "sleep 1",
     "click",
-    "sleep 2"
+    "sleep 2",
+    "hold h 0.2",
+    "hold w 12"
    ],
    "wait": 5,
-   "caption": "The quest Boring Machine: the Tunnel Digger, boarded for real, in front of the rock it is made for.",
+   "caption": "The quest Boring Machine: board the Tunnel Digger, switch on the drill, and drive at the rock.",
    "third_person": true,
    "expect": [
-    "if entity @e[type=immersive_machinery:tunnel_digger,nbt={Passengers:[{}]}]"
+    "as @e[type=immersive_machinery:tunnel_digger] on passengers if entity @s[type=player]",
+    "unless block 700 302 -69 minecraft:stone"
    ]
   },
   {
@@ -285,6 +288,27 @@
    "wait": 45,
    "caption": "The tower above the Labyrinth of the quest Amazing Labyrinth.",
    "settle": true
+  },
+  {
+   "name": "mansion-invoker",
+   "title": "New in 0.63.0: the master of the mansion",
+   "locate": "minecraft:mansion",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 40",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~ ~30 ~",
+    "sleep 15",
+    "execute in minecraft:overworld run execute as @e[type=illagerinvasion:invoker,limit=1] at @s run tp @p ~-3 ~1.2 ~-3 -45 8",
+    "effect give @p minecraft:night_vision infinite 0 true"
+   ],
+   "expect": [
+    "if entity @e[type=illagerinvasion:invoker]"
+   ],
+   "wait": 30,
+   "settle": true,
+   "caption": "The quest Invoke at Your Own Risk: the Invoker as the mansion nearest to spawn generated him."
   },
   {
    "name": "autumn-leaves",

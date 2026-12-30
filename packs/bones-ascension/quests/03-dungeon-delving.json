@@ -475,10 +475,10 @@
      "desc": ["A lonely illager tower hides the way down to a &cLabyrinth&r: corridors and rooms full of Marauders, Bashers and a Necromancer.", "", "Some chests hold a &6Lost Candle&r, which tells you when ores are close."],
      "tasks": [{"structure": "illagerinvasion:labyrinth"}],
      "rewards": [{"item": "minecraft:enchanted_golden_apple"}, {"xp": 200}]},
-    {"key": "invoker", "title": "Invoker of the Fifth Wave", "x": 18, "y": 4, "deps": ["labyrinth"], "optional": true,
+    {"key": "invoker", "title": "Invoke at Your Own Risk", "x": 18, "y": 4, "deps": ["labyrinth"], "optional": true,
      "icon": "illagerinvasion:primal_essence",
-     "desc": ["Raids bring the new illagers too. On Normal or Hard, the fifth wave comes with the &cInvoker&r: he floats, teleports, and calls Vexes and rings of fangs.", "", "Drink an Ominous Bottle near a village you don't mind losing. The Invoker always drops &6Primal Essence&r, for an Imbuing Table that lifts some enchantments one level above their maximum."],
-     "tasks": [{"kill": "illagerinvasion:invoker"}, {"item": "illagerinvasion:imbuing_table"}],
+     "desc": ["The &cInvoker&r runs the &cWoodland Mansions&r now. He waits by the stairs to the top floor: he floats, teleports, and calls Vexes and rings of fangs. Mansions stand in dark forests, and Explorer's Compass finds them as &emansion&r.", "", "He always drops &6Primal Essence&r. It goes into an Imbuing Table, which lifts some enchantments one level above their maximum."],
+     "tasks": [{"structure": "minecraft:mansion"}, {"kill": "illagerinvasion:invoker"}, {"item": "illagerinvasion:imbuing_table"}],
      "rewards": [{"item": "minecraft:totem_of_undying"}, {"xp": 500}]}
   ]
 }

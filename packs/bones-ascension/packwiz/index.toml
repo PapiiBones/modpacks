@@ -34,7 +34,7 @@ hash = "e10e34b3dc63460ed0bf8396f0f1e1db716c94ce339700b2a4d62629ec1fbd5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "3632294f7b5cacff6ab08628b545f8320575edc5820328dfd6ac2a1e6d282b86"
+hash = "dcc27c76b469a474ae0d1b5ab575cd93214e178ce83b8b22b9938d22fd4c44ed"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -70,7 +70,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "243ec318500a203202d0b3dbe1a76335c832889a404622c689c2ffc2bb05f2f0"
+hash = "4631c17fdf48e14bfae96fec9730c5dba1205c224f23864d534622a4c75d2b2f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -222,7 +222,7 @@ hash = "bcc0cf01261be825f230ec02b13b997f5411a399f095a3c50160a150e6fd6047"
 
 [[files]]
 file = "kubejs/server_scripts/fixes.js"
-hash = "bfb6d9e8cfa89ec3dacc62bcc826192825a75a49de5fbb12f375ad418438b0a8"
+hash = "bb153e4072b9eba085bbfbce2470d08e3a6b14803fea7d1f71a301da95c59371"
 
 [[files]]
 file = "kubejs/server_scripts/gates.js"

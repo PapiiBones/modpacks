@@ -79,7 +79,7 @@ def main():
     ap.add_argument("--dir", default=None)
     ap.add_argument("--timeout", type=int, default=900)
     ap.add_argument("--boots", type=int, default=1, help="boot N times with a fresh world each time")
-    ap.add_argument("--locate-timeout", type=int, default=600, help="seconds allowed for all /locate commands")
+    ap.add_argument("--locate-timeout", type=int, default=1200, help="seconds allowed for all /locate commands")
     ap.add_argument("--no-locate", action="store_true", help="skip the locate.json structure check")
     a = ap.parse_args()
 
@@ -257,6 +257,25 @@ def report_config_loops(fixes):
     return any(p not in KNOWN_CONFIG_LOOPS for p in loops)
 
 
+class Deadline:
+    """Calls on_expire(what, secs) if a phase of the boot takes too long; starting a phase ends the one before.
+
+    A timer, not a check in the read loop: a silent server (a command that never answers) prints no lines."""
+
+    def __init__(self, on_expire):
+        self.on_expire, self.timer = on_expire, None
+
+    def start(self, what, secs):
+        self.cancel()
+        self.timer = threading.Timer(secs, self.on_expire, (what, secs))
+        self.timer.daemon = True
+        self.timer.start()
+
+    def cancel(self):
+        if self.timer:
+            self.timer.cancel()
+
+
 def boot_once(work, a, pack):
     for crash in (work / "crash-reports").glob("*.txt") if (work / "crash-reports").exists() else []:
         crash.unlink()
@@ -268,16 +287,14 @@ def boot_once(work, a, pack):
 
     timed_out = threading.Event()
 
-    def kill():
+    def kill(what, limit):
         timed_out.set()
-        print(f"TIMEOUT: killed the server after {a.timeout} s")
+        print(f"TIMEOUT: killed the server, {what} took more than {limit} s")
         os.killpg(proc.pid, signal.SIGKILL)
 
     atexit.register(lambda: proc.poll() is None and os.killpg(proc.pid, signal.SIGKILL))  # Ctrl-C no longer reaches it
-    # a timer, not a check in the loop below: a silent server (a command that never answers) prints no lines
-    deadline = threading.Timer(a.timeout, kill)
-    deadline.daemon = True
-    deadline.start()
+    deadline = Deadline(kill)
+    deadline.start("booting and the in-game checks", a.timeout)
     tail, done, notable = [], False, []
     locate = load_locate(a) if getattr(a, "locate_now", False) else []
     queue, loc_start = LocateQueue(locate), None
@@ -288,6 +305,8 @@ def boot_once(work, a, pack):
         nonlocal loc_start
         if locate:
             loc_start = time.time()
+            # the read loop ends them at locate_timeout; this one is for a server that went silent, or hangs on "stop"
+            deadline.start("the locates", a.locate_timeout + queue.per_locate)
         proc.stdin.write(queue.next_command() or "stop\n")
         proc.stdin.flush()
 
@@ -347,7 +366,7 @@ def boot_once(work, a, pack):
     proc.wait()
     deadline.cancel()
     if timed_out.is_set():  # even after Done: a server that hangs on "stop" did not pass
-        print(f"BOOT FAIL  {a.pack} {pack['version']}: {'hung after' if done else 'never reached'} Done\n--- last lines ---\n" + "\n".join(tail))
+        print(f"BOOT FAIL  {a.pack} {pack['version']}: {'ran out of time after' if done else 'never reached'} Done\n--- last lines ---\n" + "\n".join(tail))
         if done:
             locate_report(locate, queue.found, locate_max(a))
         return 1

@@ -3242,14 +3242,19 @@
 			]
 			tasks: [
 				{
-					entity: "illagerinvasion:invoker"
 					id: "7510F8695F003F89"
+					structure: "minecraft:mansion"
+					type: "structure"
+				}
+				{
+					entity: "illagerinvasion:invoker"
+					id: "4CD0598A9B7A3ED8"
 					type: "kill"
 					value: 1L
 				}
 				{
 					count: 1L
-					id: "4CD0598A9B7A3ED8"
+					id: "55AAFCBFABC89E09"
 					item: {
 						count: 1
 						id: "illagerinvasion:imbuing_table"

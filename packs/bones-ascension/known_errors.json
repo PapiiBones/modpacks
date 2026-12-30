@@ -20,7 +20,6 @@
     {"match": "recipe malum:malum/spirit_repair/occultism/(white|gold|purple|red)_chalk:", "why": "Repaired in kubejs/server_scripts/fixes.js."},
     {"match": "recipe malum:create/milling/grim_talc:", "why": "Repaired in kubejs/server_scripts/fixes.js."},
     {"match": "recipe createdeco:placard:", "why": "Repaired in kubejs/server_scripts/fixes.js."},
-    {"match": "recipe mekaweapons:bow_limb:", "why": "Repaired in kubejs/server_scripts/fixes.js."},
     {"match": "^Couldn't load advancements: \\[(?:(?:minecraft:wander_add_map|dungeons_arise:find_thornborn_towers|dungeons_arise:find_fishing_hut|minecraft:give_quest_trader_trade)(?:, )?)+\\]", "why": "Their parent advancements don't exist. No quest uses them."}
   ]
 }
