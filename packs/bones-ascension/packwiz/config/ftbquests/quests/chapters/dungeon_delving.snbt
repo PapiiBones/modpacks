@@ -3110,5 +3110,155 @@
 			x: 22.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["5CA5069E58662CFE"]
+			icon: {
+				count: 1
+				id: "illagerinvasion:unusual_dust"
+			}
+			id: "68308974F351ABF0"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "2BFF02DAAEC300F7"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "0775984488B32080"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "5B7B4465A91BAA82"
+					structure: "illagerinvasion:sorcerer_hut"
+					type: "structure"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["68308974F351ABF0"]
+			icon: {
+				count: 1
+				id: "illagerinvasion:platinum_chunk"
+			}
+			id: "4545739C03C9B8A4"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6D9ABFDFCB570F64"
+					item: {
+						count: 1
+						id: "illagerinvasion:platinum_chunk"
+					}
+					type: "item"
+				}
+				{
+					id: "5D32B91296594333"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "70B5514DC22294A7"
+					structure: "illagerinvasion:illager_fort"
+					type: "structure"
+				}
+				{
+					entity: "illagerinvasion:inquisitor"
+					id: "173B7FA59366F0F8"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4545739C03C9B8A4"]
+			icon: {
+				count: 1
+				id: "illagerinvasion:lost_candle"
+			}
+			id: "50AA38922CE72462"
+			optional: true
+			rewards: [
+				{
+					id: "3EC3C832F1FD64B4"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "57000BC7270DEA22"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "72973AB9E63A349C"
+					structure: "illagerinvasion:labyrinth"
+					type: "structure"
+				}
+			]
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["50AA38922CE72462"]
+			icon: {
+				count: 1
+				id: "illagerinvasion:primal_essence"
+			}
+			id: "703618E1E6F3BBE3"
+			optional: true
+			rewards: [
+				{
+					id: "1AB4149B90DA39F0"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+				}
+				{
+					id: "48F9952A4C4324BF"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					entity: "illagerinvasion:invoker"
+					id: "7510F8695F003F89"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 1L
+					id: "4CD0598A9B7A3ED8"
+					item: {
+						count: 1
+						id: "illagerinvasion:imbuing_table"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 4.0d
+		}
 	]
 }

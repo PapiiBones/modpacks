@@ -459,6 +459,26 @@
      "icon": "minecraft:netherite_scrap",
      "desc": ["Bygone Nether left one ruin in each kind of Nether: a Catacomb, a Citadel, a Piglin Manor, a &8Bunker&r in the basalt deltas and a &6Portlet&r.", "", "Stand in all five. Explorer's Compass knows every one of them. The bunker's treasury is worth the basalt."],
      "tasks": [{"advancement": "bygonenether:explore_structures"}],
-     "rewards": [{"item": "minecraft:ancient_debris", "count": 2}, {"levels": 10}]}
+     "rewards": [{"item": "minecraft:ancient_debris", "count": 2}, {"levels": 10}]},
+    {"key": "sorcerer", "title": "Hut Stuff", "x": 12, "y": 4, "deps": ["manor"], "optional": true,
+     "icon": "illagerinvasion:unusual_dust",
+     "desc": ["&6Illager Invasion&r brings ten new illagers, and they have built. A &cSorcerer&r lives in a small hut in dark forests, with a Vindicator at the door.", "", "Find the hut."],
+     "tasks": [{"structure": "illagerinvasion:sorcerer_hut"}],
+     "rewards": [{"item": "minecraft:golden_apple", "count": 2}, {"xp": 100}]},
+    {"key": "illager-fort", "title": "Hold the Fort", "x": 14, "y": 4, "deps": ["sorcerer"], "optional": true,
+     "icon": "illagerinvasion:platinum_chunk",
+     "desc": ["&cIllager Forts&r stand in taigas and snowy plains, away from villages. Provokers shoot from range and an armoured &cInquisitor&r fights from behind a shield of his own.", "", "Take one Inquisitor down and loot the tower."],
+     "tasks": [{"structure": "illagerinvasion:illager_fort"}, {"kill": "illagerinvasion:inquisitor"}],
+     "rewards": [{"item": "illagerinvasion:platinum_chunk", "count": 4}, {"xp": 200}]},
+    {"key": "labyrinth", "title": "Amazing Labyrinth", "x": 16, "y": 4, "deps": ["illager-fort"], "optional": true,
+     "icon": "illagerinvasion:lost_candle",
+     "desc": ["A lonely illager tower hides the way down to a &cLabyrinth&r: corridors and rooms full of Marauders, Bashers and a Necromancer.", "", "Some chests hold a &6Lost Candle&r, which tells you when ores are close."],
+     "tasks": [{"structure": "illagerinvasion:labyrinth"}],
+     "rewards": [{"item": "minecraft:enchanted_golden_apple"}, {"xp": 200}]},
+    {"key": "invoker", "title": "Invoker of the Fifth Wave", "x": 18, "y": 4, "deps": ["labyrinth"], "optional": true,
+     "icon": "illagerinvasion:primal_essence",
+     "desc": ["Raids bring the new illagers too. On Normal or Hard, the fifth wave comes with the &cInvoker&r: he floats, teleports, and calls Vexes and rings of fangs.", "", "Drink an Ominous Bottle near a village you don't mind losing. The Invoker always drops &6Primal Essence&r, for an Imbuing Table that lifts some enchantments one level above their maximum."],
+     "tasks": [{"kill": "illagerinvasion:invoker"}, {"item": "illagerinvasion:imbuing_table"}],
+     "rewards": [{"item": "minecraft:totem_of_undying"}, {"xp": 500}]}
   ]
 }

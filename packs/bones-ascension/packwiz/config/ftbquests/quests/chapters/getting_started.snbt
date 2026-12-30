@@ -1068,5 +1068,81 @@
 			x: 12.0d
 			y: -6.0d
 		}
+		{
+			dependencies: ["2288080D8AA147FE"]
+			icon: {
+				count: 1
+				id: "paraglider:paraglider"
+			}
+			id: "4EC881EB8E011D7C"
+			optional: true
+			rewards: [
+				{
+					id: "49B050D41B989E29"
+					item: {
+						count: 1
+						id: "paraglider:goddess_statue"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "05A494A637E8880D"
+					item: {
+						count: 1
+						id: "minecraft:campfire"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "681D3034896ABC80"
+					item: {
+						count: 1
+						id: "paraglider:paraglider"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4EC881EB8E011D7C"]
+			icon: {
+				count: 1
+				id: "paraglider:goddess_statue"
+			}
+			id: "6C2D6BCC55F3D0E4"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "44A76E5F684D1CCD"
+					item: {
+						count: 1
+						id: "paraglider:spirit_orb"
+					}
+					type: "item"
+				}
+				{
+					id: "6BAA9099F592380C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "paraglider:pray_to_the_goddess"
+					criterion: ""
+					id: "7CCFA82B9A7C5BC0"
+					type: "advancement"
+				}
+			]
+			x: -2.0d
+			y: 6.0d
+		}
 	]
 }

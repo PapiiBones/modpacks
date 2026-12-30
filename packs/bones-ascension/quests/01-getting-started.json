@@ -145,6 +145,16 @@
      "icon": "immersive_armors:divine_chestplate",
      "desc": ["The top of the &6Immersive Armors&r ladder starts with wool and blaze powder: the &6Robe&r set. Gold turns it into the &eDivine&r set, and the chestplate also wants a Totem of Undying.", "", "Wear all four pieces and once a minute a hit simply does nothing. You will hear an anvil."],
      "tasks": [{"item": "immersive_armors:divine_helmet"}, {"item": "immersive_armors:divine_chestplate"}, {"item": "immersive_armors:divine_leggings"}, {"item": "immersive_armors:divine_boots"}],
-     "rewards": [{"item": "minecraft:totem_of_undying"}, {"xp": 300}]}
+     "rewards": [{"item": "minecraft:totem_of_undying"}, {"xp": 300}]},
+    {"key": "paraglider", "title": "Half a Flight", "x": -2, "y": 4, "deps": ["parachute"], "optional": true,
+     "icon": "paraglider:paraglider",
+     "desc": ["Sticks and leather make a &6Paraglider&r. Jump off something tall and hold it in your hand: you glide until your stamina wheel is empty.", "", "Glide over a campfire and the warm air lifts you back up."],
+     "tasks": [{"item": "paraglider:paraglider"}],
+     "rewards": [{"item": "paraglider:goddess_statue"}, {"item": "minecraft:campfire", "count": 2}]},
+    {"key": "goddess", "title": "Pray to the Goddess", "x": -2, "y": 6, "deps": ["paraglider"], "optional": true,
+     "icon": "paraglider:goddess_statue",
+     "desc": ["&bSpirit Orbs&r drop from monster spawners you break, and turn up in the chests of temples, strongholds, bastions and ancient cities.", "", "Bring four of them to a &6Goddess Statue&r and right-click it. She trades them for a longer stamina wheel or an extra heart."],
+     "tasks": [{"advancement": "paraglider:pray_to_the_goddess"}],
+     "rewards": [{"item": "paraglider:spirit_orb", "count": 2}, {"xp": 200}]}
   ]
 }

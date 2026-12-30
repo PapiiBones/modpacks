@@ -124,6 +124,21 @@
     {"key": "auto-essence", "title": "Automated Essence", "x": 2, "y": 6, "deps": ["essence"], "optional": true,
      "desc": ["&6Mystical Automation&r adds machines for Mystical Agriculture: a farmer that plants and harvests seed crops, an infuser, a crafter and altar automators.", "Build the Farmer and stop harvesting essence by hand."],
      "tasks": [{"item": "mysticalautomation:farmer"}],
-     "rewards": [{"xp": 150}]}
+     "rewards": [{"xp": 150}]},
+    {"key": "tunnel-digger", "title": "Boring Machine", "x": 12, "y": 6, "deps": ["biplane"], "optional": true,
+     "icon": "immersive_machinery:tunnel_digger",
+     "desc": ["The &6Tunnel Digger&r carves a tunnel you can walk through and stores what it digs up. It burns furnace fuel.", "", "Sit in it, switch on the drill and drive at a wall. Amethyst Shards in their slot make it drill faster, and a diamond or netherite drill is an upgrade."],
+     "tasks": [{"item": "immersive_machinery:tunnel_digger"}],
+     "rewards": [{"item": "minecraft:coal_block", "count": 4}, {"item": "minecraft:amethyst_shard", "count": 16}]},
+    {"key": "copperfin", "title": "Fin Voyage", "x": 14, "y": 6, "deps": ["biplane"], "optional": true,
+     "icon": "immersive_machinery:copperfin",
+     "desc": ["The &6Copper Fin&r is a small submarine with a Conduit at its heart, and it has a sonar.", "", "Take it down to an ocean monument or a sunken city."],
+     "tasks": [{"item": "immersive_machinery:copperfin"}],
+     "rewards": [{"item": "minecraft:sea_lantern", "count": 16}, {"xp": 150}]},
+    {"key": "redstone-sheep", "title": "Shear Automation", "x": 10, "y": 6, "deps": ["biplane"], "optional": true,
+     "icon": "immersive_machinery:redstone_sheep",
+     "desc": ["The &6Redstone Sheep&r walks through your field and harvests the ripe crops. It goes back to where you put it down when it is full or has nothing to do.", "", "Its cousin, the Bamboo Bee, carries items between chests: sneak and right-click a container with it to add that container to its route."],
+     "tasks": [{"item": "immersive_machinery:redstone_sheep"}],
+     "rewards": [{"item": "minecraft:bone_meal", "count": 32}]}
   ]
 }

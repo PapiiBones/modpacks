@@ -181,6 +181,16 @@
      "icon": "minecraft:enchanting_table",
      "desc": ["Create machines take enchantments. Put &dEfficiency&r on a Crushing Wheel, Millstone, Press, Fan, Roller or Spout, at an enchanting table or an anvil, and it works faster.", "", "Crushing Wheels add up the levels of &eboth&r wheels, so enchant the pair. Engineers' Goggles show what a placed machine carries."],
      "tasks": [{"item": "create:crushing_wheel", "count": 2}, {"checkmark": "Both wheels have Efficiency"}],
-     "rewards": [{"item": "minecraft:experience_bottle", "count": 16}]}
+     "rewards": [{"item": "minecraft:experience_bottle", "count": 16}]},
+    {"key": "first-class", "title": "First Class", "x": 10, "y": -4, "deps": ["train"], "optional": true,
+     "icon": "interiors:red_chair",
+     "desc": ["&6Create: Interiors&r adds chairs in sixteen colours, cushions and a wall-mounted table. A chair holds you in place on a moving train, just like a Create seat.", "", "Right-click a chair with a wrench to fold its armrests; sneak and do it to change the height of the back."],
+     "tasks": [{"item": "interiors:red_chair", "count": 4}],
+     "rewards": [{"item": "interiors:wall_mounted_table", "count": 4}]},
+    {"key": "platform", "title": "Mind the Gap", "x": 14, "y": -6, "deps": ["rails-plus"], "optional": true,
+     "icon": "bellsandwhistles:station_platform",
+     "desc": ["&6Bells & Whistles&r finishes your railway: station platforms, metro casings, grab rails, headlights, and pilots for the nose of the locomotive.", "", "Cut Station Platforms from smooth stone and give your train somewhere to stop."],
+     "tasks": [{"item": "bellsandwhistles:station_platform", "count": 32}, {"item": "bellsandwhistles:headlight", "count": 2}],
+     "rewards": [{"item": "bellsandwhistles:brass_grab_rails", "count": 8}, {"item": "bellsandwhistles:metro_casing", "count": 16}]}
   ]
 }

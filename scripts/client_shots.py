@@ -26,7 +26,8 @@ already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc pyth
    corner, like Sky Village, has its middle half the template away).
    Every stop starts in spectator mode.
    "click" as a command right-clicks what the player looks at, so a stop can play a quest step: put the player in
-   survival, tp it to face the target, then click. "expect": [conditions] are execute conditions ("if entity ...")
+   survival, tp it to face the target, then click. "hold w 5" keeps a key down for 5 seconds ("hold w+space 5" two
+   of them), to drive or glide. "expect": [conditions] are execute conditions ("if entity ...")
    that must hold afterwards; one that never does makes the tour exit 1. "third_person": true shows the player.
    Probe results are kept in packs/<pack>/probe-cache.json (commit it); --reprobe ignores it.
    The client restarts every --batch stops, and once more if it dies at a stop, so a long tour fits in RAM.
@@ -35,7 +36,7 @@ already downloaded), Java 21, Xvfb, ImageMagick and `pip install portablemc pyth
 Memory: client and server together reach 14 GB. A 15 GB container without swap loses the client to the OOM killer
 (2026-12-24); add some first: fallocate -l 6G FILE && chmod 600 FILE && mkswap FILE && swapon FILE.
 
-The tour is driven from the server console; only "click" stops send real input. The
+The tour is driven from the server console; only "click" and "hold" steps send real input. The
 player is in spectator mode so it can't die or fall mid-tour.
 """
 import signal, argparse, datetime, fcntl, hashlib, importlib.util, json, os, pathlib, queue, re, shutil, subprocess, sys, threading, time, tomllib
@@ -344,8 +345,19 @@ def passes(srv, condition, tries=10, gap=2):
     return False
 
 
-def press(display, key=None):
-    """One press of a key (an X keysym name such as "F5"), or a right-click without one, in the game window.
+def hold_args(command):
+    """(keys, seconds) of a "hold w 5" or "hold w+space 5" step; None for any other command."""
+    word, *args = command.split()
+    if word != "hold":
+        return None
+    if len(args) != 2 or not all(keys := args[0].split("+")) or not 0 < (secs := float(args[1])) <= 60:
+        raise ValueError(f'bad step "{command}": want "hold KEY[+KEY] SECONDS", at most 60 s')
+    return keys, secs
+
+
+def press(display, key=None, secs=0.15):
+    """One press of a key (an X keysym name such as "F5", or a list held together for `secs`), or a right-click
+    without one, in the game window.
     A real X input event: the server console can't use an item."""
     from Xlib import X, XK, display as xdisplay
     from Xlib.ext import xtest
@@ -356,11 +368,15 @@ def press(display, key=None):
         if wins:
             wins[-1].set_input_focus(X.RevertToParent, X.CurrentTime)
             d.sync()
-        code = d.keysym_to_keycode(XK.string_to_keysym(key)) if key else 3
-        for event in (X.KeyPress, X.KeyRelease) if key else (X.ButtonPress, X.ButtonRelease):
-            xtest.fake_input(d, event, code)
+        keys = [key] if isinstance(key, str) else key
+        codes = [d.keysym_to_keycode(XK.string_to_keysym(k)) for k in keys] if keys else [3]
+        if not all(codes):
+            raise ValueError(f"unknown key in {keys}")
+        for event, pause in zip((X.KeyPress, X.KeyRelease) if keys else (X.ButtonPress, X.ButtonRelease), (secs, 0.15)):
+            for code in codes:
+                xtest.fake_input(d, event, code)
             d.sync()
-            time.sleep(0.15)
+            time.sleep(pause)
     finally:
         d.close()
 
@@ -400,7 +416,8 @@ def missing_tools(which=shutil.which):
 
 def needs_xlib(shots):
     """True when a stop sends input but python-xlib is not installed (checked up front, like missing_tools)."""
-    return any("click" in s.get("commands", []) or s.get("third_person") for s in shots) and not importlib.util.find_spec("Xlib")
+    sends = any(s.get("third_person") or any(c == "click" or hold_args(c) for c in s.get("commands", [])) for s in shots)
+    return sends and not importlib.util.find_spec("Xlib")
 
 
 def main():
@@ -638,6 +655,9 @@ def main():
                     time.sleep(int(c.split()[1]))
                 elif c == "click":
                     press(disp)
+                    time.sleep(1)
+                elif held := hold_args(c):
+                    press(disp, *held)
                     time.sleep(1)
                 else:
                     srv.send(c.replace("@p", PLAYER))

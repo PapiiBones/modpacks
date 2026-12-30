@@ -44,6 +44,264 @@
    "settle": true
   },
   {
+   "name": "play-paraglider",
+   "title": "New in 0.63.0: half a flight",
+   "commands": [
+    "clear @p",
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 600 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 593 300 -77 607 300 -67 minecraft:grass_block",
+    "execute in minecraft:overworld run kill @e[type=!minecraft:player,x=600,y=302,z=-72,distance=..12]",
+    "execute in minecraft:overworld run setblock 600 330 -72 minecraft:glass",
+    "item replace entity @p weapon.mainhand with paraglider:paraglider",
+    "gamemode survival @p",
+    "execute in minecraft:overworld run tp @p 600.5 340 -90 0 10",
+    "hold w 5"
+   ],
+   "wait": 0,
+   "caption": "The quest Half a Flight: five seconds after stepping off at Y 340, the test player is still gliding, with the stamina wheel beside them.",
+   "third_person": true,
+   "expect": [
+    "if entity @p[x=540,y=316,z=-150,dx=120,dy=24,dz=200]"
+   ]
+  },
+  {
+   "name": "play-elevator",
+   "title": "New in 0.63.0: going up",
+   "commands": [
+    "clear @p",
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 650 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 643 300 -77 657 300 -67 minecraft:smooth_stone",
+    "execute in minecraft:overworld run kill @e[type=!minecraft:player,x=650,y=302,z=-72,distance=..12]",
+    "execute in minecraft:overworld run fill 649 300 -73 651 300 -71 minecraft:oak_planks",
+    "execute in minecraft:overworld run fill 649 299 -73 651 299 -71 minecraft:stone",
+    "execute in minecraft:overworld run fill 647 300 -70 653 312 -70 minecraft:stone_bricks",
+    "execute in minecraft:overworld run setblock 650 301 -70 movingelevators:elevator_block[facing=north]",
+    "execute in minecraft:overworld run setblock 650 309 -70 movingelevators:elevator_block[facing=north]",
+    "sleep 2",
+    "gamemode survival @p",
+    "execute in minecraft:overworld run tp @p 650.5 301 -72.5 0 17.5",
+    "sleep 2",
+    "click",
+    "sleep 8"
+   ],
+   "wait": 3,
+   "caption": "The quest Going Up: one click on the top button, and the oak platform carried the test player eight blocks up to the second controller.",
+   "third_person": true,
+   "expect": [
+    "if entity @p[x=648,y=308,z=-75,dx=4,dy=3,dz=5]"
+   ]
+  },
+  {
+   "name": "play-digger",
+   "title": "New in 0.63.0: the Tunnel Digger",
+   "commands": [
+    "clear @p",
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 700 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 693 300 -77 707 300 -67 minecraft:stone",
+    "execute in minecraft:overworld run kill @e[type=!minecraft:player,x=700,y=302,z=-72,distance=..12]",
+    "execute in minecraft:overworld run fill 694 301 -70 706 307 -50 minecraft:stone",
+    "execute in minecraft:overworld run fill 694 300 -70 706 300 -50 minecraft:stone",
+    "execute in minecraft:overworld run summon immersive_machinery:tunnel_digger 700.5 301 -73.5 {Rotation:[0f,0f]}",
+    "sleep 2",
+    "item replace entity @p weapon.mainhand with minecraft:air",
+    "gamemode survival @p",
+    "execute in minecraft:overworld run tp @p 700.5 301 -76.5 0 25",
+    "sleep 1",
+    "click",
+    "sleep 2"
+   ],
+   "wait": 5,
+   "caption": "The quest Boring Machine: the Tunnel Digger, boarded for real, in front of the rock it is made for.",
+   "third_person": true,
+   "expect": [
+    "if entity @e[type=immersive_machinery:tunnel_digger,nbt={Passengers:[{}]}]"
+   ]
+  },
+  {
+   "name": "machinery-deck",
+   "title": "New in 0.63.0: Immersive Machinery",
+   "commands": [
+    "clear @p",
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 750 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 743 300 -77 757 300 -67 minecraft:polished_andesite",
+    "execute in minecraft:overworld run kill @e[type=!minecraft:player,x=750,y=302,z=-72,distance=..12]",
+    "execute in minecraft:overworld run summon immersive_machinery:tunnel_digger 746.5 301 -70.5 {Rotation:[160f,0f]}",
+    "execute in minecraft:overworld run summon immersive_machinery:copperfin 754.5 301 -70.5 {Rotation:[200f,0f]}",
+    "execute in minecraft:overworld run summon immersive_machinery:redstone_sheep 751.5 301 -73.5 {Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon immersive_machinery:bamboo_bee 749.5 301 -73.5 {Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run tp @p 750.5 304 -79.5 0 22",
+    "sleep 3"
+   ],
+   "wait": 30,
+   "caption": "Four machines: the Tunnel Digger, the Bamboo Bee that carries items, the Redstone Sheep that harvests crops, and the Copper Fin submarine.",
+   "settle": true
+  },
+  {
+   "name": "illager-lineup",
+   "title": "New in 0.63.0: ten new illagers",
+   "commands": [
+    "clear @p",
+    "time set 6000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 800 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 793 300 -77 807 300 -67 minecraft:dark_oak_planks",
+    "execute in minecraft:overworld run kill @e[type=!minecraft:player,x=800,y=302,z=-72,distance=..12]",
+    "execute in minecraft:overworld run summon illagerinvasion:archivist 804.5 301 -70.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon illagerinvasion:alchemist 802.5 301 -70.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon illagerinvasion:inquisitor 800.5 301 -70.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon illagerinvasion:firecaller 798.5 301 -70.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon illagerinvasion:invoker 796.5 301 -70.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon illagerinvasion:basher 804.5 301 -73.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon illagerinvasion:provoker 802.5 301 -73.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon illagerinvasion:marauder 800.5 301 -73.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon illagerinvasion:necromancer 798.5 301 -73.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run summon illagerinvasion:sorcerer 796.5 301 -73.5 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
+    "execute in minecraft:overworld run setblock 794 301 -72 illagerinvasion:imbuing_table",
+    "execute in minecraft:overworld run tp @p 800.5 303 -79 0 18",
+    "sleep 1",
+    "tick freeze"
+   ],
+   "wait": 30,
+   "caption": "Illager Invasion, frozen for the photo. Front, left to right: Basher, Provoker, Marauder, Necromancer, Sorcerer. Back: Archivist, Alchemist, Inquisitor, Firecaller and the Invoker.",
+   "settle": true
+  },
+  {
+   "name": "holiday-yard",
+   "title": "New in 0.63.0: Macaw's Holidays",
+   "commands": [
+    "clear @p",
+    "time set 13200",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 850 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 843 300 -77 857 300 -67 minecraft:snow_block",
+    "execute in minecraft:overworld run kill @e[type=!minecraft:player,x=850,y=302,z=-72,distance=..12]",
+    "execute in minecraft:overworld run setblock 850 301 -70 mcwholidays:colorful_decorated_christmas_tree_base",
+    "execute in minecraft:overworld run setblock 850 302 -70 mcwholidays:colorful_decorated_christmas_tree_bottom",
+    "execute in minecraft:overworld run setblock 850 303 -70 mcwholidays:colorful_decorated_christmas_tree_middle",
+    "execute in minecraft:overworld run setblock 850 304 -70 mcwholidays:colorful_decorated_christmas_tree_top",
+    "execute in minecraft:overworld run setblock 849 301 -71 mcwholidays:big_red_present",
+    "execute in minecraft:overworld run setblock 851 301 -71 mcwholidays:big_green_present",
+    "execute in minecraft:overworld run setblock 852 301 -72 mcwholidays:couple_blue_presents",
+    "execute in minecraft:overworld run setblock 846 301 -71 mcwholidays:snowman_bottom",
+    "execute in minecraft:overworld run setblock 846 302 -71 mcwholidays:snowman_with_top_hat",
+    "execute in minecraft:overworld run setblock 854 301 -71 mcwholidays:snowman",
+    "execute in minecraft:overworld run fill 844 301 -68 856 305 -68 minecraft:spruce_planks",
+    "execute in minecraft:overworld run fill 844 304 -69 856 304 -69 mcwholidays:colorful_string_lights[facing=north]",
+    "execute in minecraft:overworld run fill 844 303 -69 848 303 -69 mcwholidays:garland_colorful_lights[facing=north]",
+    "execute in minecraft:overworld run tp @p 850.5 303.2 -77.5 0 12",
+    "sleep 2"
+   ],
+   "wait": 30,
+   "caption": "A Christmas tree in four pieces, with presents, snowmen and string lights.",
+   "settle": true
+  },
+  {
+   "name": "station-deck",
+   "title": "New in 0.63.0: Interiors and Bells & Whistles",
+   "commands": [
+    "clear @p",
+    "time set 1500",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p 900 306 -82",
+    "sleep 30",
+    "execute in minecraft:overworld run fill 893 300 -77 907 300 -67 minecraft:smooth_stone",
+    "execute in minecraft:overworld run kill @e[type=!minecraft:player,x=900,y=302,z=-72,distance=..12]",
+    "execute in minecraft:overworld run fill 894 301 -70 906 301 -69 bellsandwhistles:station_platform[facing=north]",
+    "execute in minecraft:overworld run fill 894 302 -68 906 304 -68 bellsandwhistles:metro_casing",
+    "execute in minecraft:overworld run setblock 895 302 -70 interiors:red_chair[facing=north]",
+    "execute in minecraft:overworld run setblock 897 302 -70 interiors:orange_chair[facing=north]",
+    "execute in minecraft:overworld run setblock 899 302 -70 interiors:yellow_chair[facing=north]",
+    "execute in minecraft:overworld run setblock 901 302 -70 interiors:lime_chair[facing=north]",
+    "execute in minecraft:overworld run setblock 903 302 -70 interiors:light_blue_chair[facing=north]",
+    "execute in minecraft:overworld run setblock 905 302 -70 interiors:purple_chair[facing=north]",
+    "execute in minecraft:overworld run setblock 896 303 -69 interiors:wall_mounted_table[facing=north]",
+    "execute in minecraft:overworld run setblock 898 303 -69 interiors:wall_mounted_table[facing=north]",
+    "execute in minecraft:overworld run setblock 900 303 -69 interiors:wall_mounted_table[facing=north]",
+    "execute in minecraft:overworld run setblock 894 301 -73 bellsandwhistles:brass_pilot",
+    "execute in minecraft:overworld run setblock 896 301 -73 bellsandwhistles:headlight[face=floor]",
+    "execute in minecraft:overworld run setblock 904 301 -73 interiors:red_cushion",
+    "execute in minecraft:overworld run tp @p 900.5 304.5 -77 0 22",
+    "sleep 2"
+   ],
+   "wait": 30,
+   "caption": "A station waiting room: Create: Interiors chairs and tables, on a Bells & Whistles platform.",
+   "settle": true
+  },
+  {
+   "name": "illager-fort",
+   "title": "New in 0.63.0: the Illager Fort",
+   "locate": "illagerinvasion:illager_fort",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-26 ~22 ~-26 -45.0 30"
+   ],
+   "wait": 45,
+   "caption": "The fort of the quest Hold the Fort, on the test seed.",
+   "settle": true
+  },
+  {
+   "name": "sorcerer-hut",
+   "title": "New in 0.63.0: the Sorcerer's hut",
+   "locate": "illagerinvasion:sorcerer_hut",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-12 ~16 ~-12 -45.0 42"
+   ],
+   "wait": 45,
+   "caption": "The hut of the quest Hut Stuff, in a dark forest.",
+   "settle": true
+  },
+  {
+   "name": "labyrinth-tower",
+   "title": "New in 0.63.0: the way into the Labyrinth",
+   "locate": "illagerinvasion:labyrinth",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-20 ~20 ~-20 -45.0 32"
+   ],
+   "wait": 45,
+   "caption": "The tower above the Labyrinth of the quest Amazing Labyrinth.",
+   "settle": true
+  },
+  {
+   "name": "autumn-leaves",
+   "title": "New in 0.63.0: Rustling Leaves",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "execute in minecraft:overworld run tp @p {x} 200 {z}",
+    "sleep 30",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~ ~2 ~ 135 12"
+   ],
+   "wait": 60,
+   "settle": true,
+   "caption": "A forest floor on the test seed after a minute of leaves falling.",
+   "locate": "biome:minecraft:forest"
+  },
+  {
    "name": "moose-meadow",
    "title": "New in 0.62.0: Naturalist 2.1, on land",
    "commands": [

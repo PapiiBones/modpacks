@@ -1854,5 +1854,115 @@
 			x: 14.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["7C8DC94060E37CC8"]
+			icon: {
+				count: 1
+				id: "movingelevators:elevator_block"
+			}
+			id: "1717125C97F3F49E"
+			optional: true
+			rewards: [
+				{
+					id: "27570DD0A28949F4"
+					item: {
+						count: 1
+						id: "movingelevators:display_block"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2F0884511D481F8C"
+					item: {
+						count: 1
+						id: "movingelevators:button_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "2A4EE19FDB67EA77"
+					item: {
+						count: 1
+						id: "movingelevators:elevator_block"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["564C810EF78A12C8"]
+			icon: {
+				count: 1
+				id: "mcwholidays:colorful_decorated_christmas_tree_base"
+			}
+			id: "50AB72E7D023EA72"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "7CAC06B1CBB66FA7"
+					item: {
+						count: 1
+						id: "mcwholidays:colorful_string_lights"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1766901E298543F4"
+					item: {
+						count: 1
+						id: "mcwholidays:big_red_present"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "715998BB49FAC071"
+					item: {
+						count: 1
+						id: "mcwholidays:christmas_tree_base"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "579402A15CE64BFD"
+					item: {
+						count: 1
+						id: "mcwholidays:christmas_tree_bottom"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "0FF978E6998C2F55"
+					item: {
+						count: 1
+						id: "mcwholidays:christmas_tree_middle"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7D30A99766DDC133"
+					item: {
+						count: 1
+						id: "mcwholidays:christmas_tree_top"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 4.0d
+		}
 	]
 }

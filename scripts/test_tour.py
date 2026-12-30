@@ -5,7 +5,7 @@ memory grew until the kernel killed it (2026-12-13, 12-20, 12-23).
 """
 import datetime, pathlib, re, tempfile, unittest
 
-from client_shots import default_out, load_cache, needs_restart, part_of, passes, probe_key, save_cache
+from client_shots import default_out, hold_args, load_cache, needs_restart, part_of, passes, probe_key, save_cache
 
 
 class ProbeCache(unittest.TestCase):
@@ -49,6 +49,21 @@ class Parts(unittest.TestCase):
         for bad in ("0/4", "5/4", "x", "1"):
             with self.assertRaises(ValueError):
                 part_of([1, 2], bad)
+
+
+class Hold(unittest.TestCase):
+    def test_reads_keys_and_seconds(self):
+        self.assertEqual(hold_args("hold w 5"), (["w"], 5.0))
+        self.assertEqual(hold_args("hold w+space 0.5"), (["w", "space"], 0.5))
+
+    def test_other_commands_pass_through(self):
+        for other in ("click", "sleep 5", "say hold w 5"):
+            self.assertIsNone(hold_args(other))
+
+    def test_a_bad_step_is_refused(self):
+        for bad in ("hold w", "hold w+ 5", "hold w 0", "hold w 600", "hold w x"):
+            with self.assertRaises(ValueError):
+                hold_args(bad)
 
 
 class Console:

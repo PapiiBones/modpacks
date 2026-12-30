@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.62.0",
+  "version": "0.63.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -724,7 +724,9 @@
       "side": "both",
       "category": "tech",
       "why": "ME Bridge, RS/energy detectors, player and environment sensors for CC: Tweaked; lets Lua read AE2 storage",
-      "chapter": "programming"
+      "chapter": "programming",
+      "pin": "1.21.1-0.8.2a",
+      "pin_reason": "0.8.3a (2026-12-27) needs NeoForge 21.1.268 and the pack pins 21.1.265, so the game would refuse to start. Unpin when loader_version is bumped."
     },
     {
       "slug": "toms-peripherals",
@@ -2379,6 +2381,69 @@
       "category": "gameplay",
       "chapter": "getting-started",
       "why": "Immersive Armors: ten cheap armour sets with small powers. The pack had many weapons and little to wear between iron and diamond"
+    },
+    {
+      "slug": "paragliders",
+      "side": "both",
+      "category": "travel",
+      "chapter": "getting-started",
+      "why": "Paragliders: a glider for the long stretch before the jetpack and the Elytra. Campfires make updrafts, and Goddess Statues trade Spirit Orbs for stamina and hearts"
+    },
+    {
+      "slug": "moving-elevators",
+      "side": "both",
+      "category": "travel",
+      "chapter": "homestead",
+      "why": "Moving Elevators: a real platform that carries players and mobs between floors at the press of a button. Tall bases had only ladders and Create pulleys"
+    },
+    {
+      "slug": "immersive-machinery",
+      "side": "both",
+      "category": "travel",
+      "chapter": "industrial-revolution",
+      "why": "Immersive Machinery: a tunnel digger, a one-seat submarine, an item-carrying bee and a crop-harvesting redstone sheep, from the makers of Immersive Aircraft"
+    },
+    {
+      "slug": "rustling-leaves",
+      "side": "client",
+      "category": "ui",
+      "chapter": "core",
+      "why": "Rustling Leaves: falling leaves gather in piles you can wade through. Client looks only, works on any server"
+    },
+    {
+      "slug": "puzzles-lib",
+      "side": "both",
+      "category": "library",
+      "chapter": "core",
+      "why": "Library for Illager Invasion"
+    },
+    {
+      "slug": "illager-invasion",
+      "side": "both",
+      "category": "world",
+      "chapter": "dungeon-delving",
+      "why": "Illager Invasion: ten new illagers, a sorcerer's hut, a fort and an underground labyrinth to raid, and the Invoker boss in the fifth raid wave. Gives Guard Villagers something to guard against"
+    },
+    {
+      "slug": "interiors",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "brass-age",
+      "why": "Create: Interiors: chairs and cushions in every colour and a wall-mounted table, for train carriages, airships and lounges"
+    },
+    {
+      "slug": "bellsandwhistles",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "brass-age",
+      "why": "Create: Bells & Whistles: grab rails, station platforms, metro casings and pilots, so trains and stations look finished"
+    },
+    {
+      "slug": "macaws-holidays",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "homestead",
+      "why": "Macaw's Holidays: Christmas trees, lights, garlands and Halloween decorations, from the makers of the pack's roofs and windows"
     }
   ]
 }

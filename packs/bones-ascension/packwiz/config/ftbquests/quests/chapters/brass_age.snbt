@@ -1476,5 +1476,89 @@
 			x: 4.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["6EB23A777A9C78DE"]
+			icon: {
+				count: 1
+				id: "interiors:red_chair"
+			}
+			id: "45F207146D546C94"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7F53459CF5CA8144"
+					item: {
+						count: 1
+						id: "interiors:wall_mounted_table"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "7E54AF8D2A1E3C75"
+					item: {
+						count: 1
+						id: "interiors:red_chair"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["174D0D5BF8089BDF"]
+			icon: {
+				count: 1
+				id: "bellsandwhistles:station_platform"
+			}
+			id: "3E04AECD132A7E9A"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "7E2B311E04E3AE7C"
+					item: {
+						count: 1
+						id: "bellsandwhistles:brass_grab_rails"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3DA887A9A4549F23"
+					item: {
+						count: 1
+						id: "bellsandwhistles:metro_casing"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "3F01718205FC2534"
+					item: {
+						count: 1
+						id: "bellsandwhistles:station_platform"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "711BA61B0BC6B9A8"
+					item: {
+						count: 1
+						id: "bellsandwhistles:headlight"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -6.0d
+		}
 	]
 }

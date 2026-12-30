@@ -229,6 +229,16 @@
      "icon": "minecraft:golden_apple",
      "desc": ["No ocean has &cgiant lobsters&r in it. You have to make one.", "", "Hit a &2Zobster&r with a Splash Potion of Weakness, then feed it a &6Golden Apple&r, just like a zombie villager. After 15 seconds it is cured. Saddle it and ride it along the sea floor."],
      "tasks": [{"advancement": "bones:ride_giant_lobster"}],
-     "rewards": [{"item": "minecraft:golden_apple", "count": 2}, {"xp": 300}]}
+     "rewards": [{"item": "minecraft:golden_apple", "count": 2}, {"xp": 300}]},
+    {"key": "elevator", "title": "Going Up", "x": 12, "y": -2, "deps": ["home"], "optional": true,
+     "icon": "movingelevators:elevator_block",
+     "desc": ["Put one &6Elevator Controller&r on each floor, straight above each other, and build a platform in front of the lowest one. The buttons send it up and down with everyone on it.", "", "Right-click a side without buttons to set the size, the speed and the name of the floor."],
+     "tasks": [{"item": "movingelevators:elevator_block", "count": 2}],
+     "rewards": [{"item": "movingelevators:display_block"}, {"item": "movingelevators:button_block", "count": 2}]},
+    {"key": "christmas-tree", "title": "O Christmas Tree", "x": -2, "y": 4, "deps": ["deck-the-halls"], "optional": true,
+     "icon": "mcwholidays:colorful_decorated_christmas_tree_base",
+     "desc": ["&6Macaw's Holidays&r builds a Christmas tree in four pieces, all from spruce leaves and logs: base, bottom, middle and top. Dyes add the ornaments.", "", "The same mod has string lights, garlands, presents and snowmen, and a second set for Halloween."],
+     "tasks": [{"item": "mcwholidays:christmas_tree_base"}, {"item": "mcwholidays:christmas_tree_bottom"}, {"item": "mcwholidays:christmas_tree_middle"}, {"item": "mcwholidays:christmas_tree_top"}],
+     "rewards": [{"item": "mcwholidays:colorful_string_lights", "count": 8}, {"item": "mcwholidays:big_red_present", "count": 2}]}
   ]
 }

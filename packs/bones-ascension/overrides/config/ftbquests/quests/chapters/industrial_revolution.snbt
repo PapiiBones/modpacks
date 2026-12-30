@@ -1048,5 +1048,118 @@
 			x: 2.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["3E8F14AD9C81D582"]
+			icon: {
+				count: 1
+				id: "immersive_machinery:tunnel_digger"
+			}
+			id: "4F695C39A8EF9C0F"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1D43FF6E522221DA"
+					item: {
+						count: 1
+						id: "minecraft:coal_block"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "590A0A67FE957354"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "75518D0D829047B2"
+					item: {
+						count: 1
+						id: "immersive_machinery:tunnel_digger"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3E8F14AD9C81D582"]
+			icon: {
+				count: 1
+				id: "immersive_machinery:copperfin"
+			}
+			id: "024DA7A6105730DA"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "471E0E776B78CA4D"
+					item: {
+						count: 1
+						id: "minecraft:sea_lantern"
+					}
+					type: "item"
+				}
+				{
+					id: "2E36F4AE4D1EBC3F"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "2EFDEC50F994C135"
+					item: {
+						count: 1
+						id: "immersive_machinery:copperfin"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3E8F14AD9C81D582"]
+			icon: {
+				count: 1
+				id: "immersive_machinery:redstone_sheep"
+			}
+			id: "029B8AB8809E5EAC"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "108D15FA1A4FF161"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "6FFABE7F7B1E911A"
+					item: {
+						count: 1
+						id: "immersive_machinery:redstone_sheep"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
 	]
 }

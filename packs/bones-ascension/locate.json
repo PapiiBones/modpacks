@@ -20,6 +20,7 @@
     "snowyspirit:gingerbread_house", "#bettermineshafts:better_mineshafts", "betterjungletemples:jungle_temple", "betterwitchhuts:witch_circle", "structory:old_manor", "betterstrongholds:stronghold",
     "structory:graveyard", "explorify:mausoleum", "nova_structures:undead_crypt", "repurposed_structures:city_overworld", "#structory_towers:any_tower",
     "galosphere:pink_salt_shrine",
+    "illagerinvasion:sorcerer_hut", "illagerinvasion:illager_fort", "illagerinvasion:labyrinth",
     "biome:galosphere:crystal_canyons", "biome:galosphere:lichen_caves", "biome:nyctophobia:haunted_forest"
   ],
   "minecraft:the_nether": ["cataclysm:burning_arena", "cataclysm:soul_black_smith", "bosses_of_mass_destruction:gauntlet_arena", "friendsandfoes:citadel", "betterfortresses:fortress", "explorify:black_spiral", "nova_structures:nether_port", "nova_structures:nether_keep", "repurposed_structures:city_nether", "bygonenether:catacomb", "bygonenether:citadel", "bygonenether:piglin_manor", "bygonenether:bunker", "bygonenether:portlet"],
