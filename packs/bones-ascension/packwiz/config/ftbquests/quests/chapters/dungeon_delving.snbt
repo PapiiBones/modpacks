@@ -1860,8 +1860,10 @@
 					type: "item"
 				}
 				{
+					advancement: "bones:tame_familiar"
+					criterion: ""
 					id: "075558FD1F6F5E7B"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 6.0d
@@ -2105,8 +2107,10 @@
 					type: "item"
 				}
 				{
+					advancement: "bones:tame_drake"
+					criterion: ""
 					id: "303C2B9BBD0846C0"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: -4.0d

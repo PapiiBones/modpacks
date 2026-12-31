@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "2124e2dfabfabee5e615bc6eb8a22a03cf141dc57171d443b5fe6a209214268f"
+hash = "3986c08a2f1a5d7c577afda0aa6224270b666ea3b4af5f69becc910ac650958d"
 
 [[files]]
 file = "config/carryon-common.toml"
@@ -14,7 +14,7 @@ hash = "b0d08efb5a3d599f8bbea39afddf168154b4be9310ff91797e89c6e9c3680a79"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "0ea25f6d3bb735d4247e568235bd3f75d81c6e0c81660256db580cdcde057444"
+hash = "94cac6698126a0b385d1c9a80bfe6b3b06d052578579d9d89edfd2be1fbcdbb4"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -26,11 +26,11 @@ hash = "460846c17888888ee3f560977a924f9204770aee0e2d2bf956f12063716b45d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "4e2685eda91eef7c6acf6fab40f5ad6184dd81a5687f103c288badf97baa7eb7"
+hash = "96bb3c04de81968a6500eabbcbc8f1e83d987ec1195ed14acd011496049c4a25"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
-hash = "91852550dbfac0366ab426af7c40c7ae7747f02318c6636e7da78f3b1662fa5c"
+hash = "13bc4bf48602dda4da2e7f8ed5f49ad18ba126d327f899ade220ff4094d25659"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/digital_storage.snbt"
@@ -38,15 +38,15 @@ hash = "e10e34b3dc63460ed0bf8396f0f1e1db716c94ce339700b2a4d62629ec1fbd5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "dcc27c76b469a474ae0d1b5ab575cd93214e178ce83b8b22b9938d22fd4c44ed"
+hash = "63f91fe2d0be178b7075533aba3ed33e363d78527b1fc572f415654b505d6efd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "505070cd6039c6044e621f8061941697d8131ca5fb7c88c80c7903040d533a80"
+hash = "667638a7b766e446241eba14feaee7d2da7806a79d0f9b96322792e693f84087"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
-hash = "90bef2b3b38437fbc3c16b28012dcbedcbf2bf6fd7c26e5c9f20ee4d6549aa13"
+hash = "df2dc4073a4d3a54a8d5c90f1961746a72c3b080ebcd0e3d3df68a6fb6f3c692"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
@@ -54,15 +54,15 @@ hash = "315d55208561c6a8cdb2b9d660a1cca11b503093d4409633afb8003ada08d8a4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "46628e457f2fac92d6b16a538bc747fe6a4c0f24a495d97fac224bd676a26afd"
+hash = "46ddd279d26e080521f6060ef62b1bddb475925e7592aa491ddd663214e735e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/programming.snbt"
-hash = "5d80877da8e7aaae94d4dc806d8b44ae6b619ed0c49cc132ce3cc7acbab8b162"
+hash = "77a5cef22565c698d562573e084ff55e8cfe648f2a11a68ddd1ee702b44bc989"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skyward.snbt"
-hash = "7257b61fbfcfa9d51440ada8fc3c9ee434f7db1733e0c9a160d9030a0ec47af0"
+hash = "13b7e128033240e7f5906b6dcb257d65a4f1ce1231b3c8efff0f63f453a6dd4c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/space_race.snbt"
@@ -74,7 +74,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "84e78b41e0223f77492814ad3d0b016bad6c6b6eb776a0ee43362f2db1ad833c"
+hash = "d743019224b35c43ba173043edaa4936ee066d8b5777e25e399bd95d62dfe010"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -101,12 +101,48 @@ file = "config/paxi/datapacks/bones-worldgen/data/betterwitchhuts/tags/worldgen/
 hash = "3bb41cb23419bd847474f9a10e594ec606691dbe95cd0d67041b9b3af32292f6"
 
 [[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bones/advancement/build_gingerbread_golem.json"
+hash = "8d598a94c8d862b21b874af72d74bd902c1696868710cef26ba53c39598b1ec5"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bones/advancement/fly_pegasus.json"
+hash = "890ed854fce8e0497a837cd20e6afaa40b8187d6ae289ab6d20447c3a31ad5c8"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bones/advancement/glide_in_chestplate.json"
+hash = "eecac85109111661f8d904e1325a46b1c62ad22bf09474cb75a50ade35aaba96"
+
+[[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bones/advancement/ride_giant_lobster.json"
 hash = "3fabcedb8684303728823d994f0c665393b27d1abef3b61b5b89b278356061e5"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bones/advancement/ride_moose.json"
 hash = "7ace2c9cd160acd725476ff754ec809b700c635e8e251d17f0d717c8b7a3d9cc"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bones/advancement/tame_automaton.json"
+hash = "415bf2e1aa62c7a9abcbe131ede19d2667e1919c32f7382c07b4025ffe7cfe7e"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bones/advancement/tame_drake.json"
+hash = "afbadf7c458d0ec38cc8ba83e9d5c99069abe12a3d7976182a9e96cb14605e06"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bones/advancement/tame_familiar.json"
+hash = "bc7b4f3dea2c81e0c57d9d396796a0e6fa3905abb99532388e07d341c92f0e8c"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bones/advancement/trade_chef.json"
+hash = "615d1a79b7147cdb124d40f2b645b6f0a1389216bade2b1a320ad68cd2c3be2c"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bones/advancement/trade_computer_scientist.json"
+hash = "e460a69ce6265845879ac452bc0abf7f8ad58f76617d5cb32369b379c73096f6"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/bones/advancement/trade_cook.json"
+hash = "0c51f9f7a4970378568baad3fae17101699a1ef2d6e3423b56699b4773c8af08"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/bones/curios/slots/back.json"
@@ -226,7 +262,7 @@ hash = "bcc0cf01261be825f230ec02b13b997f5411a399f095a3c50160a150e6fd6047"
 
 [[files]]
 file = "kubejs/server_scripts/fixes.js"
-hash = "bb153e4072b9eba085bbfbce2470d08e3a6b14803fea7d1f71a301da95c59371"
+hash = "dcd78401a2390359d891e1cbcdd71dc935a65ced007345f302d79d0f10ae221d"
 
 [[files]]
 file = "kubejs/server_scripts/gates.js"
@@ -435,7 +471,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "d4ff15b6214b36c425890f700ce91b17344d8a325e70c4b284fa48d5a078c358"
+hash = "f5d9d07bad6bc4fd6caf44402580e5ed375812f2ecfe7e856563419a92072c3f"
 metafile = true
 
 [[files]]
@@ -520,7 +556,7 @@ metafile = true
 
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
-hash = "7f9ea9b90a5fba707198f223dcc5919aa38b51e30aaa3960865890ee941d50de"
+hash = "a5d163543ef38b4c0dce986f61599fb713235250d4b044cbf87d2c765a89fee4"
 metafile = true
 
 [[files]]
@@ -610,7 +646,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-bitterballen.pw.toml"
-hash = "1a29a15cdd68d1d78cc37ca1ee5311f8c57d2295866b46d8c1b7c3dc8d5fc0b3"
+hash = "8ca6d8ac9eeea5c1cfb2dc5baf790538127f1acba1d011e95dc9c87450a816ff"
 metafile = true
 
 [[files]]
@@ -1490,7 +1526,7 @@ metafile = true
 
 [[files]]
 file = "mods/papyrus-config-lib.pw.toml"
-hash = "12e2bedf155f8f1150a3ac7bba72ef023d49838bf359a44f7374529851bb2591"
+hash = "74d7b97f8e4694b177768927599414e718f794ac01dbb23fe39a77cc96c07437"
 metafile = true
 
 [[files]]
@@ -1810,7 +1846,7 @@ metafile = true
 
 [[files]]
 file = "mods/totw-modded.pw.toml"
-hash = "c7d8ad45f9cd17f7fd3dd987a9a68adcb4866d26ded33254089815c58465856a"
+hash = "329374accbb3ecd25d5b5fa6ae03faf657f200cbf5e9f468d460ae30bee66208"
 metafile = true
 
 [[files]]

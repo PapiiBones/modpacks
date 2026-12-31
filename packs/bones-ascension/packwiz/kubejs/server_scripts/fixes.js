@@ -49,4 +49,63 @@ ServerEvents.recipes(event => {
       { id: 'minecraft:bone_meal', count: 4, chance: 0.25 }
     ]
   }).id('bonesascension:fixes/grim_talc_milling')
+
+  // Almost Unified used to widen every ore's own recipe to the whole ore tag, so one ore matched up to eight crushing
+  // recipes and Create ran whichever came first. c:ores is out of its tag list now; the ores below have no recipe of
+  // their own and only worked by that accident. live.json checks both halves.
+
+  // Spelunkery 0.4.5 keeps its Create recipes in data/create/recipes/, which 1.21.1 doesn't read, and Eternal Starlight
+  // has none for its redstone. They crush like the ordinary ore and leave their own stone.
+  const yields = {
+    coal: { time: 150, main: 'minecraft:coal', count: 1, chance: 0.75 },
+    zinc: { time: 250, main: 'create:crushed_raw_zinc', count: 1, chance: 0.75 },
+    diamond: { time: 350, main: 'minecraft:diamond', count: 1, chance: 0.75 },
+    emerald: { time: 350, main: 'minecraft:emerald', count: 1, chance: 0.75 },
+    lapis: { time: 250, main: 'minecraft:lapis_lazuli', count: 10, chance: 0.5 },
+    redstone: { time: 250, main: 'minecraft:redstone', count: 6, chance: 0.5 },
+    iron: { time: 250, main: 'create:crushed_raw_iron', count: 1, chance: 0.75 },
+    gold: { time: 250, main: 'create:crushed_raw_gold', count: 1, chance: 0.75, nuggets: 2 },
+    copper: { time: 250, main: 'create:crushed_raw_copper', count: 5, chance: 0.25 }
+  }
+  const every = Object.keys(yields)
+  const stones = {
+    andesite: every,
+    diorite: every,
+    granite: every,
+    tuff: every,
+    calcite: ['redstone'],
+    sandstone: ['lapis'],
+    smooth_basalt: ['diamond']
+  }
+  const crushOre = (ore, metal, stone) => {
+    const y = yields[metal]
+    event.custom({
+      type: 'create:crushing',
+      ingredients: [{ item: ore }],
+      processing_time: y.time,
+      results: [
+        { id: y.main, count: y.count },
+        { id: y.main, chance: y.chance },
+        { id: 'create:experience_nugget', count: y.nuggets || 1, chance: 0.75 },
+        { id: stone, chance: 0.125 }
+      ]
+    }).id(`bonesascension:fixes/crushing_${ore.split(':')[1]}`)
+  }
+  Object.keys(stones).forEach(stone => stones[stone].forEach(metal =>
+    crushOre(`spelunkery:${stone}_${metal}_ore`, metal, `minecraft:${stone}`)))
+  ;['grimstone', 'voidstone', 'eternal_ice', 'haze_ice'].forEach(stone =>
+    crushOre(`eternal_starlight:${stone}_redstone_ore`, 'redstone', `eternal_starlight:${stone}`))
+
+  // Mekanism Ad Astra Ores: the planet ores have no furnace recipe.
+  const planets = {
+    osmium: ['mercury', 'moon', 'glacio'],
+    tin: ['moon', 'mars', 'glacio'],
+    lead: ['venus', 'mercury', 'glacio'],
+    uranium: ['mercury', 'venus', 'glacio', 'mars']
+  }
+  Object.keys(planets).forEach(metal => planets[metal].forEach(planet => {
+    const ore = `mekanismaaa:${planet}_${metal}_ore`
+    event.smelting(`mekanism:ingot_${metal}`, ore).xp(0.6).id(`bonesascension:fixes/smelting_${planet}_${metal}_ore`)
+    event.blasting(`mekanism:ingot_${metal}`, ore).xp(0.6).id(`bonesascension:fixes/blasting_${planet}_${metal}_ore`)
+  }))
 })

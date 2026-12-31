@@ -1144,8 +1144,10 @@
 					type: "item"
 				}
 				{
+					advancement: "bones:tame_automaton"
+					criterion: ""
 					id: "443EC6416469784B"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: -2.0d

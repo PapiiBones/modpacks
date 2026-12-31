@@ -1560,5 +1560,61 @@
 			x: 14.0d
 			y: -6.0d
 		}
+		{
+			dependencies: ["3E04AECD132A7E9A", "4F695C39A8EF9C0F"]
+			icon: {
+				count: 1
+				id: "bellsandwhistles:metro_casing"
+			}
+			id: "4BA40BF115FB54B8"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "11FDF1CBEACD37F8"
+					item: {
+						count: 1
+						id: "create:railway_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "2F42B70A631054A3"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 128L
+					id: "08268E87C67B973D"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "4BD4C355E82DE69B"
+					item: {
+						count: 1
+						id: "bellsandwhistles:metro_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "344854A41E7940EC"
+					item: {
+						count: 1
+						id: "create:track_station"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -6.0d
+		}
 	]
 }

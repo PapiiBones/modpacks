@@ -445,7 +445,8 @@
 			tasks: [
 				{
 					id: "16B8CF14FC524198"
-					type: "checkmark"
+					structure: "#ctov:village"
+					type: "structure"
 				}
 			]
 			x: 10.0d

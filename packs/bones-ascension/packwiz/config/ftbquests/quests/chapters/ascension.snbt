@@ -1058,8 +1058,10 @@
 			]
 			tasks: [
 				{
+					advancement: "bones:glide_in_chestplate"
+					criterion: ""
 					id: "17EA4F783411D9BE"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 8.0d

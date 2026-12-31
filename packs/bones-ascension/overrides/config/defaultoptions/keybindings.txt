@@ -1,2 +1,10 @@
 key_create_mobile_packages.keyinfo.open_player_networks_screen:key.keyboard.h:ALT
 key_key.immersive_machinery.action:key.keyboard.apostrophe
+key_iris.keybind.reload:key.keyboard.unknown
+key_key.simplytooltips.capture_gif:key.keyboard.unknown
+key_gui.xaero_new_waypoint:key.keyboard.semicolon
+key_gui.xaero_waypoints_key:key.keyboard.period
+key_gui.xaero_minimap_settings:key.keyboard.f7
+key_key.ftbchunks.map:key.keyboard.unknown
+key_key.ftbchunks.claim_manager:key.keyboard.comma
+key_key.mekanismcurios.quickteleport:key.keyboard.i:ALT

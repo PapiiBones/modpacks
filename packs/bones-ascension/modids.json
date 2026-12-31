@@ -638,15 +638,15 @@
   "size": 1439669
  },
  "badoptimizations": {
-  "filename": "BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+  "filename": "BadOptimizations-3.0.3-1.20.6-1.21.8.jar",
   "provides": {
-   "badoptimizations": "3.0.1"
+   "badoptimizations": "3.0.3"
   },
   "requires": {},
   "incompatible": {},
   "ranges": {},
   "platform": {},
-  "size": 122050
+  "size": 122628
  },
  "balm": {
   "filename": "balm-neoforge-1.21.1-21.0.68.jar",
@@ -905,9 +905,9 @@
   "size": 22069
  },
  "cc-tweaked": {
-  "filename": "cc-tweaked-1.21.1-forge-1.123.0.jar",
+  "filename": "cc-tweaked-1.21.1-forge-1.123.1.jar",
   "provides": {
-   "computercraft": "1.123.0"
+   "computercraft": "1.123.1"
   },
   "requires": {},
   "incompatible": {},
@@ -915,7 +915,7 @@
   "platform": {
    "computercraft": "[21.1.265,21.2)"
   },
-  "size": 3226106
+  "size": 3225983
  },
  "cccbridge": {
   "filename": "cccbridge-mc1.21.1-v1.7.3-neoforge.jar",
@@ -1225,9 +1225,9 @@
   "size": 3771506
  },
  "create-bitterballen": {
-  "filename": "create_bitterballen+1.21.1-1.1.1.jar",
+  "filename": "create_bitterballen+1.21.1-1.1.2.jar",
   "provides": {
-   "create_bic_bit": "1.1.1"
+   "create_bic_bit": "1.1.2"
   },
   "requires": {
    "create": "BOTH"
@@ -1239,7 +1239,7 @@
   "platform": {
    "create_bic_bit": "[21.1.235,)"
   },
-  "size": 1156149
+  "size": 1155830
  },
  "create-central-kitchen": {
   "filename": "create-central-kitchen-2.6.2b.jar",
@@ -4002,9 +4002,9 @@
   "size": 46623
  },
  "papyrus-config-lib": {
-  "filename": "papyrus-1.0.0-neoforge-mc1.21.jar",
+  "filename": "papyrus-1.1.0-neoforge-mc1.21.jar",
   "provides": {
-   "papyrus": "1.0.0",
+   "papyrus": "1.1.0",
    "supermartijn642configlib": "1.2.0"
   },
   "requires": {},
@@ -4014,7 +4014,7 @@
    "papyrus": "[21.0.110-beta,)",
    "supermartijn642configlib": "[21.0.110-beta,)"
   },
-  "size": 1041545
+  "size": 1187194
  },
  "paragliders": {
   "filename": "Paraglider-neoforge-21.1.5.jar",
@@ -4997,9 +4997,9 @@
   "size": 161205
  },
  "totw-modded": {
-  "filename": "totw_modded-neoforge-1.21-1.1.5.jar",
+  "filename": "totw_modded-neoforge-1.21-1.1.6.jar",
   "provides": {
-   "totw_modded": "1.1.5"
+   "totw_modded": "1.1.6"
   },
   "requires": {},
   "incompatible": {},
@@ -5007,7 +5007,7 @@
   "platform": {
    "totw_modded": "[21.0.0-beta,)"
   },
-  "size": 289642
+  "size": 289645
  },
  "trashslot": {
   "filename": "trashslot-neoforge-1.21.1-21.1.11.jar",

@@ -616,8 +616,16 @@
 					type: "item"
 				}
 				{
+					advancement: "bones:trade_chef"
+					criterion: ""
 					id: "7935877A7F9B94D3"
-					type: "checkmark"
+					type: "advancement"
+				}
+				{
+					advancement: "bones:trade_cook"
+					criterion: ""
+					id: "63F7988E4EDD444B"
+					type: "advancement"
 				}
 			]
 			x: 14.0d
@@ -1219,8 +1227,10 @@
 					type: "item"
 				}
 				{
+					advancement: "guardvillagers:adventure/recruit_guard"
+					criterion: ""
 					id: "0C2B17AF0EB46D59"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 14.0d
@@ -1391,8 +1401,10 @@
 					type: "item"
 				}
 				{
+					advancement: "bones:build_gingerbread_golem"
+					criterion: ""
 					id: "7DE7F7CAEE369F2B"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: -4.0d
@@ -1963,6 +1975,37 @@
 			]
 			x: -2.0d
 			y: 4.0d
+		}
+		{
+			dependencies: ["42115F3E0F3D0170"]
+			icon: {
+				count: 1
+				id: "minecraft:ominous_bottle"
+			}
+			id: "611580E42205E951"
+			optional: true
+			rewards: [
+				{
+					id: "28E06FD643104DC1"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+				{
+					id: "788BFE24F85995AA"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:adventure/hero_of_the_village"
+					criterion: ""
+					id: "18DFAAB8D5E8D888"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: -4.0d
 		}
 	]
 }

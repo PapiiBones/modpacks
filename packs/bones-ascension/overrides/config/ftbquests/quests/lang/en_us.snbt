@@ -587,6 +587,8 @@
 	quest.4B42226B6277990E.title: "Factories"
 	quest.4B6AE49AE123882A.quest_desc: ["Spelunkery hides &cmagnetite geodes&r in the Nether. Four raw magnetite around redstone make a magnetic compass, which points at the nearest magnetite: your way to the next geode."]
 	quest.4B6AE49AE123882A.title: "Magnetic North"
+	quest.4BA40BF115FB54B8.quest_desc: ["Three mods, one project: a &6metro&r. Let the Tunnel Digger bore the line between two of your bases, lay Create track behind it, and dress the train in &7Metro Casing&r.", "", "The digger's tunnel is just the start: check that your train fits before you lay the whole line."]
+	quest.4BA40BF115FB54B8.title: "Going Underground"
 	quest.4BD0FFA18A4E4DE6.quest_desc: ["Mekanism Turrets fire lasers powered from your grid. Set them to hit hostile mobs only and your base stays safe through any night or raid.", "An Electric Fence is a cheaper way to keep mobs off your farms."]
 	quest.4BD0FFA18A4E4DE6.title: "Perimeter Defense"
 	quest.4BDA6B41982A566D.quest_desc: ["Above the Aether there is a worse sky. Mine &7Stellar Portal Frame Ore&r deep in the overworld, build the frame and light it with a Stellar Lighter.", "Step through into &7Aerial Hell&r."]
@@ -665,6 +667,8 @@
 	quest.5643509F4CE2DC8A.title: "Rocket Fuel"
 	quest.564C810EF78A12C8.quest_desc: ["&6Snowy Spirit&r brings Christmas to the pack: &agumdrops&r, fairy lights, wreaths and snow globes.", "", "A wreath is four leaves around an empty slot. A snow globe is glass on a smooth stone slab. A gumdrop is sugar and a dye. From December 20 to January 30, villagers decorate their own doors and throw snowballs."]
 	quest.564C810EF78A12C8.title: "Deck the Halls"
+	quest.56A009415CF2AD0B.quest_desc: ["Somebody out there already knows Lua. Many villages have a &bcomputer lab&r, full of monitors and turtles, with a &bComputer Scientist&r at work.", "", "No luck? A villager with no job next to an &6Advanced Computer&r takes up the trade. They buy and sell computers, turtles and Advanced Peripherals parts for emeralds. Trade with one."]
+	quest.56A009415CF2AD0B.title: "Tech Support"
 	quest.56BE8B7B4146EDD9.quest_desc: ["Somewhere in the snow there is a village where it is always &cChristmas&r, with lights on every roof.", "", "Find it. Explorer's Compass knows the way if you search for &evillage_christmas&r. Merry Christmas!"]
 	quest.56BE8B7B4146EDD9.title: "Christmas Town"
 	quest.56DD3BD7EC2E7101.quest_desc: ["&7My Nether's Delight&r brings Farmer's Delight to the Nether. Build a &6Nether Stove&r and cook hoglin loin over soul fire.", "Resurgent soil grows bullet peppers and Nether crops."]
@@ -750,6 +754,8 @@
 	quest.6096F7A9FA78B441.title: "Shiny!"
 	quest.60B6038A61D85BCC.quest_desc: ["Deep Aether adds new biomes: roseroot forests, yagroot swamps, golden grove and more. Visit them all."]
 	quest.60B6038A61D85BCC.title: "Aether Explorer"
+	quest.611580E42205E951.quest_desc: ["An illager captain, the one with the banner, drops an &5Ominous Bottle&r. Drink it and walk into a village to start a &craid&r.", "", "Raids are bigger here: Provokers, Bashers, Necromancers and Inquisitors march with the Pillagers. Arm your guards first, light the streets and lock the villagers indoors.", "", "Win, and the whole village gives you a discount."]
+	quest.611580E42205E951.title: "Raid Night"
 	quest.61BC25F3F49AF81F.quest_desc: ["End's Delight cooks the dragon too: dragon legs, chorus fruit and shulker meat all go in the pot."]
 	quest.61BC25F3F49AF81F.title: "A Feast at World's End"
 	quest.61BC87C3B5ED375C.quest_desc: ["Aquamirae turns frozen oceans into an &bIce Maze&r: ice walls, sunken pirate ships and things in the deep that hunt by sound.", "Bring a boat, warm armor and a lot of torches."]
@@ -902,7 +908,7 @@
 	quest.7044F67CE1B1E1E1.title: "The Naga"
 	quest.70586AD5F1F45C5E.quest_desc: ["A Source Jar stores Source. Sourcelinks fill it: the Agronomic one feeds on growing crops next to it."]
 	quest.70586AD5F1F45C5E.title: "Making Source"
-	quest.70B479C284654B7C.quest_desc: ["Press &eM&r for Xaero's World Map and &eY&r to add waypoints.", "Open FTB Chunks from the map to claim your base so mobs and other players can't grief it."]
+	quest.70B479C284654B7C.quest_desc: ["Press &eM&r for the world map and &e;&r (semicolon) to mark the spot you stand on. &e.&r (period) lists every waypoint.", "Press &e,&r (comma) for the claim map and drag over your base to claim it, so mobs and other players can't grief it.", "&7A key does nothing? Look it up under Options > Controls: a pack you already played keeps its old keys.&r"]
 	quest.70B479C284654B7C.title: "Know Your Land"
 	quest.70D13782EDD9C88D.quest_desc: ["YUNG's Better Dungeons have skeleton, zombie and spider variants with their own spawners."]
 	quest.70D13782EDD9C88D.title: "Clear the Halls"
@@ -936,7 +942,7 @@
 	quest.7560D71EAAD9D599.title: "The Lunar Priest"
 	quest.75DFF7AC7B6CD49F.quest_desc: ["Three note blocks and three bones, the ivory kind, make a &6Piano&r. It rides on your arm, so the concert goes where you go."]
 	quest.75DFF7AC7B6CD49F.title: "Grand Finale"
-	quest.761F8A1DC1A5BFB7.quest_desc: ["Chef's Delight adds two villager jobs. A villager next to a Cooking Pot becomes a Chef; one next to a Skillet becomes a Cook. Both trade Farmer's Delight meals and ingredients for emeralds.", "", "Look for their houses in plains, desert, taiga, savanna and snowy villages, or put both job blocks in your trading hall."]
+	quest.761F8A1DC1A5BFB7.quest_desc: ["Chef's Delight adds two villager jobs. A villager next to a Cooking Pot becomes a Chef; one next to a Skillet becomes a Cook. Both trade Farmer's Delight meals and ingredients for emeralds.", "", "Look for their houses in plains, desert, taiga, savanna and snowy villages, or put both job blocks in your trading hall. Trade once with each."]
 	quest.761F8A1DC1A5BFB7.title: "Kitchen Staff"
 	quest.76AE19465CA8A9AE.quest_desc: ["The &7ME Placement Tool&r places blocks, fluids and AE2 parts straight from your network. Link it to a wireless access point, pick a block and click. The cable tool lays whole cable runs."]
 	quest.76AE19465CA8A9AE.title: "Build From the Network"
@@ -1003,30 +1009,21 @@
 	reward_table.17DD0025C23F5979.title: "Major Bounty"
 	task.03265A706FD7A8C3.title: "Got it"
 	task.06BE65E2B28E6422.title: "Carried a full chest to a new spot"
-	task.075558FD1F6F5E7B.title: "Tame a familiar"
-	task.0B35BE29BBA8B726.title: "Fly on a pegasus"
 	task.0BAD5AD5B3DD59E3.title: "Give the team a tour"
-	task.0C2B17AF0EB46D59.title: "Hire a guard"
 	task.10D994051F8E4BD5.title: "My Lua sorter moved items between chests"
-	task.16B8CF14FC524198.title: "Visited an overhauled village"
-	task.17EA4F783411D9BE.title: "Glide in a chestplate"
 	task.223EA996037232C1.title: "A turtle ran excavate"
 	task.24FB3BFD47F6A39E.title: "Pick a spot for your base"
 	task.27F25BF72076E4E9.title: "I'm ready to ascend"
 	task.29A8880F58F17ACA.title: "All four live at your base"
-	task.303C2B9BBD0846C0.title: "Tame a drake"
 	task.332A2E862B65B8D9.title: "Ready"
 	task.34ECA3983903EDE8.title: "Gained height from a campfire updraft"
 	task.36804DEE255085B6.title: "Begin"
 	task.3705F888B577D9AA.title: "I have seen it all"
 	task.388033A47FB52864.title: "I have beaten every boss in the End"
 	task.3CDB473892215768.title: "Play a song for someone"
-	task.443EC6416469784B.title: "Build and tame an Automaton"
 	task.535243E1EF1F6174.title: "My dashboard shows live base data"
 	task.593F6B44F4409130.title: "Read me"
 	task.76664EE13F66A3FB.title: "Opened the world map and claimed a chunk"
 	task.791DD7FECC0828E6.title: "Cook a meal with no hands on the pot"
-	task.7935877A7F9B94D3.title: "Hire a Chef and a Cook"
 	task.79A0799732B5C761.title: "Both wheels have Efficiency"
-	task.7DE7F7CAEE369F2B.title: "Build a Gingerbread Golem"
 }

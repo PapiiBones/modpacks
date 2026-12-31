@@ -750,8 +750,10 @@
 			]
 			tasks: [
 				{
+					advancement: "bones:fly_pegasus"
+					criterion: ""
 					id: "0B35BE29BBA8B726"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: -2.0d

@@ -44,6 +44,130 @@
    "settle": true
   },
   {
+   "name": "play-automaton",
+   "title": "New in 0.64.0: a bronze giant says yes",
+   "commands": [
+    "advancement revoke @p only bones:tame_automaton",
+    "time set 3000",
+    "weather clear",
+    "clear @p",
+    "execute in minecraft:overworld run tp @p 600 306 -182",
+    "sleep 25",
+    "execute in minecraft:overworld run fill 588 300 -200 612 300 -170 minecraft:grass_block",
+    "execute in minecraft:overworld run kill @e[type=!minecraft:player,x=600,y=302,z=-182,distance=..24]",
+    "execute in minecraft:overworld run fill 588 301 -200 612 309 -170 minecraft:air",
+    "gamemode survival @p",
+    "item replace entity @p weapon.mainhand with mobs_of_mythology:gear 64",
+    "execute in minecraft:overworld run summon mobs_of_mythology:automaton 600.5 301 -184 {NoAI:1b,PersistenceRequired:1b}",
+    "execute in minecraft:overworld run tp @p 600.5 301 -181.5 180 15",
+    "sleep 3",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click"
+   ],
+   "expect": [
+    "if entity @a[advancements={bones:tame_automaton=true}]"
+   ],
+   "wait": 2,
+   "caption": "The quest Heart of Bronze, played: an Automaton Gear wins over the giant and the quest completes by itself. Until now it was a box to tick."
+  },
+  {
+   "name": "play-drake",
+   "title": "New in 0.64.0: how to train your drake",
+   "commands": [
+    "advancement revoke @p only bones:tame_drake",
+    "time set 3000",
+    "weather clear",
+    "clear @p",
+    "execute in minecraft:overworld run tp @p 600 306 -182",
+    "sleep 25",
+    "execute in minecraft:overworld run fill 588 300 -200 612 300 -170 minecraft:grass_block",
+    "execute in minecraft:overworld run kill @e[type=!minecraft:player,x=600,y=302,z=-182,distance=..24]",
+    "execute in minecraft:overworld run fill 588 301 -200 612 309 -170 minecraft:air",
+    "gamemode survival @p",
+    "item replace entity @p weapon.mainhand with mobs_of_mythology:cooked_chupacabra_meat 64",
+    "execute in minecraft:overworld run summon mobs_of_mythology:drake 600.5 301 -183.5 {NoAI:1b,PersistenceRequired:1b}",
+    "execute in minecraft:overworld run tp @p 600.5 301 -181.5 180 15",
+    "sleep 3",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click",
+    "click"
+   ],
+   "expect": [
+    "if entity @a[advancements={bones:tame_drake=true}]"
+   ],
+   "wait": 2,
+   "caption": "The same for the drake: cooked chupacabra meat, a few hearts, quest done."
+  },
+  {
+   "name": "ore-crushing",
+   "title": "Fixed in 0.64.0: ores that crush like themselves",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "clear @p",
+    "execute in minecraft:overworld run tp @p 600 306 -182",
+    "sleep 25",
+    "execute in minecraft:overworld run fill 588 300 -200 612 300 -170 minecraft:grass_block",
+    "execute in minecraft:overworld run kill @e[type=!minecraft:player,x=600,y=302,z=-182,distance=..24]",
+    "execute in minecraft:overworld run fill 588 301 -200 612 309 -170 minecraft:air",
+    "execute in minecraft:overworld run setblock 599 303 -185 create:creative_motor[facing=south]{ScrollValue:128}",
+    "execute in minecraft:overworld run setblock 601 303 -185 create:creative_motor[facing=south]{ScrollValue:-128}",
+    "execute in minecraft:overworld run setblock 599 303 -184 create:crushing_wheel[axis=z]",
+    "execute in minecraft:overworld run setblock 601 303 -184 create:crushing_wheel[axis=z]",
+    "sleep 3",
+    "execute in minecraft:overworld run summon minecraft:item 600.5 306 -183.5 {Item:{id:\"minecraft:diamond_ore\",count:64}}",
+    "sleep 12",
+    "execute in minecraft:overworld run tp @p 600.5 302.5 -179.5 180 12"
+   ],
+   "expect": [
+    "if entity @e[type=minecraft:item,x=600,y=301,z=-184,distance=..8,nbt={Item:{id:\"minecraft:cobblestone\"}}]"
+   ],
+   "wait": 10,
+   "caption": "64 plain diamond ores through Crushing Wheels: diamonds, experience and ordinary cobblestone. Before the fix the same ore came out as Venus Cobblestone, because every ore matched every crushing recipe of its metal."
+  },
+  {
+   "name": "computer-lab",
+   "title": "New quest in 0.64.0: Tech Support",
+   "commands": [
+    "time set 3000",
+    "weather clear",
+    "clear @p",
+    "execute in minecraft:overworld run tp @p 600 306 -182",
+    "sleep 25",
+    "execute in minecraft:overworld run fill 588 300 -200 612 300 -170 minecraft:grass_block",
+    "execute in minecraft:overworld run kill @e[type=!minecraft:player,x=600,y=302,z=-182,distance=..24]",
+    "execute in minecraft:overworld run fill 588 301 -200 612 309 -170 minecraft:air",
+    "execute in minecraft:overworld run place template ctov:village/plains/jobsite/computer_lab 594 300 -196",
+    "execute in minecraft:overworld run tp @p 591 311 -176 -145 28"
+   ],
+   "wait": 25,
+   "settle": true,
+   "caption": "A village computer lab, where the Computer Scientist of the new quest works."
+  },
+  {
    "name": "play-paraglider",
    "title": "New in 0.63.0: half a flight",
    "commands": [
@@ -253,7 +377,7 @@
     "time set 3000",
     "weather clear",
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
-    "sleep 30",
+    "sleep 70",
     "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-26 ~22 ~-26 -45.0 30"
    ],
    "wait": 45,
@@ -268,11 +392,13 @@
     "time set 3000",
     "weather clear",
     "execute in minecraft:overworld run tp @p {x} 200 {z}",
-    "sleep 30",
-    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-12 ~16 ~-12 -45.0 42"
+    "sleep 60",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run fill ~-15 ~-4 ~-15 ~15 ~26 ~15 minecraft:air replace #minecraft:leaves",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run fill ~-15 ~-4 ~-15 ~15 ~26 ~15 minecraft:air replace #minecraft:logs",
+    "execute in minecraft:overworld positioned {x} 0 {z} positioned over motion_blocking_no_leaves run tp @p ~-12 ~12 ~-12 -45.0 35"
    ],
    "wait": 45,
-   "caption": "The hut of the quest Hut Stuff, in a dark forest.",
+   "caption": "The hut of the quest Hut Stuff. It stands in a dark forest; the trees around it are cleared for the photo.",
    "settle": true
   },
   {

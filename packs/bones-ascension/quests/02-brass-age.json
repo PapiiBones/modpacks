@@ -191,6 +191,11 @@
      "icon": "bellsandwhistles:station_platform",
      "desc": ["&6Bells & Whistles&r finishes your railway: station platforms, metro casings, grab rails, headlights, and pilots for the nose of the locomotive.", "", "Cut Station Platforms from smooth stone and give your train somewhere to stop."],
      "tasks": [{"item": "bellsandwhistles:station_platform", "count": 32}, {"item": "bellsandwhistles:headlight", "count": 2}],
-     "rewards": [{"item": "bellsandwhistles:brass_grab_rails", "count": 8}, {"item": "bellsandwhistles:metro_casing", "count": 16}]}
+     "rewards": [{"item": "bellsandwhistles:brass_grab_rails", "count": 8}, {"item": "bellsandwhistles:metro_casing", "count": 16}]},
+    {"key": "metro", "title": "Going Underground", "x": 16, "y": -6, "deps": ["platform", "industrial-revolution:tunnel-digger"], "optional": true,
+     "icon": "bellsandwhistles:metro_casing",
+     "desc": ["Three mods, one project: a &6metro&r. Let the Tunnel Digger bore the line between two of your bases, lay Create track behind it, and dress the train in &7Metro Casing&r.", "", "The digger's tunnel is just the start: check that your train fits before you lay the whole line."],
+     "tasks": [{"item": "create:track", "count": 128}, {"item": "bellsandwhistles:metro_casing", "count": 64}, {"item": "create:track_station", "count": 2}],
+     "rewards": [{"item": "create:railway_casing", "count": 16}, {"xp": 250}]}
   ]
 }
