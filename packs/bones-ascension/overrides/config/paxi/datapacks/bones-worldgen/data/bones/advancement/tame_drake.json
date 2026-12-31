@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:husbandry/root",
+  "display": {
+    "icon": {
+      "id": "mobs_of_mythology:cooked_chupacabra_meat"
+    },
+    "title": "Here Be Drakes",
+    "description": "Tame a Drake"
+  },
+  "criteria": {
+    "tame": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "mobs_of_mythology:drake"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

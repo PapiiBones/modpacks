@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:adventure/root",
+  "display": {
+    "icon": {
+      "id": "farmersdelight:skillet"
+    },
+    "title": "Order Up",
+    "description": "Trade with a Cook"
+  },
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:villager",
+              "nbt": "{VillagerData:{profession:\"chefsdelight:cook\"}}"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

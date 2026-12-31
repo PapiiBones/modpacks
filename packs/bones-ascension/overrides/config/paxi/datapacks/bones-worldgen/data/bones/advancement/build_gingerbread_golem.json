@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:husbandry/root",
+  "display": {
+    "icon": {
+      "id": "snowyspirit:gingerbread"
+    },
+    "title": "Run, Run, as Fast as You Can",
+    "description": "Build a Gingerbread Golem"
+  },
+  "criteria": {
+    "build": {
+      "trigger": "minecraft:summoned_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "snowyspirit:gingerbread_golem"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

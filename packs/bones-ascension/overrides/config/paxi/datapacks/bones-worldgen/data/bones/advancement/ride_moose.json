@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:husbandry/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:saddle"
+    },
+    "title": "Moose on the Loose",
+    "description": "Ride a Moose you tamed"
+  },
+  "criteria": {
+    "ride": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "naturalist:moose"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
