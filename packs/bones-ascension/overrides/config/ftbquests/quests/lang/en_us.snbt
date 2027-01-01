@@ -38,6 +38,8 @@
 	quest.013B8B7FEB8E4016.title: "Creosote"
 	quest.0198068DF6384199.quest_desc: ["MEGA Cells adds the Accumulation Processor and cells from 1M up to 256M bytes, plus bigger crafting storage.", "Its press is found the same way as the others, or crafted once you have one."]
 	quest.0198068DF6384199.title: "Megabytes"
+	quest.019933D04404E8DE.quest_desc: ["Put a cloggrum pickaxe, a Forgotten Ingot and the template in a Smithing Table.", "", "The &6Forgotten Pickaxe&r is the only kind that breaks &8dreadrock&r, the dark layer at the very bottom. Netherite can't."]
+	quest.019933D04404E8DE.title: "Forget Me Not"
 	quest.019937940445D9F9.quest_desc: ["Mekanism's multiblocks are easier with a teacher now. &7Mekanism Ponders&r adds Create-style Ponder scenes: hold &7W&r over an Induction Casing, a Dynamic Tank or a Fusion Reactor Controller to watch how it's built.", "Build an Induction Matrix: at least 3x3x3 of casing with an Induction Cell and Provider inside."]
 	quest.019937940445D9F9.title: "Matrix of Power"
 	quest.01BBDABE2402079C.quest_desc: ["With Aileron, an elytra is more than a firework glider. Smoke rising from a lit campfire lifts you when you glide through it, and new elytra enchantments help you climb and stay in the air.", "Build a line of campfires and ride the updraft back into the sky without a single rocket."]
@@ -62,6 +64,8 @@
 	quest.0445D151E4BEA270.title: "Starlit Diamond"
 	quest.04995304DA7C8B51.quest_desc: ["&6Mystical Automation&r adds machines for Mystical Agriculture: a farmer that plants and harvests seed crops, an infuser, a crafter and altar automators.", "Build the Farmer and stop harvesting essence by hand."]
 	quest.04995304DA7C8B51.title: "Automated Essence"
+	quest.04BB3BEC4B95BF76.quest_desc: ["About one big night spawn in twenty is a mutant now. A &cMutant Zombie&r jumps, slams the ground and throws you.", "", "When it falls it isn't dead: it gets up again. Set it on &efire with a flint and steel&r while it lies there. The &6Hulk Hammer&r it drops does the same ground slam for you."]
+	quest.04BB3BEC4B95BF76.title: "Hulk Smash"
 	quest.050D5DD18C93FAC4.quest_desc: ["Create Big Cannons casts barrels from molten metal and fires them with Create rotation. Start with a cast iron barrel on a Cannon Mount.", "Mount one on an airship for a flying fortress, or use autocannons against Aether whirlwinds and raids."]
 	quest.050D5DD18C93FAC4.title: "Heavier Artillery"
 	quest.054E566DCD5C652F.quest_desc: ["Bygone Nether left one ruin in each kind of Nether: a Catacomb, a Citadel, a Piglin Manor, a &8Bunker&r in the basalt deltas and a &6Portlet&r.", "", "Stand in all five. Explorer's Compass knows every one of them. The bunker's treasury is worth the basalt."]
@@ -98,10 +102,14 @@
 	quest.0B57DF2B4CD19D7D.title: "Wireless Redstone, Scripted"
 	quest.0B92EBA6DDB589CF.quest_desc: ["Under the swamp lies a maze. Its heart holds the Minoshroom and its axe.", "Its meef stroganoff cures the swamp's hunger curse."]
 	quest.0B92EBA6DDB589CF.title: "The Labyrinth"
+	quest.0BB74240DA6BB712.quest_desc: ["Three more to go, each worse than its little brother.", "", "The &cMutant Skeleton&r falls apart into bones you can wear. The &cMutant Creeper&r blows up when it dies, so step back. The &cMutant Enderman&r copies itself: hit the real one."]
+	quest.0BB74240DA6BB712.title: "Growth Spurt"
 	quest.0BF84803948CCAD7.quest_desc: ["&6Basilisks&r wander the badlands. They hunt monsters and leave you alone unless you hit them first.", "", "Tame one like a horse: climb on with an empty hand until it stops throwing you off. Then add a saddle to steer it and a chest to carry your loot."]
 	quest.0BF84803948CCAD7.title: "Gentle Giant"
 	quest.0C0FAB2045F7DFF5.quest_desc: ["It's true after all."]
 	quest.0C0FAB2045F7DFF5.title: "Made of Cheese"
+	quest.0D6586DDDC0409EB.quest_desc: ["Two metals for the trip. &6Cloggrum&r is the common one and a stone pickaxe is enough. &bFroststeel&r sits in the cold shiverstone and needs iron; its weapons slow what they hit.", "", "Cloggrum boots walk through scintling goo as if it were not there. Both ores go through Crushing Wheels for more."]
+	quest.0D6586DDDC0409EB.title: "Clog Dance"
 	quest.0DB614DA11ED1D81.quest_desc: ["Bind a Djinni into a Dimensional Storage Actuator: a magic alternative to AE2 for your first big storage."]
 	quest.0DB614DA11ED1D81.title: "Dimensional Storage"
 	quest.0DEE87EE32FF38A9.quest_desc: ["Some swamps hide a &2Toxic Lair&r: an overgrown stepped temple, home of the &cSpider Queen&r. Bring milk or honey for the poison.", "", "Kill her and use the boss key on her vault."]
@@ -213,10 +221,14 @@
 	quest.199BDEF8D81625A6.title: "Imbuement"
 	quest.19A68566F9F5BE1F.quest_desc: ["Mekanism Additions brings glow panels for lighting, balloons that lift mobs, walkie-talkies and plastic blocks."]
 	quest.19A68566F9F5BE1F.title: "Glow Panels and Balloons"
+	quest.19DBDE4CC12AB180.quest_desc: ["There is a garden under the bedrock. Build a frame like a Nether portal out of &estone bricks&r or &epolished deepslate&r and right-click the inside with a &6Catalyst&r.", "", "The Catalyst takes copper, stone and one ender pearl, so you can go long before the Nether. It is dark down there: bring torches and food."]
+	quest.19DBDE4CC12AB180.title: "Down the Garden Path"
 	quest.19FBBFA316899B0F.quest_desc: ["Four pieces of Fur around one block of wool make a &6Plush Bear&r.", "", "It sits on a shelf, a bed or a chest. It is the only bear in the pack that will not chase you."]
 	quest.19FBBFA316899B0F.title: "Bear Necessities"
 	quest.1B132A16B5612A93.quest_desc: ["&6Create: Aquatic Ambitions&r gives ocean loot a job in the factory.", "", "Two prismarine and two copper nuggets make one &3Prismarine Alloy&r. Two alloy make a rod."]
 	quest.1B132A16B5612A93.title: "Alloy of the Deep"
+	quest.1B3B2CE749EEB9B2.quest_desc: ["Put a &6Trading Depot&r against a villager's workstation and lay the goods on it. When the villager comes to work, they trade with the depot instead of you.", "", "Feed it from a belt and carry the emeralds off on another. Set the filter if the villager sells more than one thing. They keep office hours: nothing happens at night."]
+	quest.1B3B2CE749EEB9B2.title: "Supply and Da Man"
 	quest.1B6BEAF56185AD33.quest_desc: ["The &aLichen Caves&r glow under your boots. &bSpectres&r drift between the mushrooms there.", "", "Catch one with a glass bottle. Over a palladium ingot, the bottle becomes a Spectre Flare."]
 	quest.1B6BEAF56185AD33.title: "Light in a Bottle"
 	quest.1B94E2AADD4F18D6.quest_desc: ["If the End has shipwrecks, it also has &dlighthouses&r. Shulkers keep this one.", "", "Its trial spawners can drop the &6End Ship Key&r that opens the vault. Look for one on the outer islands."]
@@ -261,6 +273,8 @@
 	quest.2186B9E58C4C8EB5.title: "Scylla"
 	quest.21B1AFB181F0F770.quest_desc: ["Skyroot tools double the drops of Aether wood and dirt, holystone tools sometimes drop ambrosium, and zanite tools get faster as they wear down.", "Mine your first zanite gemstone."]
 	quest.21B1AFB181F0F770.title: "Exotic Hardware"
+	quest.21C1DCE54AEE4B05.quest_desc: ["Shear a gloomgourd, put it on a Forgotten Block and you have a &6Forgotten Minion&r: a small sentry that shoots at monsters for you.", "", "Nine ingots is a lot for a gnome. It is a very good gnome."]
+	quest.21C1DCE54AEE4B05.title: "Garden Gnome"
 	quest.2204DCC393BCCA27.quest_desc: ["Throw Eyes of Ender and follow them down. &bYUNG's Better Strongholds&r turned the old corridors into a fortress with armouries, prisons, crypts and a grand library.", "Loot it before you jump in the portal. The first ring starts about 1,300 blocks out."]
 	quest.2204DCC393BCCA27.title: "Eye Spy"
 	quest.2234CEF7ED507D4E.quest_desc: ["The Altar is the Aether's furnace for enchanting. It runs on ambrosium shards.", "Use it to turn gravitite ore into enchanted gravitite, the metal that falls upwards."]
@@ -385,6 +399,8 @@
 	quest.30AE231E1A2AF172.title: "Pocket Computer"
 	quest.30E1B0AFA767CB8B.quest_desc: ["Four minibosses: the frozen Breeze, the Spider Queen, the Ancient Guardian and one more.", "", "The last is a &5Phantom&r at the heart of the Dungeons and Taverns &5End Castle&r, so come back to this one after the dragon."]
 	quest.30E1B0AFA767CB8B.title: "Dungeon Master"
+	quest.30E99595195139E8.quest_desc: ["Earn &a64 emeralds&r with one Trading Depot. A farm, a belt and one Farmer will do it while you are out delving."]
+	quest.30E99595195139E8.title: "Passive Income"
 	quest.312B17B7F3FCDCE4.quest_desc: ["The capstone of the End boss ring: the Ender Dragon, the Obsidilith, the Ender Guardian, the Space Station's bosses, your Dark Doppelganger and the Apostle.", "Finish every one of them, then claim your reward."]
 	quest.312B17B7F3FCDCE4.quest_subtitle: "Every throne in the void is empty."
 	quest.312B17B7F3FCDCE4.title: "End Conqueror"
@@ -426,6 +442,8 @@
 	quest.3636C9C1DF1366DD.title: "Heavy Lifting"
 	quest.367113CC70A7937C.quest_desc: ["&bGiant clams&r sit on the ocean floor. Wait until one opens, then right-click to take what it holds. Be quick, it bites.", "", "Most hold nothing yet. An empty clam grows a &bPearl Block&r in 10 to 15 minutes, and a few hide a Golden Apple or even a Heart of the Sea. Feed an open, empty clam a Moss Block and it gives you a seed to farm your own."]
 	quest.367113CC70A7937C.title: "The World Is Your Clam"
+	quest.36BEBB47141C4F21.quest_desc: ["&8Catacombs&r run under the smogstem forests and the forgotten fields. Explorer's Compass finds them while you are in the Undergarden.", "", "The &cForgotten&r still walk the halls with cloggrum in hand. Check every chest for a &6Forgotten Upgrade&r template: you need one soon, and it can be copied with diamonds."]
+	quest.36BEBB47141C4F21.title: "Forgotten Halls"
 	quest.37725FACE4F930A1.quest_desc: ["A &6Controller Hub&r and &6Wire&r connect one seat, gamepad or computer to every control surface on a ship. One pilot, the whole ship."]
 	quest.37725FACE4F930A1.title: "Drive by Wire"
 	quest.37A795F47E5F5127.quest_desc: ["Build a &7Shadow Altar&r and a &7Shadow Orb&r (a nether star, echo shard, dragon's breath and ghast tear). The altar only wakes in the End.", "The Dark Doppelganger copies your armour, weapons and Iron's spells. Win, and its ring and two new spells are yours."]
@@ -517,6 +535,8 @@
 	quest.42A64AA691D7D5A5.title: "Maledictus"
 	quest.42D0C7F572505DA3.quest_desc: ["A copycat block takes on the look of any block you click into it, and Copycats+ adds slabs, stairs, beams, panels and more.", "Use them to hide machines in walls or trim a contraption so it looks built, not bolted."]
 	quest.42D0C7F572505DA3.title: "Copycats"
+	quest.43231E95682DAFE9.quest_desc: ["A &6Slingshot&r is sticks and a twistytwig. It shoots depthrock pebbles, and a stonecutter turns one depthrock into nine of them.", "", "Shoot one. Goo balls slow things down, and rotten blisterberries explode."]
+	quest.43231E95682DAFE9.title: "Pebble Dash"
 	quest.4375047C0D6297DD.quest_desc: ["The mechanical press makes plates, the base of most Create Additions and New Age parts."]
 	quest.4375047C0D6297DD.title: "Under Pressure"
 	quest.43B67293327949E4.quest_desc: ["&dArs Elemancy&r fuses two Ars Elemental foci into a hybrid. Cinder joins fire and air: both schools are boosted at once.", "Craft cinder essence, then fuse it with a fire focus and an air focus on the enchanting apparatus."]
@@ -551,6 +571,8 @@
 	quest.45D2A7AC438F9D17.title: "A Proper Kitchen"
 	quest.45F207146D546C94.quest_desc: ["&6Create: Interiors&r adds chairs in sixteen colours, cushions and a wall-mounted table. A chair holds you in place on a moving train, just like a Create seat.", "", "Right-click a chair with a wrench to fold its armrests; sneak and do it to change the height of the back."]
 	quest.45F207146D546C94.title: "First Class"
+	quest.4686ED1F31A88828.quest_desc: ["The &cScarlet Biplane&r is your first biplane, rebuilt: 27 slots of cargo, a rocket booster slot and two weapon mounts.", "", "Nobody says it has to stay scarlet. It takes dye."]
+	quest.4686ED1F31A88828.title: "Seeing Red"
 	quest.4697383B6AA0F56F.quest_desc: ["Bind a familiar with a Familiar Script. It buffs your spells while summoned."]
 	quest.4697383B6AA0F56F.title: "Ars Familiar"
 	quest.46CD5E2549E299BB.quest_desc: ["&6YUNG's Better Dungeons&r replaces the old cobblestone box with skeleton crypts, spider caves and zombie halls.", "Find a skeleton dungeon."]
@@ -673,6 +695,8 @@
 	quest.56BE8B7B4146EDD9.title: "Christmas Town"
 	quest.56DD3BD7EC2E7101.quest_desc: ["&7My Nether's Delight&r brings Farmer's Delight to the Nether. Build a &6Nether Stove&r and cook hoglin loin over soul fire.", "Resurgent soil grows bullet peppers and Nether crops."]
 	quest.56DD3BD7EC2E7101.title: "Cooking with Fire"
+	quest.57250AC292461E41.quest_desc: ["One room in the catacombs is not empty. The &cForgotten Guardian&r is slow, hits like a truck and shrugs off being pushed around. Keep moving and keep a pillar between you.", "", "It drops 4 to 16 &6Forgotten Nuggets&r, and nine make an ingot. Bad luck happens: there are more catacombs."]
+	quest.57250AC292461E41.title: "Decommissioned"
 	quest.5777ACBD2309984C.quest_desc: ["The Purification Chamber burns oxygen to make three clumps per ore. Clumps go Crusher, then Enrichment Chamber.", "Get oxygen from an Electrolytic Separator fed with water."]
 	quest.5777ACBD2309984C.title: "3x: Purification"
 	quest.579CAD8664D2222E.quest_desc: ["Between the dungeons, the islands hide smaller ruins: Valkyrie Ships, a Valkyrie Library, Moa Nests, Sky Lakes and Holy Shrines.", "Find a &7Valkyrie Ship&r and step aboard. Its chests hold zanite gear and, with luck, a Moa egg."]
@@ -687,6 +711,8 @@
 	quest.58A41987F83AA73B.title: "Machine Garden"
 	quest.58C83D2EB90FE255.quest_desc: ["&dArs Additions&r adds the Ender Source Jar: every jar you link shares one pool of source, wherever it is.", "Four ender pearls and four popped chorus fruit on the apparatus."]
 	quest.58C83D2EB90FE255.title: "Source, Anywhere"
+	quest.58CEA44A86F18C54.quest_desc: ["Somebody lost a castle, and lost it properly: it is never closer than &e5,000 blocks&r to the centre of the world. Take a plane. A Cartographer who has reached Journeyman sells a &6Lost Castle Map&r, and Explorer's Compass knows it as &elost_castle&r.", "", "Look for the library, the throne room and the things that were hidden on purpose."]
+	quest.58CEA44A86F18C54.title: "Lost and Found"
 	quest.58D01FF41F9BCA4F.quest_desc: ["&7Ember's Floating Islands&r scatters seventeen islands across the overworld sky: cherry shrines, witch huts, pillager camps and a steampunk workshop.", "Find the &7Steampunk Island&r."]
 	quest.58D01FF41F9BCA4F.title: "Islands Adrift"
 	quest.58DA2C3734A04023.quest_desc: ["Ad Astra rockets are built at the NASA Workbench from steel plates, engines, fins and a nose cone.", "Steel from Mekanism, Create or Ad Astra's own Compressor all unify into one ingot, so use whichever line you already run."]
@@ -725,8 +751,12 @@
 	quest.5CA5069E58662CFE.title: "Mind Your Manors"
 	quest.5CAADD6D28DFB2A7.quest_desc: ["A Wither-tech machine under the Ancient Factory (Mech Eye). It recharges at its stations, so break them first."]
 	quest.5CAADD6D28DFB2A7.title: "The Harbinger"
+	quest.5CD4AD41D61F9D89.quest_desc: ["Two seats, little fuel, no leg room. The &6Economy Plane&r burns a third of what the Scarlet Biplane does, takes four upgrades and carries a friend."]
+	quest.5CD4AD41D61F9D89.title: "Economy Class"
 	quest.5D28063DCC577A9A.quest_desc: ["A disk drive and floppy disks carry programs between computers.", "A program saved as `startup.lua` runs every time the computer boots."]
 	quest.5D28063DCC577A9A.title: "Save to Floppy"
+	quest.5DA5F7F096386C74.quest_desc: ["Dig through the dreadrock into the &4Depths&r, where the &cRotspawn&r come from. Shard torches hurt them, and the air itself can infect you: eat &6Rogdorium&r to hold the infection back.", "", "Bring Rogdorium and utheric clusters home and build an &6Infuser&r. It purifies clusters into Utherium Crystals."]
+	quest.5DA5F7F096386C74.title: "Root of the Problem"
 	quest.5DD5EB27C6A95C43.quest_desc: ["Deer sometimes drop an Antler with their venison, and moose can too. Bears (brown in forests, black in taiga) drop Fur.", "", "An Antler is only good for showing off: hang it in an item frame over the fireplace. Keep the Fur, it has a use."]
 	quest.5DD5EB27C6A95C43.title: "Trophy Wall"
 	quest.5DF36BFC549DD846.quest_desc: ["Alshanex's Familiars: small spellcasters (mages, clerics, druids, hunters, necromancers and more) live all over the world.", "", "Right-click one with &6Arcane Essence&r to tame it. Each try uses one essence and works 40% of the time: hearts mean success, smoke means try again. You can keep up to 10."]
@@ -754,6 +784,8 @@
 	quest.6096F7A9FA78B441.title: "Shiny!"
 	quest.60B6038A61D85BCC.quest_desc: ["Deep Aether adds new biomes: roseroot forests, yagroot swamps, golden grove and more. Visit them all."]
 	quest.60B6038A61D85BCC.title: "Aether Explorer"
+	quest.60BCEB19AAE0E155.quest_desc: ["A Mutant Creeper you killed yourself leaves an &aegg&r in the crater. Don't hit it. Right-click to carry it home on your head. After an hour or more it hatches, and the &aCreeper Minion&r is yours.", "", "With a &6Creeper Minion Tracker&r you decide whether its explosions break blocks. Decide that first."]
+	quest.60BCEB19AAE0E155.title: "Creeper Keeper"
 	quest.611580E42205E951.quest_desc: ["An illager captain, the one with the banner, drops an &5Ominous Bottle&r. Drink it and walk into a village to start a &craid&r.", "", "Raids are bigger here: Provokers, Bashers, Necromancers and Inquisitors march with the Pillagers. Arm your guards first, light the streets and lock the villagers indoors.", "", "Win, and the whole village gives you a discount."]
 	quest.611580E42205E951.title: "Raid Night"
 	quest.61BC25F3F49AF81F.quest_desc: ["End's Delight cooks the dragon too: dragon legs, chorus fruit and shulker meat all go in the pot."]
@@ -993,6 +1025,8 @@
 	quest.7DF4AAA5926A4399.title: "Crystal Clear"
 	quest.7E0A87C64725E92E.quest_desc: ["Phoenix armor from the Gold Dungeon makes you immune to fire. Wear it in water and it cools into obsidian armor."]
 	quest.7E0A87C64725E92E.title: "Fireproof"
+	quest.7E51C1B5253AC0FB.quest_desc: ["Brew a &eThick Potion&r (glowstone dust in water bottles), then add any mutant trophy: a Creeper Shard, Hulk Hammer, Endersoul Hand or Mutant Skeleton Skull. That is &aChemical X&r.", "", "Make it a splash potion and throw it at a &bSnow Golem&r for a big friend who throws ice. Never throw it at a zombie."]
+	quest.7E51C1B5253AC0FB.title: "Sugar, Spice and Chemical X"
 	quest.7E66AAAF6F19B0E8.quest_desc: ["A corrupted flower grows in the deepest lush caves. Its spore balls and petal blades punish standing still.", "Bring a shield and keep moving."]
 	quest.7E66AAAF6F19B0E8.title: "The Void Blossom"
 	quest.7F1F249AAA4D899E.quest_desc: ["Three fire-breathing heads in the Fire Swamp. Bring fire resistance.", "Its blood makes fiery ingots, some of the best gear in the pack."]

@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.64.0",
+  "version": "0.65.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -2453,6 +2453,42 @@
       "category": "gameplay",
       "chapter": "homestead",
       "why": "Macaw's Holidays: Christmas trees, lights, garlands and Halloween decorations, from the makers of the pack's roofs and windows"
+    },
+    {
+      "slug": "the-undergarden",
+      "side": "both",
+      "category": "world",
+      "chapter": "dungeon-delving",
+      "why": "The Undergarden: a whole dimension of glowing fungus forests under the world, with catacombs, a Forgotten Guardian, its own metals and a sealed bottom layer. Reached early, with copper and one ender pearl",
+      "size_reason": "A full dimension with 20 biomes; 27 MB of the jar is its music. The Undergarden quest line and a locate.json structure depend on it"
+    },
+    {
+      "slug": "mutant-monsters",
+      "side": "both",
+      "category": "gameplay",
+      "chapter": "dungeon-delving",
+      "why": "Mutant Monsters: rare giant zombies, skeletons, creepers and endermen that turn an ordinary night into a boss fight, each with a trophy worth using"
+    },
+    {
+      "slug": "the-lost-castle",
+      "side": "both",
+      "category": "world",
+      "chapter": "dungeon-delving",
+      "why": "The Lost Castle: one large ruined castle with a library, a throne room and hidden treasure, between the small ruins and the big dungeons"
+    },
+    {
+      "slug": "man-of-many-planes",
+      "side": "both",
+      "category": "travel",
+      "chapter": "industrial-revolution",
+      "why": "Man of Many Planes: two more Immersive Aircraft, a cheap two-seater and an armed biplane with a cargo hold"
+    },
+    {
+      "slug": "create-trading-floor",
+      "side": "both",
+      "category": "tech",
+      "chapter": "homestead",
+      "why": "Create: Trading Floor: a depot on a villager's workstation that trades by itself, so a belt can sell crops for emeralds"
     }
   ]
 }

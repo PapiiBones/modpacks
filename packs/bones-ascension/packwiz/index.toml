@@ -38,7 +38,7 @@ hash = "e10e34b3dc63460ed0bf8396f0f1e1db716c94ce339700b2a4d62629ec1fbd5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "63f91fe2d0be178b7075533aba3ed33e363d78527b1fc572f415654b505d6efd"
+hash = "ab36e8e14184b6a00fb4aa8fc26cfefa2635a64a9a0d09addb135bd2e1ff2f3b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -46,11 +46,11 @@ hash = "667638a7b766e446241eba14feaee7d2da7806a79d0f9b96322792e693f84087"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/homestead.snbt"
-hash = "df2dc4073a4d3a54a8d5c90f1961746a72c3b080ebcd0e3d3df68a6fb6f3c692"
+hash = "f1aa1813149736a9e0cdbd0998ae5e866bae2c7462bbe926991ad777c20cd5ab"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_revolution.snbt"
-hash = "315d55208561c6a8cdb2b9d660a1cca11b503093d4409633afb8003ada08d8a4"
+hash = "6ce56a96e298515ccf037ba9addd05972f83087bf3711b0fc5cfca8c440b556d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
@@ -74,7 +74,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d743019224b35c43ba173043edaa4936ee066d8b5777e25e399bd95d62dfe010"
+hash = "90c0d196c80a26cfccfc7da97fae5f8f423465f5346967ee386bb07726d5bea3"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -249,6 +249,14 @@ file = "config/paxi/datapacks/bones-worldgen/data/repurposed_structures/worldgen
 hash = "b516b36adc12ccd3886e054d92f31c8d626c9e508547a4a1f370b91d166de220"
 
 [[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/tlc/tags/worldgen/biome/has_structure/structure_lost_castle_biomes.json"
+hash = "cb6f2c8e02be6813cb9a598fca91539a0f7490d422f3c21208af7db25cd2b4b0"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/tlc/worldgen/structure_set/structure_lost_castle_set.json"
+hash = "9ce8bdf2a9068935b884468d2cbeb92eb02ab031de8cabeb4c21b1008d27f636"
+
+[[files]]
 file = "config/paxi/datapacks/bones-worldgen/pack.mcmeta"
 hash = "6b7de907dfe208bac35b32c9bb4edfee5290f6baca5f68f040fe745106db157d"
 
@@ -262,7 +270,7 @@ hash = "bcc0cf01261be825f230ec02b13b997f5411a399f095a3c50160a150e6fd6047"
 
 [[files]]
 file = "kubejs/server_scripts/fixes.js"
-hash = "dcd78401a2390359d891e1cbcdd71dc935a65ced007345f302d79d0f10ae221d"
+hash = "d644c373a20a0007fecd1b765f1e721a47cce6d515ea91ccb4e5e75524205895"
 
 [[files]]
 file = "kubejs/server_scripts/gates.js"
@@ -785,6 +793,11 @@ hash = "e6f7983ccf4d20d1bc5c136f9aa6c37dbaf13f1948713de8b98b8dea7db04c80"
 metafile = true
 
 [[files]]
+file = "mods/create-trading-floor.pw.toml"
+hash = "fd417d8b029818da6483f328c17aa358fe5e1416e1f21631ce5765a05ef5ddd0"
+metafile = true
+
+[[files]]
 file = "mods/create-tweaked-controllers.pw.toml"
 hash = "32ea378fe129864cdfa2361fff9e25d402aa026e9dd56cebb06401d166f086d8"
 metafile = true
@@ -1141,7 +1154,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-machinery.pw.toml"
-hash = "febd0fad9f8a2e9d026f4dc319828fb72763d00d775a045759cea8981431ccfc"
+hash = "416fe80783ed547494103ce4c2bcd1ad8c0158c2db0ffc4b2e0c7bad46289ad7"
 metafile = true
 
 [[files]]
@@ -1310,6 +1323,11 @@ hash = "115557b78bc2a93f5919e6c0998cd2eb1a8786b9a7a509759f01463728829d71"
 metafile = true
 
 [[files]]
+file = "mods/man-of-many-planes.pw.toml"
+hash = "80e7f0a67b705c543ec92e38ae81d1ab9476af40e86cafe747e3eed5185c2c3a"
+metafile = true
+
+[[files]]
 file = "mods/map-atlases-forge.pw.toml"
 hash = "caa0530a927becdda94bf23288ea02848de16ed3f66d39d1100b37b7247ced41"
 metafile = true
@@ -1442,6 +1460,11 @@ metafile = true
 [[files]]
 file = "mods/mowzies-mobs.pw.toml"
 hash = "3cc83e43487d3d62a83117ff39897b45cb9e003dd988ba46a9558f1b10b8ef15"
+metafile = true
+
+[[files]]
+file = "mods/mutant-monsters.pw.toml"
+hash = "0b55d7415e95088a614dead3b69b2ad3083315c3ba0300b9e590e0a5745eda73"
 metafile = true
 
 [[files]]
@@ -1636,7 +1659,7 @@ metafile = true
 
 [[files]]
 file = "mods/rustic-delight.pw.toml"
-hash = "319215efc4a166ab72b896ab951e24a760f1976deb7ba67c7a54dbd5fdea426b"
+hash = "8e3eeb17b93ea5c87c2ffafb102c8c4c223fc9438c17fff4299f7d6cd43e1054"
 metafile = true
 
 [[files]]
@@ -1716,12 +1739,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "01e51f1b319ebbd52f2184e3c3d801e1d55db91f2024a23d8e7e06f1facdb2df"
+hash = "df954da8f1330dfe209946e134af480cde8f49b46f993c355f0ec191f36ae991"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "fc6bfbbdec444771a060d34a01501aff5103617662b91190f009c00cdcccc339"
+hash = "8ab37226cc528f8b4c769c5d2d5b3743d6b651be0b0bc429a48bb65f58d01f83"
 metafile = true
 
 [[files]]
@@ -1731,12 +1754,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage-in-motion.pw.toml"
-hash = "927d27eeecf93ad65ca06eff03d2a11eaf11834be3f2b9391ba9f3f21da8e82e"
+hash = "7b0e358c98105a6112c59f61fba37235fbc4fcf737d3a7278a7f581d20a073b0"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "f2c96bddf9d41b59197d02cacd7a62c2f6e67d69f66aa6e35756e32c31a068c6"
+hash = "f505361e2f8d039b57fc389252a0c4a39c6b834fa2647df4e26dee7c85e6d442"
 metafile = true
 
 [[files]]
@@ -1820,8 +1843,18 @@ hash = "28da8dfd2e51df7e18b8bf94554ab0f05bbd7f9697bf0bc1519ab05f52cf645b"
 metafile = true
 
 [[files]]
+file = "mods/the-lost-castle.pw.toml"
+hash = "74f0c7fc83b8a2b46a7404568b64c7600f934ccde21e8442220df624055a9405"
+metafile = true
+
+[[files]]
 file = "mods/the-twilight-forest.pw.toml"
 hash = "60cf58fd7dd58d7bfe5bf323d53739217bc1d7f870c6d9c55bf788b9198d97b5"
+metafile = true
+
+[[files]]
+file = "mods/the-undergarden.pw.toml"
+hash = "223335c0295aba1a88a1341be6360705b14d2ef4bc051853108b44c1a0004df7"
 metafile = true
 
 [[files]]

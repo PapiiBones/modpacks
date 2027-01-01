@@ -38,6 +38,27 @@ ServerEvents.recipes(event => {
     }).id('bonesascension:fixes/chalk_' + color)
   })
 
+  // Malum 1.8.2: the five Undergarden gear repairs name their spirits without "malum:" and pick the gear by a regex
+  // that the parser only accepts next to "validItems". Costs are Malum's own.
+  const tools = ['sword', 'pickaxe', 'axe', 'shovel', 'hoe']
+  const armor = ['helmet', 'chestplate', 'leggings', 'boots']
+  const gardenGear = {
+    cloggrum: { durability: 0.5, item: 'cloggrum_ingot', count: 2, spirits: { earthen: 12 }, gear: tools.concat(armor, ['battleaxe', 'shield']) },
+    froststeel: { durability: 0.5, item: 'froststeel_ingot', count: 2, spirits: { aqueous: 8, arcane: 4 }, gear: tools.concat(armor) },
+    utherium: { durability: 0.5, item: 'utherium_crystal', count: 2, spirits: { arcane: 12, infernal: 12 }, gear: tools.concat(armor) },
+    forgotten: { durability: 0.75, item: 'forgotten_ingot', count: 1, spirits: { earthen: 20, arcane: 12, eldritch: 2 }, gear: tools.concat(['battleaxe']) }
+  }
+  const gardenRepair = (name, r, items) => event.custom({
+    type: 'malum:spirit_repair',
+    durabilityPercentage: r.durability,
+    repairMaterial: { item: 'undergarden:' + r.item, count: r.count },
+    spirits: Object.keys(r.spirits).map(s => ({ type: 'malum:' + s, count: r.spirits[s] })),
+    validItems: items
+  }).id('bonesascension:fixes/repair_' + name)
+  Object.keys(gardenGear).forEach(metal =>
+    gardenRepair(metal, gardenGear[metal], gardenGear[metal].gear.map(g => `undergarden:${metal}_${g}`)))
+  gardenRepair('slingshot', { durability: 0.5, item: 'twistytwig', count: 1, spirits: { earthen: 2 } }, ['undergarden:slingshot'])
+
   // Malum 1.8.2: milling Grim Talc names its results "item"; Create reads "id".
   event.custom({
     type: 'create:milling',
@@ -68,6 +89,17 @@ ServerEvents.recipes(event => {
     copper: { time: 250, main: 'create:crushed_raw_copper', count: 5, chance: 0.25 }
   }
   const every = Object.keys(yields)
+  // The Undergarden's own ores give what mining them gives, with the same bonus. Not part of "every".
+  const gardenYields = {
+    cloggrum: 'undergarden:raw_cloggrum',
+    froststeel: 'undergarden:raw_froststeel',
+    regalium: 'undergarden:regalium_crystal',
+    utherium: 'undergarden:utheric_cluster',
+    rogdorium: 'undergarden:rogdorium'
+  }
+  Object.keys(gardenYields).forEach(metal => {
+    yields[metal] = { time: 250, main: gardenYields[metal], count: 1, chance: 0.75 }
+  })
   const stones = {
     andesite: every,
     diorite: every,
@@ -95,6 +127,16 @@ ServerEvents.recipes(event => {
     crushOre(`spelunkery:${stone}_${metal}_ore`, metal, `minecraft:${stone}`)))
   ;['grimstone', 'voidstone', 'eternal_ice', 'haze_ice'].forEach(stone =>
     crushOre(`eternal_starlight:${stone}_redstone_ore`, 'redstone', `eternal_starlight:${stone}`))
+
+  // The Undergarden has no Create recipes at all.
+  const garden = {
+    depthrock: ['coal', 'iron', 'gold', 'diamond', 'cloggrum', 'regalium', 'utherium'],
+    shiverstone: ['coal', 'iron', 'diamond', 'cloggrum', 'froststeel', 'regalium', 'utherium'],
+    dreadrock: ['utherium', 'rogdorium'],
+    tremblecrust: ['utherium']
+  }
+  Object.keys(garden).forEach(stone => garden[stone].forEach(metal =>
+    crushOre(`undergarden:${stone}_${metal}_ore`, metal, `undergarden:${stone}`)))
 
   // Mekanism Ad Astra Ores: the planet ores have no furnace recipe.
   const planets = {

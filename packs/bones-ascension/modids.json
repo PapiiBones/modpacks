@@ -1723,6 +1723,23 @@
   },
   "size": 1864501
  },
+ "create-trading-floor": {
+  "filename": "trading_floor-3.0.16.jar",
+  "provides": {
+   "trading_floor": "3.0.16"
+  },
+  "requires": {
+   "create": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "create": "[6.0.4,6.1.0)"
+  },
+  "platform": {
+   "trading_floor": "[21.1.200,)"
+  },
+  "size": 214343
+ },
  "create-tweaked-controllers": {
   "filename": "create_tweaked_controllers-1.21.1-1.2.7.jar",
   "provides": {
@@ -2816,9 +2833,9 @@
   "size": 1264080
  },
  "immersive-machinery": {
-  "filename": "immersive_machinery-0.2.3+1.21.1-neoforge.jar",
+  "filename": "immersive_machinery-0.2.4+1.21.1-neoforge.jar",
   "provides": {
-   "immersive_machinery": "0.2.3+1.21.1"
+   "immersive_machinery": "0.2.4+1.21.1"
   },
   "requires": {
    "immersive_aircraft": "BOTH"
@@ -2830,7 +2847,7 @@
   "platform": {
    "immersive_machinery": "[1,)"
   },
-  "size": 903410
+  "size": 905682
  },
  "immersive-melodies": {
   "filename": "immersive_melodies-neoforge-0.8.6+1.21.1.jar",
@@ -3307,6 +3324,23 @@
   },
   "size": 33585331
  },
+ "man-of-many-planes": {
+  "filename": "man_of_many_planes-0.2.3+1.21.1-neoforge.jar",
+  "provides": {
+   "man_of_many_planes": "0.2.3+1.21.1"
+  },
+  "requires": {
+   "immersive_aircraft": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "immersive_aircraft": "[1.5.2,)"
+  },
+  "platform": {
+   "man_of_many_planes": "[21.1.133,)"
+  },
+  "size": 514998
+ },
  "map-atlases-forge": {
   "filename": "map_atlases-1.21-7.0.1-neoforge.jar",
   "provides": {
@@ -3749,6 +3783,23 @@
    "mowziesmobs": "[21.1.1,21.2)"
   },
   "size": 36042925
+ },
+ "mutant-monsters": {
+  "filename": "MutantMonsters-v21.1.1-1.21.1-NeoForge.jar",
+  "provides": {
+   "mutantmonsters": "21.1.1"
+  },
+  "requires": {
+   "puzzleslib": "BOTH"
+  },
+  "incompatible": {},
+  "ranges": {
+   "puzzleslib": "[21.1.10,)"
+  },
+  "platform": {
+   "mutantmonsters": "[21.1.21,)"
+  },
+  "size": 1346730
  },
  "my-nethers-delight": {
   "filename": "MyNethersDelight-1.21.1-1.10.4.1.jar",
@@ -4318,9 +4369,9 @@
   "size": 76369
  },
  "rustic-delight": {
-  "filename": "rusticdelight-neoforge-1.21-1.7.1.jar",
+  "filename": "rusticdelight-neoforge-1.21-1.8.0.jar",
   "provides": {
-   "rusticdelight": "1.7.1"
+   "rusticdelight": "1.8.0"
   },
   "requires": {
    "farmersdelight": "BOTH"
@@ -4332,7 +4383,7 @@
   "platform": {
    "rusticdelight": "[21.1.219,)"
   },
-  "size": 1031957
+  "size": 1093463
  },
  "rustling-leaves": {
   "filename": "rustling_leaves-neoforge-1.21.1-2.9.4.jar",
@@ -4583,21 +4634,21 @@
   "size": 483383
  },
  "sophisticated-backpacks": {
-  "filename": "sophisticatedbackpacks-1.21.1-3.26.28.2310.jar",
+  "filename": "sophisticatedbackpacks-1.21.1-3.26.30.2330.jar",
   "provides": {
-   "sophisticatedbackpacks": "3.26.28"
+   "sophisticatedbackpacks": "3.26.30"
   },
   "requires": {
    "sophisticatedcore": "BOTH"
   },
   "incompatible": {},
   "ranges": {
-   "sophisticatedcore": "[1.5.54,)"
+   "sophisticatedcore": "[1.5.56,)"
   },
   "platform": {
    "sophisticatedbackpacks": "[21.1.229,)"
   },
-  "size": 1378452
+  "size": 1376991
  },
  "sophisticated-backpacks-create-integration": {
   "filename": "sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar",
@@ -4619,9 +4670,9 @@
   "size": 94059
  },
  "sophisticated-core": {
-  "filename": "sophisticatedcore-1.21.1-1.5.55.2561.jar",
+  "filename": "sophisticatedcore-1.21.1-1.5.56.2579.jar",
   "provides": {
-   "sophisticatedcore": "1.5.55"
+   "sophisticatedcore": "1.5.56"
   },
   "requires": {},
   "incompatible": {},
@@ -4629,24 +4680,24 @@
   "platform": {
    "sophisticatedcore": "[21.1.229,)"
   },
-  "size": 1889770
+  "size": 1889800
  },
  "sophisticated-storage": {
-  "filename": "sophisticatedstorage-1.21.1-1.6.32.2295.jar",
+  "filename": "sophisticatedstorage-1.21.1-1.6.33.2311.jar",
   "provides": {
-   "sophisticatedstorage": "1.6.32"
+   "sophisticatedstorage": "1.6.33"
   },
   "requires": {
    "sophisticatedcore": "BOTH"
   },
   "incompatible": {},
   "ranges": {
-   "sophisticatedcore": "[1.5.53,)"
+   "sophisticatedcore": "[1.5.56,)"
   },
   "platform": {
    "sophisticatedstorage": "[21.1.229,)"
   },
-  "size": 2136635
+  "size": 2136089
  },
  "sophisticated-storage-create-integration": {
   "filename": "sophisticatedstoragecreateintegration-1.21.1-0.1.26.279.jar",
@@ -4668,21 +4719,21 @@
   "size": 181937
  },
  "sophisticated-storage-in-motion": {
-  "filename": "sophisticatedstorageinmotion-1.21.1-0.10.41.431.jar",
+  "filename": "sophisticatedstorageinmotion-1.21.1-0.10.42.442.jar",
   "provides": {
-   "sophisticatedstorageinmotion": "0.10.41"
+   "sophisticatedstorageinmotion": "0.10.42"
   },
   "requires": {
    "sophisticatedstorage": "BOTH"
   },
   "incompatible": {},
   "ranges": {
-   "sophisticatedstorage": "[1.6.32,)"
+   "sophisticatedstorage": "[1.6.33,)"
   },
   "platform": {
    "sophisticatedstorageinmotion": "[21.1.229,)"
   },
-  "size": 439641
+  "size": 439000
  },
  "sound-physics-remastered": {
   "filename": "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
@@ -4921,6 +4972,19 @@
   },
   "size": 83657022
  },
+ "the-lost-castle": {
+  "filename": "tlc-neoforge-1.21.1-2.1.0.jar",
+  "provides": {
+   "tlc": "2.1.0"
+  },
+  "requires": {},
+  "incompatible": {},
+  "ranges": {},
+  "platform": {
+   "tlc": "[21.1.228,)"
+  },
+  "size": 551284
+ },
  "the-twilight-forest": {
   "filename": "twilightforest-1.21.1-4.8.3345-universal.jar",
   "provides": {
@@ -4933,6 +4997,19 @@
    "twilightforest": "[21.1.209,)"
   },
   "size": 27154121
+ },
+ "the-undergarden": {
+  "filename": "The_Undergarden-1.21.1-0.9.7.jar",
+  "provides": {
+   "undergarden": "0.9.7"
+  },
+  "requires": {},
+  "incompatible": {},
+  "ranges": {},
+  "platform": {
+   "undergarden": "[21.1.181,)"
+  },
+  "size": 45296193
  },
  "theurgy": {
   "filename": "theurgy-1.21.1-neoforge-1.80.1.jar",

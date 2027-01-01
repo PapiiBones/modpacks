@@ -244,6 +244,16 @@
      "icon": "minecraft:ominous_bottle",
      "desc": ["An illager captain, the one with the banner, drops an &5Ominous Bottle&r. Drink it and walk into a village to start a &craid&r.", "", "Raids are bigger here: Provokers, Bashers, Necromancers and Inquisitors march with the Pillagers. Arm your guards first, light the streets and lock the villagers indoors.", "", "Win, and the whole village gives you a discount."],
      "tasks": [{"advancement": "minecraft:adventure/hero_of_the_village"}],
-     "rewards": [{"table": "boss-bounty"}, {"xp": 300}]}
+     "rewards": [{"table": "boss-bounty"}, {"xp": 300}]},
+    {"key": "trading-depot", "title": "Supply and Da Man", "x": 14, "y": 2, "deps": ["trading-hall", "brass-age:brass"], "optional": true,
+     "icon": "trading_floor:trading_depot",
+     "desc": ["Put a &6Trading Depot&r against a villager's workstation and lay the goods on it. When the villager comes to work, they trade with the depot instead of you.", "", "Feed it from a belt and carry the emeralds off on another. Set the filter if the villager sells more than one thing. They keep office hours: nothing happens at night."],
+     "tasks": [{"item": "trading_floor:trading_depot"}, {"advancement": "trading_floor:money_money_money"}],
+     "rewards": [{"item": "minecraft:emerald", "count": 16}, {"xp": 200}]},
+    {"key": "drop-shipper", "title": "Passive Income", "x": 16, "y": 2, "deps": ["trading-depot"], "optional": true,
+     "icon": "minecraft:emerald_block",
+     "desc": ["Earn &a64 emeralds&r with one Trading Depot. A farm, a belt and one Farmer will do it while you are out delving."],
+     "tasks": [{"advancement": "trading_floor:drop_shipper"}],
+     "rewards": [{"item": "create:brass_ingot", "count": 16}, {"xp": 300}]}
   ]
 }

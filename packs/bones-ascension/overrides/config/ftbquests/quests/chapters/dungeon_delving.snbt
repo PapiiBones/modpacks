@@ -3269,5 +3269,529 @@
 			x: 18.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["6ECC58FCBA436763"]
+			icon: {
+				count: 1
+				id: "undergarden:catalyst"
+			}
+			id: "19DBDE4CC12AB180"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "020A6A04F7805997"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "3BE50400E5CD1527"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "5CFEE4FEE7D7A520"
+					item: {
+						count: 1
+						id: "undergarden:catalyst"
+					}
+					type: "item"
+				}
+				{
+					dimension: "undergarden:undergarden"
+					id: "0D2B9F48428BDFB5"
+					type: "dimension"
+				}
+			]
+			x: 2.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["19DBDE4CC12AB180"]
+			icon: {
+				count: 1
+				id: "undergarden:slingshot"
+			}
+			id: "43231E95682DAFE9"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "76BE84476B3AFE7D"
+					item: {
+						count: 1
+						id: "undergarden:depthrock_pebble"
+					}
+					type: "item"
+				}
+				{
+					id: "7802EF4EAF955AE8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "62189069003A89AA"
+					item: {
+						count: 1
+						id: "undergarden:slingshot"
+					}
+					type: "item"
+				}
+				{
+					advancement: "undergarden:undergarden/shoot_slingshot"
+					criterion: ""
+					id: "2ED15EC81B896950"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["19DBDE4CC12AB180"]
+			icon: {
+				count: 1
+				id: "undergarden:cloggrum_ingot"
+			}
+			id: "0D6586DDDC0409EB"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5CA4ABC339491B6F"
+					item: {
+						count: 1
+						id: "undergarden:cloggrum_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "15A8A375E683C29A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "2FB3E60D8B42EC18"
+					item: {
+						count: 1
+						id: "undergarden:cloggrum_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "715CEBAABA70E257"
+					item: {
+						count: 1
+						id: "undergarden:froststeel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0D6586DDDC0409EB"]
+			icon: {
+				count: 1
+				id: "undergarden:depthrock_bricks"
+			}
+			id: "36BEBB47141C4F21"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "68ACB1A4F1F103E0"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "7D8EF1D8607F4ECE"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "068689E7CC9F7251"
+					structure: "undergarden:catacombs"
+					type: "structure"
+				}
+			]
+			x: 6.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["36BEBB47141C4F21"]
+			icon: {
+				count: 1
+				id: "undergarden:forgotten_ingot"
+			}
+			id: "57250AC292461E41"
+			optional: true
+			rewards: [
+				{
+					count: 9
+					id: "44FD502181BCD0A3"
+					item: {
+						count: 1
+						id: "undergarden:forgotten_nugget"
+					}
+					type: "item"
+				}
+				{
+					id: "3CDE91B210173CA9"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					entity: "undergarden:forgotten_guardian"
+					id: "00FB2A480A7D9B2E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 1L
+					id: "5331B9B55ECDE90C"
+					item: {
+						count: 1
+						id: "undergarden:forgotten_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["57250AC292461E41"]
+			icon: {
+				count: 1
+				id: "undergarden:forgotten_pickaxe"
+			}
+			id: "019933D04404E8DE"
+			optional: true
+			rewards: [
+				{
+					id: "5FB9193600A408CD"
+					item: {
+						count: 1
+						id: "undergarden:forgotten_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "66676AC6A2DD08A0"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4A24D3B0D8A54828"
+					item: {
+						count: 1
+						id: "undergarden:forgotten_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["019933D04404E8DE"]
+			icon: {
+				count: 1
+				id: "undergarden:carved_gloomgourd"
+			}
+			id: "21C1DCE54AEE4B05"
+			optional: true
+			rewards: [
+				{
+					count: 3
+					id: "24D4F92407856938"
+					item: {
+						count: 1
+						id: "undergarden:forgotten_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "4A2EBCF472D5FB38"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/summon_minion"
+					criterion: ""
+					id: "19582D6FBE4C14C6"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["019933D04404E8DE"]
+			icon: {
+				count: 1
+				id: "undergarden:infuser"
+			}
+			id: "5DA5F7F096386C74"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1E6A9D7436292AC5"
+					item: {
+						count: 1
+						id: "undergarden:rogdorium"
+					}
+					type: "item"
+				}
+				{
+					id: "02744BD46FA681E7"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/enter_depths"
+					criterion: ""
+					id: "1B4DC27A6F504DA4"
+					type: "advancement"
+				}
+				{
+					count: 1L
+					id: "051D85A9B3319C7F"
+					item: {
+						count: 1
+						id: "undergarden:infuser"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["70D13782EDD9C88D"]
+			icon: {
+				count: 1
+				id: "mutantmonsters:hulk_hammer"
+			}
+			id: "04BB3BEC4B95BF76"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "62E48A08927D1150"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "5F33ECDB8FE109C8"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					entity: "mutantmonsters:mutant_zombie"
+					id: "6E7646701CF3B11B"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 1L
+					id: "1DA94C8B3BA500CD"
+					item: {
+						count: 1
+						id: "mutantmonsters:hulk_hammer"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["04BB3BEC4B95BF76"]
+			icon: {
+				count: 1
+				id: "mutantmonsters:endersoul_hand"
+			}
+			id: "0BB74240DA6BB712"
+			optional: true
+			rewards: [
+				{
+					id: "5E94C10B8CB35785"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+				{
+					id: "372354EE37862ED2"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					entity: "mutantmonsters:mutant_skeleton"
+					id: "4940C5A8213D7216"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "mutantmonsters:mutant_creeper"
+					id: "20170ABB3A9ABBAB"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "mutantmonsters:mutant_enderman"
+					id: "54174D003A4EC73B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["0BB74240DA6BB712"]
+			icon: {
+				count: 1
+				id: "mutantmonsters:creeper_minion_tracker"
+			}
+			id: "60BCEB19AAE0E155"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "794285A794F7E0B1"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+				{
+					id: "68B5FC13D91239DF"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "mutantmonsters:you_da_bomby"
+					criterion: ""
+					id: "6F5915ADD7417A83"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["0BB74240DA6BB712"]
+			icon: {
+				count: 1
+				id: "mutantmonsters:creeper_shard"
+			}
+			id: "7E51C1B5253AC0FB"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "449877868502BC57"
+					item: {
+						count: 1
+						id: "minecraft:snow_block"
+					}
+					type: "item"
+				}
+				{
+					id: "1E5A375B36A549A7"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "mutantmonsters:gunpowder_spice"
+					criterion: ""
+					id: "74BFAD8C1FC2CAB9"
+					type: "advancement"
+				}
+				{
+					advancement: "mutantmonsters:frosty_the_snow_golem"
+					criterion: ""
+					id: "3A025C1635C05DB6"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["66FA7BBDB16FB5A2"]
+			icon: {
+				count: 1
+				id: "minecraft:cracked_stone_bricks"
+			}
+			id: "58CEA44A86F18C54"
+			optional: true
+			rewards: [
+				{
+					id: "18F3C5FB0947F259"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "1429AF7B8DCEF5CD"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "3B63BF8E877AE4E4"
+					structure: "tlc:lost_castle"
+					type: "structure"
+				}
+			]
+			x: -8.0d
+			y: 2.0d
+		}
 	]
 }

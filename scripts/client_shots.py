@@ -422,6 +422,15 @@ def missing_tools(which=shutil.which):
     return [f"{name} not found ({fix})" for name, fix in TOOLS.items() if not which(name)]
 
 
+REFUSED_RE = re.compile(r"Client disconnected with reason: (.+)")
+
+
+def refusal(lines):
+    """Why the server turned this client away, or None. AE2 queues menus in a plain HashMap while its add-ons load in
+    parallel; now and then an entry gets lost and the client sits on "Connection Lost" (2027-01-01)."""
+    return next((m[1].strip() for line in lines if (m := REFUSED_RE.search(line))), None)
+
+
 def needs_xlib(shots):
     """True when a stop sends input but python-xlib is not installed (checked up front, like missing_tools)."""
     sends = any(s.get("third_person") or any(c == "click" or hold_args(c) for c in s.get("commands", [])) for s in shots)
@@ -481,6 +490,8 @@ def main():
         return 1
     print(f"{len(want)} client mods")
     copy_overrides(pack_dir, client)
+    # the server too: it kept the configs, scripts and datapack of the last boot test, so the tour showed an older pack (2027-01-01)
+    copy_overrides(pack_dir, server)
     (client / "options.txt").write_text(OPTIONS)
 
     # server: fresh world, offline, our player opped and in spectator on join
@@ -490,7 +501,8 @@ def main():
     # keep the watchdog: its crash report has the thread dump that explained the Immersive Petroleum freeze (2026-12-27)
     kv.update({"online-mode": "false", "view-distance": "5", "simulation-distance": "4", "spawn-protection": "0",
                "level-seed": str(pack.get("screenshot_seed", "bones-ascension")), "max-tick-time": "300000",
-               "enforce-secure-profile": "false", "broadcast-console-to-ops": "false"})
+               "enforce-secure-profile": "false", "allow-flight": "true",  # a lagging test player looks like a flying one and was kicked (2027-01-01)
+               "broadcast-console-to-ops": "false"})
     props.write_text("".join(f"{k}={v}\n" for k, v in kv.items()))
     # both JVMs share one box: each JVM uses ~3 GB on top of its heap (seen: 6 GB heap -> 7.6 GB RSS), so keep the heaps at 4 + 4 GB (3 GB ran out generating the End) on a 16 GB box so the kernel doesn't kill one
     (server / "user_jvm_args.txt").write_text(f"-Xms1G\n-Xmx{a.server_ram}G\n-XX:ReservedCodeCacheSize=160m\n")
@@ -568,6 +580,9 @@ def main():
             if cli.p.poll() is not None or srv.p.poll() is not None or time.time() > end:
                 print("client never joined:\n" + "".join(cli.lines[-60:]))
                 return False
+            if why := refusal(list(cli.lines)):
+                print(f"client refused by the server: {why}")
+                return False
         print(f"client joined after {time.time() - t1:.0f} s")
         srv.send(f"gamemode spectator {PLAYER}")
         time.sleep(60)  # first chunks
@@ -580,11 +595,14 @@ def main():
         cli.stop()
         if not gone:
             srv.wait_for(rf"{PLAYER} left the game", 60, mark)
-        mark = len(srv.lines)
-        cli = launch()
-        if join(cli, mark):
-            return cli
-        cli.stop()
+        for _ in range(2):  # a refused client works after a fresh start
+            mark = len(srv.lines)
+            cli = launch()
+            if join(cli, mark):
+                return cli
+            cli.stop()
+            if srv.p.poll() is not None:
+                break
         return None
 
     print("starting client...")
@@ -606,7 +624,9 @@ def main():
             grab(disp, out / f"{n:02d}-loading.jpg")
             index.append(f"\n## {n:02d}. Loading\n![loading]({n:02d}-loading.jpg)\n\nNeoForge loading {len(want)} client mods.\n")
         if not join(cli, 0):
-            return 1
+            if not refusal(list(cli.lines)) or not (again_cli := restart(cli)):
+                return 1
+            cli = again_cli
         todo, taken, retried = list(shots), 0, set()
 
         def gone(cli, mark):

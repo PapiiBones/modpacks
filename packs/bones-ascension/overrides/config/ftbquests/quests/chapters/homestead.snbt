@@ -2007,5 +2007,84 @@
 			x: 14.0d
 			y: -4.0d
 		}
+		{
+			dependencies: ["53A3F0DBCE5A0E05", "42939F244DDE64FD"]
+			icon: {
+				count: 1
+				id: "trading_floor:trading_depot"
+			}
+			id: "1B3B2CE749EEB9B2"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "5459F19A78F983F8"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "0588D1095627BCD5"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "660E5F076430E8EF"
+					item: {
+						count: 1
+						id: "trading_floor:trading_depot"
+					}
+					type: "item"
+				}
+				{
+					advancement: "trading_floor:money_money_money"
+					criterion: ""
+					id: "3ECCB368547ECE25"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1B3B2CE749EEB9B2"]
+			icon: {
+				count: 1
+				id: "minecraft:emerald_block"
+			}
+			id: "30E99595195139E8"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "2927DC4DA0A528E7"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "73BC35569A38C915"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "trading_floor:drop_shipper"
+					criterion: ""
+					id: "5473759E18DEC2A7"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 2.0d
+		}
 	]
 }

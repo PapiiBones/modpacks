@@ -139,6 +139,16 @@
      "icon": "immersive_machinery:redstone_sheep",
      "desc": ["The &6Redstone Sheep&r walks through your field and harvests the ripe crops. It goes back to where you put it down when it is full or has nothing to do.", "", "Its cousin, the Bamboo Bee, carries items between chests: sneak and right-click a container with it to add that container to its route."],
      "tasks": [{"item": "immersive_machinery:redstone_sheep"}],
-     "rewards": [{"item": "minecraft:bone_meal", "count": 32}]}
+     "rewards": [{"item": "minecraft:bone_meal", "count": 32}]},
+    {"key": "economy-plane", "title": "Economy Class", "x": 10, "y": 4, "deps": ["biplane"], "optional": true,
+     "icon": "man_of_many_planes:economy_plane",
+     "desc": ["Two seats, little fuel, no leg room. The &6Economy Plane&r burns a third of what the Scarlet Biplane does, takes four upgrades and carries a friend."],
+     "tasks": [{"item": "man_of_many_planes:economy_plane"}],
+     "rewards": [{"item": "minecraft:coal_block", "count": 4}, {"xp": 100}]},
+    {"key": "scarlet-biplane", "title": "Seeing Red", "x": 8, "y": 6, "deps": ["economy-plane"], "optional": true,
+     "icon": "man_of_many_planes:scarlet_biplane",
+     "desc": ["The &cScarlet Biplane&r is your first biplane, rebuilt: 27 slots of cargo, a rocket booster slot and two weapon mounts.", "", "Nobody says it has to stay scarlet. It takes dye."],
+     "tasks": [{"item": "man_of_many_planes:scarlet_biplane"}],
+     "rewards": [{"item": "minecraft:firework_rocket", "count": 32}, {"xp": 150}]}
   ]
 }

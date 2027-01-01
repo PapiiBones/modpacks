@@ -1161,5 +1161,81 @@
 			x: 10.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["3E8F14AD9C81D582"]
+			icon: {
+				count: 1
+				id: "man_of_many_planes:economy_plane"
+			}
+			id: "5CD4AD41D61F9D89"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "2F95B5EEF5C78D5B"
+					item: {
+						count: 1
+						id: "minecraft:coal_block"
+					}
+					type: "item"
+				}
+				{
+					id: "7795A6E2A684D53A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "18A132725BDCC270"
+					item: {
+						count: 1
+						id: "man_of_many_planes:economy_plane"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5CD4AD41D61F9D89"]
+			icon: {
+				count: 1
+				id: "man_of_many_planes:scarlet_biplane"
+			}
+			id: "4686ED1F31A88828"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "7E104B8182C6C927"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "4978701F559306FE"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "31E3CEA90261C43A"
+					item: {
+						count: 1
+						id: "man_of_many_planes:scarlet_biplane"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
 	]
 }

@@ -5,7 +5,7 @@ memory grew until the kernel killed it (2026-12-13, 12-20, 12-23).
 """
 import datetime, pathlib, re, tempfile, unittest
 
-from client_shots import default_out, for_player, hold_args, load_cache, needs_restart, part_of, passes, probe_key, save_cache
+from client_shots import default_out, for_player, hold_args, load_cache, needs_restart, part_of, passes, probe_key, refusal, save_cache
 
 
 class ProbeCache(unittest.TestCase):
@@ -104,6 +104,16 @@ class Expect(unittest.TestCase):
 
     def test_an_older_answer_does_not_count(self):
         self.assertFalse(passes(Console("Test failed", "Test failed"), "if entity @a", tries=2, gap=0))
+
+
+class Refusal(unittest.TestCase):
+    def test_a_refused_client_is_recognised(self):
+        line = ("[17:03:59] [Render thread/WARN] [minecraft/ClientCommonPacketListenerImpl]: Client disconnected with reason: "
+                "The server send registries with unknown keys: ResourceKey[minecraft:menu / ae2:portable_air_cell]\n")
+        self.assertIn("portable_air_cell", refusal(["loading\n", line]))
+
+    def test_an_ordinary_log_is_not(self):
+        self.assertIsNone(refusal(["Connecting to 127.0.0.1, 25565\n", "Loaded 12 advancements\n"]))
 
 
 if __name__ == "__main__":
