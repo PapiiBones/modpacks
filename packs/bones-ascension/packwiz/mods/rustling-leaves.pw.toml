@@ -1,0 +1,12 @@
+name = "rustling-leaves"
+filename = "rustling_leaves-neoforge-1.21.1-2.9.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Iawrz1d2/versions/9GvkDTPi/rustling_leaves-neoforge-1.21.1-2.9.4.jar"
+hash-format = "sha512"
+hash = "6be0806cf6b96088d20cfbfe6698e20ce2b0ae218033869c1482bf3dee5562314fae39e5f3944e757c751fdf0e51891a3113a9c0ab123dac43e6a1cc34299051"
+
+[update.modrinth]
+mod-id = "Iawrz1d2"
+version = "9GvkDTPi"

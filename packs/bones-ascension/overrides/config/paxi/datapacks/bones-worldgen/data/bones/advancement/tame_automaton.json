@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:husbandry/root",
+  "display": {
+    "icon": {
+      "id": "mobs_of_mythology:gear"
+    },
+    "title": "Heart of Bronze",
+    "description": "Win over an Automaton"
+  },
+  "criteria": {
+    "tame": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "mobs_of_mythology:automaton"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,12 +1,12 @@
 name = "rustic-delight"
-filename = "rusticdelight-neoforge-1.21-1.7.1.jar"
+filename = "rusticdelight-neoforge-1.21-1.8.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/foa4fGIH/versions/sAaG4pSA/rusticdelight-neoforge-1.21-1.7.1.jar"
+url = "https://cdn.modrinth.com/data/foa4fGIH/versions/F48ar5Yr/rusticdelight-neoforge-1.21-1.8.0.jar"
 hash-format = "sha512"
-hash = "1aa22e862f0775699782ee20aa5cf75ce528404711cf8587cb7a732c710aa76f4d14035d2cdd0ed92980eb5f9388765b7f17a5aa31bdeadb85382aad488a6d2a"
+hash = "2ada956ba55ae644de2f5a45f1cffb524d47e9c9d458111ac25b86d2676ee367f5dd0082fa8bd6262ec3c2b6f71a641c97669d67881e3c204c85c9c305f83498"
 
 [update.modrinth]
 mod-id = "foa4fGIH"
-version = "sAaG4pSA"
+version = "F48ar5Yr"

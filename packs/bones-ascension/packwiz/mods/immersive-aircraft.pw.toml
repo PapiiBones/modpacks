@@ -1,12 +1,12 @@
 name = "immersive-aircraft"
-filename = "immersive_aircraft-neoforge-1.7.0+1.21.1.jar"
+filename = "immersive_aircraft-neoforge-1.8.0+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/x3HZvrj6/versions/xO17G766/immersive_aircraft-neoforge-1.7.0%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/x3HZvrj6/versions/UAcoOTV0/immersive_aircraft-neoforge-1.8.0%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "a5dbd47dc22aaaeb7bc0151af98ae8b1c53b41e6fb14ada56586dc721142e51f95a681dff146f2f93df011e63ef74e6cc475be20124713ff2c4134cd2ce66294"
+hash = "ad262cf52a059f30e4c83c27f479f60e6749148ce7e8c8f7404b7f32ad0d2198defe577584858e0f8b0700c9e5d8880463f1c01ac64f1da45737a0be7371e919"
 
 [update.modrinth]
 mod-id = "x3HZvrj6"
-version = "xO17G766"
+version = "UAcoOTV0"

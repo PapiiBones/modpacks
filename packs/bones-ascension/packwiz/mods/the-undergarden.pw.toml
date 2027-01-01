@@ -1,0 +1,12 @@
+name = "the-undergarden"
+filename = "The_Undergarden-1.21.1-0.9.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ejfl5qDL/versions/kMASQao1/The_Undergarden-1.21.1-0.9.7.jar"
+hash-format = "sha512"
+hash = "ade00cecdf37f6af930882bf3bd5be5c12e2d8f9c991c9e4ef1afaf047306e68a5a66ca33c7535ccee9f719bfecb33b9a019cf7bf4b9a3ca352934b5ba8b2366"
+
+[update.modrinth]
+mod-id = "Ejfl5qDL"
+version = "kMASQao1"

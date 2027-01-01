@@ -1,0 +1,12 @@
+name = "immersive-machinery"
+filename = "immersive_machinery-0.2.4+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kGP3J2TW/versions/ST1c5SpV/immersive_machinery-0.2.4%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "47cd40a1b95a5d27ec998bcb061abce17e04eb8f2cda85feb74079c0d2e04c3f5a64953f15c96a51656d43e68dccd77d1ce3af508cdfbbbf9d042c232dd8147b"
+
+[update.modrinth]
+mod-id = "kGP3J2TW"
+version = "ST1c5SpV"

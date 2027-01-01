@@ -106,6 +106,11 @@
     {"key": "drive-by-wire", "title": "Drive by Wire", "x": 10, "y": -6, "deps": ["controller"], "optional": true,
      "desc": ["A &6Controller Hub&r and &6Wire&r connect one seat, gamepad or computer to every control surface on a ship. One pilot, the whole ship."],
      "tasks": [{"item": "drivebywire:controller_hub"}],
-     "rewards": [{"xp": 250}]}
+     "rewards": [{"xp": 250}]},
+    {"key": "village-it", "title": "Tech Support", "x": 0, "y": 2, "deps": ["computer"], "optional": true,
+     "icon": "computercraft:computer_advanced",
+     "desc": ["Somebody out there already knows Lua. Many villages have a &bcomputer lab&r, full of monitors and turtles, with a &bComputer Scientist&r at work.", "", "No luck? A villager with no job next to an &6Advanced Computer&r takes up the trade. They buy and sell computers, turtles and Advanced Peripherals parts for emeralds. Trade with one."],
+     "tasks": [{"advancement": "bones:trade_computer_scientist"}],
+     "rewards": [{"item": "advancedperipherals:peripheral_casing", "count": 2}, {"item": "minecraft:emerald", "count": 8}]}
   ]
 }

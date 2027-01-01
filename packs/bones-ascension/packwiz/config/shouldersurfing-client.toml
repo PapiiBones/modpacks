@@ -1,0 +1,4 @@
+# Bones Ascension: start in first person. The mod's own default puts every new player behind their own shoulder.
+# F5 still switches to the shoulder view, and the mod remembers your choice here.
+[perspective]
+	default_perspective = "FIRST_PERSON"
