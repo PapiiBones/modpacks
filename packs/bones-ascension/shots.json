@@ -109,6 +109,7 @@
    "name": "play-mutant-zombie",
    "title": "New in 0.66.0: a Mutant Zombie, burned",
    "commands": [
+    "gamerule doMobSpawning false",
     "clear @p",
     "time set 18000",
     "weather clear",
@@ -125,12 +126,13 @@
     "item replace entity @p weapon.mainhand with minecraft:flint_and_steel",
     "execute in minecraft:overworld run tp @p 1180.5 301 -74 0 20",
     "execute in minecraft:overworld run summon mutantmonsters:mutant_zombie 1180.5 301 -71 {NoAI:1b,PersistenceRequired:1b,Rotation:[180f,0f]}",
-    "sleep 2",
     "execute as @p run damage @e[type=mutantmonsters:mutant_zombie,limit=1,sort=nearest] 1000 minecraft:player_attack by @s",
     "sleep 2",
-    "execute in minecraft:overworld run tp @p 1180.5 301 -73 0 40",
+    "execute at @e[type=mutantmonsters:mutant_zombie,limit=1] run tp @p ~ ~ ~-2 0 35",
     "click",
-    "sleep 12"
+    "execute at @p run tp @p ~ ~ ~-2 0 30",
+    "sleep 12",
+    "gamerule doMobSpawning true"
    ],
    "expect": [
     "if entity @e[type=minecraft:item,nbt={Item:{id:\"mutantmonsters:hulk_hammer\"}}]",
@@ -271,6 +273,7 @@
    "title": "New in 0.66.0: the road to lichdom",
    "commands": [
     "execute in minecraft:overworld run tp @p 0 120 0 0 30",
+    "effect give @p minecraft:resistance 600 4 true",
     "gamemode survival @p",
     "execute as @p run ftbquests open_book 1D55F03E8A550C4E"
    ],
