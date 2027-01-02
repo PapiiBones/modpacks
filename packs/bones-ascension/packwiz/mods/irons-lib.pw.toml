@@ -1,12 +1,12 @@
 name = "irons-lib"
-filename = "irons_lib-1.21.1-2.5.0.jar"
+filename = "irons_lib-1.21.1-2.5.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/9nfaJPtX/versions/UhUo5Pkj/irons_lib-1.21.1-2.5.0.jar"
+url = "https://cdn.modrinth.com/data/9nfaJPtX/versions/pocbypzL/irons_lib-1.21.1-2.5.1.jar"
 hash-format = "sha512"
-hash = "38a3ca43d4056e5d80be54893049bef6d3418af4b6027e94833e2a3cecbae841dcfe77597e99047b9dd334c9b6c5a3898b561466e4e598fb59a83dc7d34ba3ee"
+hash = "c656ba622baf6788ec9376ef30291946b0b1aaa8d205e1b537b24e57124db4c0ae7c276e53ed09df643a65e7e840c7f1052b1f05ac88cfff4f27cad9391e2723"
 
 [update.modrinth]
 mod-id = "9nfaJPtX"
-version = "UhUo5Pkj"
+version = "pocbypzL"

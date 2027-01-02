@@ -544,6 +544,21 @@
      "icon": "minecraft:cracked_stone_bricks",
      "desc": ["Somebody lost a castle, and lost it properly: it is never closer than &e5,000 blocks&r to the centre of the world. Take a plane. A Cartographer who has reached Journeyman sells a &6Lost Castle Map&r, and Explorer's Compass knows it as &elost_castle&r.", "", "Look for the library, the throne room and the things that were hidden on purpose."],
      "tasks": [{"structure": "tlc:lost_castle"}],
-     "rewards": [{"item": "minecraft:enchanted_golden_apple"}, {"xp": 300}]}
+     "rewards": [{"item": "minecraft:enchanted_golden_apple"}, {"xp": 300}]},
+    {"key": "cultist-base", "title": "Members Only", "x": 14, "y": -4, "deps": ["eldritch-rune"], "optional": true,
+     "icon": "discerning_the_eldritch:apothic_key",
+     "desc": ["The cult behind the Eldritch school has a headquarters underground. Corrupted cloth, paper, two Ancient Knowledge Fragments and an echo shard make a &6map&r that leads there.", "", "Cultists fight in waves from trial spawners. Their &6Apothic Keys&r open the vaults."],
+     "tasks": [{"structure": "discerning_the_eldritch:cultist_base"}, {"item": "discerning_the_eldritch:apothic_key"}],
+     "rewards": [{"item": "irons_spellbooks:arcane_essence", "count": 16}, {"xp": 300}]},
+    {"key": "ascended-one", "title": "Behold, My Apotheosis", "x": 16, "y": -4, "deps": ["cultist-base"], "optional": true,
+     "icon": "discerning_the_eldritch:ascended_key",
+     "desc": ["One cultist at the heart of the base does not attack. Come close or speak to him and he becomes &5The Ascended One&r.", "", "He drops high-level scrolls, runes and a heap of arcane essence."],
+     "tasks": [{"advancement": "discerning_the_eldritch:discerning_the_eldritch/main/kill_ascended_one"}],
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "mother-spider", "title": "Mother of All Spiders", "x": 2, "y": -12, "deps": ["mutant-zombie"], "optional": true,
+     "icon": "born_in_chaos_v1:spider_mandible",
+     "desc": ["&cMother Spider&r walks the surface at night, in any biome. Kill the small ones first or you fight the whole family.", "", "Her mandibles make &6Spider Bite&r."],
+     "tasks": [{"kill": "born_in_chaos_v1:mother_spider"}, {"item": "born_in_chaos_v1:spider_mandible"}],
+     "rewards": [{"item": "minecraft:cobweb", "count": 8}, {"xp": 300}]}
   ]
 }

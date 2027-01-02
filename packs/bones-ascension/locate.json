@@ -4,6 +4,7 @@
   "_seed": "bones-ascension",
   "_namespaces": {"igcah": "create-hangars", "nova_structures": "dungeons-and-taverns"},
   "minecraft:overworld": [
+    "goety:crypt", "goety:blighted_shack", "discerning_the_eldritch:cultist_base",
     "hexalia:herbalist_hut",
     "cataclysm:ancient_factory", "cataclysm:cursed_pyramid", "cataclysm:frosted_prison", "cataclysm:sunken_city", "cataclysm:acropolis",
     "bosses_of_mass_destruction:lich_tower", "bosses_of_mass_destruction:void_blossom",
@@ -34,6 +35,6 @@
   "ad_astra:moon": ["ad_astra:moon_dungeon", "ad_astra:lunarian_village", "totw_modded:moon"],
   "ad_astra:mars": ["ad_astra:mars_temple"],
   "ad_astra:venus": ["ad_astra:venus_bullet", "ad_astra:pygro_village"],
-  "aerialhell:aerial_hell": ["aerialhell:lunatic_temple", "aerialhell:golden_nether_prison"],
+  "aerialhell:aerial_hell": ["aerialhell:lunatic_temple", "aerialhell:golden_nether_prison", "aerialhell:shadow_catacombs"],
   "the_bumblezone:the_bumblezone": ["the_bumblezone:sempiternal_sanctum_red", "the_bumblezone:throne_pillar"]
 }

@@ -22,15 +22,15 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arcane_studies.snbt"
-hash = "460846c17888888ee3f560977a924f9204770aee0e2d2bf956f12063716b45d0"
+hash = "a60840f6dc2da390fab6f4a80f493756ad5927184cd298d324d9f760f406502a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ascension.snbt"
-hash = "96bb3c04de81968a6500eabbcbc8f1e83d987ec1195ed14acd011496049c4a25"
+hash = "a4e1c6035bb82c43d0032884bad9d218c1b04c8073dda093a5e8b6df4730c19c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass_age.snbt"
-hash = "13bc4bf48602dda4da2e7f8ed5f49ad18ba126d327f899ade220ff4094d25659"
+hash = "4f315ffc5f1aff0de9b6dfce616eb7b113a7b70f5b9e38e7d60895379c1186c4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/digital_storage.snbt"
@@ -38,7 +38,7 @@ hash = "e10e34b3dc63460ed0bf8396f0f1e1db716c94ce339700b2a4d62629ec1fbd5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dungeon_delving.snbt"
-hash = "ab36e8e14184b6a00fb4aa8fc26cfefa2635a64a9a0d09addb135bd2e1ff2f3b"
+hash = "32f9ae2c6d13670422bee11a8fbdd627b366368e5b6cbca31c673298b552961c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -62,7 +62,7 @@ hash = "77a5cef22565c698d562573e084ff55e8cfe648f2a11a68ddd1ee702b44bc989"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skyward.snbt"
-hash = "13b7e128033240e7f5906b6dcb257d65a4f1ce1231b3c8efff0f63f453a6dd4c"
+hash = "ca836becfecae52e34bc22985a23e968dd467a5660868b0e2d4780ed20b07075"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/space_race.snbt"
@@ -74,7 +74,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "90c0d196c80a26cfccfc7da97fae5f8f423465f5346967ee386bb07726d5bea3"
+hash = "64df640baf3397e98e02a1d646e3023a80d2d3b8429a8f3840b3b4227fbc64cd"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -979,7 +979,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"
-hash = "8850ef31608d37ef4b261c3c985cd4eabd6208f0dce5853cc01b691daeb090ef"
+hash = "0121813386b2915e1e6aba41909e61cb0c22d50e09ebad6a9d0b5e705c9dde4b"
 metafile = true
 
 [[files]]
@@ -1199,7 +1199,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-lib.pw.toml"
-hash = "31213c3ed2e1421faad2ea203e82224d3f0fded974265d607358b272e5717999"
+hash = "55e9f6334717b45d38d7086d778e164d5e683310d879f196d03a4c401418822f"
 metafile = true
 
 [[files]]
@@ -1439,7 +1439,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "7fbad2aa03d6c3cab58c4008cfbc2e9052345aba97990014be8c037cbff73439"
+hash = "fa378b18da5c4972ec11072fec526c6f65702c01ca145639ffc7a7e7c357894a"
 metafile = true
 
 [[files]]
@@ -1659,7 +1659,7 @@ metafile = true
 
 [[files]]
 file = "mods/rustic-delight.pw.toml"
-hash = "8e3eeb17b93ea5c87c2ffafb102c8c4c223fc9438c17fff4299f7d6cd43e1054"
+hash = "d5a6fe2ab99cee5550dfd0ce917a7fc32f6ccaf95bba4eae6a1dc510765342e9"
 metafile = true
 
 [[files]]

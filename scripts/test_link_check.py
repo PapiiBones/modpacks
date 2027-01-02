@@ -1,7 +1,7 @@
-import pathlib, shutil, subprocess, sys, tempfile, unittest, zipfile
+import io, json, pathlib, shutil, subprocess, sys, tempfile, unittest, zipfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from link_check import Klass, broken_links, check_dir
+from link_check import Klass, broken_links, check_dir, newest_nested
 
 
 def k(name, parents=(), members=(), refs=()):
@@ -30,6 +30,24 @@ class BrokenLinks(unittest.TestCase):
         jars = {"mek.jar": [k("mekanism/Ejector", ["net/minecraft/Block"])],
                 "addon.jar": self.addon(CALL, ("mekanism/Gone", "a", "()V"), ("other/Mod", "a", "()V"))}
         self.assertEqual(broken_links(jars), [])
+
+    def test_data_generators_are_not_reported(self):
+        # They only run in the add-on author's workshop, never in the game.
+        jars = {"mek.jar": [k("mekanism/Ejector")], "addon.jar": [k("addon/datagen/Recipes", refs=[CALL])]}
+        self.assertEqual(broken_links(jars), [])
+
+    def test_only_the_newest_bundled_copy_counts(self):
+        # Ars Elemancy bundles Sauce 0.0.29, Ars Elemental 0.0.61: NeoForge loads only the newer one.
+        def jar(version):
+            b = io.BytesIO()
+            with zipfile.ZipFile(b, "w") as z:
+                z.writestr("META-INF/jarjar/metadata.json", json.dumps({"jars": [{
+                    "identifier": {"group": "g", "artifact": "sauce"}, "path": "META-INF/jarjar/sauce.jar",
+                    "version": {"range": "[0,)", "artifactVersion": version}}]}))
+            b.seek(0)
+            return b
+        self.assertEqual(newest_nested({"elemancy.jar": jar("1.21.1-0.0.29.73"), "elemental.jar": jar("1.21.1-0.0.61.100")}),
+                         {("g", "sauce"): ("elemental.jar", "META-INF/jarjar/sauce.jar")})
 
     @unittest.skipUnless(shutil.which("javac"), "needs javac")
     def test_real_class_files(self):

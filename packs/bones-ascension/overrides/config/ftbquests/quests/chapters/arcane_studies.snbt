@@ -1234,5 +1234,129 @@
 			x: 0.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["5ADFF3CB34664860"]
+			icon: {
+				count: 1
+				id: "goety:rotting_focus"
+			}
+			id: "1D55F03E8A550C4E"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6FB8DA2C7D3F49C5"
+					item: {
+						count: 1
+						id: "goety:ectoplasm"
+					}
+					type: "item"
+				}
+				{
+					id: "3E7E27A78E0ADF08"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4673290805AC59B9"
+					item: {
+						count: 1
+						id: "goety:animation_core"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "6174B48CE0769B9B"
+					item: {
+						count: 1
+						id: "goety:rotting_focus"
+					}
+					type: "item"
+				}
+				{
+					advancement: "goety:goety/summon_zombie"
+					criterion: ""
+					id: "13D06C39640A256D"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5ADFF3CB34664860"]
+			icon: {
+				count: 1
+				id: "goety:crystal_ball"
+			}
+			id: "7294E9082691EDD6"
+			optional: true
+			rewards: [
+				{
+					id: "366A67412F64D44B"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "goety:goety/find_blighted_shack"
+					criterion: ""
+					id: "3B6046216CBA9B94"
+					type: "advancement"
+				}
+				{
+					advancement: "goety:goety/kill_a_crone"
+					criterion: ""
+					id: "3E0829C912577055"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1D55F03E8A550C4E"]
+			icon: {
+				count: 1
+				id: "goety:pithos"
+			}
+			id: "2CEB7BC031DE1D84"
+			optional: true
+			rewards: [
+				{
+					id: "350B9327F18DB83C"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+				{
+					id: "41368A2499DEE150"
+					item: {
+						count: 1
+						id: "goety:forbidden_fragment"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "29BE4F2A6569E977"
+					structure: "goety:crypt"
+					type: "structure"
+				}
+				{
+					advancement: "goety:goety/kill_a_skull_lord"
+					criterion: ""
+					id: "6DCE4062DE2AA16F"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 4.0d
+		}
 	]
 }

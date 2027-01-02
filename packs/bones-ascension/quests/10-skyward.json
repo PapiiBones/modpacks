@@ -120,6 +120,16 @@
      "icon": "mobs_of_mythology:drake_spawn_egg",
      "desc": ["A drake that eats from your hand, a basilisk under saddle, a pegasus in the stable and a bronze giant at the gate.", "", "Bring all four home and give them a place worth guarding."],
      "tasks": [{"checkmark": "All four live at your base"}],
-     "rewards": [{"table": "major-bounty"}]}
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "lilith", "title": "Fallen Angel", "x": 16, "y": 4, "deps": ["aerial-hell"], "optional": true,
+     "icon": "aerialhell:lilith_trophy",
+     "desc": ["The &8Shadow Catacombs&r lie in Aerial Hell's shadow biomes: a ground floor, a maze and a second basement. Take the stairs in the middle and keep going down.", "", "Break the &6Dungeon Core&r in the floor of the last room. &cLilith&r looks like an angel, for a moment. Her hits leave you vulnerable, so don't trade blows."],
+     "tasks": [{"advancement": "aerialhell:story/enter_shadow_catacombs_dungeon"}, {"advancement": "aerialhell:story/kill_lilith_boss"}],
+     "rewards": [{"table": "boss-bounty"}]},
+    {"key": "volucite", "title": "Good Vibrations", "x": 18, "y": 4, "deps": ["lunar-priest"], "optional": true,
+     "icon": "aerialhell:volucite_chestplate",
+     "desc": ["&dVolucite&r is rare ore on the highest islands. An &6Oscillator&r (stellar stone around a fluorite) shakes it until it is vibrant.", "", "Carry one vibrant volucite and you fall slowly. Eight make a chestplate with the same trick, and the full set lifts you into the clouds."],
+     "tasks": [{"advancement": "aerialhell:story/vibrate_volucite"}, {"item": "aerialhell:volucite_chestplate"}],
+     "rewards": [{"item": "aerialhell:volucite_vibrant", "count": 4}, {"xp": 300}]}
   ]
 }

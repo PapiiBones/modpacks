@@ -9,11 +9,16 @@ days after the update). This reads the class files of every jar and checks each 
 PARENTS against what the parent's classes declare or inherit. boot_test.py runs it before the boot.
 
 A class that is missing altogether is not reported: add-ons guard optional compat with "is this mod loaded".
+Nor is a call from a data generator, which never runs in the game.
+Mods bundle libraries; of several bundled copies NeoForge loads only the newest, so only that one is read.
 A class whose ancestors leave the mods (Minecraft, NeoForge, Java) can inherit anything, so a miss there isn't either.
 """
-import collections, io, pathlib, struct, sys, zipfile
+import collections, io, json, pathlib, struct, sys, zipfile
 
-PARENTS = ("mekanism/", "com/simibubi/create/", "appeng/")
+from modtoml import _vkey
+
+PARENTS = ("mekanism/", "com/simibubi/create/", "appeng/", "com/hollingsworth/arsnouveau/", "io/redspace/",
+           "com/sammy/malum/", "team/lodestar/", "vectorwing/farmersdelight/", "net/mehvahdjukaar/moonlight/")
 Klass = collections.namedtuple("Klass", "name parents members refs")
 OBJECT = {"getClass", "hashCode", "equals", "toString", "notify", "notifyAll", "wait", "clone"}
 
@@ -62,10 +67,37 @@ def parse_class(b):
     return Klass(cls(this), [x for x in parents if x and x != "java/lang/Object"], members, refs)
 
 
-def read_jar(data, out):
-    """Append every class in a jar (bytes or path), jar-in-jar included, to out."""
+def newest_nested(jars):
+    """{(group, artifact): (jar name, path inside it)} of the newest bundled copy, for {jar name: path or file}."""
+    best = {}
+    for name, data in jars.items():
+        with zipfile.ZipFile(data) as z:
+            if "META-INF/jarjar/metadata.json" not in z.namelist():
+                continue
+            for e in json.loads(z.read("META-INF/jarjar/metadata.json"))["jars"]:
+                key, v = (e["identifier"]["group"], e["identifier"]["artifact"]), _vkey(e["version"]["artifactVersion"])
+                if key not in best or v > best[key][0]:
+                    best[key] = (v, (name, e["path"]))
+    return {key: where for key, (_, where) in best.items()}
+
+
+def outdated_nested(jars, newest):
+    """{jar name: paths of bundled jars that lose to a newer copy in another mod}."""
+    out = {}
+    for name, data in jars.items():
+        with zipfile.ZipFile(data) as z:
+            if "META-INF/jarjar/metadata.json" in z.namelist():
+                out[name] = {e["path"] for e in json.loads(z.read("META-INF/jarjar/metadata.json"))["jars"]
+                             if newest[e["identifier"]["group"], e["identifier"]["artifact"]] != (name, e["path"])}
+    return out
+
+
+def read_jar(data, out, skip=()):
+    """Append every class in a jar (bytes or path), jar-in-jar included except the paths in skip, to out."""
     with zipfile.ZipFile(data) as z:
         for n in z.namelist():
+            if n in skip:
+                continue
             if n.endswith(".jar"):
                 try:
                     read_jar(io.BytesIO(z.read(n)), out)
@@ -106,6 +138,8 @@ def broken_links(jars, parents=PARENTS):
     for jar, ks in jars.items():
         own = {k.name for k in ks}
         for k in ks:
+            if "/datagen/" in k.name:
+                continue
             for owner, name, desc in k.refs:
                 if (owner and owner.startswith(parents) and owner not in own and name not in OBJECT
                         and has_member(classes, owner, (name, desc)) is False):
@@ -114,7 +148,9 @@ def broken_links(jars, parents=PARENTS):
 
 
 def check_dir(mods):
-    return broken_links({j.name: read_jar(j, []) for j in sorted(pathlib.Path(mods).glob("*.jar"))})
+    jars = {j.name: j for j in sorted(pathlib.Path(mods).glob("*.jar"))}
+    skip = outdated_nested(jars, newest_nested(jars))
+    return broken_links({name: read_jar(j, [], skip.get(name, ())) for name, j in jars.items()})
 
 
 if __name__ == "__main__":

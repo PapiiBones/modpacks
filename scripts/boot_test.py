@@ -18,7 +18,7 @@ test (boss arenas that never generate are invisible to a plain boot). Every boot
 also sends "give @a <id>" for each questbook item id and fails on "Unknown item",
 and "execute if entity @e[type=<id>,limit=1]" for each kill-task entity id (fails on an unknown type),
 which catches ids the jar scan can't (a model or lang key with no registered item). The last log lines, any crash report, and mod-loading errors are printed.
-A call into Create, Mekanism or AE2 that no longer resolves fails the test before the boot (see link_check.py).
+A call into a parent mod (Create, Mekanism, AE2, Ars Nouveau, Iron's Spells...) that no longer resolves fails the test before the boot (see link_check.py).
 A recipe, loot table, tag or advancement that fails to load also fails the test, unless packs/<name>/known_errors.json
 lists it (see log_errors.py). If packs/<name>/live.json exists, its in-game checks (see LiveChecks) run before the locates.
 Needs Java 21 on PATH.
@@ -138,7 +138,7 @@ def main():
         print("QUEST ID FAIL (item/entity/advancement not defined by any server-side mod):\n  " + "\n  ".join(bad))
         return 1
 
-    # a call into Create, Mekanism or AE2 that no longer resolves boots fine and crashes when a player gets there
+    # a call into a parent mod that no longer resolves boots fine and crashes when a player gets there
     known_links = log_errors.load_known(pack_dir / "known_errors.json", "links")
     bad, gone = log_errors.split_errors(link_check.check_dir(mods), known_links)
     for e in gone:

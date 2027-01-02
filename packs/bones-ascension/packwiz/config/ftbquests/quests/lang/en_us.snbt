@@ -34,6 +34,8 @@
 	quest.00EDB60E671A8C2E.title: "Keep the Lights On"
 	quest.00FF0B59A3E1B7A6.quest_desc: ["Levitite is a block that floats by itself, so ships stay up without burners. Crystallize Levitite Blend into Levitite."]
 	quest.00FF0B59A3E1B7A6.title: "Unidentified Floating Object"
+	quest.011945BC10FD3416.quest_desc: ["The &8Shadow Catacombs&r lie in Aerial Hell's shadow biomes: a ground floor, a maze and a second basement. Take the stairs in the middle and keep going down.", "", "Break the &6Dungeon Core&r in the floor of the last room. &cLilith&r looks like an angel, for a moment. Her hits leave you vulnerable, so don't trade blows."]
+	quest.011945BC10FD3416.title: "Fallen Angel"
 	quest.013B8B7FEB8E4016.quest_desc: ["Soak planks in creosote to make treated wood for posts, windmills and scaffolding."]
 	quest.013B8B7FEB8E4016.title: "Creosote"
 	quest.0198068DF6384199.quest_desc: ["MEGA Cells adds the Accumulation Processor and cells from 1M up to 256M bytes, plus bigger crafting storage.", "Its press is found the same way as the others, or crafted once you have one."]
@@ -102,6 +104,8 @@
 	quest.0B57DF2B4CD19D7D.title: "Wireless Redstone, Scripted"
 	quest.0B92EBA6DDB589CF.quest_desc: ["Under the swamp lies a maze. Its heart holds the Minoshroom and its axe.", "Its meef stroganoff cures the swamp's hunger curse."]
 	quest.0B92EBA6DDB589CF.title: "The Labyrinth"
+	quest.0BA8D7306FFDCB74.quest_desc: ["Find a &6Blaze Upgrade&r template in a bastion or a Nether fortress. In a smithing table it turns a Blaze Burner and an enchanting table into a &6Blaze Enchanter&r.", "", "Fill it with Liquid Experience, set the level on its panel and hand it a tool. It works like an enchanting table that a Mechanical Arm can run."]
+	quest.0BA8D7306FFDCB74.title: "Blaze of Glory"
 	quest.0BB74240DA6BB712.quest_desc: ["Three more to go, each worse than its little brother.", "", "The &cMutant Skeleton&r falls apart into bones you can wear. The &cMutant Creeper&r blows up when it dies, so step back. The &cMutant Enderman&r copies itself: hit the real one."]
 	quest.0BB74240DA6BB712.title: "Growth Spurt"
 	quest.0BF84803948CCAD7.quest_desc: ["&6Basilisks&r wander the badlands. They hunt monsters and leave you alone unless you hit them first.", "", "Tame one like a horse: climb on with an empty hand until it stops throwing you off. Then add a saddle to steer it and a chest to carry your loot."]
@@ -122,6 +126,8 @@
 	quest.0EE1B815670A6A41.title: "5x: Crystallizer"
 	quest.0F0AB70F3FD711D7.quest_desc: ["A &6Vector Thruster&r swivels to steer while it pushes. Pair it with RCS thrusters and a ship can hover, strafe and turn on the spot."]
 	quest.0F0AB70F3FD711D7.title: "Vectored Flight"
+	quest.0F222E75CB3AF0EE.quest_desc: ["&cMother Spider&r walks the surface at night, in any biome. Kill the small ones first or you fight the whole family.", "", "Her mandibles make &6Spider Bite&r."]
+	quest.0F222E75CB3AF0EE.title: "Mother of All Spiders"
 	quest.0F3E1944D3EF271F.quest_desc: ["A drawer full of paper maps gets messy. Craft a Map Atlas: it holds a stack of maps, fills in new ones as you walk, and shows them all stitched together.", "Add empty maps and paper to keep it growing. Each dimension gets its own atlas."]
 	quest.0F3E1944D3EF271F.title: "Atlas of the World"
 	quest.0F8D142F0510DFA1.quest_desc: ["&7Enderite ore&r hides inside End islands between Y 8 and 32; mine in, since it never touches air. Blast it to scrap, then combine 4 scrap with 4 diamonds for an ingot.", "The Enderite Upgrade Smithing Template turns netherite gear into enderite. It's found in End loot.", "", "On raw numbers it beats &3Siftite&r: tougher armor and twice the durability of netherite. Siftite's edge is that you keep it when you die."]
@@ -249,6 +255,8 @@
 	quest.1CE509012619E915.title: "Black Gold"
 	quest.1D33CE1E16324C2C.quest_desc: ["Flawless budding quartz grows certus forever. Growth accelerators speed it up a lot."]
 	quest.1D33CE1E16324C2C.title: "Certus Farm"
+	quest.1D55F03E8A550C4E.quest_desc: ["Two rituals make your first servant. Blocks within 8 blocks of the altar count, in any layout.", "", "&6Animation Core&r: 15 ladders, 15 rails and a carved pumpkin around the altar. &6Rotting Focus&r: at night, with 16 stone slabs, 16 sculk or Grave Soil, and 8 filled flower pots.", "", "Put the focus in your wand (hold the wand and press the wand focus key) and cast. The &aZombie Servant&r is on your side."]
+	quest.1D55F03E8A550C4E.title: "Friends in Low Places"
 	quest.1D5D5F762EC6DCD8.quest_desc: ["Advanced computers, turtles and monitors are made of gold. They show colour and take mouse clicks, so you can build touchscreen menus."]
 	quest.1D5D5F762EC6DCD8.title: "Golden Hardware"
 	quest.1D7A75F5AC27893B.quest_desc: ["Someone used to ship goods across the lava. The &cNether Port&r is still stacked with supplies, and blazes and wither skeletons guard the docks.", "", "Fire resistance first, looting second."]
@@ -309,6 +317,8 @@
 	quest.254CC144EE20B4DD.title: "Sky's No Longer a Limit"
 	quest.257B11B5ECD76C7A.quest_desc: ["You don't need a portal for every sky. &7Create: Sky Village&r floats brass-and-propeller towns at Y 150 to 250 over the overworld.", "Find a &7Sky Village&r and land on it. Bring a glider, or a Waystone home."]
 	quest.257B11B5ECD76C7A.title: "Village in the Clouds"
+	quest.258FEB4EE29F7171.quest_desc: ["&dVolucite&r is rare ore on the highest islands. An &6Oscillator&r (stellar stone around a fluorite) shakes it until it is vibrant.", "", "Carry one vibrant volucite and you fall slowly. Eight make a chestplate with the same trick, and the full set lifts you into the clouds."]
+	quest.258FEB4EE29F7171.title: "Good Vibrations"
 	quest.25D15EFB3FF74997.quest_desc: ["Finish every Queen's Desire task, then right-click the Bee Queen for her final gift: &6Essence of the Bees&r.", "Productive Bees hives and Create honey lines make the honey-heavy tasks a lot faster."]
 	quest.25D15EFB3FF74997.title: "Journey's End"
 	quest.263675F44BCCC4BB.quest_desc: ["Steel opens the rest of this chapter: engineering blocks, wire, oil rigs and, at the end, Mekanism."]
@@ -367,6 +377,8 @@
 	quest.2C8184DB859D9815.title: "Keep It Stocked"
 	quest.2CB49D7A55E9B7B9.quest_desc: ["A pumpjack over a reservoir pumps crude oil. The Engineer's Manual has the layout."]
 	quest.2CB49D7A55E9B7B9.title: "Strike Oil"
+	quest.2CEB7BC031DE1D84.quest_desc: ["Goety's &8Crypts&r are big, old and far apart. In the grand tomb stands a jar, the &6Pithos&r. Opening it wakes the &cSkull Lord&r.", "", "He can't be hurt while his armored body stands, so break the body first. The tomb chests hold &5Forbidden Fragments&r. Keep every one: nine make a scroll, and the scroll is the road to lichdom."]
+	quest.2CEB7BC031DE1D84.title: "Skull Session"
 	quest.2D85D8DCA25E8135.quest_desc: ["&7Schematic Energistics&r: put a &7Cannon Interface&r next to a Create Schematicannon and it pulls every block for the print straight from ME storage. Big builds without filling chests first."]
 	quest.2D85D8DCA25E8135.title: "Print From Storage"
 	quest.2D90BC092C12DA6C.quest_desc: ["Scoop a &clobster&r off the sea floor with a water bucket.", "", "Light a campfire, put a cauldron on top and pour the lobster in. Five seconds later dinner is served. A furnace works too, but where is the fun in that?"]
@@ -603,6 +615,8 @@
 	quest.4A87416997A20687.title: "Pack Mule"
 	quest.4A96EEF953E52531.quest_desc: ["A windmill or watermill turns a kinetic dynamo. That is free FE for your LV grid."]
 	quest.4A96EEF953E52531.title: "Wind and Water"
+	quest.4AA15F7987F55C27.quest_desc: ["The cult behind the Eldritch school has a headquarters underground. Corrupted cloth, paper, two Ancient Knowledge Fragments and an echo shard make a &6map&r that leads there.", "", "Cultists fight in waves from trial spawners. Their &6Apothic Keys&r open the vaults."]
+	quest.4AA15F7987F55C27.title: "Members Only"
 	quest.4ADD2363B10192FD.quest_desc: ["The &cBerserker&r waits in the shrine's arena. It smashes the ground and raises pillars of salt under you, so keep moving.", "", "It drops Preserved Flesh and two Preserved Templates. With pink salt shards they make a &dSaltbound Tablet&r, and then the pillars are yours."]
 	quest.4ADD2363B10192FD.title: "Reign of Terror"
 	quest.4B42226B6277990E.quest_desc: ["Tier installers turn a machine into a factory that works on 3, 5, 7 or 9 items at once. Speed and energy upgrades stack on top."]
@@ -725,6 +739,8 @@
 	quest.5959D4D9B926F112.title: "One Small Step"
 	quest.597B70A55127D388.quest_desc: ["Monitors placed next to each other merge into one big screen.", "Run `monitor right hello` to show a program on a monitor beside the computer."]
 	quest.597B70A55127D388.title: "Bigger Screens"
+	quest.5A1443629B16F2E4.quest_desc: ["One cultist at the heart of the base does not attack. Come close or speak to him and he becomes &5The Ascended One&r.", "", "He drops high-level scrolls, runes and a heap of arcane essence."]
+	quest.5A1443629B16F2E4.title: "Behold, My Apotheosis"
 	quest.5A30D49502985CD5.quest_desc: ["Starbuncles carry items between chests for you. Bind them with a Dominion Wand."]
 	quest.5A30D49502985CD5.title: "Little Helpers"
 	quest.5A3CD6D139BE5C58.quest_desc: ["Create Ore Excavation hides endless ore veins under the surface. A vein finder points at them, and a drilling machine powered by rotation mines them forever.", "Finite caves, infinite veins: this is the long-term ore source for the whole pack."]
@@ -735,7 +751,7 @@
 	quest.5ABAEAB9AEA1E77E.title: "Forge Your Own Scrolls"
 	quest.5AD01B0D2B102C3C.quest_desc: ["Hexalia's herbalists live in small huts in the wild. Find one: they keep seeds, herbs and brewing gear you can't craft yet."]
 	quest.5AD01B0D2B102C3C.title: "The Herbalist's Hut"
-	quest.5ADFF3CB34664860.quest_desc: ["&7Goety&r is necromancy: a Dark Altar powers rituals, focus wands cast with souls, and undead servants fight for you. Go far enough and you can become a lich.", "Crypts and dark manors in the overworld hold the first pages. Build the altar and the wand."]
+	quest.5ADFF3CB34664860.quest_desc: ["&7Goety&r is necromancy. It starts with a &6Totem of Roots&r: one ectoplasm (wraiths drop it), two lapis and four sticks. Every kill with the totem in your hotbar fills it with souls.", "", "Craft emeralds and lapis around the totem for &aMagic Emeralds&r, amethyst for &6Empty Foci&r, and put the totem between iron, gold and two monster drops (bones, string, gunpowder or rotten flesh) for &8Cursed Ingots&r. That is enough for the altar and the wand.", "", "The altar runs on a &6Cursed Cage&r right below it, with a filled totem inside."]
 	quest.5ADFF3CB34664860.title: "The Dark Arts"
 	quest.5BA85FD9B98F5D48.quest_desc: ["Brew inks up to Legendary in the Alchemist Cauldron to inscribe the strongest scrolls."]
 	quest.5BA85FD9B98F5D48.title: "Legendary Ink"
@@ -834,6 +850,8 @@
 	quest.66F97C7BE479262D.title: "Mix It Up"
 	quest.66FA7BBDB16FB5A2.quest_desc: ["Deep in dark forests and old taigas stands &7Structory's&r Old Manor. Its owners are gone. The &5witches&r who moved in are not.", "Find it, and work your way up: the best chest is upstairs."]
 	quest.66FA7BBDB16FB5A2.title: "The Old Manor"
+	quest.67C679B78C2C2379.quest_desc: ["The &6Printer&r copies books, and that includes &benchanted books&r. Put the original in its filter slot, pump in Liquid Experience and run plain books underneath.", "", "One good book is all you ever need to find."]
+	quest.67C679B78C2C2379.title: "Copy That"
 	quest.68112B8BACA61EED.quest_desc: ["The &eMechanical Chisel&r turns Rechiseled from a hand tool into a factory step. Pick a pattern, feed it a belt of stone or planks, and every block comes out carved.", "Pair it with a Mechanical Saw and a Depot and a whole build's worth of decor makes itself."]
 	quest.68112B8BACA61EED.title: "Chisel on a Belt"
 	quest.682DBC3C8931A6C4.quest_desc: ["An ME Drive holds 10 storage cells. Start with 4k cells, then upgrade.", "Each cell holds up to 63 item types."]
@@ -950,6 +968,10 @@
 	quest.71141BFD7698F41E.title: "Bind a Foliot"
 	quest.71441853010AE640.quest_desc: ["&5Nullscape&r reshapes the outer End: floating islands, crystal spires, and the bones of dragons that came before.", "Find a dragon skeleton."]
 	quest.71441853010AE640.title: "Bones in the Void"
+	quest.7283ECF226E90E3D.quest_desc: ["The last page of the Dark Arts. Read a &5Forbidden Scroll&r, build an &6Arca&r and bind yourself to it.", "", "Brew the &5Potion of Transformation&r in a Necroturgy ritual: it takes Unholy Blood from the Apostle, a Totem of Undying, a villager and a lot of soul energy. Drink it &eonly under a full moon&r, with the Arca ready. You die, and get up again.", "", "A lich never drowns or starves and most undead leave you alone. Sunlight burns, so wear a hat."]
+	quest.7283ECF226E90E3D.title: "Lich, Please"
+	quest.7294E9082691EDD6.quest_desc: ["A &8Blighted Shack&r looks empty. There is only a crystal ball on the table. Explorer's Compass finds the shack.", "", "Touch the ball and the &cCrone&r comes home. She drinks and throws brews and hurts whoever hits her up close, so bring milk and a bow."]
+	quest.7294E9082691EDD6.title: "Which Witch?"
 	quest.72C8ECC3B1036146.quest_desc: ["Goety's Final Terminal stands on the outer End islands. Summon and defeat the &7Apostle&r, a fire-and-thunder caster with a second phase."]
 	quest.72C8ECC3B1036146.title: "The Apostle"
 	quest.7340B4676347B9E4.quest_desc: ["Activate waystones in villages to teleport between them. Craft your own for home."]

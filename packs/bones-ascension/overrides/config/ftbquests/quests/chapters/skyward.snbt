@@ -783,5 +783,81 @@
 			x: -4.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["4BDA6B41982A566D"]
+			icon: {
+				count: 1
+				id: "aerialhell:lilith_trophy"
+			}
+			id: "011945BC10FD3416"
+			optional: true
+			rewards: [
+				{
+					id: "648C4951802BDFA7"
+					table_id: 457991171985367070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "aerialhell:story/enter_shadow_catacombs_dungeon"
+					criterion: ""
+					id: "079AB515EBFD320E"
+					type: "advancement"
+				}
+				{
+					advancement: "aerialhell:story/kill_lilith_boss"
+					criterion: ""
+					id: "4A73F614ACADA01C"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7560D71EAAD9D599"]
+			icon: {
+				count: 1
+				id: "aerialhell:volucite_chestplate"
+			}
+			id: "258FEB4EE29F7171"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6ACF959F446881E0"
+					item: {
+						count: 1
+						id: "aerialhell:volucite_vibrant"
+					}
+					type: "item"
+				}
+				{
+					id: "527F0DB4F0507C99"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "aerialhell:story/vibrate_volucite"
+					criterion: ""
+					id: "20161F3BA9867B7A"
+					type: "advancement"
+				}
+				{
+					count: 1L
+					id: "26F76B06B310F012"
+					item: {
+						count: 1
+						id: "aerialhell:volucite_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 4.0d
+		}
 	]
 }

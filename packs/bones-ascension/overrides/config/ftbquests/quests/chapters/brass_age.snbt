@@ -1616,5 +1616,93 @@
 			x: 16.0d
 			y: -6.0d
 		}
+		{
+			dependencies: ["7470789CEC3E682D"]
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:blaze_enchanter"
+			}
+			id: "0BA8D7306FFDCB74"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "3A3A182CB324D722"
+					item: {
+						count: 1
+						id: "create:experience_nugget"
+					}
+					type: "item"
+				}
+				{
+					id: "6EABDC42AF54EF89"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "776373F8E733E8AD"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_enchanter"
+					}
+					type: "item"
+				}
+				{
+					advancement: "create_enchantment_industry:blazing_enchantment"
+					criterion: ""
+					id: "6DA02F861BED292D"
+					type: "advancement"
+				}
+			]
+			x: 13.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0BA8D7306FFDCB74"]
+			icon: {
+				count: 1
+				id: "create_enchantment_industry:printer"
+			}
+			id: "67C679B78C2C2379"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "6DCEA84AACBDCF2E"
+					item: {
+						count: 1
+						id: "minecraft:book"
+					}
+					type: "item"
+				}
+				{
+					id: "487E394D1991343B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "22E37EAED5BCC8FE"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:printer"
+					}
+					type: "item"
+				}
+				{
+					advancement: "create_enchantment_industry:copiable_mystery"
+					criterion: ""
+					id: "626858FACF2631BF"
+					type: "advancement"
+				}
+			]
+			x: 13.0d
+			y: 5.0d
+		}
 	]
 }

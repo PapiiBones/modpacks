@@ -1096,5 +1096,31 @@
 			x: 10.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["72C8ECC3B1036146", "2CEB7BC031DE1D84"]
+			icon: {
+				count: 1
+				id: "goety:undeath_potion"
+			}
+			id: "7283ECF226E90E3D"
+			optional: true
+			rewards: [
+				{
+					id: "0D0E97FBDFA88EB9"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "goety:goety/become_lich"
+					criterion: ""
+					id: "429A643B38FC457F"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+		}
 	]
 }

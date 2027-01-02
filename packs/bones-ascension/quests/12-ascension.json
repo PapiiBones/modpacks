@@ -173,6 +173,11 @@
      "icon": "minecraft:filled_map",
      "desc": ["A city on the ground, a city in the fire, a village in the clouds and a village in the void. You have stood in all four.", "", "Bones Ascension has no bigger sights than these. Send the postcards."],
      "tasks": [{"checkmark": "I have seen it all"}],
-     "rewards": [{"table": "major-bounty"}, {"levels": 10}]}
+     "rewards": [{"table": "major-bounty"}, {"levels": 10}]},
+    {"key": "lich-form", "title": "Lich, Please", "x": 14, "y": 2, "deps": ["apostle", "arcane-studies:goety-crypt"], "optional": true,
+     "icon": "goety:undeath_potion",
+     "desc": ["The last page of the Dark Arts. Read a &5Forbidden Scroll&r, build an &6Arca&r and bind yourself to it.", "", "Brew the &5Potion of Transformation&r in a Necroturgy ritual: it takes Unholy Blood from the Apostle, a Totem of Undying, a villager and a lot of soul energy. Drink it &eonly under a full moon&r, with the Arca ready. You die, and get up again.", "", "A lich never drowns or starves and most undead leave you alone. Sunlight burns, so wear a hat."],
+     "tasks": [{"advancement": "goety:goety/become_lich"}],
+     "rewards": [{"table": "major-bounty"}]}
   ]
 }

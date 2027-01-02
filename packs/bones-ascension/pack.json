@@ -1,6 +1,6 @@
 {
   "name": "Bones Ascension",
-  "version": "0.65.0",
+  "version": "0.66.0",
   "tagline": "Tech, magic and exploration with a questbook. Our own FTB-style kitchen-sink pack.",
   "description": "Progress from vanilla to Create machines, Mekanism power and AE2 storage, branching into Ars Nouveau, Iron's Spells and Occultism, across a Terralith world with reworked structures. Guided by an FTB Quests book.",
   "minecraft": "1.21.1",
@@ -185,7 +185,9 @@
       "side": "both",
       "category": "magic",
       "why": "Spell schools, bosses and spellbooks",
-      "chapter": "dungeon-delving"
+      "chapter": "dungeon-delving",
+      "pin": "1.21.1-3.16.5",
+      "pin_reason": "4.0.0 (2026-12-30) is a major rewrite on a new library (Skillcasting). Ace's Spell Utils says its add-ons break with it, and link_check.py finds calls that no longer exist in Familiars, Ars 'n Spells, Discerning the Eldritch and Simply Swords (2027-01-02). Unpin with aces-spell-utils once link_check.py passes."
     },
     {
       "slug": "irons-lib",
@@ -1071,7 +1073,9 @@
       "side": "both",
       "category": "library",
       "why": "Library for Discerning the Eldritch",
-      "chapter": "core"
+      "chapter": "core",
+      "pin": "1.2.7.5-1.21.1",
+      "pin_reason": "1.3.0 (2026-12-31) needs Iron's Spells 4.0, which is held back (see irons-spells-n-spellbooks). Unpin them together."
     },
     {
       "slug": "azurelib",

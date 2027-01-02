@@ -2285,9 +2285,9 @@
   "size": 788562
  },
  "farmers-delight": {
-  "filename": "FarmersDelight-1.21.1-1.3.4.jar",
+  "filename": "FarmersDelight-1.21.1-1.3.5.jar",
   "provides": {
-   "farmersdelight": "1.3.4"
+   "farmersdelight": "1.3.5"
   },
   "requires": {},
   "incompatible": {},
@@ -2295,7 +2295,7 @@
   "platform": {
    "farmersdelight": "[21.1.219,)"
   },
-  "size": 3160490
+  "size": 3185634
  },
  "fastworkbench": {
   "filename": "FastWorkbench-1.21.1-9.1.3.jar",
@@ -2985,9 +2985,9 @@
   "size": 733232
  },
  "irons-lib": {
-  "filename": "irons_lib-1.21.1-2.5.0.jar",
+  "filename": "irons_lib-1.21.1-2.5.1.jar",
   "provides": {
-   "irons_lib": "1.21.1-2.5.0"
+   "irons_lib": "1.21.1-2.5.1"
   },
   "requires": {
    "geckolib": "BOTH"
@@ -2999,9 +2999,9 @@
    "geckolib": "4.9.3"
   },
   "platform": {
-   "irons_lib": "[21.1.221,)"
+   "irons_lib": "[21.1.228,)"
   },
-  "size": 515870
+  "size": 502402
  },
  "irons-spells-n-spellbooks": {
   "filename": "irons_spellbooks-1.21.1-3.16.5.jar",
@@ -3706,10 +3706,10 @@
   "size": 2442277
  },
  "moonlight": {
-  "filename": "moonlight-1.21.1-3.9.12-neoforge.jar",
+  "filename": "moonlight-1.21.1-3.9.14-neoforge.jar",
   "provides": {
    "codecui": "1.21.1-1.4.13",
-   "moonlight": "1.21.1-3.9.12",
+   "moonlight": "1.21.1-3.9.14",
    "sablecompanion": "1.6.0"
   },
   "requires": {},
@@ -3718,7 +3718,7 @@
   "platform": {
    "sablecompanion": "[21.1.80,)"
   },
-  "size": 2397437
+  "size": 2398143
  },
  "morethermalevaporation": {
   "filename": "morethermalevaporation-3.2.2-1.21.1.jar",
@@ -4369,9 +4369,9 @@
   "size": 76369
  },
  "rustic-delight": {
-  "filename": "rusticdelight-neoforge-1.21-1.8.0.jar",
+  "filename": "rusticdelight-neoforge-1.21-1.8.1.jar",
   "provides": {
-   "rusticdelight": "1.8.0"
+   "rusticdelight": "1.8.1"
   },
   "requires": {
    "farmersdelight": "BOTH"
@@ -4383,7 +4383,7 @@
   "platform": {
    "rusticdelight": "[21.1.219,)"
   },
-  "size": 1093463
+  "size": 1093788
  },
  "rustling-leaves": {
   "filename": "rustling_leaves-neoforge-1.21.1-2.9.4.jar",

@@ -132,7 +132,7 @@
      "tasks": [{"item": "theurgy:calcination_oven"}, {"item": "theurgy:liquefaction_cauldron"}],
      "rewards": [{"xp": 200}]},
     {"key": "dark-altar", "title": "The Dark Arts", "x": 14, "y": 4, "deps": ["familiar"], "optional": true,
-     "desc": ["&7Goety&r is necromancy: a Dark Altar powers rituals, focus wands cast with souls, and undead servants fight for you. Go far enough and you can become a lich.", "Crypts and dark manors in the overworld hold the first pages. Build the altar and the wand."],
+     "desc": ["&7Goety&r is necromancy. It starts with a &6Totem of Roots&r: one ectoplasm (wraiths drop it), two lapis and four sticks. Every kill with the totem in your hotbar fills it with souls.", "", "Craft emeralds and lapis around the totem for &aMagic Emeralds&r, amethyst for &6Empty Foci&r, and put the totem between iron, gold and two monster drops (bones, string, gunpowder or rotten flesh) for &8Cursed Ingots&r. That is enough for the altar and the wand.", "", "The altar runs on a &6Cursed Cage&r right below it, with a filled totem inside."],
      "tasks": [{"item": "goety:dark_altar"}, {"item": "goety:dark_wand"}],
      "rewards": [{"xp": 300}]},
     {"key": "elemental-focus", "title": "An Elemental Focus", "x": 16, "y": -2, "deps": ["archmage"], "optional": true,
@@ -174,6 +174,21 @@
     {"key": "herbalist-hut", "title": "The Herbalist's Hut", "x": 0, "y": 6, "deps": ["hedge-witch"], "optional": true,
      "desc": ["Hexalia's herbalists live in small huts in the wild. Find one: they keep seeds, herbs and brewing gear you can't craft yet."],
      "tasks": [{"structure": "hexalia:herbalist_hut"}],
-     "rewards": [{"xp": 200}]}
+     "rewards": [{"xp": 200}]},
+    {"key": "goety-servant", "title": "Friends in Low Places", "x": 16, "y": 4, "deps": ["dark-altar"], "optional": true,
+     "icon": "goety:rotting_focus",
+     "desc": ["Two rituals make your first servant. Blocks within 8 blocks of the altar count, in any layout.", "", "&6Animation Core&r: 15 ladders, 15 rails and a carved pumpkin around the altar. &6Rotting Focus&r: at night, with 16 stone slabs, 16 sculk or Grave Soil, and 8 filled flower pots.", "", "Put the focus in your wand (hold the wand and press the wand focus key) and cast. The &aZombie Servant&r is on your side."],
+     "tasks": [{"item": "goety:animation_core"}, {"item": "goety:rotting_focus"}, {"advancement": "goety:goety/summon_zombie"}],
+     "rewards": [{"item": "goety:ectoplasm", "count": 4}, {"xp": 300}]},
+    {"key": "goety-crone", "title": "Which Witch?", "x": 16, "y": 6, "deps": ["dark-altar"], "optional": true,
+     "icon": "goety:crystal_ball",
+     "desc": ["A &8Blighted Shack&r looks empty. There is only a crystal ball on the table. Explorer's Compass finds the shack.", "", "Touch the ball and the &cCrone&r comes home. She drinks and throws brews and hurts whoever hits her up close, so bring milk and a bow."],
+     "tasks": [{"advancement": "goety:goety/find_blighted_shack"}, {"advancement": "goety:goety/kill_a_crone"}],
+     "rewards": [{"table": "boss-bounty"}]},
+    {"key": "goety-crypt", "title": "Skull Session", "x": 18, "y": 4, "deps": ["goety-servant"], "optional": true,
+     "icon": "goety:pithos",
+     "desc": ["Goety's &8Crypts&r are big, old and far apart. In the grand tomb stands a jar, the &6Pithos&r. Opening it wakes the &cSkull Lord&r.", "", "He can't be hurt while his armored body stands, so break the body first. The tomb chests hold &5Forbidden Fragments&r. Keep every one: nine make a scroll, and the scroll is the road to lichdom."],
+     "tasks": [{"structure": "goety:crypt"}, {"advancement": "goety:goety/kill_a_skull_lord"}],
+     "rewards": [{"table": "boss-bounty"}, {"item": "goety:forbidden_fragment"}]}
   ]
 }

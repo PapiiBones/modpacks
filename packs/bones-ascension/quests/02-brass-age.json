@@ -196,6 +196,16 @@
      "icon": "bellsandwhistles:metro_casing",
      "desc": ["Three mods, one project: a &6metro&r. Let the Tunnel Digger bore the line between two of your bases, lay Create track behind it, and dress the train in &7Metro Casing&r.", "", "The digger's tunnel is just the start: check that your train fits before you lay the whole line."],
      "tasks": [{"item": "create:track", "count": 128}, {"item": "bellsandwhistles:metro_casing", "count": 64}, {"item": "create:track_station", "count": 2}],
-     "rewards": [{"item": "create:railway_casing", "count": 16}, {"xp": 250}]}
+     "rewards": [{"item": "create:railway_casing", "count": 16}, {"xp": 250}]},
+    {"key": "blaze-enchanter", "title": "Blaze of Glory", "x": 13, "y": 3, "deps": ["xp"], "optional": true,
+     "icon": "create_enchantment_industry:blaze_enchanter",
+     "desc": ["Find a &6Blaze Upgrade&r template in a bastion or a Nether fortress. In a smithing table it turns a Blaze Burner and an enchanting table into a &6Blaze Enchanter&r.", "", "Fill it with Liquid Experience, set the level on its panel and hand it a tool. It works like an enchanting table that a Mechanical Arm can run."],
+     "tasks": [{"item": "create_enchantment_industry:blaze_enchanter"}, {"advancement": "create_enchantment_industry:blazing_enchantment"}],
+     "rewards": [{"item": "create:experience_nugget", "count": 16}, {"xp": 200}]},
+    {"key": "book-printer", "title": "Copy That", "x": 13, "y": 5, "deps": ["blaze-enchanter"], "optional": true,
+     "icon": "create_enchantment_industry:printer",
+     "desc": ["The &6Printer&r copies books, and that includes &benchanted books&r. Put the original in its filter slot, pump in Liquid Experience and run plain books underneath.", "", "One good book is all you ever need to find."],
+     "tasks": [{"item": "create_enchantment_industry:printer"}, {"advancement": "create_enchantment_industry:copiable_mystery"}],
+     "rewards": [{"item": "minecraft:book", "count": 16}, {"xp": 300}]}
   ]
 }

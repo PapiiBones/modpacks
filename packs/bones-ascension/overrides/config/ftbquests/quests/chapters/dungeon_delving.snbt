@@ -3793,5 +3793,118 @@
 			x: -8.0d
 			y: 2.0d
 		}
+		{
+			dependencies: ["4EF283FD0E152D45"]
+			icon: {
+				count: 1
+				id: "discerning_the_eldritch:apothic_key"
+			}
+			id: "4AA15F7987F55C27"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "60F87B9B3249DB8B"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "0F1BC868171981C8"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "32D4B602D4924A2E"
+					structure: "discerning_the_eldritch:cultist_base"
+					type: "structure"
+				}
+				{
+					count: 1L
+					id: "62D0E79FA23129EE"
+					item: {
+						count: 1
+						id: "discerning_the_eldritch:apothic_key"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4AA15F7987F55C27"]
+			icon: {
+				count: 1
+				id: "discerning_the_eldritch:ascended_key"
+			}
+			id: "5A1443629B16F2E4"
+			optional: true
+			rewards: [
+				{
+					id: "51330F9ED0E8E9B8"
+					table_id: 1719530794898119033L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "discerning_the_eldritch:discerning_the_eldritch/main/kill_ascended_one"
+					criterion: ""
+					id: "34DB8BF46F29898B"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["04BB3BEC4B95BF76"]
+			icon: {
+				count: 1
+				id: "born_in_chaos_v1:spider_mandible"
+			}
+			id: "0F222E75CB3AF0EE"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6C41AE272E17C270"
+					item: {
+						count: 1
+						id: "minecraft:cobweb"
+					}
+					type: "item"
+				}
+				{
+					id: "2F1A6D4E3FB3BBB6"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					entity: "born_in_chaos_v1:mother_spider"
+					id: "50F8396CD46F0FBA"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 1L
+					id: "0A26A5C1A20BBDB5"
+					item: {
+						count: 1
+						id: "born_in_chaos_v1:spider_mandible"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -12.0d
+		}
 	]
 }
