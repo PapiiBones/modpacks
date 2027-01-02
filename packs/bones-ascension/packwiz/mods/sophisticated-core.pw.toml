@@ -1,12 +1,12 @@
 name = "sophisticated-core"
-filename = "sophisticatedcore-1.21.1-1.5.49.2524.jar"
+filename = "sophisticatedcore-1.21.1-1.5.56.2579.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/nmoqTijg/versions/SK3rLYCp/sophisticatedcore-1.21.1-1.5.49.2524.jar"
+url = "https://cdn.modrinth.com/data/nmoqTijg/versions/K13jerwk/sophisticatedcore-1.21.1-1.5.56.2579.jar"
 hash-format = "sha512"
-hash = "27b2cfd8fc3e7628ecb1e65f6ca57297044914b897bb3b8ea03e99c550c6d116d9dc2e270124d5452802f545000933ebaa80cb23d894830e2a0410d05112f760"
+hash = "2ee5efa4415ca5bdb489a7bc818b8a8339ec7fe8ff3512aabe621cff46f03c58a7b846bdec5fa14d21918055bb41a3ffa364c4fbfc59ffc99d6bc64014116aeb"
 
 [update.modrinth]
 mod-id = "nmoqTijg"
-version = "SK3rLYCp"
+version = "K13jerwk"

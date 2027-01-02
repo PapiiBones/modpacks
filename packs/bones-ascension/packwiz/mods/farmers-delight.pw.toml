@@ -1,12 +1,12 @@
 name = "farmers-delight"
-filename = "FarmersDelight-1.21.1-1.3.4.jar"
+filename = "FarmersDelight-1.21.1-1.3.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar"
+url = "https://cdn.modrinth.com/data/R2OftAxM/versions/xd71usVs/FarmersDelight-1.21.1-1.3.5.jar"
 hash-format = "sha512"
-hash = "1f6f8796469f747cff36f477b4f589a3d69613882399f9ee7f86db36c7bca9aa4828731f43db15dc6c7f5a4c1bbe3d4092a232e8cef010b09cec0581848fda90"
+hash = "1568aafb0bd6ae61ef73174d1596b67910d70e03c32f0fd57fb3427952b6d25c877b4e49726621f79fca4843d2f651c8b811a4f87bf87b352192c7f8881f2c0d"
 
 [update.modrinth]
 mod-id = "R2OftAxM"
-version = "XTVZDOol"
+version = "xd71usVs"

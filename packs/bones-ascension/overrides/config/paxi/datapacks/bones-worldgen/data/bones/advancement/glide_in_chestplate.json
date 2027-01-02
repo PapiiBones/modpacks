@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:adventure/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:elytra"
+    },
+    "title": "Dressed to Fly",
+    "description": "Glide with a chestplate on"
+  },
+  "criteria": {
+    "glide": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "nbt": "{FallFlying:1b}",
+              "equipment": {
+                "chest": {
+                  "items": "#minecraft:chest_armor"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

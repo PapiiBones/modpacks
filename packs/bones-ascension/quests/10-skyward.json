@@ -110,6 +110,26 @@
     {"key": "linkage", "title": "Flexible Drive", "x": 6, "y": -4, "deps": ["sky-captain"], "optional": true,
      "desc": ["A &6Brass Universal Joint&r carries rotation across angles and between linked ships, and a &6Hydraulic Rod&r pushes and pulls between them. Folding wings, swinging cranes, towed barges."],
      "tasks": [{"item": "aeronautics_utility_objects:brass_universal_joint"}],
-     "rewards": [{"xp": 250}]}
+     "rewards": [{"xp": 250}]},
+    {"key": "pegasus", "title": "On White Wings", "x": -2, "y": 2, "deps": ["getting-started:iron"], "optional": true,
+     "icon": "mobs_of_mythology:pegasus_spawn_egg",
+     "desc": ["A rare &fPegasus&r sometimes grazes in the mountains by day.", "", "Tame it like a horse: climb on with an empty hand until it accepts you. It needs no saddle. Press &ejump&r to leap and &ejump again&r in the air to fly. You can't get off until you land, which is probably for the best."],
+     "tasks": [{"advancement": "bones:fly_pegasus"}],
+     "rewards": [{"item": "minecraft:golden_apple"}, {"item": "minecraft:hay_block", "count": 4}]},
+    {"key": "bestiary", "title": "Living Myths", "x": -4, "y": 2, "deps": ["pegasus", "dungeon-delving:drake", "dungeon-delving:basilisk", "mekanism:automaton"], "optional": true,
+     "icon": "mobs_of_mythology:drake_spawn_egg",
+     "desc": ["A drake that eats from your hand, a basilisk under saddle, a pegasus in the stable and a bronze giant at the gate.", "", "Bring all four home and give them a place worth guarding."],
+     "tasks": [{"checkmark": "All four live at your base"}],
+     "rewards": [{"table": "major-bounty"}]},
+    {"key": "lilith", "title": "Fallen Angel", "x": 16, "y": 4, "deps": ["aerial-hell"], "optional": true,
+     "icon": "aerialhell:lilith_trophy",
+     "desc": ["The &8Shadow Catacombs&r lie in Aerial Hell's shadow biomes: a ground floor, a maze and a second basement. Take the stairs in the middle and keep going down.", "", "Break the &6Dungeon Core&r in the floor of the last room. &cLilith&r looks like an angel, for a moment. Her hits leave you vulnerable, so don't trade blows."],
+     "tasks": [{"advancement": "aerialhell:story/enter_shadow_catacombs_dungeon"}, {"advancement": "aerialhell:story/kill_lilith_boss"}],
+     "rewards": [{"table": "boss-bounty"}]},
+    {"key": "volucite", "title": "Good Vibrations", "x": 18, "y": 4, "deps": ["lunar-priest"], "optional": true,
+     "icon": "aerialhell:volucite_chestplate",
+     "desc": ["&dVolucite&r is rare ore on the highest islands. An &6Oscillator&r (stellar stone around a fluorite) shakes it until it is vibrant.", "", "Carry one vibrant volucite and you fall slowly. Eight make a chestplate with the same trick, and the full set lifts you into the clouds."],
+     "tasks": [{"advancement": "aerialhell:story/vibrate_volucite"}, {"item": "aerialhell:volucite_chestplate"}],
+     "rewards": [{"item": "aerialhell:volucite_vibrant", "count": 4}, {"xp": 300}]}
   ]
 }

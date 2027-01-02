@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:husbandry/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:feather"
+    },
+    "title": "On White Wings",
+    "description": "Take a tamed Pegasus into the air"
+  },
+  "criteria": {
+    "fly": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": "mobs_of_mythology:pegasus",
+                "nbt": "{Tame:1b}",
+                "flags": {
+                  "is_on_ground": false
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

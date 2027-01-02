@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:adventure/root",
+  "display": {
+    "icon": {
+      "id": "computercraft:computer_advanced"
+    },
+    "title": "Have You Tried Turning It Off and On Again?",
+    "description": "Trade with a Computer Scientist"
+  },
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:villager",
+              "nbt": "{VillagerData:{profession:\"advancedperipherals:computer_scientist\"}}"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

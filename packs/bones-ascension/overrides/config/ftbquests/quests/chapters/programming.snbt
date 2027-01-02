@@ -854,5 +854,44 @@
 			x: 10.0d
 			y: -6.0d
 		}
+		{
+			dependencies: ["62D4E22862F0F6AD"]
+			icon: {
+				count: 1
+				id: "computercraft:computer_advanced"
+			}
+			id: "56A009415CF2AD0B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7E6D8198512E2EB7"
+					item: {
+						count: 1
+						id: "advancedperipherals:peripheral_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "640485029749E665"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "bones:trade_computer_scientist"
+					criterion: ""
+					id: "0040819701BDEA33"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
 	]
 }

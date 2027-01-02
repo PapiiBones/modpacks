@@ -1,0 +1,64 @@
+{
+  "parent": "minecraft:husbandry/root",
+  "display": {
+    "icon": {
+      "id": "alshanex_familiars:familiar_guide"
+    },
+    "title": "A Familiar Face",
+    "description": "Tame any spellcasting familiar"
+  },
+  "criteria": {
+    "archmage": {
+      "trigger": "familiarslib:archmage_taming"
+    },
+    "cleric": {
+      "trigger": "familiarslib:cleric_taming"
+    },
+    "dragoon": {
+      "trigger": "familiarslib:dragoon_taming"
+    },
+    "druid": {
+      "trigger": "familiarslib:druid_taming"
+    },
+    "frostling": {
+      "trigger": "familiarslib:frostling_taming"
+    },
+    "hunter": {
+      "trigger": "familiarslib:hunter_taming"
+    },
+    "illusionist": {
+      "trigger": "familiarslib:illusionist_taming"
+    },
+    "mage": {
+      "trigger": "familiarslib:mage_taming"
+    },
+    "necromancer": {
+      "trigger": "familiarslib:necromancer_taming"
+    },
+    "plague": {
+      "trigger": "familiarslib:plague_taming"
+    },
+    "scorcher": {
+      "trigger": "familiarslib:scorcher_taming"
+    },
+    "summoner": {
+      "trigger": "familiarslib:summoner_taming"
+    }
+  },
+  "requirements": [
+    [
+      "archmage",
+      "cleric",
+      "dragoon",
+      "druid",
+      "frostling",
+      "hunter",
+      "illusionist",
+      "mage",
+      "necromancer",
+      "plague",
+      "scorcher",
+      "summoner"
+    ]
+  ]
+}

@@ -1,12 +1,12 @@
 name = "create-dragons-plus"
-filename = "CreateDragonsPlus-1.11.9.jar"
+filename = "CreateDragonsPlus-1.11.10.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/dzb1a5WV/versions/b0u9vk8C/CreateDragonsPlus-1.11.9.jar"
+url = "https://cdn.modrinth.com/data/dzb1a5WV/versions/U3tvQkHl/CreateDragonsPlus-1.11.10.jar"
 hash-format = "sha512"
-hash = "43299e49afe7132515aa8ad545b8c9566d90f12cfb39456b3d6e1ebc8e03f05787fbc420e7cc9495df4d6b585d13e7a4c4c7385f82f20aeb829c9491b725af53"
+hash = "a45688d4b94800c0627bcc895ec61f7eef9cdb1e78c6b946d703ed8d50164742ac9e06de4d05e51c8ce61c0b0ab20bb3205dc8230f27993335e6cde212000ab2"
 
 [update.modrinth]
 mod-id = "dzb1a5WV"
-version = "b0u9vk8C"
+version = "U3tvQkHl"
