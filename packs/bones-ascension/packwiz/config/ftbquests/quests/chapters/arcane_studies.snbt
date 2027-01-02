@@ -458,6 +458,10 @@
 		}
 		{
 			dependencies: ["69071F3CCD3370DB"]
+			icon: {
+				count: 1
+				id: "occultism:book_of_binding_bound_foliot"
+			}
 			id: "71141BFD7698F41E"
 			rewards: [
 				{
@@ -479,6 +483,10 @@
 		}
 		{
 			dependencies: ["71141BFD7698F41E"]
+			icon: {
+				count: 1
+				id: "occultism:storage_controller_base"
+			}
 			id: "0DB614DA11ED1D81"
 			rewards: [
 				{
@@ -500,6 +508,10 @@
 		}
 		{
 			dependencies: ["71141BFD7698F41E"]
+			icon: {
+				count: 1
+				id: "occultism:familiar_ring"
+			}
 			id: "064F22D95384DEA4"
 			optional: true
 			rewards: [
@@ -522,6 +534,10 @@
 		}
 		{
 			dependencies: ["0DB614DA11ED1D81"]
+			icon: {
+				count: 1
+				id: "occultism:book_of_binding_bound_afrit"
+			}
 			id: "65803F63821132BC"
 			rewards: [
 				{

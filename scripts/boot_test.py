@@ -73,6 +73,38 @@ def missing_quest_ids(pack_dir, mods):
     return sorted(f"{k} {i}" for k, v in used.items() for i in v - known[k])
 
 
+def broken_borrowed_icons(pack_dir, mods):
+    """"chapter/quest: advancement shows item" for each quest that borrows an icon the game can't draw.
+
+    A quest without an "icon" whose first task is an advancement shows that advancement's icon. Occultism uses a dummy
+    item there whose model has a parent it never ships, so the book showed the missing-texture square."""
+    quests = {}
+    for f in sorted((pack_dir / "quests").glob("*.json")):
+        for q in json.loads(f.read_text())["quests"]:
+            if not q.get("icon") and (adv := q["tasks"][0].get("advancement")):
+                quests.setdefault(adv, []).append(f"{f.stem}/{q['key']}")
+    bad = []
+    for jar in sorted(mods.glob("*.jar")):
+        with zipfile.ZipFile(jar) as z:
+            names = set(z.namelist())
+
+            def load(name):
+                return json.loads(z.read(name).decode("utf-8-sig"), strict=False)
+
+            for adv, users in quests.items():
+                ns, path = adv.split(":")
+                if (name := f"data/{ns}/advancement/{path}.json") not in names:
+                    continue
+                item = load(name).get("display", {}).get("icon", {}).get("id", "")
+                ins, _, ipath = item.partition(":")
+                if (model := f"assets/{ins}/models/item/{ipath}.json") not in names:
+                    continue  # another mod's item, or one with a built-in renderer
+                pns, _, ppath = load(model).get("parent", "").partition(":")
+                if pns == ins and f"assets/{pns}/models/{ppath}.json" not in names:
+                    bad += [f"{u}: {adv} shows {item}" for u in users]
+    return sorted(bad)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("pack", nargs="?", default="bones-ascension")
@@ -136,6 +168,9 @@ def main():
     print(f"{len(want)} server-side mods in {mods}")
     if bad := missing_quest_ids(pack_dir, mods):
         print("QUEST ID FAIL (item/entity/advancement not defined by any server-side mod):\n  " + "\n  ".join(bad))
+        return 1
+    if bad := broken_borrowed_icons(pack_dir, mods):
+        print("QUEST ICON FAIL (the advancement's icon has no model; give the quest its own \"icon\"):\n  " + "\n  ".join(bad))
         return 1
 
     # a call into a parent mod that no longer resolves boots fine and crashes when a player gets there

@@ -2,9 +2,9 @@
 
 Run: python3 -m unittest discover -s scripts -p 'test_*.py'
 """
-import contextlib, io, pathlib, tempfile, time, unittest
+import contextlib, io, json, pathlib, tempfile, time, unittest, zipfile
 
-from boot_test import Deadline, LocateQueue, kubejs_check, missing_quest_ids, quest_item_failures, quest_item_ids, unknown_item
+from boot_test import broken_borrowed_icons, Deadline, LocateQueue, kubejs_check, missing_quest_ids, quest_item_failures, quest_item_ids, unknown_item
 
 SPRINT = "[Server thread/INFO]: Sprint completed with 900 ticks per second, or 1.1 ms per tick"
 
@@ -42,6 +42,31 @@ class RegistryCheck(unittest.TestCase):
 
     def test_other_lines_are_ignored(self):
         self.assertIsNone(unknown_item("[16:30:43] [Server thread/INFO] [minecraft/MinecraftServer]: No player was found"))
+
+
+class BorrowedIcon(unittest.TestCase):
+    def check(self, models, quest):
+        with tempfile.TemporaryDirectory() as d:
+            d = pathlib.Path(d)
+            (d / "quests").mkdir()
+            (d / "mods").mkdir()
+            (d / "quests/01-a.json").write_text(json.dumps({"quests": [dict(quest, key="q")]}))
+            with zipfile.ZipFile(d / "mods/occ.jar", "w") as z:
+                z.writestr("data/occ/advancement/bind.json", json.dumps({"display": {"icon": {"id": "occ:dummy"}}}))
+                for name, body in models.items():
+                    z.writestr(f"assets/occ/models/{name}.json", json.dumps(body))
+            return broken_borrowed_icons(d, d / "mods")
+
+    DUMMY = {"item/dummy": {"parent": "occ:item/gone"}}
+    QUEST = {"tasks": [{"advancement": "occ:bind"}]}
+
+    def test_icon_without_a_model_is_found(self):
+        # 2027-01-02: four Occultism quests showed the black-and-purple square
+        self.assertEqual(self.check(self.DUMMY, self.QUEST), ["01-a/q: occ:bind shows occ:dummy"])
+
+    def test_own_icon_and_working_model_are_fine(self):
+        self.assertEqual(self.check(self.DUMMY, dict(self.QUEST, icon="occ:book")), [])
+        self.assertEqual(self.check(dict(self.DUMMY, **{"item/gone": {}}), self.QUEST), [])
 
 
 class FreshWorld(unittest.TestCase):
