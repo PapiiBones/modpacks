@@ -557,7 +557,7 @@
      "rewards": [{"table": "major-bounty"}]},
     {"key": "mother-spider", "title": "Mother of All Spiders", "x": 2, "y": -12, "deps": ["mutant-zombie"], "optional": true,
      "icon": "born_in_chaos_v1:spider_mandible",
-     "desc": ["&cMother Spider&r walks the surface at night, in any biome. Kill the small ones first or you fight the whole family.", "", "Her mandibles make &6Spider Bite&r."],
+     "desc": ["&cMother Spider&r lives in pitch-dark Overworld caves and never under open sky. Look where you have not placed a torch yet, and kill the small ones first or you fight the whole family.", "", "Her mandibles make &6Spider Bite&r."],
      "tasks": [{"kill": "born_in_chaos_v1:mother_spider"}, {"item": "born_in_chaos_v1:spider_mandible"}],
      "rewards": [{"item": "minecraft:cobweb", "count": 8}, {"xp": 300}]}
   ]

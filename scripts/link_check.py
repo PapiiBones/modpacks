@@ -9,7 +9,6 @@ days after the update). This reads the class files of every jar and checks each 
 PARENTS against what the parent's classes declare or inherit. boot_test.py runs it before the boot.
 
 A class that is missing altogether is not reported: add-ons guard optional compat with "is this mod loaded".
-Nor is a call from a data generator, which never runs in the game.
 Mods bundle libraries; of several bundled copies NeoForge loads only the newest, so only that one is read.
 A class whose ancestors leave the mods (Minecraft, NeoForge, Java) can inherit anything, so a miss there isn't either.
 """
@@ -138,8 +137,6 @@ def broken_links(jars, parents=PARENTS):
     for jar, ks in jars.items():
         own = {k.name for k in ks}
         for k in ks:
-            if "/datagen/" in k.name:
-                continue
             for owner, name, desc in k.refs:
                 if (owner and owner.startswith(parents) and owner not in own and name not in OBJECT
                         and has_member(classes, owner, (name, desc)) is False):

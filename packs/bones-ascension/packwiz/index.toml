@@ -74,7 +74,7 @@ hash = "1277aa89e7d792bc82bd802aa336c263d79cebf9fb4dbf3caa54341ff070bf2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "64df640baf3397e98e02a1d646e3023a80d2d3b8429a8f3840b3b4227fbc64cd"
+hash = "7a4b11146e8a41ddcd309a837fc107038555cb4c1ca9601450365141cea370b4"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/boss_bounty.snbt"
@@ -215,6 +215,10 @@ hash = "5c05da0d54da5a91691e9810f4ad169f1a4d78e68f7a56e97d978b2362077c11"
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/cataclysm/worldgen/structure_set/frosted_prison.json"
 hash = "e8d31370539102333c303487943d2180f33c255344736f1ac01d792956b8c9d6"
+
+[[files]]
+file = "config/paxi/datapacks/bones-worldgen/data/goety/worldgen/structure_set/crypt.json"
+hash = "64ba67bed56ae552aec46bb40cbbd3d17b407a6b7d937d0fc9e68090b057915b"
 
 [[files]]
 file = "config/paxi/datapacks/bones-worldgen/data/immersivepetroleum/neoforge/biome_modifier/reservoir.json"

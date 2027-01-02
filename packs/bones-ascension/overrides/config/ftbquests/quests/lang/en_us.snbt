@@ -126,7 +126,7 @@
 	quest.0EE1B815670A6A41.title: "5x: Crystallizer"
 	quest.0F0AB70F3FD711D7.quest_desc: ["A &6Vector Thruster&r swivels to steer while it pushes. Pair it with RCS thrusters and a ship can hover, strafe and turn on the spot."]
 	quest.0F0AB70F3FD711D7.title: "Vectored Flight"
-	quest.0F222E75CB3AF0EE.quest_desc: ["&cMother Spider&r walks the surface at night, in any biome. Kill the small ones first or you fight the whole family.", "", "Her mandibles make &6Spider Bite&r."]
+	quest.0F222E75CB3AF0EE.quest_desc: ["&cMother Spider&r lives in pitch-dark Overworld caves and never under open sky. Look where you have not placed a torch yet, and kill the small ones first or you fight the whole family.", "", "Her mandibles make &6Spider Bite&r."]
 	quest.0F222E75CB3AF0EE.title: "Mother of All Spiders"
 	quest.0F3E1944D3EF271F.quest_desc: ["A drawer full of paper maps gets messy. Craft a Map Atlas: it holds a stack of maps, fills in new ones as you walk, and shows them all stitched together.", "Add empty maps and paper to keep it growing. Each dimension gets its own atlas."]
 	quest.0F3E1944D3EF271F.title: "Atlas of the World"

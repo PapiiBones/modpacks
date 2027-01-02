@@ -31,11 +31,6 @@ class BrokenLinks(unittest.TestCase):
                 "addon.jar": self.addon(CALL, ("mekanism/Gone", "a", "()V"), ("other/Mod", "a", "()V"))}
         self.assertEqual(broken_links(jars), [])
 
-    def test_data_generators_are_not_reported(self):
-        # They only run in the add-on author's workshop, never in the game.
-        jars = {"mek.jar": [k("mekanism/Ejector")], "addon.jar": [k("addon/datagen/Recipes", refs=[CALL])]}
-        self.assertEqual(broken_links(jars), [])
-
     def test_only_the_newest_bundled_copy_counts(self):
         # Ars Elemancy bundles Sauce 0.0.29, Ars Elemental 0.0.61: NeoForge loads only the newer one.
         def jar(version):

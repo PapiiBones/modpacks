@@ -3,7 +3,8 @@
   "_links": "Calls into a parent mod that no longer resolve (scripts/link_check.py). Each one crashes when that code runs.",
   "links": [
     {"match": "^appliedcreate-.*BlockHelper\\.prepareBlockEntityData ", "why": "The ME Blueprint Cannon, when it prints a block that has contents. No fixed release yet (2026-12-27)."},
-    {"match": "^pneumaticcraft-repressurized-.*BeltSlicer\\.useWrench ", "why": "A Pneumatic Wrench used on a Create belt. No fixed release yet (2026-12-27)."}
+    {"match": "^pneumaticcraft-repressurized-.*BeltSlicer\\.useWrench ", "why": "A Pneumatic Wrench used on a Create belt. No fixed release yet (2026-12-27)."},
+    {"match": "^oceansdelight-.*CommonTags\\..*datagen/RecipeGenerator\\)", "why": "Ocean's Delight's recipe generator. It runs only on its author's machine, never in the game (2027-01-02)."}
   ],
   "errors": [
     {"match": "loot_table\\]:railways:blocks/track_(biomesoplenty|blue_skies|byg|create_dd|hexcasting|natures_spirit|quark|tfc)_", "why": "Steam 'n' Rails tracks for wood types of mods we don't have."},
